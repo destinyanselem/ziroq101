@@ -117,7 +117,7 @@ def process_job(store, job, drive, env, work_root):
                 f"signed-in session cookie {session_state}. Values are never logged."
             )
         else:
-            progress.line("YouTube cookie check: YT_COOKIES is empty; public cloud downloads may be blocked by YouTube sign-in checks.")
+            progress.line("YouTube cookies: none set (not needed when the worker runs on your own computer).")
         from ytdlp_opts import ydl_extra_opts
         progress.line("checking the video")
         meta = precheck_source(canonical, int(env.get("ZIROQ_MAX_SOURCE_MIN") or settings.get("maxSourceMinutes", 180)), ydl_extra_opts(env))

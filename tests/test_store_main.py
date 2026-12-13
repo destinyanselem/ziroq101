@@ -20,7 +20,7 @@ def test_has_queued():
     st = S.MemoryStore(); assert not st.has_queued(); st.add_job("a", "u"); assert st.has_queued()
 
 def test_plain_failure_messages():
-    assert "cookies" in M.plain_failure(RuntimeError("Sign in to confirm you're not a bot")).lower()
+    assert "own computer" in M.plain_failure(RuntimeError("Sign in to confirm you're not a bot")).lower()
     assert "Tap" in M.plain_failure(RuntimeError("weird"))
     assert "refresh token" in M.plain_failure(RuntimeError("Google rejected the Drive refresh token")).lower()
 

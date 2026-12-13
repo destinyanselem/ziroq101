@@ -40,7 +40,10 @@ jobs:
   process:
     needs: check
     if: always() && (github.event_name == 'workflow_dispatch' || needs.check.outputs.has_job == 'true')
-    runs-on: ubuntu-latest
+    # YouTube blocks downloads from GitHub's cloud servers ("Sign in to confirm you're not a bot").
+    # Free fix without cookies: register your own computer as a GitHub self-hosted runner (home internet
+    # is not blocked) and set the repository variable ZIROQ_RUNNER to "self-hosted". See SETUP GUIDE, Part J.
+    runs-on: ${{ vars.ZIROQ_RUNNER || 'ubuntu-latest' }}
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
@@ -51,14 +54,25 @@ jobs:
           cache-dependency-path: worker/requirements.txt
       - name: System packages
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          if command -v ffmpeg >/dev/null 2>&1 && fc-list 2>/dev/null | grep -qi dejavu; then
+            echo "ffmpeg and DejaVu fonts already installed."
+          else
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          fi
       - uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
       - run: pip install -r worker/requirements.txt
       - name: Start local YouTube PO-token provider
+        # Helpful but not required: on a home computer without Docker the download usually works without it.
+        continue-on-error: true
         run: |
+          if ! command -v docker >/dev/null 2>&1; then
+            echo "Docker is not installed; skipping the PO-token provider."
+            exit 0
+          fi
+          docker rm -f ziroq-pot-provider >/dev/null 2>&1 || true
           docker run --name ziroq-pot-provider -d --init \
             -p 127.0.0.1:4416:4416 \
             brainicism/bgutil-ytdlp-pot-provider:2.0.2
@@ -97,3 +111,6 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
         run: python worker/main.py run
+      - name: Stop PO-token provider
+        if: always()
+        run: docker rm -f ziroq-pot-provider >/dev/null 2>&1 || true

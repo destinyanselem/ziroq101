@@ -188,8 +188,8 @@ async function boot() {
     const b = $("banner"); b.hidden = true; b.textContent = "";
     const latest = lastJobs[0];
     const waiting = lastJobs.find((j) => j.status === "queued");
-    if (latest && latest.status === "failed" && /cookie/i.test(latest.error || "")) {
-      b.hidden = false; b.textContent = "The last job failed because YouTube blocked the download. Refresh the cookies secret (SETUP GUIDE, 'Refresh YouTube cookies'), then try again.";
+    if (latest && latest.status === "failed" && /cookie|not a bot|own computer|video formats/i.test(latest.error || "")) {
+      b.hidden = false; b.textContent = "The last job failed because YouTube blocks GitHub's cloud servers. Free fix, no cookies: run the worker on your own computer (SETUP GUIDE, Part J), then try again.";
     } else if (waiting) {
       const mins = Math.round((Date.now() / 1000 - waiting.createdAt) / 60);
       b.hidden = false;

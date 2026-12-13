@@ -17,10 +17,10 @@ def test_rejected(url):
         validate_youtube_url(url)
 
 def test_plain_errors():
-    assert "cookies" in plain_download_error("ERROR: Sign in to confirm you're not a bot").lower()
+    assert "own computer" in plain_download_error("ERROR: Sign in to confirm you're not a bot").lower()
     assert "private" in plain_download_error("Private video").lower()
     assert "downloadable formats" in plain_download_error("Requested format is not available").lower()
-    assert "yt_cookies" in plain_download_error("ERROR: No video formats found!").lower()
+    assert "own computer" in plain_download_error("ERROR: No video formats found!").lower()
 
 def test_cookie_file(tmp_path):
     assert write_cookie_file("", str(tmp_path)) is None

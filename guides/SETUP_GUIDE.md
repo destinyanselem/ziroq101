@@ -68,7 +68,7 @@ In **destinyanselem/ziroq101 → Settings → Secrets and variables → Actions*
 | `GOOGLE_DRIVE_REFRESH_TOKEN` | Refresh token from Part E |
 | `GROQ_API_KEY_1` (and optionally `_2`) | Groq key(s) |
 | `GEMINI_API_KEY_1` … `_5` | Gemini key(s), optional when Gemini consent is off |
-| `YT_COOKIES` | Optional; add only if YouTube blocks cloud downloads |
+| `YT_COOKIES` | Optional and usually not needed; see Part J for the free no-cookie fix |
 
 You can leave out `PIXABAY_API_KEY` and `COVERR_API_KEY`; they are optional B-roll sources.
 
@@ -86,7 +86,25 @@ You can leave out `PIXABAY_API_KEY` and `COVERR_API_KEY`; they are optional B-ro
 
 A real run still depends on valid Firebase configuration, Firestore rules, GitHub Secrets, Google OAuth, API keys, and YouTube's download availability. The automated CI tests do not validate those external account settings.
 
-## Refresh YouTube cookies (only if a job reports a YouTube bot check)
+## Part J. Run the worker on your own computer (free, no cookies)
+
+YouTube now blocks most downloads from GitHub's cloud servers with "Sign in to confirm you're not a bot", and cookies are often rejected there too. Your home internet connection is not blocked, so the simplest free fix is to let GitHub send the heavy job to your own computer. The website, queue, secrets and Google Drive upload all stay the same. GitHub does not charge for self-hosted runners.
+
+You need a computer running **Linux**, or **Windows with WSL (Ubuntu)**, that stays switched on and online while jobs run.
+
+1. Install the tools once (in the Linux/Ubuntu terminal):
+   ```bash
+   sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core python3 python3-venv git curl unzip
+   ```
+   Docker is optional. If it is installed, the worker also starts the YouTube PO-token helper; without it, the step is skipped.
+2. In GitHub open **destinyanselem/ziroq101 → Settings → Actions → Runners → New self-hosted runner**, choose **Linux / x64**, and run the commands GitHub shows (download, `./config.sh ...`). Accept the default labels.
+3. Start it with `./run.sh` (or install it as a background service with `sudo ./svc.sh install && sudo ./svc.sh start`, so it starts with the computer).
+4. In **Settings → Secrets and variables → Actions → Variables**, create the repository variable `ZIROQ_RUNNER` with the value `self-hosted`.
+5. Submit a video on the website and tap **Start worker now**. The **Jobs** tab shows progress as before.
+
+The quick queue check still runs on GitHub's servers (it never touches YouTube); only the clip-making job runs on your computer. If the computer is off, the job waits until it is back on. To return to GitHub's servers, delete the `ZIROQ_RUNNER` variable. The `YT_COOKIES` secret is not needed, so you can delete it.
+
+## Refresh YouTube cookies (optional, only for GitHub's cloud servers)
 
 Use cookies only from an account you are authorized to use. Prefer an account dedicated to this purpose, and never share cookie contents in chat or commit them to the repository. Export a Netscape-format `cookies.txt` for youtube.com and add its contents as the `YT_COOKIES` GitHub secret. Cookies can expire or be revoked.
 
@@ -94,7 +112,7 @@ Use cookies only from an account you are authorized to use. Prefer an account de
 
 | Message | Next step |
 |---|---|
-| YouTube bot check / sign-in required | Check whether the video is public and whether `YT_COOKIES` is present and current. |
+| YouTube bot check / sign-in required / no video formats | Run the worker on your own computer (Part J). No cookies needed. |
 | Google Drive `invalid_grant` | Re-authorize the Drive app and update `GOOGLE_DRIVE_REFRESH_TOKEN`. |
 | "This account is not allowed" | Sign in with the owner Google account and verify the email in Firestore rules. |
 | Worker check fails before claiming a job | Verify `FIREBASE_SERVICE_ACCOUNT` is present and valid. |

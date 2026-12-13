@@ -8,18 +8,19 @@ from urllib.parse import parse_qs, urlparse
 # video/audio streams up to 1080p, then fall back to a combined progressive stream.
 YOUTUBE_FORMAT_SELECTOR = "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best"
 
+HOME_RUNNER_FIX = ("Free fix, no cookies needed: run the worker on your own computer (SETUP GUIDE, Part J 'Run the worker on your own computer').")
 
 PLAIN_ERRORS = {
-    "sign in to confirm": "YouTube blocked the download from the cloud server (it asked the server to prove it is not a bot). "
-                          "Refresh the cookies secret: see SETUP GUIDE, section 'Refresh YouTube cookies'.",
-    "not a bot": "YouTube blocked the download from the cloud server. Refresh the cookies secret (SETUP GUIDE, 'Refresh YouTube cookies').",
+    "sign in to confirm": "YouTube blocked the download from GitHub's cloud server (it asked the server to prove it is not a bot). "
+                          + HOME_RUNNER_FIX,
+    "not a bot": "YouTube blocked the download from GitHub's cloud server. " + HOME_RUNNER_FIX,
     "private video": "This video is private, so it cannot be downloaded.",
     "members-only": "This video is for channel members only. ZIROQ does not bypass access controls.",
     "video unavailable": "This video is unavailable (removed, region-blocked or private).",
     "live event": "Live streams are not supported. Try again after the stream has ended.",
     "http error 429": "YouTube is rate-limiting this server right now. Try again in an hour.",
     "requested format is not available": "YouTube returned no downloadable formats for this video. The worker could not obtain a compatible stream; try again later or use an authorized local video file.",
-    "no video formats found": "YouTube required sign-in on the cloud worker and returned no video formats. The YT_COOKIES secret was passed, but YouTube may not accept its session. Refresh it with a fresh signed-in YouTube cookies.txt export (Netscape format), then retry. Never share cookie contents.",
+    "no video formats found": "YouTube returned no video formats, usually because it blocks GitHub's cloud servers. " + HOME_RUNNER_FIX,
 }
 
 

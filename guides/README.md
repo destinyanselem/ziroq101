@@ -21,5 +21,5 @@ The worker pins `google-genai` to `>=2.3.0,<3.0.0` until its SDK v3 behavior is 
 - GitHub Pages publication and a real sign-in through Firebase Authentication.
 
 ## Known risks
-- YouTube can block downloads from cloud workers. Valid cookies may help but can expire or be revoked.
+- YouTube blocks downloads from GitHub's cloud servers. The free fix, with no cookies, is to run the worker on your own computer (SETUP_GUIDE, Part J).
 - Re-uploading other people's content can cause copyright claims or platform restrictions. Only process videos you have permission to use. Nothing is posted automatically.
