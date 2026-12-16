@@ -18,7 +18,6 @@ import android.widget.Toast;
 import org.json.JSONException;
 import org.json.JSONObject;
 import java.util.List;
-import java.util.Locale;
 
 /** Practice (timed, scored at the end) and Study (untimed, explanation after each answer). */
 public class QuizActivity extends Activity {
@@ -28,8 +27,11 @@ public class QuizActivity extends Activity {
     private Ui ui;
     private String mode;
     private String exam;
+    private String level;
     private String subjectId;
     private String subjectName;
+    private JSONObject subject;
+    private boolean passageOpen = true;
     private List<JSONObject> questions;
     private String[] answers;
     private int index;
@@ -41,6 +43,7 @@ public class QuizActivity extends Activity {
     private boolean saved;
     private boolean wrongOnly;
     private CountDownTimer timer;
+    private final Calculator calculator = new Calculator();
 
     private TextView timerView;
     private ScrollView bodyScroll;
@@ -52,18 +55,20 @@ public class QuizActivity extends Activity {
         store = new Store(this);
         mode = getIntent().getStringExtra("mode");
         exam = getIntent().getStringExtra("exam");
+        level = getIntent().getStringExtra("level");
+        if (level == null) level = Questions.MIXED;
         subjectId = getIntent().getStringExtra("subject");
         if (mode == null || exam == null || subjectId == null) {
             finish();
             return;
         }
         try {
-            JSONObject subject = Questions.findSubject(Questions.load(this), subjectId);
+            subject = Questions.findSubject(Questions.load(this), subjectId);
             subjectName = subject.getString("name");
             String[] ids = state == null ? null : state.getStringArray("ids");
             questions = ids != null
                     ? Questions.byIds(subject, ids)
-                    : Questions.pick(subject, exam, store.questionCount(), store.shuffle());
+                    : Questions.pick(subject, exam, store.questionCount(), store.shuffle(), level);
         } catch (Exception e) {
             Toast.makeText(this, "This subject could not be opened.", Toast.LENGTH_LONG).show();
             finish();
@@ -85,6 +90,7 @@ public class QuizActivity extends Activity {
             usedMs = state.getLong("usedMs");
             saved = state.getBoolean("saved");
             wrongOnly = state.getBoolean("wrongOnly");
+            passageOpen = state.getBoolean("passageOpen", true);
         } else {
             answers = new String[questions.size()];
             limitMs = store.timerMinutes() * 60000L;
@@ -115,6 +121,7 @@ public class QuizActivity extends Activity {
         out.putLong("usedMs", usedMs);
         out.putBoolean("saved", saved);
         out.putBoolean("wrongOnly", wrongOnly);
+        out.putBoolean("passageOpen", passageOpen);
     }
 
     @Override
@@ -175,8 +182,21 @@ public class QuizActivity extends Activity {
         bar.addView(close, new LinearLayout.LayoutParams(ui.dp(48), ui.dp(48)));
         LinearLayout titles = ui.column();
         titles.addView(ui.bold(subjectName, 17, Ui.WHITE));
-        titles.addView(ui.text(exam + " · " + (practice() ? "Practice" : "Study"), 12, 0xFFC9D6F2));
+        String sub = exam + " · " + (practice() ? "Practice" : "Study");
+        if (!Questions.MIXED.equals(level)) sub += " · " + Questions.levelName(level);
+        titles.addView(ui.text(sub, 12, 0xFFC9D6F2));
         bar.addView(titles, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        TextView calc = ui.bold("Calc", 13, Ui.WHITE);
+        calc.setGravity(Gravity.CENTER);
+        calc.setPadding(ui.dp(10), ui.dp(6), ui.dp(10), ui.dp(6));
+        calc.setBackground(ui.ripple(ui.outlined(Ui.BRAND, 0x88FFFFFF, 16)));
+        calc.setClickable(true);
+        calc.setContentDescription("Open the calculator");
+        calc.setOnClickListener(v -> calculator.show(ui));
+        LinearLayout.LayoutParams clp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        clp.rightMargin = ui.dp(8);
+        bar.addView(calc, clp);
         timerView = ui.bold(practice() ? "--:--" : "Study", 16, Ui.BRAND);
         timerView.setPadding(ui.dp(12), ui.dp(6), ui.dp(12), ui.dp(6));
         timerView.setBackground(ui.round(Ui.WHITE, 16));
@@ -227,7 +247,20 @@ public class QuizActivity extends Activity {
         info.addView(all);
         body.addView(info);
         String topic = q.optString("topic");
-        if (topic.length() > 0) body.addView(ui.text(topic, 12, ui.muted), ui.full(0));
+        String source = Questions.sourceLabel(q);
+        if (source.length() > 0) topic = topic.length() > 0 ? topic + " · " + source : source;
+        LinearLayout meta = ui.row();
+        meta.addView(ui.text(topic, 12, ui.muted), new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        meta.addView(ui.levelTag(Questions.level(q)));
+        body.addView(meta, ui.full(2));
+
+        JSONObject passage = Questions.passage(subject, q.optString("passage"));
+        if (passage != null) {
+            body.addView(ui.passagePanel(passage.optString("title", "Passage"), passage.optString("text"), passageOpen, v -> {
+                passageOpen = !passageOpen;
+                renderQuestion();
+            }), ui.full(10));
+        }
 
         LinearLayout qPanel = ui.panel();
         qPanel.addView(ui.text(q.optString("q"), 18, ui.fg));
@@ -287,7 +320,7 @@ public class QuizActivity extends Activity {
             LinearLayout exp = ui.panel();
             exp.setBackground(ui.outlined(right ? ui.goodSoft : ui.badSoft, right ? Ui.GOOD : Ui.BAD, 16));
             exp.addView(ui.bold(right ? "Correct!" : "Not quite. The answer is " + correct + ".", 16, right ? ui.good : ui.bad));
-            exp.addView(ui.text(q.optString("explanation"), 15, ui.fg), ui.full(4));
+            exp.addView(ui.text(explanation(q), 15, ui.fg), ui.full(4));
             body.addView(exp, ui.full(12));
         } else if (!practice()) {
             body.addView(ui.text("Tap an option to see the answer and explanation.", 13, ui.muted), ui.full(12));
@@ -466,6 +499,7 @@ public class QuizActivity extends Activity {
                 a.put("subject", subjectName);
                 a.put("subjectId", subjectId);
                 a.put("exam", exam);
+                a.put("level", level);
                 a.put("mode", mode);
                 a.put("score", s[0]);
                 a.put("total", questions.size());
@@ -573,6 +607,8 @@ public class QuizActivity extends Activity {
             int statusColor = yours == null ? ui.muted : (right ? ui.good : ui.bad);
             top.addView(ui.bold(status, 13, statusColor));
             card.addView(top);
+            JSONObject passage = Questions.passage(subject, q.optString("passage"));
+            if (passage != null) card.addView(ui.text("Based on: " + passage.optString("title", "the passage"), 12, ui.muted), ui.full(4));
             card.addView(ui.text(q.optString("q"), 16, ui.fg), ui.full(6));
             for (String key : LETTERS) {
                 boolean isCorrect = key.equals(correct);
@@ -586,7 +622,7 @@ public class QuizActivity extends Activity {
                 card.addView(line, ui.full(6));
             }
             if (yours == null) card.addView(ui.text("You did not answer this question.", 13, ui.muted), ui.full(4));
-            card.addView(ui.text(q.optString("explanation"), 14, ui.muted), ui.full(8));
+            card.addView(ui.text(explanation(q), 14, ui.muted), ui.full(8));
             body.addView(card, ui.full(10));
         }
         if (shown == 0) {
@@ -626,13 +662,18 @@ public class QuizActivity extends Activity {
         Intent i = new Intent(this, QuizActivity.class);
         i.putExtra("subject", subjectId);
         i.putExtra("exam", exam);
+        i.putExtra("level", level);
         i.putExtra("mode", mode);
         startActivity(i);
         finish();
     }
 
+    static String explanation(JSONObject q) {
+        String e = q.optString("explanation").trim();
+        return e.isEmpty() ? "No explanation was given for this question." : e;
+    }
+
     private static String clock(long ms) {
-        long s = Math.max(0L, ms / 1000L);
-        return String.format(Locale.US, "%02d:%02d", s / 60, s % 60);
+        return Ui.clock(ms);
     }
 }

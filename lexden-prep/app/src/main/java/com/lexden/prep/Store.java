@@ -42,6 +42,32 @@ final class Store {
     String exam() { return prefs.getString("exam", "JAMB"); }
     void setExam(String v) { prefs.edit().putString("exam", v).apply(); }
 
+    /** The three UTME subjects picked last time, besides Use of English (comma-separated ids). */
+    String utmeSubjects() { return prefs.getString("utme_subjects", "mathematics,physics,chemistry"); }
+    void setUtmeSubjects(String v) { prefs.edit().putString("utme_subjects", v).apply(); }
+
+    String cbtSubject() { return prefs.getString("cbt_subject", "english"); }
+    void setCbtSubject(String v) { prefs.edit().putString("cbt_subject", v).apply(); }
+
+    int cbtCount() { return prefs.getInt("cbt_count", 40); }
+    void setCbtCount(int v) { prefs.edit().putInt("cbt_count", v).apply(); }
+
+    /** Minutes for a single-subject CBT; 0 means JAMB pace (40 seconds a question). */
+    int cbtMinutes() { return prefs.getInt("cbt_min", 0); }
+    void setCbtMinutes(int v) { prefs.edit().putInt("cbt_min", v).apply(); }
+
+    /** Difficulty for Practice and Study: mixed, easy, medium or hard. */
+    String level() { return prefs.getString("level", Questions.MIXED); }
+    void setLevel(String v) { prefs.edit().putString("level", v).apply(); }
+
+    /** Difficulty for CBT and UTME mocks; Mixed is like the real exam. */
+    String cbtLevel() { return prefs.getString("cbt_level", Questions.MIXED); }
+    void setCbtLevel(String v) { prefs.edit().putString("cbt_level", v).apply(); }
+
+    /** Exam style for a single-subject CBT: JAMB, WAEC or NECO. */
+    String cbtExam() { return prefs.getString("cbt_exam", "JAMB"); }
+    void setCbtExam(String v) { prefs.edit().putString("cbt_exam", v).apply(); }
+
     JSONArray attempts() {
         try {
             return new JSONArray(prefs.getString(KEY_ATTEMPTS, "[]"));
@@ -66,22 +92,37 @@ final class Store {
         prefs.edit().remove(KEY_ATTEMPTS).apply();
     }
 
-    /** subject name -> {sum of percentages, number of practice tests}, practice mode only. */
+    /**
+     * subject name -> {sum of percentages, number of timed tests}. Counts Practice tests and each
+     * subject of a CBT or UTME mock; Study sessions are left out.
+     */
     Map<String, double[]> practiceAverages() {
         Map<String, double[]> out = new LinkedHashMap<>();
         JSONArray a = attempts();
         for (int i = 0; i < a.length(); i++) {
             JSONObject o = a.optJSONObject(i);
-            if (o == null || !"practice".equals(o.optString("mode"))) continue;
-            String subject = o.optString("subject");
-            double[] acc = out.get(subject);
-            if (acc == null) {
-                acc = new double[2];
-                out.put(subject, acc);
+            if (o == null) continue;
+            String mode = o.optString("mode");
+            if ("practice".equals(mode)) {
+                add(out, o.optString("subject"), o.optInt("percent"));
+            } else if ("cbt".equals(mode) || "utme".equals(mode)) {
+                JSONArray secs = o.optJSONArray("sections");
+                for (int j = 0; secs != null && j < secs.length(); j++) {
+                    JSONObject s = secs.optJSONObject(j);
+                    if (s != null && s.optInt("total") > 0) add(out, s.optString("subject"), s.optInt("percent"));
+                }
             }
-            acc[0] += o.optInt("percent");
-            acc[1] += 1;
         }
         return out;
+    }
+
+    private static void add(Map<String, double[]> out, String subject, int percent) {
+        double[] acc = out.get(subject);
+        if (acc == null) {
+            acc = new double[2];
+            out.put(subject, acc);
+        }
+        acc[0] += percent;
+        acc[1] += 1;
     }
 }

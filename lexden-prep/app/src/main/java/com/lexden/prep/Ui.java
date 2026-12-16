@@ -16,6 +16,7 @@ import android.view.Window;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import java.util.Locale;
 
 /** Colours and small view helpers. All screens are built in code to keep the app light. */
 final class Ui {
@@ -206,6 +207,39 @@ final class Ui {
         lp.leftMargin = dp(sideDp);
         lp.rightMargin = dp(sideDp);
         return lp;
+    }
+
+    /** A reading passage that can be folded away to leave room for the question. */
+    View passagePanel(String title, String body, boolean open, View.OnClickListener toggle) {
+        LinearLayout p = column();
+        p.setBackground(outlined(dark ? 0xFF132038 : 0xFFF7F9FD, line, 16));
+        p.setPadding(dp(16), dp(4), dp(16), dp(open ? 14 : 4));
+        LinearLayout head = row();
+        head.setMinimumHeight(dp(44));
+        head.setClickable(true);
+        head.setOnClickListener(toggle);
+        head.setContentDescription(title + (open ? ", tap to hide the passage" : ", tap to read the passage"));
+        head.addView(bold(title, 14, link), new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+        head.addView(text(open ? "Hide ▲" : "Read ▼", 13, link));
+        p.addView(head);
+        if (open) p.addView(text(body, 15, fg), full(2));
+        return p;
+    }
+
+    /** mm:ss, or h:mm:ss from one hour up. */
+    /** A small tag such as "Hard", coloured by difficulty, for question headers. */
+    TextView levelTag(String level) {
+        int color = "easy".equals(level) ? good : "hard".equals(level) ? bad : (dark ? 0xFFFFD166 : 0xFF8A5A00);
+        TextView t = bold(Questions.levelName(level), 11, color);
+        t.setPadding(dp(8), dp(2), dp(8), dp(2));
+        t.setBackground(outlined(card, color, 10));
+        return t;
+    }
+
+    static String clock(long ms) {
+        long s = Math.max(0L, ms / 1000L);
+        if (s >= 3600) return String.format(Locale.US, "%d:%02d:%02d", s / 3600, (s / 60) % 60, s % 60);
+        return String.format(Locale.US, "%02d:%02d", s / 60, s % 60);
     }
 
     /** Section heading inside a page. */

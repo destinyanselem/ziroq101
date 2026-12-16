@@ -3,23 +3,43 @@
 Offline JAMB, WAEC and NECO practice app by Lexden Digital.
 Built for the Infinix Smart 7 HD (Android 12, about 2 GB RAM). minSdk 26, targetSdk 31.
 
-- Package: `com.lexden.prep`, version 1.0.0 (versionCode 1)
-- APK size: about 70 KB. It uses only the Android framework: no libraries, no background services.
+- Package: `com.lexden.prep`, version 1.1.0 (versionCode 2)
+- APK size: about 140 KB. It uses only the Android framework: no libraries, no background services.
 - No permissions at all, including no INTERNET permission. No ads, analytics, login or network code.
-- 348 original questions: English Language 50, Mathematics 51, Biology 49, Chemistry 51,
-  Physics 49, Economics 48, Government 50. All are tagged for JAMB, WAEC and NECO.
+- 794 original questions: English Language 147, Mathematics 108, Biology 105, Chemistry 109,
+  Physics 107, Economics 108, Government 110. None are official past questions.
+  - 724 are JAMB-style and tagged for JAMB, WAEC and NECO (version 1.1.0 added 376 of them,
+    including two comprehension passages and a cloze passage in English).
+  - 70 are WAEC/NECO-style objective questions (10 a subject, tagged WAEC and NECO only).
+  - Every question is rated Easy, Medium or Hard (192 Easy, 474 Medium, 128 Hard).
 
 ## Features
 
-- Home: choose the exam (JAMB / WAEC / NECO) and a subject.
-- Practice: timed multiple choice (A to D) with a countdown, Previous / Next, a question palette
+- Home: a CBT Mock card, then the exam (JAMB / WAEC / NECO), the difficulty
+  (Mixed / Easy / Medium / Hard) and a subject for practice.
+- Difficulty: Mixed is like the real exam. Easy, Medium or Hard uses questions at that level first;
+  if a subject has too few, the nearest level fills the rest (Medium before Easy for Hard). Each
+  question shows its level. Practice/Study and CBT have separate difficulty settings.
+- CBT Mock, in two forms:
+  - Full UTME mock: Use of English (60 questions) plus three subjects the student picks (40 each),
+    180 questions on one 2-hour timer. Each subject is scored out of 100, the total out of 400.
+  - Single subject in JAMB CBT, WAEC objective or NECO objective style: 20, 40, 50 or 60 questions,
+    at exam pace (JAMB 40 seconds a question; WAEC/NECO about 50 questions an hour) or 15 to 60
+    minutes. Choosing WAEC or NECO starts from the usual 50 questions.
+  - Subject tabs, a numbered question grid, Previous / Next that run on across subjects, a basic
+    calculator (digits, + − × ÷, %, C and delete, like the simple one in the exam software),
+    auto-submit at zero, and keyboard shortcuts (A to D, N next, P previous, S submit).
+  - Passage questions stay together and come first. The result shows per-subject scores and a
+    review per subject. Mocks count towards the per-subject averages in Progress.
+- Practice: timed multiple choice (A to D) with a countdown, the same calculator, Previous / Next, a question palette
   (strip plus a full grid), and Submit. It submits itself when time runs out.
 - Result: score, percentage, time used, and a review of every question with the correct answer
   and an explanation, with an optional "mistakes only" filter.
 - Study: untimed, shows the answer and explanation right after each answer.
-- Progress: attempt history, per-subject average (practice mode), weak subjects (below 50%), reset.
-- Settings: timer (5 to 60 minutes), questions per test (10 / 20 / 40), shuffle on/off,
-  dark mode (follow system / off / on).
+- Progress: attempt history, UTME mock best and latest score, per-subject average (Practice and CBT),
+  weak subjects (below 50%), reset.
+- Settings: timer (5 to 60 minutes), questions per test (10 / 20 / 40), difficulty, shuffle on/off,
+  dark mode (follow system / off / on), and "Your questions" (import, save a template, remove).
 - About: version, "by Lexden Digital", and a note that the questions are original practice material,
   not official past questions.
 - Splash screen, adaptive "LD" launcher icon, portrait only, and dark mode.
@@ -59,9 +79,28 @@ Edit `app/src/main/assets/questions.json`. No code change is needed.
   `id` (unique), `exams` (any of "JAMB", "WAEC", "NECO"), `topic`, `q`,
   `options` (`A` to `D`), `answer` (one of A to D) and `explanation` (one or two sentences).
 - To add a subject, append an object with `id`, `name` and `questions` to `subjects`.
+- Optional question fields: `passage` (the `id` of an entry in the subject's `passages` array,
+  each `{id, title, text}`), `year` and `source`, which are shown as a label, and `difficulty`
+  (`easy`, `medium` or `hard`; a question without one counts as medium).
 - Do not mention option letters in explanations, so options can be reordered safely.
 - Check the file before building: `python3 tools/check_questions.py`.
   The app also skips a malformed question instead of crashing.
+
+## Importing questions on the phone
+
+Students can add their own questions (for example past questions they own, or a teacher's set)
+without rebuilding the app: Settings › Your questions › Import questions. Nothing needs a
+permission; the file is chosen with Android's file picker.
+
+- Text format: tap "Save a template file" for an example. `SUBJECT:`, `EXAM:`, `YEAR:`,
+  `SOURCE:`, `TOPIC:` and `DIFFICULTY:` (Easy, Medium or Hard) lines apply to the questions below them; each question has `Q:`, `A:` to `D:`
+  (`A.` and `A)` also work), `ANS:`, and optional `EXP:`. Blank lines separate questions.
+- JSON format: the same layout as `questions.json`, or a list of questions that each have a `subject`.
+- Subject names such as "Use of English", "Maths" and "Govt" go into the built-in subjects; any
+  other name (for example "Literature in English") becomes a new subject, which can then be a
+  UTME mock subject.
+- Imported questions are saved in the app's private storage (`files/imported.json`) and can be
+  removed from Settings. Incomplete questions are skipped and listed before importing.
 
 ## Install on the phone
 
