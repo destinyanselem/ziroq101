@@ -1,6 +1,6 @@
 import pytest
 from ytdlp_opts import (YOUTUBE_FORMAT_SELECTOR, validate_youtube_url,
-                        plain_download_error, write_cookie_file, cookie_file_summary, ydl_extra_opts)
+                        plain_download_error, write_cookie_file, classify_source_url, cookie_file_summary, ydl_extra_opts)
 from progress import Progress, scrub, register_secret
 
 @pytest.mark.parametrize("url", ["https://www.youtube.com/watch?v=dQw4w9WgXcQ", "youtu.be/dQw4w9WgXcQ", "https://m.youtube.com/shorts/dQw4w9WgXcQ",
@@ -17,10 +17,10 @@ def test_rejected(url):
         validate_youtube_url(url)
 
 def test_plain_errors():
-    assert "own computer" in plain_download_error("ERROR: Sign in to confirm you're not a bot").lower()
+    assert "google drive" in plain_download_error("ERROR: Sign in to confirm you're not a bot").lower()
     assert "private" in plain_download_error("Private video").lower()
     assert "downloadable formats" in plain_download_error("Requested format is not available").lower()
-    assert "own computer" in plain_download_error("ERROR: No video formats found!").lower()
+    assert "google drive" in plain_download_error("ERROR: No video formats found!").lower()
 
 def test_cookie_file(tmp_path):
     assert write_cookie_file("", str(tmp_path)) is None
@@ -78,3 +78,14 @@ def test_ydl_extra_opts_keep_default_clients_and_add_mweb_pot_fallback():
 
 def test_youtube_format_selector_has_progressive_fallback():
     assert YOUTUBE_FORMAT_SELECTOR == "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best"
+
+
+def test_classify_source_url():
+    assert classify_source_url("youtu.be/dQw4w9WgXcQ") == ("youtube", "dQw4w9WgXcQ", "https://www.youtube.com/watch?v=dQw4w9WgXcQ")
+    kind, vid, url = classify_source_url("https://drive.google.com/file/d/abc/view?usp=sharing")
+    assert kind == "link" and vid == "" and url.startswith("https://drive.google.com/")
+    assert classify_source_url("www.dropbox.com/s/x/talk.mp4?dl=1")[0] == "link"
+    for bad in ("http://example.com/a.mp4", "https://localhost/a.mp4", "https://10.0.0.1/a", "/etc/passwd",
+                "C:\\video.mp4", "https://www.youtube.com/playlist?list=PL1", "two links"):
+        with pytest.raises(ValueError):
+            classify_source_url(bad)

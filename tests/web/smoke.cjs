@@ -64,8 +64,8 @@ const CONFIG = `export const firebaseConfig={apiKey:'x',authDomain:'x',projectId
   log(!(await page.isHidden("#banner")) && (await page.textContent("#banner")).toLowerCase().includes("cookies"), "cookie-failure banner appears");
 
   // make a job: invalid then valid
-  await page.fill("#url", "https://vimeo.com/123"); await page.click("#make");
-  log((await page.textContent("#url-msg")).includes("YouTube"), "non-YouTube link refused with a plain message");
+  await page.fill("#url", "http://example.com/talk.mp4"); await page.click("#make");
+  log((await page.textContent("#url-msg")).includes("Google Drive"), "non-https link refused with a plain message");
   await page.fill("#url", "youtu.be/dQw4w9WgXcQ"); await page.click("#make"); await page.waitForTimeout(100);
   const w = await page.evaluate(() => window.__writes.find((x) => x.op === "add"));
   const allowed = ["url", "origin", "status", "progress", "stage", "createdAt", "updatedAt", "tail"];

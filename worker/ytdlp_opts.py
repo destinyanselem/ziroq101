@@ -8,7 +8,8 @@ from urllib.parse import parse_qs, urlparse
 # video/audio streams up to 1080p, then fall back to a combined progressive stream.
 YOUTUBE_FORMAT_SELECTOR = "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best"
 
-HOME_RUNNER_FIX = ("Free fix, no cookies needed: run the worker on your own computer (SETUP GUIDE, Part J 'Run the worker on your own computer').")
+HOME_RUNNER_FIX = ("Free fix, no cookies needed: put the video in Google Drive, share it as 'Anyone with the link', "
+                   "and paste that Drive link on the website instead (SETUP GUIDE, 'When YouTube blocks the worker').")
 
 PLAIN_ERRORS = {
     "sign in to confirm": "YouTube blocked the download from GitHub's cloud server (it asked the server to prove it is not a bot). "
@@ -19,6 +20,10 @@ PLAIN_ERRORS = {
     "video unavailable": "This video is unavailable (removed, region-blocked or private).",
     "live event": "Live streams are not supported. Try again after the stream has ended.",
     "http error 429": "YouTube is rate-limiting this server right now. Try again in an hour.",
+    "unable to download webpage": "The video link could not be opened. If it is a Google Drive link, set sharing to 'Anyone with the link'.",
+    "unsupported url": "That link does not lead to a video file. For Google Drive, use the file's Share > Copy link (sharing: 'Anyone with the link').",
+    "http error 403": "The video link refused the download. For Google Drive, set sharing to 'Anyone with the link' and try again.",
+    "http error 404": "The video link was not found. Check that the link is complete and the file still exists.",
     "requested format is not available": "YouTube returned no downloadable formats for this video. The worker could not obtain a compatible stream; try again later or use an authorized local video file.",
     "no video formats found": "YouTube returned no video formats, usually because it blocks GitHub's cloud servers. " + HOME_RUNNER_FIX,
 }
@@ -56,6 +61,47 @@ def validate_youtube_url(url):
     if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id or ""):
         raise ValueError("That does not look like a single YouTube video link.")
     return video_id, f"https://www.youtube.com/watch?v={video_id}"
+
+
+_PRIVATE_HOST = re.compile(r"^(localhost|.*\.local|.*\.internal|0\.0\.0\.0|127\.\d+\.\d+\.\d+|10\.\d+\.\d+\.\d+|"
+                           r"192\.168\.\d+\.\d+|169\.254\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|\[?::1\]?)$")
+
+
+def classify_source_url(url):
+    """Returns ("youtube", video_id, canonical_url) or ("link", "", https_url) for a Google Drive / direct video link.
+
+    Any non-YouTube https link (Google Drive share link, Dropbox, a direct .mp4 URL, ...) is downloaded by yt-dlp
+    and then handed to the engine as a local file, so YouTube's cloud-server bot check is never involved."""
+    text = str(url or "").strip().strip("\"'")
+    if not text or len(text) > 300 or any(c in text for c in "\n\r\t "):
+        raise ValueError("Enter one video link.")
+    if re.match(r"^(file:|/|\.|~|[A-Za-z]:\\)", text) or "\\" in text:
+        raise ValueError("Only web links are accepted (not file paths).")
+    if not re.match(r"^https?://", text):
+        text = "https://" + text
+    parsed = urlparse(text)
+    host = (parsed.hostname or "").lower()
+    bare = host[4:] if host.startswith("www.") else host[2:] if host.startswith("m.") else host
+    if bare in ("youtu.be", "youtube.com", "music.youtube.com"):
+        video_id, canonical = validate_youtube_url(text)
+        return "youtube", video_id, canonical
+    if parsed.scheme != "https":
+        raise ValueError("Only https links are accepted.")
+    if not host or "." not in host or _PRIVATE_HOST.match(host):
+        raise ValueError("That link does not point to a public website.")
+    return "link", "", text
+
+
+def link_download_opts(out_dir):
+    """yt-dlp options for a Google Drive / direct video link (no YouTube client tricks needed)."""
+    return {
+        "quiet": False, "no_warnings": False, "noplaylist": True,
+        "outtmpl": os.path.join(out_dir, "%(title).70B.%(ext)s"),
+        "restrictfilenames": True,
+        "format": "bestvideo[height<=1080]+bestaudio/best[height<=1080]/best",
+        "merge_output_format": "mp4",
+        "retries": 5, "socket_timeout": 30,
+    }
 
 
 def plain_download_error(message):

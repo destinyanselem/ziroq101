@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from progress import Progress, scrub, register_secrets_from_env   # noqa: E402
-from ytdlp_opts import (YOUTUBE_FORMAT_SELECTOR, validate_youtube_url,
+from ytdlp_opts import (YOUTUBE_FORMAT_SELECTOR, classify_source_url, link_download_opts,
                         plain_download_error, write_cookie_file, cookie_file_summary)   # noqa: E402
 
 LAGOS = timezone(timedelta(hours=1))
@@ -31,9 +31,11 @@ def plain_failure(exc):
     low = text.lower()
     if "invalid_grant" in low or "refresh token" in low:
         return text
-    if any(k in low for k in ("sign in to confirm", "not a bot", "private video", "members-only", "video unavailable", "live event", "http error 429", "requested format is not available", "no video formats found")):
+    if any(k in low for k in ("sign in to confirm", "not a bot", "private video", "members-only", "video unavailable", "live event", "http error 429", "requested format is not available", "no video formats found",
+                                    "unable to download webpage", "unsupported url", "http error 403", "http error 404")):
         return plain_download_error(text)
-    if "only youtube" in low or "valid youtube" in low or "youtube video link" in low or "file paths" in low or "playlist" in low:
+    if any(k in low for k in ("only youtube", "valid youtube", "youtube video link", "file paths", "playlist",
+                              "video link", "https links", "public website")):
         return text
     if "qa" in low and "failed" in low:
         return "A clip failed the quality checks even after a retry, so nothing was delivered. Try again, or try a different video. Details: " + text[:200]
@@ -72,6 +74,34 @@ def precheck_source(url, max_minutes, extra_opts):
     return {"title": meta.get("title") or "", "channel": meta.get("channel") or meta.get("uploader") or "", "minutes": round(minutes, 1)}
 
 
+def download_link_source(url, dest_dir, max_minutes):
+    """Downloads a Google Drive / direct video link with yt-dlp and checks it has video, audio and an allowed length.
+    Returns (local_path, meta). No YouTube request is made, so YouTube's cloud bot check does not apply."""
+    import subprocess
+    import yt_dlp
+    os.makedirs(dest_dir, exist_ok=True)
+    with yt_dlp.YoutubeDL(link_download_opts(dest_dir)) as ydl:
+        info = ydl.extract_info(url, download=True)
+    files = [os.path.join(dest_dir, f) for f in os.listdir(dest_dir)
+             if not f.endswith((".part", ".ytdl", ".json", ".temp")) and os.path.isfile(os.path.join(dest_dir, f))]
+    if not files:
+        raise RuntimeError("The video link could not be opened: nothing was downloaded.")
+    path = max(files, key=os.path.getsize)
+    probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type",
+                            "-of", "json", path], capture_output=True, text=True, timeout=120)
+    data = json.loads(probe.stdout or "{}")
+    kinds = {s.get("codec_type") for s in data.get("streams", [])}
+    if "video" not in kinds:
+        raise RuntimeError("That link does not lead to a video file (no video stream found).")
+    if "audio" not in kinds:
+        raise RuntimeError("This video has no sound, so there is nothing to transcribe.")
+    minutes = float((data.get("format") or {}).get("duration") or 0) / 60.0
+    if minutes > max_minutes:
+        raise RuntimeError(f"This video is {minutes:.0f} minutes long; the limit is {max_minutes} minutes (change it in Settings).")
+    title = (info or {}).get("title") or os.path.splitext(os.path.basename(path))[0]
+    return path, {"title": title, "channel": (info or {}).get("uploader") or "", "minutes": round(minutes, 1)}
+
+
 def clip_documents(job_id, job, result, mapping, folder_ids, drive):
     """Builds one Firestore document per clip from the engine result and the Drive upload mapping."""
     docs = {}
@@ -104,29 +134,37 @@ def process_job(store, job, drive, env, work_root):
     progress = Progress(lambda upd: store.update_job(job_id, upd), min_interval=6.0)
     settings = store.get_settings()
     try:
-        video_id, canonical = validate_youtube_url(job["url"])
-        cookie_path = write_cookie_file(env.get("YT_COOKIES", ""), directory=work_root)
-        if cookie_path:
-            os.environ["ZIROQ_COOKIE_FILE"] = cookie_path
-            cookie_info = cookie_file_summary(cookie_path)
-            session_state = "detected" if cookie_info["has_session_cookie"] else "not detected"
-            progress.line(
-                "YouTube cookie check: "
-                f"{cookie_info['valid_rows']} valid rows; "
-                f"{cookie_info['youtube_google_rows']} YouTube/Google rows; "
-                f"signed-in session cookie {session_state}. Values are never logged."
-            )
-        else:
-            progress.line("YouTube cookies: none set (not needed when the worker runs on your own computer).")
-        from ytdlp_opts import ydl_extra_opts
-        progress.line("checking the video")
-        meta = precheck_source(canonical, int(env.get("ZIROQ_MAX_SOURCE_MIN") or settings.get("maxSourceMinutes", 180)), ydl_extra_opts(env))
-        store.update_job(job_id, {"title": meta["title"][:150], "channel": meta["channel"][:100], "sourceId": video_id})
-
+        kind, video_id, canonical = classify_source_url(job["url"])
+        max_minutes = int(env.get("ZIROQ_MAX_SOURCE_MIN") or settings.get("maxSourceMinutes", 180))
         job_dir = os.path.join(work_root, job_id)
         os.makedirs(job_dir, exist_ok=True)
+        if kind == "link":
+            progress.line("downloading the video from the link")
+            source, meta = download_link_source(canonical, os.path.join(job_dir, "input"), max_minutes)
+            video_id = os.path.splitext(os.path.basename(source))[0][:40]
+            store.update_job(job_id, {"title": meta["title"][:150], "channel": meta["channel"][:100], "sourceId": video_id})
+        else:
+            cookie_path = write_cookie_file(env.get("YT_COOKIES", ""), directory=work_root)
+            if cookie_path:
+                os.environ["ZIROQ_COOKIE_FILE"] = cookie_path
+                cookie_info = cookie_file_summary(cookie_path)
+                session_state = "detected" if cookie_info["has_session_cookie"] else "not detected"
+                progress.line(
+                    "YouTube cookie check: "
+                    f"{cookie_info['valid_rows']} valid rows; "
+                    f"{cookie_info['youtube_google_rows']} YouTube/Google rows; "
+                    f"signed-in session cookie {session_state}. Values are never logged."
+                )
+            else:
+                progress.line("YouTube cookies: none set. If YouTube blocks the download, use a Google Drive link instead.")
+            from ytdlp_opts import ydl_extra_opts
+            progress.line("checking the video")
+            meta = precheck_source(canonical, max_minutes, ydl_extra_opts(env))
+            store.update_job(job_id, {"title": meta["title"][:150], "channel": meta["channel"][:100], "sourceId": video_id})
+            source = canonical
+
         from run_engine import run_job
-        result = run_job(canonical, job_dir, bool(settings.get("geminiConsent")), progress)
+        result = run_job(source, job_dir, bool(settings.get("geminiConsent")), progress)
 
         progress.state("delivered")
         progress.line("uploading to Google Drive")

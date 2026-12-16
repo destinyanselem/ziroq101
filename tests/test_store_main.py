@@ -20,7 +20,7 @@ def test_has_queued():
     st = S.MemoryStore(); assert not st.has_queued(); st.add_job("a", "u"); assert st.has_queued()
 
 def test_plain_failure_messages():
-    assert "own computer" in M.plain_failure(RuntimeError("Sign in to confirm you're not a bot")).lower()
+    assert "google drive" in M.plain_failure(RuntimeError("Sign in to confirm you're not a bot")).lower()
     assert "Tap" in M.plain_failure(RuntimeError("weird"))
     assert "refresh token" in M.plain_failure(RuntimeError("Google rejected the Drive refresh token")).lower()
 
@@ -74,7 +74,7 @@ def test_process_job_drive_failure_gives_plain_error(fake_engine, tmp_path):
 def test_process_job_rejects_local_path(fake_engine, tmp_path):
     st = S.MemoryStore(); st.add_job("j", "/etc/passwd"); job = st.claim_next_job("w")
     assert M.process_job(st, job, FakeDrive(), {}, str(tmp_path / "w")) is False
-    assert "YouTube" in st.jobs["j"]["error"]
+    assert "file paths" in st.jobs["j"]["error"]
 
 def test_process_job_missing_delivery_file_blocks_done(fake_engine, tmp_path):
     class Partial(FakeDrive):
@@ -83,3 +83,27 @@ def test_process_job_missing_delivery_file_blocks_done(fake_engine, tmp_path):
     st = S.MemoryStore(); st.add_job("j", "https://youtu.be/dQw4w9WgXcQ"); job = st.claim_next_job("w")
     assert M.process_job(st, job, Partial(), {}, str(tmp_path / "w")) is False
     assert "02_COVER.jpg" in st.jobs["j"]["error"]
+
+
+def test_process_job_drive_link_skips_youtube(fake_engine, tmp_path, monkeypatch):
+    seen = {}
+    def fake_download(url, dest, max_minutes):
+        os.makedirs(dest, exist_ok=True); p = os.path.join(dest, "My_Talk.mp4"); open(p, "wb").write(b"v")
+        seen["url"], seen["max"] = url, max_minutes
+        return p, {"title": "My Talk", "channel": "", "minutes": 12}
+    monkeypatch.setattr(M, "download_link_source", fake_download)
+    monkeypatch.setattr(M, "precheck_source", lambda *a, **k: (_ for _ in ()).throw(AssertionError("YouTube must not be contacted")))
+    import sys
+    calls = []
+    orig = sys.modules["run_engine"].run_job
+    sys.modules["run_engine"].run_job = lambda url, *a, **k: (calls.append(url), orig(url, *a, **k))[1]
+    st = S.MemoryStore(); link = "https://drive.google.com/file/d/abc123/view?usp=sharing"
+    st.add_job("job2", link); job = st.claim_next_job("w")
+    assert M.process_job(st, job, FakeDrive(), {}, str(tmp_path / "w")) is True
+    assert seen["url"] == link and calls and calls[0].endswith("My_Talk.mp4")
+    assert st.jobs["job2"]["status"] == "done" and st.jobs["job2"]["title"] == "My Talk"
+
+def test_process_job_rejects_private_link(fake_engine, tmp_path):
+    st = S.MemoryStore(); st.add_job("job3", "https://192.168.0.5/video.mp4"); job = st.claim_next_job("w")
+    assert M.process_job(st, job, FakeDrive(), {}, str(tmp_path / "w")) is False
+    assert "public website" in st.jobs["job3"]["error"]

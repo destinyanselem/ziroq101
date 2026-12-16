@@ -1,7 +1,7 @@
 # ZIROQ: Phase 1 (manual website + worker)
 
 ## What this delivers
-- **Website** (`docs/`): sign in (owner only), paste a YouTube link, watch live progress, see clips, open the posting pack with Copy buttons, shortlist/reject, settings with the Gemini consent screen.
+- **Website** (`docs/`): sign in (owner only), paste a YouTube or Google Drive video link, watch live progress, see clips, open the posting pack with Copy buttons, shortlist/reject, settings with the Gemini consent screen.
 - **Worker** (`worker/`): the v6 notebook engine, ported without rewriting its logic (`worker/engine_src/` are the notebook cells), run by GitHub Actions. Groq Whisper first with local faster-whisper as fallback; verified Drive upload.
 - **Rules** (`firestore.rules`) and the workflow (`.github/workflows/worker.yml`).
 - Everything the addendum requires of the engine (up-to-180 s clips with the long-clip gate, the final-clip Gemini reviewer with one bounded fix and local fallback, per-clip length check) comes from the v6 engine unchanged.
@@ -21,5 +21,5 @@ The worker pins `google-genai` to `>=2.3.0,<3.0.0` until its SDK v3 behavior is 
 - GitHub Pages publication and a real sign-in through Firebase Authentication.
 
 ## Known risks
-- YouTube blocks downloads from GitHub's cloud servers. The free fix, with no cookies, is to run the worker on your own computer (SETUP_GUIDE, Part J).
+- YouTube blocks downloads from GitHub's cloud servers. The free fix, with no cookies, is to paste a Google Drive link to the video instead of a YouTube link (SETUP_GUIDE, 'When YouTube blocks the worker').
 - Re-uploading other people's content can cause copyright claims or platform restrictions. Only process videos you have permission to use. Nothing is posted automatically.

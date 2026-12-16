@@ -51,6 +51,18 @@ function validYouTube(u) {
     return /^[A-Za-z0-9_-]{11}$/.test(id) ? "https://www.youtube.com/watch?v=" + id : null;
   } catch { return null; }
 }
+// A YouTube video link, or any public https link to a video file (Google Drive share link, Dropbox, direct .mp4).
+// Non-YouTube links avoid YouTube's block on cloud servers: the worker downloads the file directly.
+function validSource(u) {
+  const t0 = (u || "").trim();
+  if (!t0 || t0.length > 300 || /\s/.test(t0)) return null;
+  let t = t0; if (!/^https?:\/\//i.test(t)) t = "https://" + t;
+  let x; try { x = new URL(t); } catch { return null; }
+  const host = x.hostname.replace(/^(www\.|m\.)/, "");
+  if (host === "youtu.be" || host === "youtube.com" || host === "music.youtube.com") return validYouTube(t);
+  if (x.protocol !== "https:" || !x.hostname.includes(".") || /^(localhost|127\.|10\.|192\.168\.)/.test(x.hostname)) return null;
+  return x.href;
+}
 
 // ------------------------------------------------------------------ boot
 const configured = firebaseConfig.apiKey && !String(firebaseConfig.apiKey).startsWith("PASTE");
@@ -147,8 +159,8 @@ async function boot() {
   // ---------------------------------------------------------------- make
   $("make").onclick = async () => {
     const msg = $("url-msg"); msg.className = "msg"; msg.textContent = "";
-    const url = validYouTube($("url").value);
-    if (!url) { msg.className = "msg bad"; msg.textContent = "Paste one YouTube video link (not a playlist or a channel)."; return; }
+    const url = validSource($("url").value);
+    if (!url) { msg.className = "msg bad"; msg.textContent = "Paste one YouTube video link, or a Google Drive / direct video link (https)."; return; }
     $("make").disabled = true;
     try {
       const now = Date.now() / 1000;
@@ -188,8 +200,8 @@ async function boot() {
     const b = $("banner"); b.hidden = true; b.textContent = "";
     const latest = lastJobs[0];
     const waiting = lastJobs.find((j) => j.status === "queued");
-    if (latest && latest.status === "failed" && /cookie|not a bot|own computer|video formats/i.test(latest.error || "")) {
-      b.hidden = false; b.textContent = "The last job failed because YouTube blocks GitHub's cloud servers. Free fix, no cookies: run the worker on your own computer (SETUP GUIDE, Part J), then try again.";
+    if (latest && latest.status === "failed" && /cookie|not a bot|google drive link|video formats/i.test(latest.error || "")) {
+      b.hidden = false; b.textContent = "The last job failed because YouTube blocks GitHub's cloud servers. Free fix, no cookies: put the video in your Google Drive, set sharing to 'Anyone with the link', and paste that Drive link here instead.";
     } else if (waiting) {
       const mins = Math.round((Date.now() / 1000 - waiting.createdAt) / 60);
       b.hidden = false;
