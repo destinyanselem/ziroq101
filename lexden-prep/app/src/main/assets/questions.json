@@ -1,0 +1,6312 @@
+{
+ "_readme": "Lexden Prep question bank. To add questions, append objects to a subject's 'questions' array, or add a new subject object with id, name and questions; no code change is needed. Each question: id (unique), exams (any of JAMB, WAEC, NECO), topic, q, options (A-D), answer (one of A-D), explanation (1-2 sentences). All questions are original practice material, not official past questions.",
+ "version": 2,
+ "subjects": [
+  {
+   "id": "english",
+   "name": "English Language",
+   "questions": [
+    {
+     "id": "eng-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "Which word is closest in meaning to 'candid'?",
+     "options": {
+      "A": "secretive",
+      "B": "frank",
+      "C": "hostile",
+      "D": "cautious"
+     },
+     "answer": "B",
+     "explanation": "Candid means open and honest in speech, so 'frank' is the closest match."
+    },
+    {
+     "id": "eng-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "Choose the word OPPOSITE in meaning to 'scarce'.",
+     "options": {
+      "A": "rare",
+      "B": "abundant",
+      "C": "brief",
+      "D": "hidden"
+     },
+     "answer": "B",
+     "explanation": "Scarce means in short supply, so its opposite is abundant."
+    },
+    {
+     "id": "eng-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Grammar",
+     "q": "Choose the correct sentence.",
+     "options": {
+      "A": "Neither of the boys have finished.",
+      "B": "Neither of the boys are finished.",
+      "C": "Neither of the boys has finished.",
+      "D": "Neither boys has finish."
+     },
+     "answer": "C",
+     "explanation": "'Neither' takes a singular verb, so 'has finished' is correct."
+    },
+    {
+     "id": "eng-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Idioms",
+     "q": "'To break the ice' most nearly means:",
+     "options": {
+      "A": "to shatter something frozen",
+      "B": "to end a friendship",
+      "C": "to complain loudly",
+      "D": "to start a conversation in a social setting"
+     },
+     "answer": "D",
+     "explanation": "The idiom refers to easing tension when people meet for the first time."
+    },
+    {
+     "id": "eng-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Verbs",
+     "q": "Choose the word that completes the sentence: The committee ___ its decision yesterday after a long debate.",
+     "options": {
+      "A": "announces",
+      "B": "announcing",
+      "C": "announced",
+      "D": "announce"
+     },
+     "answer": "C",
+     "explanation": "The past simple 'announced' fits a completed action in a past event."
+    },
+    {
+     "id": "eng-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Figures of speech",
+     "q": "'The classroom was a zoo' is an example of which figure of speech?",
+     "options": {
+      "A": "simile",
+      "B": "alliteration",
+      "C": "metaphor",
+      "D": "onomatopoeia"
+     },
+     "answer": "C",
+     "explanation": "A metaphor compares two things directly without using 'like' or 'as'."
+    },
+    {
+     "id": "eng-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "Which word is closest in meaning to 'benevolent'?",
+     "options": {
+      "A": "cruel",
+      "B": "lazy",
+      "C": "wealthy",
+      "D": "kind"
+     },
+     "answer": "D",
+     "explanation": "Benevolent describes someone who is well-meaning and kind to others."
+    },
+    {
+     "id": "eng-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "Choose the word OPPOSITE in meaning to 'transparent'.",
+     "options": {
+      "A": "bright",
+      "B": "clear",
+      "C": "visible",
+      "D": "opaque"
+     },
+     "answer": "D",
+     "explanation": "Transparent means light passes through; opaque means light cannot pass through."
+    },
+    {
+     "id": "eng-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "A meticulous worker is one who is:",
+     "options": {
+      "A": "always late",
+      "B": "careless and hasty",
+      "C": "very noisy",
+      "D": "very careful about details"
+     },
+     "answer": "D",
+     "explanation": "Meticulous means showing great attention to detail."
+    },
+    {
+     "id": "eng-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "Choose the word OPPOSITE in meaning to 'frugal'.",
+     "options": {
+      "A": "extravagant",
+      "B": "careful",
+      "C": "economical",
+      "D": "thrifty"
+     },
+     "answer": "A",
+     "explanation": "Frugal means sparing with money, so its opposite is extravagant (wasteful)."
+    },
+    {
+     "id": "eng-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "Which word is closest in meaning to 'obsolete'?",
+     "options": {
+      "A": "expensive",
+      "B": "brand-new",
+      "C": "outdated",
+      "D": "popular"
+     },
+     "answer": "C",
+     "explanation": "Something obsolete is no longer in use because it has been replaced, that is, outdated."
+    },
+    {
+     "id": "eng-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "Choose the word OPPOSITE in meaning to 'hostile'.",
+     "options": {
+      "A": "angry",
+      "B": "friendly",
+      "C": "unfriendly",
+      "D": "aggressive"
+     },
+     "answer": "B",
+     "explanation": "Hostile means unfriendly or aggressive, so the opposite is friendly."
+    },
+    {
+     "id": "eng-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "The manager's decision was arbitrary. 'Arbitrary' here means:",
+     "options": {
+      "A": "approved by everyone",
+      "B": "carefully reasoned",
+      "C": "based on personal whim rather than reason",
+      "D": "required by law"
+     },
+     "answer": "C",
+     "explanation": "An arbitrary decision is made on impulse or personal choice, not on reason or a system."
+    },
+    {
+     "id": "eng-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vocabulary",
+     "q": "The lecturer gave a lucid explanation. Choose the word OPPOSITE in meaning to 'lucid'.",
+     "options": {
+      "A": "confusing",
+      "B": "brief",
+      "C": "clear",
+      "D": "loud"
+     },
+     "answer": "A",
+     "explanation": "Lucid means clear and easy to understand, so its opposite is confusing."
+    },
+    {
+     "id": "eng-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Concord",
+     "q": "Choose the option that best completes the sentence: The news ___ very encouraging.",
+     "options": {
+      "A": "were",
+      "B": "is",
+      "C": "have been",
+      "D": "are"
+     },
+     "answer": "B",
+     "explanation": "'News' is an uncountable noun and takes a singular verb."
+    },
+    {
+     "id": "eng-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Concord",
+     "q": "Choose the option that best completes the sentence: Each of the students ___ a textbook.",
+     "options": {
+      "A": "has",
+      "B": "are having",
+      "C": "have",
+      "D": "were having"
+     },
+     "answer": "A",
+     "explanation": "'Each' is singular, so it takes the singular verb 'has'."
+    },
+    {
+     "id": "eng-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Concord",
+     "q": "Choose the option that best completes the sentence: The teacher, together with her pupils, ___ going on an excursion.",
+     "options": {
+      "A": "is",
+      "B": "are",
+      "C": "have",
+      "D": "were"
+     },
+     "answer": "A",
+     "explanation": "A phrase introduced by 'together with' does not change the singular subject 'the teacher'."
+    },
+    {
+     "id": "eng-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tenses",
+     "q": "Choose the option that best completes the sentence: By the time we arrived, the train ___.",
+     "options": {
+      "A": "leaves",
+      "B": "has left",
+      "C": "had left",
+      "D": "is leaving"
+     },
+     "answer": "C",
+     "explanation": "The past perfect 'had left' shows an action completed before another past action."
+    },
+    {
+     "id": "eng-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tenses",
+     "q": "Choose the option that best completes the sentence: If I ___ you, I would apologise.",
+     "options": {
+      "A": "had been being",
+      "B": "will be",
+      "C": "were",
+      "D": "am"
+     },
+     "answer": "C",
+     "explanation": "In unreal (hypothetical) conditions, the subjunctive 'were' is used with all subjects."
+    },
+    {
+     "id": "eng-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Prepositions",
+     "q": "Choose the option that best completes the sentence: She is good ___ mathematics.",
+     "options": {
+      "A": "at",
+      "B": "in",
+      "C": "for",
+      "D": "on"
+     },
+     "answer": "A",
+     "explanation": "The correct expression is 'good at' a subject or activity."
+    },
+    {
+     "id": "eng-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Prepositions",
+     "q": "Choose the option that best completes the sentence: The suspect was charged ___ stealing.",
+     "options": {
+      "A": "of",
+      "B": "for",
+      "C": "with",
+      "D": "about"
+     },
+     "answer": "C",
+     "explanation": "In English, a person is 'charged with' an offence."
+    },
+    {
+     "id": "eng-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Prepositions",
+     "q": "Choose the option that best completes the sentence: He insisted ___ seeing the manager.",
+     "options": {
+      "A": "at",
+      "B": "for",
+      "C": "in",
+      "D": "on"
+     },
+     "answer": "D",
+     "explanation": "The verb 'insist' is followed by the preposition 'on'."
+    },
+    {
+     "id": "eng-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Question tags",
+     "q": "Choose the correct question tag: You have finished your homework, ___?",
+     "options": {
+      "A": "don't you",
+      "B": "haven't you",
+      "C": "have you",
+      "D": "didn't you"
+     },
+     "answer": "B",
+     "explanation": "A positive statement with 'have' takes the negative tag 'haven't you'."
+    },
+    {
+     "id": "eng-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Question tags",
+     "q": "Choose the correct question tag: Let's go to the market, ___?",
+     "options": {
+      "A": "will we",
+      "B": "won't you",
+      "C": "don't we",
+      "D": "shall we"
+     },
+     "answer": "D",
+     "explanation": "Sentences beginning with 'Let's' take the tag 'shall we'."
+    },
+    {
+     "id": "eng-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Plurals",
+     "q": "What is the plural of 'criterion'?",
+     "options": {
+      "A": "criteria",
+      "B": "criterium",
+      "C": "criterions",
+      "D": "criterias"
+     },
+     "answer": "A",
+     "explanation": "'Criterion' is of Greek origin and its plural is 'criteria'."
+    },
+    {
+     "id": "eng-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Plurals",
+     "q": "Which of these is the correct plural form?",
+     "options": {
+      "A": "mothers-in-law",
+      "B": "mother-ins-law",
+      "C": "mother-in-laws",
+      "D": "mothers-in-laws"
+     },
+     "answer": "A",
+     "explanation": "In compound nouns like this, the main noun 'mother' takes the plural ending."
+    },
+    {
+     "id": "eng-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pronouns",
+     "q": "Choose the option that best completes the sentence: Between you and ___, the plan will fail.",
+     "options": {
+      "A": "I",
+      "B": "me",
+      "C": "mine",
+      "D": "myself"
+     },
+     "answer": "B",
+     "explanation": "'Between' is a preposition, so it must be followed by the object pronoun 'me'."
+    },
+    {
+     "id": "eng-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pronouns",
+     "q": "Choose the option that best completes the sentence: The children enjoyed ___ at the party.",
+     "options": {
+      "A": "themself",
+      "B": "theirselves",
+      "C": "themselves",
+      "D": "their own"
+     },
+     "answer": "C",
+     "explanation": "The correct reflexive pronoun for 'children' is 'themselves'."
+    },
+    {
+     "id": "eng-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spelling",
+     "q": "Which word is correctly spelt?",
+     "options": {
+      "A": "acommodation",
+      "B": "accommodation",
+      "C": "acomodation",
+      "D": "accomodation"
+     },
+     "answer": "B",
+     "explanation": "'Accommodation' has a double 'c' and a double 'm'."
+    },
+    {
+     "id": "eng-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spelling",
+     "q": "Which word is correctly spelt?",
+     "options": {
+      "A": "emmbarrass",
+      "B": "embbarass",
+      "C": "embarrass",
+      "D": "embarass"
+     },
+     "answer": "C",
+     "explanation": "'Embarrass' has a double 'r' and a double 's'."
+    },
+    {
+     "id": "eng-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spelling",
+     "q": "Which word is correctly spelt?",
+     "options": {
+      "A": "occurence",
+      "B": "ocurrence",
+      "C": "occurrence",
+      "D": "occurance"
+     },
+     "answer": "C",
+     "explanation": "'Occurrence' has a double 'c', a double 'r' and ends in '-ence'."
+    },
+    {
+     "id": "eng-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Idioms",
+     "q": "'A bone of contention' means:",
+     "options": {
+      "A": "a reward for winning",
+      "B": "a broken bone",
+      "C": "a subject of disagreement",
+      "D": "a secret plan"
+     },
+     "answer": "C",
+     "explanation": "A bone of contention is an issue over which people argue."
+    },
+    {
+     "id": "eng-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Idioms",
+     "q": "'To bury the hatchet' means:",
+     "options": {
+      "A": "to make peace after a quarrel",
+      "B": "to dig a grave",
+      "C": "to start a fight",
+      "D": "to hide a weapon"
+     },
+     "answer": "A",
+     "explanation": "The idiom means to end a conflict and become friendly again."
+    },
+    {
+     "id": "eng-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Idioms",
+     "q": "Ada burnt the midnight oil before her exams. This means she:",
+     "options": {
+      "A": "studied late into the night",
+      "B": "caused a fire",
+      "C": "wasted fuel",
+      "D": "slept very early"
+     },
+     "answer": "A",
+     "explanation": "To burn the midnight oil is to work or study late at night."
+    },
+    {
+     "id": "eng-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Idioms",
+     "q": "The new stadium has become a white elephant. This means the stadium is:",
+     "options": {
+      "A": "costly to keep but of little use",
+      "B": "too small",
+      "C": "painted white",
+      "D": "very popular"
+     },
+     "answer": "A",
+     "explanation": "A white elephant is a possession that costs more to maintain than it is worth."
+    },
+    {
+     "id": "eng-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Figures of speech",
+     "q": "'The wind whispered through the trees' is an example of:",
+     "options": {
+      "A": "personification",
+      "B": "irony",
+      "C": "simile",
+      "D": "hyperbole"
+     },
+     "answer": "A",
+     "explanation": "Personification gives human qualities, such as whispering, to non-human things."
+    },
+    {
+     "id": "eng-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Figures of speech",
+     "q": "'She is as brave as a lion' is an example of:",
+     "options": {
+      "A": "personification",
+      "B": "litotes",
+      "C": "metaphor",
+      "D": "simile"
+     },
+     "answer": "D",
+     "explanation": "A simile compares two things directly using 'as' or 'like'."
+    },
+    {
+     "id": "eng-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Figures of speech",
+     "q": "'I have told you a million times!' is an example of:",
+     "options": {
+      "A": "euphemism",
+      "B": "simile",
+      "C": "metonymy",
+      "D": "hyperbole"
+     },
+     "answer": "D",
+     "explanation": "Hyperbole is deliberate exaggeration for emphasis."
+    },
+    {
+     "id": "eng-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Figures of speech",
+     "q": "'Peter Piper picked a peck of pickled peppers' illustrates:",
+     "options": {
+      "A": "assonance",
+      "B": "oxymoron",
+      "C": "alliteration",
+      "D": "onomatopoeia"
+     },
+     "answer": "C",
+     "explanation": "Alliteration is the repetition of the same consonant sound at the start of nearby words."
+    },
+    {
+     "id": "eng-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Figures of speech",
+     "q": "Which expression is an oxymoron?",
+     "options": {
+      "A": "deafening silence",
+      "B": "bright sun",
+      "C": "quiet library",
+      "D": "heavy rain"
+     },
+     "answer": "A",
+     "explanation": "An oxymoron joins two contradictory words, such as 'deafening' and 'silence'."
+    },
+    {
+     "id": "eng-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Figures of speech",
+     "q": "'Her grandfather passed away last year' uses which figure of speech?",
+     "options": {
+      "A": "hyperbole",
+      "B": "euphemism",
+      "C": "irony",
+      "D": "apostrophe"
+     },
+     "answer": "B",
+     "explanation": "A euphemism is a mild expression used in place of a harsh one, here 'passed away' for 'died'."
+    },
+    {
+     "id": "eng-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parts of speech",
+     "q": "In the sentence 'She sang beautifully', the word 'beautifully' is:",
+     "options": {
+      "A": "an adverb",
+      "B": "a verb",
+      "C": "an adjective",
+      "D": "a noun"
+     },
+     "answer": "A",
+     "explanation": "'Beautifully' describes how she sang, so it modifies the verb and is an adverb."
+    },
+    {
+     "id": "eng-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parts of speech",
+     "q": "In the sentence 'Honesty is the best policy', the word 'honesty' is:",
+     "options": {
+      "A": "an adjective",
+      "B": "a verb",
+      "C": "a noun",
+      "D": "an adverb"
+     },
+     "answer": "C",
+     "explanation": "'Honesty' names a quality and is the subject of the sentence, so it is an (abstract) noun."
+    },
+    {
+     "id": "eng-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Clauses",
+     "q": "In 'The man who sold me the car has travelled', the words 'who sold me the car' form:",
+     "options": {
+      "A": "an adverbial clause of time",
+      "B": "a main clause",
+      "C": "a noun clause",
+      "D": "an adjectival (relative) clause"
+     },
+     "answer": "D",
+     "explanation": "The clause describes 'the man', so it works as an adjective; it is introduced by the relative pronoun 'who'."
+    },
+    {
+     "id": "eng-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Voice",
+     "q": "Which sentence is the passive form of 'The cat chased the rat'?",
+     "options": {
+      "A": "The rat chased the cat.",
+      "B": "The cat was chased by the rat.",
+      "C": "The rat is chasing the cat.",
+      "D": "The rat was chased by the cat."
+     },
+     "answer": "D",
+     "explanation": "In the passive, the object (the rat) becomes the subject, and the verb becomes 'was chased'."
+    },
+    {
+     "id": "eng-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reported speech",
+     "q": "He said, \"I am tired.\" In reported speech this becomes:",
+     "options": {
+      "A": "He said that he was tired.",
+      "B": "He said that I am tired.",
+      "C": "He says that he was tired.",
+      "D": "He said that he is being tired."
+     },
+     "answer": "A",
+     "explanation": "In reported speech after a past reporting verb, 'I' becomes 'he' and 'am' shifts back to 'was'."
+    },
+    {
+     "id": "eng-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English",
+     "q": "Which word contains the same vowel sound as 'seat'?",
+     "options": {
+      "A": "sit",
+      "B": "feet",
+      "C": "sat",
+      "D": "set"
+     },
+     "answer": "B",
+     "explanation": "'Seat' and 'feet' both have the long vowel /iː/."
+    },
+    {
+     "id": "eng-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English",
+     "q": "Which word is stressed on the second syllable?",
+     "options": {
+      "A": "father",
+      "B": "table",
+      "C": "water",
+      "D": "begin"
+     },
+     "answer": "D",
+     "explanation": "'Begin' is pronounced be-GIN, while the others are stressed on the first syllable."
+    },
+    {
+     "id": "eng-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English",
+     "q": "In which word is the letter 'k' silent?",
+     "options": {
+      "A": "kettle",
+      "B": "kite",
+      "C": "basket",
+      "D": "knife"
+     },
+     "answer": "D",
+     "explanation": "In words that begin with 'kn', such as 'knife', the 'k' is not pronounced."
+    },
+    {
+     "id": "eng-050",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Adjective order",
+     "q": "Choose the option that best completes the sentence: She bought a ___ bag.",
+     "options": {
+      "A": "beautiful small black leather",
+      "B": "black leather beautiful small",
+      "C": "small beautiful leather black",
+      "D": "leather black small beautiful"
+     },
+     "answer": "A",
+     "explanation": "Adjectives usually follow the order opinion, size, colour, then material."
+    }
+   ]
+  },
+  {
+   "id": "mathematics",
+   "name": "Mathematics",
+   "questions": [
+    {
+     "id": "math-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Linear equations",
+     "q": "Solve for x: 2x + 5 = 17.",
+     "options": {
+      "A": "4",
+      "B": "6",
+      "C": "7",
+      "D": "11"
+     },
+     "answer": "B",
+     "explanation": "Subtract 5 to get 2x = 12, then divide by 2 to get x = 6."
+    },
+    {
+     "id": "math-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Percentages",
+     "q": "What is 15% of 240?",
+     "options": {
+      "A": "24",
+      "B": "30",
+      "C": "36",
+      "D": "40"
+     },
+     "answer": "C",
+     "explanation": "15/100 × 240 = 36."
+    },
+    {
+     "id": "math-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Indices",
+     "q": "Simplify (2³ × 2⁴) ÷ 2⁵.",
+     "options": {
+      "A": "2",
+      "B": "4",
+      "C": "8",
+      "D": "16"
+     },
+     "answer": "B",
+     "explanation": "Add the powers in the numerator to get 2⁷ ÷ 2⁵ = 2² = 4."
+    },
+    {
+     "id": "math-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mensuration",
+     "q": "A triangle has a base of 10 cm and a height of 6 cm. What is its area?",
+     "options": {
+      "A": "16 cm²",
+      "B": "30 cm²",
+      "C": "36 cm²",
+      "D": "60 cm²"
+     },
+     "answer": "B",
+     "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm²."
+    },
+    {
+     "id": "math-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Geometry",
+     "q": "What is the sum of the interior angles of a pentagon?",
+     "options": {
+      "A": "360°",
+      "B": "450°",
+      "C": "540°",
+      "D": "720°"
+     },
+     "answer": "C",
+     "explanation": "Use (n − 2) × 180° with n = 5, which gives 540°."
+    },
+    {
+     "id": "math-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number theory",
+     "q": "What is the highest common factor (HCF) of 12 and 18?",
+     "options": {
+      "A": "2",
+      "B": "3",
+      "C": "6",
+      "D": "36"
+     },
+     "answer": "C",
+     "explanation": "The common factors of 12 and 18 are 1, 2, 3 and 6, and the largest is 6."
+    },
+    {
+     "id": "math-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fractions",
+     "q": "Simplify 3/4 + 2/3.",
+     "options": {
+      "A": "1 5/12",
+      "B": "5/7",
+      "C": "1 1/12",
+      "D": "6/7"
+     },
+     "answer": "A",
+     "explanation": "Use a common denominator of 12: 9/12 + 8/12 = 17/12 = 1 5/12."
+    },
+    {
+     "id": "math-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logarithms",
+     "q": "Evaluate log₁₀ 1000.",
+     "options": {
+      "A": "4",
+      "B": "30",
+      "C": "2",
+      "D": "3"
+     },
+     "answer": "D",
+     "explanation": "1000 = 10³, so log₁₀ 1000 = 3."
+    },
+    {
+     "id": "math-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logarithms",
+     "q": "Evaluate log₂ 32.",
+     "options": {
+      "A": "16",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+     },
+     "answer": "C",
+     "explanation": "32 = 2⁵, so log₂ 32 = 5."
+    },
+    {
+     "id": "math-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Surds",
+     "q": "Simplify √50.",
+     "options": {
+      "A": "2√5",
+      "B": "25√2",
+      "C": "5√2",
+      "D": "10√5"
+     },
+     "answer": "C",
+     "explanation": "√50 = √(25 × 2) = √25 × √2 = 5√2."
+    },
+    {
+     "id": "math-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Surds",
+     "q": "Simplify √3 × √12.",
+     "options": {
+      "A": "6",
+      "B": "4",
+      "C": "36",
+      "D": "3√2"
+     },
+     "answer": "A",
+     "explanation": "√3 × √12 = √36 = 6."
+    },
+    {
+     "id": "math-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number bases",
+     "q": "Convert 1011 (base two) to base ten.",
+     "options": {
+      "A": "13",
+      "B": "11",
+      "C": "9",
+      "D": "10"
+     },
+     "answer": "B",
+     "explanation": "1011₂ = 1×8 + 0×4 + 1×2 + 1×1 = 11."
+    },
+    {
+     "id": "math-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number bases",
+     "q": "Convert 25 (base ten) to base two.",
+     "options": {
+      "A": "10101",
+      "B": "11001",
+      "C": "11010",
+      "D": "10011"
+     },
+     "answer": "B",
+     "explanation": "25 = 16 + 8 + 1, which is 11001 in base two."
+    },
+    {
+     "id": "math-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Quadratic equations",
+     "q": "Solve x² − 5x + 6 = 0.",
+     "options": {
+      "A": "x = 2 or x = 3",
+      "B": "x = −1 or x = 6",
+      "C": "x = 1 or x = 6",
+      "D": "x = −2 or x = −3"
+     },
+     "answer": "A",
+     "explanation": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3."
+    },
+    {
+     "id": "math-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Simultaneous equations",
+     "q": "Solve the equations x + y = 10 and x − y = 4.",
+     "options": {
+      "A": "x = 3, y = 7",
+      "B": "x = 7, y = 3",
+      "C": "x = 6, y = 4",
+      "D": "x = 8, y = 2"
+     },
+     "answer": "B",
+     "explanation": "Adding the equations gives 2x = 14, so x = 7, and then y = 10 − 7 = 3."
+    },
+    {
+     "id": "math-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coordinate geometry",
+     "q": "Find the gradient of the line joining (1, 2) and (3, 8).",
+     "options": {
+      "A": "4",
+      "B": "3",
+      "C": "2",
+      "D": "1/3"
+     },
+     "answer": "B",
+     "explanation": "Gradient = (8 − 2) ÷ (3 − 1) = 6 ÷ 2 = 3."
+    },
+    {
+     "id": "math-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Simple interest",
+     "q": "Find the simple interest on ₦5,000 at 4% per annum for 3 years.",
+     "options": {
+      "A": "₦1,200",
+      "B": "₦600",
+      "C": "₦200",
+      "D": "₦500"
+     },
+     "answer": "B",
+     "explanation": "I = PRT/100 = 5,000 × 4 × 3 ÷ 100 = ₦600."
+    },
+    {
+     "id": "math-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ratio and proportion",
+     "q": "If 3 : 5 = x : 20, find x.",
+     "options": {
+      "A": "10",
+      "B": "15",
+      "C": "12",
+      "D": "33"
+     },
+     "answer": "C",
+     "explanation": "x = 3 × 20 ÷ 5 = 12."
+    },
+    {
+     "id": "math-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistics",
+     "q": "Find the mean of 4, 7, 9, 10 and 15.",
+     "options": {
+      "A": "10",
+      "B": "9",
+      "C": "8",
+      "D": "9.5"
+     },
+     "answer": "B",
+     "explanation": "The sum is 45, and 45 ÷ 5 = 9."
+    },
+    {
+     "id": "math-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistics",
+     "q": "Find the median of 3, 8, 1, 9, 5 and 7.",
+     "options": {
+      "A": "7",
+      "B": "5.5",
+      "C": "6",
+      "D": "5"
+     },
+     "answer": "C",
+     "explanation": "In order the numbers are 1, 3, 5, 7, 8, 9; the median is (5 + 7) ÷ 2 = 6."
+    },
+    {
+     "id": "math-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistics",
+     "q": "Find the mode of 2, 3, 3, 5, 7, 3, 5.",
+     "options": {
+      "A": "5",
+      "B": "4",
+      "C": "2",
+      "D": "3"
+     },
+     "answer": "D",
+     "explanation": "3 appears three times, more often than any other number."
+    },
+    {
+     "id": "math-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Probability",
+     "q": "A bag contains 3 red balls and 5 blue balls. One ball is picked at random. What is the probability that it is red?",
+     "options": {
+      "A": "3/5",
+      "B": "3/8",
+      "C": "5/8",
+      "D": "1/3"
+     },
+     "answer": "B",
+     "explanation": "There are 8 balls in total and 3 are red, so the probability is 3/8."
+    },
+    {
+     "id": "math-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Probability",
+     "q": "Two fair dice are thrown. What is the probability that the total score is 7?",
+     "options": {
+      "A": "1/6",
+      "B": "7/36",
+      "C": "1/9",
+      "D": "1/12"
+     },
+     "answer": "A",
+     "explanation": "Six of the 36 equally likely outcomes give 7, and 6/36 = 1/6."
+    },
+    {
+     "id": "math-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Probability",
+     "q": "A fair coin is tossed once. What is the probability of getting a head?",
+     "options": {
+      "A": "2/3",
+      "B": "1",
+      "C": "1/2",
+      "D": "1/4"
+     },
+     "answer": "C",
+     "explanation": "There are two equally likely outcomes and one of them is a head."
+    },
+    {
+     "id": "math-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mensuration",
+     "q": "Find the area of a circle of radius 7 cm. (Take π = 22/7.)",
+     "options": {
+      "A": "308 cm²",
+      "B": "154 cm²",
+      "C": "49 cm²",
+      "D": "44 cm²"
+     },
+     "answer": "B",
+     "explanation": "Area = πr² = 22/7 × 7 × 7 = 154 cm²."
+    },
+    {
+     "id": "math-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mensuration",
+     "q": "Find the circumference of a circle of radius 14 cm. (Take π = 22/7.)",
+     "options": {
+      "A": "44 cm",
+      "B": "616 cm",
+      "C": "88 cm",
+      "D": "154 cm"
+     },
+     "answer": "C",
+     "explanation": "Circumference = 2πr = 2 × 22/7 × 14 = 88 cm."
+    },
+    {
+     "id": "math-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mensuration",
+     "q": "Find the volume of a cuboid measuring 5 cm by 4 cm by 3 cm.",
+     "options": {
+      "A": "47 cm³",
+      "B": "12 cm³",
+      "C": "60 cm³",
+      "D": "94 cm³"
+     },
+     "answer": "C",
+     "explanation": "Volume = length × breadth × height = 5 × 4 × 3 = 60 cm³."
+    },
+    {
+     "id": "math-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trigonometry",
+     "q": "The two shorter sides of a right-angled triangle are 6 cm and 8 cm. Find the hypotenuse.",
+     "options": {
+      "A": "12 cm",
+      "B": "14 cm",
+      "C": "48 cm",
+      "D": "10 cm"
+     },
+     "answer": "D",
+     "explanation": "By Pythagoras' theorem, h² = 6² + 8² = 100, so h = 10 cm."
+    },
+    {
+     "id": "math-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trigonometry",
+     "q": "What is the value of sin 30°?",
+     "options": {
+      "A": "√3/2",
+      "B": "√2/2",
+      "C": "1",
+      "D": "1/2"
+     },
+     "answer": "D",
+     "explanation": "sin 30° = 1/2 is a standard value."
+    },
+    {
+     "id": "math-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trigonometry",
+     "q": "What is the value of tan 45°?",
+     "options": {
+      "A": "1/2",
+      "B": "0",
+      "C": "1",
+      "D": "√3"
+     },
+     "answer": "C",
+     "explanation": "In a right-angled isosceles triangle the opposite and adjacent sides are equal, so tan 45° = 1."
+    },
+    {
+     "id": "math-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Geometry",
+     "q": "What is the size of each exterior angle of a regular hexagon?",
+     "options": {
+      "A": "72°",
+      "B": "60°",
+      "C": "45°",
+      "D": "120°"
+     },
+     "answer": "B",
+     "explanation": "The exterior angles of any polygon add up to 360°, and 360° ÷ 6 = 60°."
+    },
+    {
+     "id": "math-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Geometry",
+     "q": "Two angles on a straight line are x and 2x. Find x.",
+     "options": {
+      "A": "120°",
+      "B": "90°",
+      "C": "45°",
+      "D": "60°"
+     },
+     "answer": "D",
+     "explanation": "Angles on a straight line add up to 180°, so 3x = 180° and x = 60°."
+    },
+    {
+     "id": "math-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sequences",
+     "q": "Find the 10th term of the arithmetic progression 3, 7, 11, ...",
+     "options": {
+      "A": "40",
+      "B": "43",
+      "C": "37",
+      "D": "39"
+     },
+     "answer": "D",
+     "explanation": "a = 3 and d = 4, so the 10th term is 3 + 9 × 4 = 39."
+    },
+    {
+     "id": "math-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sequences",
+     "q": "Find the sum of the first 10 terms of the arithmetic progression 2, 4, 6, ...",
+     "options": {
+      "A": "100",
+      "B": "120",
+      "C": "55",
+      "D": "110"
+     },
+     "answer": "D",
+     "explanation": "S = n/2 × (2a + (n − 1)d) = 5 × (4 + 18) = 110."
+    },
+    {
+     "id": "math-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sequences",
+     "q": "Find the 5th term of the geometric progression 2, 6, 18, ...",
+     "options": {
+      "A": "162",
+      "B": "54",
+      "C": "108",
+      "D": "486"
+     },
+     "answer": "A",
+     "explanation": "a = 2 and r = 3, so the 5th term is 2 × 3⁴ = 162."
+    },
+    {
+     "id": "math-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algebra",
+     "q": "Factorise x² − 9.",
+     "options": {
+      "A": "(x − 9)(x + 1)",
+      "B": "(x + 9)(x − 1)",
+      "C": "(x − 3)(x + 3)",
+      "D": "(x − 3)²"
+     },
+     "answer": "C",
+     "explanation": "x² − 9 is a difference of two squares: x² − 3² = (x − 3)(x + 3)."
+    },
+    {
+     "id": "math-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algebra",
+     "q": "Expand (x + 2)(x + 5).",
+     "options": {
+      "A": "x² + 7x + 7",
+      "B": "x² + 3x + 10",
+      "C": "x² + 10x + 7",
+      "D": "x² + 7x + 10"
+     },
+     "answer": "D",
+     "explanation": "x² + 5x + 2x + 10 = x² + 7x + 10."
+    },
+    {
+     "id": "math-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algebra",
+     "q": "Make t the subject of the formula v = u + at.",
+     "options": {
+      "A": "t = a(v − u)",
+      "B": "t = v − u − a",
+      "C": "t = (v − u)/a",
+      "D": "t = (v + u)/a"
+     },
+     "answer": "C",
+     "explanation": "Subtract u from both sides to get v − u = at, then divide by a."
+    },
+    {
+     "id": "math-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Functions",
+     "q": "If f(x) = 2x² − 3, find f(2).",
+     "options": {
+      "A": "5",
+      "B": "1",
+      "C": "8",
+      "D": "13"
+     },
+     "answer": "A",
+     "explanation": "f(2) = 2 × 2² − 3 = 8 − 3 = 5."
+    },
+    {
+     "id": "math-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sets",
+     "q": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, find A ∩ B.",
+     "options": {
+      "A": "{1, 2, 3, 4, 5}",
+      "B": "{5}",
+      "C": "{1, 2}",
+      "D": "{3, 4}"
+     },
+     "answer": "D",
+     "explanation": "The intersection contains only the elements found in both sets: 3 and 4."
+    },
+    {
+     "id": "math-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sets",
+     "q": "If n(A) = 10, n(B) = 8 and n(A ∩ B) = 3, find n(A ∪ B).",
+     "options": {
+      "A": "18",
+      "B": "13",
+      "C": "21",
+      "D": "15"
+     },
+     "answer": "D",
+     "explanation": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 10 + 8 − 3 = 15."
+    },
+    {
+     "id": "math-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Variation",
+     "q": "y varies directly as x, and y = 12 when x = 4. Find y when x = 7.",
+     "options": {
+      "A": "3",
+      "B": "28",
+      "C": "21",
+      "D": "16"
+     },
+     "answer": "C",
+     "explanation": "y = kx with k = 12 ÷ 4 = 3, so y = 3 × 7 = 21."
+    },
+    {
+     "id": "math-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Variation",
+     "q": "y varies inversely as x, and y = 6 when x = 2. Find y when x = 4.",
+     "options": {
+      "A": "1.5",
+      "B": "8",
+      "C": "12",
+      "D": "3"
+     },
+     "answer": "D",
+     "explanation": "y = k/x with k = 6 × 2 = 12, so y = 12 ÷ 4 = 3."
+    },
+    {
+     "id": "math-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Standard form",
+     "q": "Express 0.00045 in standard form.",
+     "options": {
+      "A": "4.5 × 10⁻⁴",
+      "B": "4.5 × 10⁴",
+      "C": "4.5 × 10⁻⁵",
+      "D": "4.5 × 10⁻³"
+     },
+     "answer": "A",
+     "explanation": "Move the decimal point 4 places to the right to get 4.5, so the power of ten is −4."
+    },
+    {
+     "id": "math-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Approximation",
+     "q": "Round 3.14159 to 3 decimal places.",
+     "options": {
+      "A": "3.142",
+      "B": "3.1416",
+      "C": "3.14",
+      "D": "3.141"
+     },
+     "answer": "A",
+     "explanation": "The fourth decimal digit is 5, so the third decimal digit rounds up from 1 to 2."
+    },
+    {
+     "id": "math-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Profit and loss",
+     "q": "A trader buys an item for ₦800 and sells it for ₦1,000. Find the profit percentage.",
+     "options": {
+      "A": "25%",
+      "B": "80%",
+      "C": "20%",
+      "D": "200%"
+     },
+     "answer": "A",
+     "explanation": "Profit = ₦200, and 200 ÷ 800 × 100% = 25%."
+    },
+    {
+     "id": "math-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Matrices",
+     "q": "Find the determinant of the matrix with rows (2, 3) and (1, 4).",
+     "options": {
+      "A": "11",
+      "B": "5",
+      "C": "8",
+      "D": "−5"
+     },
+     "answer": "B",
+     "explanation": "Determinant = (2 × 4) − (3 × 1) = 8 − 3 = 5."
+    },
+    {
+     "id": "math-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inequalities",
+     "q": "Solve the inequality 3x − 2 > 7.",
+     "options": {
+      "A": "x > 5/3",
+      "B": "x > 3",
+      "C": "x < 3",
+      "D": "x > 9"
+     },
+     "answer": "B",
+     "explanation": "Add 2 to both sides to get 3x > 9, then divide by 3 to get x > 3."
+    },
+    {
+     "id": "math-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Indices",
+     "q": "Simplify (x³)².",
+     "options": {
+      "A": "x⁹",
+      "B": "x⁶",
+      "C": "2x³",
+      "D": "x⁵"
+     },
+     "answer": "B",
+     "explanation": "When a power is raised to a power, multiply the indices: 3 × 2 = 6."
+    },
+    {
+     "id": "math-050",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Indices",
+     "q": "Evaluate 2⁻³.",
+     "options": {
+      "A": "−8",
+      "B": "−6",
+      "C": "1/6",
+      "D": "1/8"
+     },
+     "answer": "D",
+     "explanation": "A negative index means a reciprocal: 2⁻³ = 1/2³ = 1/8."
+    },
+    {
+     "id": "math-051",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Calculus",
+     "q": "If y = 3x² + 2x, find dy/dx.",
+     "options": {
+      "A": "6x",
+      "B": "6x² + 2",
+      "C": "6x + 2",
+      "D": "3x + 2"
+     },
+     "answer": "C",
+     "explanation": "Differentiate each term: 3x² gives 6x and 2x gives 2."
+    }
+   ]
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "questions": [
+    {
+     "id": "bio-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cell biology",
+     "q": "Which organelle is known as the powerhouse of the cell?",
+     "options": {
+      "A": "nucleus",
+      "B": "ribosome",
+      "C": "mitochondrion",
+      "D": "vacuole"
+     },
+     "answer": "C",
+     "explanation": "Mitochondria release energy from food through respiration."
+    },
+    {
+     "id": "bio-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Photosynthesis",
+     "q": "Where does photosynthesis take place in a green plant cell?",
+     "options": {
+      "A": "chloroplast",
+      "B": "cell wall",
+      "C": "nucleus",
+      "D": "root hair"
+     },
+     "answer": "A",
+     "explanation": "Chloroplasts contain chlorophyll, which traps light energy."
+    },
+    {
+     "id": "bio-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Blood groups",
+     "q": "Which blood group is known as the universal donor for red blood cells?",
+     "options": {
+      "A": "AB",
+      "B": "A",
+      "C": "B",
+      "D": "O"
+     },
+     "answer": "D",
+     "explanation": "Group O red cells carry neither A nor B antigens, so they can be given to most people."
+    },
+    {
+     "id": "bio-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Photosynthesis",
+     "q": "Which gas do green plants release during photosynthesis?",
+     "options": {
+      "A": "carbon dioxide",
+      "B": "nitrogen",
+      "C": "oxygen",
+      "D": "hydrogen"
+     },
+     "answer": "C",
+     "explanation": "Water is split during the light reactions, and oxygen is released."
+    },
+    {
+     "id": "bio-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "Which of these organisms acts mainly as a decomposer?",
+     "options": {
+      "A": "lion",
+      "B": "grasshopper",
+      "C": "mushroom",
+      "D": "zebra"
+     },
+     "answer": "C",
+     "explanation": "Fungi such as mushrooms break down dead organic matter."
+    },
+    {
+     "id": "bio-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Biochemistry",
+     "q": "Enzymes are biological catalysts. Chemically, they are mainly made of:",
+     "options": {
+      "A": "lipids",
+      "B": "carbohydrates",
+      "C": "vitamins",
+      "D": "proteins"
+     },
+     "answer": "D",
+     "explanation": "Enzymes are proteins that speed up reactions without being used up."
+    },
+    {
+     "id": "bio-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cell biology",
+     "q": "What is the basic structural and functional unit of life?",
+     "options": {
+      "A": "the tissue",
+      "B": "the cell",
+      "C": "the atom",
+      "D": "the organ"
+     },
+     "answer": "B",
+     "explanation": "All living things are made of cells, and every life process takes place in cells."
+    },
+    {
+     "id": "bio-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cell biology",
+     "q": "Which part of a cell controls all its activities?",
+     "options": {
+      "A": "nucleus",
+      "B": "cytoplasm",
+      "C": "cell membrane",
+      "D": "vacuole"
+     },
+     "answer": "A",
+     "explanation": "The nucleus contains the genetic material (DNA) that directs the cell's activities."
+    },
+    {
+     "id": "bio-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cell biology",
+     "q": "Which structure is found in plant cells but NOT in animal cells?",
+     "options": {
+      "A": "nucleus",
+      "B": "mitochondrion",
+      "C": "cell membrane",
+      "D": "cell wall"
+     },
+     "answer": "D",
+     "explanation": "Plant cells have a cellulose cell wall outside the cell membrane; animal cells do not."
+    },
+    {
+     "id": "bio-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cell processes",
+     "q": "The movement of water molecules from a dilute solution to a more concentrated solution through a partially permeable membrane is called:",
+     "options": {
+      "A": "osmosis",
+      "B": "diffusion",
+      "C": "transpiration",
+      "D": "active transport"
+     },
+     "answer": "A",
+     "explanation": "Osmosis is a special case of diffusion involving water and a partially permeable membrane."
+    },
+    {
+     "id": "bio-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Plant physiology",
+     "q": "The loss of water vapour from the leaves of a plant is called:",
+     "options": {
+      "A": "osmosis",
+      "B": "respiration",
+      "C": "photosynthesis",
+      "D": "transpiration"
+     },
+     "answer": "D",
+     "explanation": "Transpiration happens mainly through the stomata of the leaves."
+    },
+    {
+     "id": "bio-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification",
+     "q": "Mushrooms belong to which kingdom?",
+     "options": {
+      "A": "Fungi",
+      "B": "Monera",
+      "C": "Animalia",
+      "D": "Plantae"
+     },
+     "answer": "A",
+     "explanation": "Mushrooms lack chlorophyll and feed by absorbing nutrients, so they are fungi."
+    },
+    {
+     "id": "bio-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification",
+     "q": "Which option lists the levels of classification from the largest group to the smallest?",
+     "options": {
+      "A": "kingdom, phylum, class, order, family, genus, species",
+      "B": "kingdom, phylum, order, class, family, genus, species",
+      "C": "kingdom, class, phylum, order, family, genus, species",
+      "D": "species, genus, family, order, class, phylum, kingdom"
+     },
+     "answer": "A",
+     "explanation": "Each kingdom is divided into phyla, then classes, orders, families, genera and finally species."
+    },
+    {
+     "id": "bio-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification",
+     "q": "Which class of vertebrates is warm-blooded and has feathers?",
+     "options": {
+      "A": "Aves (birds)",
+      "B": "Amphibia (amphibians)",
+      "C": "Pisces (fishes)",
+      "D": "Reptilia (reptiles)"
+     },
+     "answer": "A",
+     "explanation": "Birds are the only living animals with feathers, and they keep a constant body temperature."
+    },
+    {
+     "id": "bio-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification",
+     "q": "The body of an adult insect is divided into how many main parts?",
+     "options": {
+      "A": "three",
+      "B": "four",
+      "C": "two",
+      "D": "six"
+     },
+     "answer": "A",
+     "explanation": "An insect's body has a head, a thorax and an abdomen."
+    },
+    {
+     "id": "bio-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Diseases",
+     "q": "Malaria is transmitted to humans by the bite of the:",
+     "options": {
+      "A": "female Culex mosquito",
+      "B": "tsetse fly",
+      "C": "housefly",
+      "D": "female Anopheles mosquito"
+     },
+     "answer": "D",
+     "explanation": "The female Anopheles mosquito carries the malaria parasite from one person to another."
+    },
+    {
+     "id": "bio-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Diseases",
+     "q": "Which organism causes malaria?",
+     "options": {
+      "A": "Vibrio",
+      "B": "Plasmodium",
+      "C": "Trypanosoma",
+      "D": "Entamoeba"
+     },
+     "answer": "B",
+     "explanation": "Plasmodium is a protozoan parasite that multiplies in the liver and red blood cells."
+    },
+    {
+     "id": "bio-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Diseases",
+     "q": "AIDS is caused by:",
+     "options": {
+      "A": "a fungus",
+      "B": "a protozoan",
+      "C": "a virus (HIV)",
+      "D": "a bacterium"
+     },
+     "answer": "C",
+     "explanation": "AIDS is caused by the human immunodeficiency virus, which attacks the immune system."
+    },
+    {
+     "id": "bio-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "A lack of vitamin C in the diet causes:",
+     "options": {
+      "A": "scurvy",
+      "B": "rickets",
+      "C": "beriberi",
+      "D": "night blindness"
+     },
+     "answer": "A",
+     "explanation": "Scurvy causes bleeding gums and slow wound healing; it is prevented by fruits such as oranges."
+    },
+    {
+     "id": "bio-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Rickets in children is mainly caused by a lack of:",
+     "options": {
+      "A": "vitamin A",
+      "B": "vitamin D",
+      "C": "vitamin B1",
+      "D": "vitamin K"
+     },
+     "answer": "B",
+     "explanation": "Vitamin D helps the body absorb calcium for strong bones; without it bones become soft."
+    },
+    {
+     "id": "bio-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Food tests",
+     "q": "Iodine solution turns blue-black in the presence of:",
+     "options": {
+      "A": "protein",
+      "B": "starch",
+      "C": "fat",
+      "D": "glucose"
+     },
+     "answer": "B",
+     "explanation": "The blue-black colour with iodine is the standard test for starch."
+    },
+    {
+     "id": "bio-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Food tests",
+     "q": "Benedict's solution is used to test for:",
+     "options": {
+      "A": "reducing sugars",
+      "B": "starch",
+      "C": "proteins",
+      "D": "fats and oils"
+     },
+     "answer": "A",
+     "explanation": "When heated with a reducing sugar such as glucose, Benedict's solution forms a brick-red precipitate."
+    },
+    {
+     "id": "bio-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "In humans, the digestion of protein begins in the:",
+     "options": {
+      "A": "stomach",
+      "B": "large intestine",
+      "C": "mouth",
+      "D": "oesophagus"
+     },
+     "answer": "A",
+     "explanation": "The enzyme pepsin in the stomach starts breaking proteins down into smaller polypeptides."
+    },
+    {
+     "id": "bio-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "Which enzyme is found in human saliva?",
+     "options": {
+      "A": "pepsin",
+      "B": "lipase",
+      "C": "salivary amylase",
+      "D": "trypsin"
+     },
+     "answer": "C",
+     "explanation": "Salivary amylase (ptyalin) begins the digestion of starch in the mouth."
+    },
+    {
+     "id": "bio-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "Bile is produced by the:",
+     "options": {
+      "A": "liver",
+      "B": "stomach",
+      "C": "gall bladder",
+      "D": "pancreas"
+     },
+     "answer": "A",
+     "explanation": "Bile is made in the liver and stored in the gall bladder before it is released into the duodenum."
+    },
+    {
+     "id": "bio-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Circulation",
+     "q": "The main function of red blood cells is to:",
+     "options": {
+      "A": "fight infections",
+      "B": "transport oxygen",
+      "C": "produce antibodies",
+      "D": "clot blood"
+     },
+     "answer": "B",
+     "explanation": "Red blood cells contain haemoglobin, which combines with oxygen and carries it round the body."
+    },
+    {
+     "id": "bio-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Circulation",
+     "q": "Blood vessels that carry blood away from the heart are called:",
+     "options": {
+      "A": "veins",
+      "B": "lymph vessels",
+      "C": "capillaries",
+      "D": "arteries"
+     },
+     "answer": "D",
+     "explanation": "Arteries have thick, muscular walls to withstand the high pressure of blood from the heart."
+    },
+    {
+     "id": "bio-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Circulation",
+     "q": "Which chamber of the heart pumps oxygenated blood to the rest of the body?",
+     "options": {
+      "A": "left atrium",
+      "B": "right ventricle",
+      "C": "right atrium",
+      "D": "left ventricle"
+     },
+     "answer": "D",
+     "explanation": "The left ventricle has the thickest wall and pumps blood into the aorta."
+    },
+    {
+     "id": "bio-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Circulation",
+     "q": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+     "options": {
+      "A": "vena cava",
+      "B": "pulmonary vein",
+      "C": "pulmonary artery",
+      "D": "aorta"
+     },
+     "answer": "B",
+     "explanation": "The pulmonary veins are the only veins in the adult body that carry oxygenated blood."
+    },
+    {
+     "id": "bio-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Respiration",
+     "q": "In the human lungs, gaseous exchange takes place in the:",
+     "options": {
+      "A": "bronchi",
+      "B": "larynx",
+      "C": "trachea",
+      "D": "alveoli"
+     },
+     "answer": "D",
+     "explanation": "Alveoli have thin, moist walls and a rich blood supply, which suits gaseous exchange."
+    },
+    {
+     "id": "bio-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Respiration",
+     "q": "During vigorous exercise, anaerobic respiration in human muscles produces:",
+     "options": {
+      "A": "oxygen",
+      "B": "starch",
+      "C": "lactic acid",
+      "D": "ethanol"
+     },
+     "answer": "C",
+     "explanation": "Without enough oxygen, muscle cells break glucose down into lactic acid, which causes fatigue."
+    },
+    {
+     "id": "bio-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Respiration",
+     "q": "Anaerobic respiration in yeast produces:",
+     "options": {
+      "A": "glucose and oxygen",
+      "B": "oxygen and water",
+      "C": "lactic acid and water",
+      "D": "ethanol and carbon dioxide"
+     },
+     "answer": "D",
+     "explanation": "This process, fermentation, is used in brewing and baking."
+    },
+    {
+     "id": "bio-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Excretion",
+     "q": "Urea is removed from the blood mainly by the:",
+     "options": {
+      "A": "heart",
+      "B": "liver",
+      "C": "kidneys",
+      "D": "lungs"
+     },
+     "answer": "C",
+     "explanation": "The liver makes urea, but the kidneys filter it out of the blood and pass it out in urine."
+    },
+    {
+     "id": "bio-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Excretion",
+     "q": "The functional unit of the kidney is the:",
+     "options": {
+      "A": "villus",
+      "B": "neuron",
+      "C": "alveolus",
+      "D": "nephron"
+     },
+     "answer": "D",
+     "explanation": "Each kidney has about a million nephrons that filter the blood and form urine."
+    },
+    {
+     "id": "bio-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coordination",
+     "q": "The basic unit of the nervous system is the:",
+     "options": {
+      "A": "nephron",
+      "B": "neuron",
+      "C": "dendrite",
+      "D": "synapse"
+     },
+     "answer": "B",
+     "explanation": "A neuron (nerve cell) carries electrical impulses through the body."
+    },
+    {
+     "id": "bio-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coordination",
+     "q": "Which part of the brain controls balance and the coordination of movement?",
+     "options": {
+      "A": "cerebellum",
+      "B": "medulla oblongata",
+      "C": "hypothalamus",
+      "D": "cerebrum"
+     },
+     "answer": "A",
+     "explanation": "The cerebellum coordinates muscle movements and maintains posture and balance."
+    },
+    {
+     "id": "bio-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coordination",
+     "q": "Which hormone lowers the level of glucose in the blood?",
+     "options": {
+      "A": "thyroxine",
+      "B": "insulin",
+      "C": "glucagon",
+      "D": "adrenaline"
+     },
+     "answer": "B",
+     "explanation": "Insulin from the pancreas makes the liver and muscles take up glucose and store it as glycogen."
+    },
+    {
+     "id": "bio-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coordination",
+     "q": "Which part of the eye contains light-sensitive cells?",
+     "options": {
+      "A": "cornea",
+      "B": "lens",
+      "C": "iris",
+      "D": "retina"
+     },
+     "answer": "D",
+     "explanation": "The retina contains rods and cones, which change light into nerve impulses."
+    },
+    {
+     "id": "bio-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Genetics",
+     "q": "Who is known as the father of genetics?",
+     "options": {
+      "A": "Charles Darwin",
+      "B": "Louis Pasteur",
+      "C": "Robert Hooke",
+      "D": "Gregor Mendel"
+     },
+     "answer": "D",
+     "explanation": "Mendel's experiments with pea plants showed how traits are inherited."
+    },
+    {
+     "id": "bio-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Genetics",
+     "q": "Two tall pea plants, each with the genotype Tt, are crossed. What is the expected ratio of tall to short offspring?",
+     "options": {
+      "A": "3 : 1",
+      "B": "all tall",
+      "C": "1 : 1",
+      "D": "1 : 2 : 1"
+     },
+     "answer": "A",
+     "explanation": "The offspring are TT, Tt, Tt and tt; three show the dominant tall trait and one is short."
+    },
+    {
+     "id": "bio-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Genetics",
+     "q": "Which pair of sex chromosomes is found in a normal human male?",
+     "options": {
+      "A": "XO",
+      "B": "XY",
+      "C": "YY",
+      "D": "XX"
+     },
+     "answer": "B",
+     "explanation": "Males have one X and one Y chromosome, while females have two X chromosomes."
+    },
+    {
+     "id": "bio-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "In a food chain, green plants are described as:",
+     "options": {
+      "A": "parasites",
+      "B": "decomposers",
+      "C": "primary consumers",
+      "D": "producers"
+     },
+     "answer": "D",
+     "explanation": "Green plants make their own food by photosynthesis, so they produce food for the rest of the chain."
+    },
+    {
+     "id": "bio-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "A close relationship between two organisms in which both benefit is called:",
+     "options": {
+      "A": "predation",
+      "B": "parasitism",
+      "C": "commensalism",
+      "D": "mutualism"
+     },
+     "answer": "D",
+     "explanation": "In mutualism both partners gain, for example legumes and the bacteria in their root nodules."
+    },
+    {
+     "id": "bio-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "Which bacteria fix nitrogen in the root nodules of leguminous plants?",
+     "options": {
+      "A": "Escherichia",
+      "B": "Rhizobium",
+      "C": "Nitrosomonas",
+      "D": "Lactobacillus"
+     },
+     "answer": "B",
+     "explanation": "Rhizobium turns nitrogen from the air into compounds the legume can use."
+    },
+    {
+     "id": "bio-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Evolution",
+     "q": "The theory of evolution by natural selection was proposed by:",
+     "options": {
+      "A": "Robert Hooke",
+      "B": "Jean-Baptiste Lamarck",
+      "C": "Gregor Mendel",
+      "D": "Charles Darwin"
+     },
+     "answer": "D",
+     "explanation": "Darwin argued that organisms better suited to their environment survive and reproduce more."
+    },
+    {
+     "id": "bio-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The fusion of a male gamete with a female gamete is called:",
+     "options": {
+      "A": "pollination",
+      "B": "fertilisation",
+      "C": "ovulation",
+      "D": "germination"
+     },
+     "answer": "B",
+     "explanation": "Fertilisation forms a zygote, which develops into a new organism."
+    },
+    {
+     "id": "bio-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The transfer of pollen grains from the anther to the stigma is called:",
+     "options": {
+      "A": "pollination",
+      "B": "fertilisation",
+      "C": "seed dispersal",
+      "D": "germination"
+     },
+     "answer": "A",
+     "explanation": "Pollination may be carried out by insects, wind, water or other agents."
+    },
+    {
+     "id": "bio-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Plant physiology",
+     "q": "Which plant hormone is mainly responsible for phototropism (growth towards light)?",
+     "options": {
+      "A": "auxin",
+      "B": "abscisic acid",
+      "C": "ethylene",
+      "D": "cytokinin"
+     },
+     "answer": "A",
+     "explanation": "Auxin collects on the shaded side of a shoot and makes those cells grow longer, so the shoot bends towards light."
+    },
+    {
+     "id": "bio-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Plant physiology",
+     "q": "Which tissue transports water and mineral salts in flowering plants?",
+     "options": {
+      "A": "epidermis",
+      "B": "cambium",
+      "C": "xylem",
+      "D": "phloem"
+     },
+     "answer": "C",
+     "explanation": "Xylem vessels carry water and minerals from the roots to the leaves; phloem carries food."
+    }
+   ]
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "questions": [
+    {
+     "id": "chem-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Symbols",
+     "q": "What is the chemical symbol for sodium?",
+     "options": {
+      "A": "So",
+      "B": "Sd",
+      "C": "Na",
+      "D": "N"
+     },
+     "answer": "C",
+     "explanation": "The symbol Na comes from the Latin name natrium."
+    },
+    {
+     "id": "chem-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "What is the pH of a neutral solution at 25°C?",
+     "options": {
+      "A": "0",
+      "B": "7",
+      "C": "10",
+      "D": "14"
+     },
+     "answer": "B",
+     "explanation": "Pure water at 25°C has a pH of 7."
+    },
+    {
+     "id": "chem-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "What is the atomic number of carbon?",
+     "options": {
+      "A": "4",
+      "B": "6",
+      "C": "8",
+      "D": "12"
+     },
+     "answer": "B",
+     "explanation": "Carbon has 6 protons, so its atomic number is 6."
+    },
+    {
+     "id": "chem-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tests for gases",
+     "q": "Which gas turns limewater milky?",
+     "options": {
+      "A": "oxygen",
+      "B": "hydrogen",
+      "C": "carbon dioxide",
+      "D": "chlorine"
+     },
+     "answer": "C",
+     "explanation": "CO₂ reacts with calcium hydroxide to form insoluble calcium carbonate."
+    },
+    {
+     "id": "chem-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "What is the molar mass of water (H₂O), using H = 1 and O = 16?",
+     "options": {
+      "A": "16 g/mol",
+      "B": "17 g/mol",
+      "C": "18 g/mol",
+      "D": "20 g/mol"
+     },
+     "answer": "C",
+     "explanation": "2(1) + 16 = 18 g/mol."
+    },
+    {
+     "id": "chem-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Formulae",
+     "q": "What is the chemical formula of ammonia?",
+     "options": {
+      "A": "NH₄",
+      "B": "NH₃",
+      "C": "N₂H",
+      "D": "NO₃"
+     },
+     "answer": "B",
+     "explanation": "Ammonia has one nitrogen atom and three hydrogen atoms."
+    },
+    {
+     "id": "chem-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "How many neutrons are in an atom of sodium with mass number 23 and atomic number 11?",
+     "options": {
+      "A": "12",
+      "B": "23",
+      "C": "11",
+      "D": "34"
+     },
+     "answer": "A",
+     "explanation": "Neutrons = mass number − atomic number = 23 − 11 = 12."
+    },
+    {
+     "id": "chem-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "What is the electronic configuration of magnesium (atomic number 12)?",
+     "options": {
+      "A": "2, 8, 1",
+      "B": "2, 8, 3",
+      "C": "2, 10",
+      "D": "2, 8, 2"
+     },
+     "answer": "D",
+     "explanation": "The 12 electrons fill the shells as 2, then 8, then 2."
+    },
+    {
+     "id": "chem-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "Isotopes are atoms of the same element that have:",
+     "options": {
+      "A": "the same mass number but different atomic numbers",
+      "B": "different numbers of protons and electrons",
+      "C": "the same number of protons but different numbers of neutrons",
+      "D": "the same number of neutrons but different numbers of protons"
+     },
+     "answer": "C",
+     "explanation": "Isotopes have the same atomic number but different mass numbers, for example carbon-12 and carbon-14."
+    },
+    {
+     "id": "chem-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Group 1 elements such as sodium and potassium are known as:",
+     "options": {
+      "A": "alkali metals",
+      "B": "halogens",
+      "C": "alkaline earth metals",
+      "D": "noble gases"
+     },
+     "answer": "A",
+     "explanation": "They react with water to form alkaline solutions."
+    },
+    {
+     "id": "chem-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Chlorine belongs to which group of the periodic table?",
+     "options": {
+      "A": "Group 7 (VII)",
+      "B": "Group 1 (I)",
+      "C": "Group 2 (II)",
+      "D": "Group 0 (18)"
+     },
+     "answer": "A",
+     "explanation": "Chlorine has 7 electrons in its outer shell and is one of the halogens."
+    },
+    {
+     "id": "chem-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Noble gases are very unreactive because they:",
+     "options": {
+      "A": "are liquids at room temperature",
+      "B": "have no neutrons",
+      "C": "have a full outer electron shell",
+      "D": "are metals"
+     },
+     "answer": "C",
+     "explanation": "A complete outer shell is stable, so noble gases rarely gain, lose or share electrons."
+    },
+    {
+     "id": "chem-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical bonding",
+     "q": "What type of bond holds sodium chloride together?",
+     "options": {
+      "A": "ionic (electrovalent) bond",
+      "B": "covalent bond",
+      "C": "metallic bond",
+      "D": "hydrogen bond"
+     },
+     "answer": "A",
+     "explanation": "Sodium transfers an electron to chlorine, forming Na⁺ and Cl⁻ ions that attract each other."
+    },
+    {
+     "id": "chem-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical bonding",
+     "q": "What type of bond is found in a methane (CH₄) molecule?",
+     "options": {
+      "A": "covalent bond",
+      "B": "hydrogen bond",
+      "C": "metallic bond",
+      "D": "ionic bond"
+     },
+     "answer": "A",
+     "explanation": "Carbon and hydrogen share pairs of electrons, which forms covalent bonds."
+    },
+    {
+     "id": "chem-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "How many moles are in 4.4 g of carbon(IV) oxide, CO₂? (C = 12, O = 16)",
+     "options": {
+      "A": "0.2 mol",
+      "B": "1.0 mol",
+      "C": "0.44 mol",
+      "D": "0.1 mol"
+     },
+     "answer": "D",
+     "explanation": "The molar mass of CO₂ is 12 + 32 = 44 g/mol, and 4.4 ÷ 44 = 0.1 mol."
+    },
+    {
+     "id": "chem-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "What is the mass of 0.5 mol of sodium hydroxide, NaOH? (Na = 23, O = 16, H = 1)",
+     "options": {
+      "A": "40 g",
+      "B": "20 g",
+      "C": "80 g",
+      "D": "10 g"
+     },
+     "answer": "B",
+     "explanation": "The molar mass of NaOH is 40 g/mol, and 0.5 × 40 = 20 g."
+    },
+    {
+     "id": "chem-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "The Avogadro constant is approximately:",
+     "options": {
+      "A": "3.0 × 10⁸ per mole",
+      "B": "1.6 × 10⁻¹⁹ per mole",
+      "C": "6.02 × 10²³ per mole",
+      "D": "6.02 × 10²² per mole"
+     },
+     "answer": "C",
+     "explanation": "One mole of any substance contains about 6.02 × 10²³ particles."
+    },
+    {
+     "id": "chem-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "What volume does one mole of any gas occupy at s.t.p.?",
+     "options": {
+      "A": "22.4 dm³",
+      "B": "11.2 dm³",
+      "C": "24.0 dm³",
+      "D": "1.0 dm³"
+     },
+     "answer": "A",
+     "explanation": "At standard temperature and pressure the molar volume is 22.4 dm³ (it is about 24 dm³ at room temperature)."
+    },
+    {
+     "id": "chem-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "A gas occupies 200 cm³ at a pressure of 1 atm. What is its volume at 2 atm if the temperature stays the same?",
+     "options": {
+      "A": "50 cm³",
+      "B": "400 cm³",
+      "C": "200 cm³",
+      "D": "100 cm³"
+     },
+     "answer": "D",
+     "explanation": "By Boyle's law, P₁V₁ = P₂V₂, so V₂ = 1 × 200 ÷ 2 = 100 cm³."
+    },
+    {
+     "id": "chem-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "Which law states that the volume of a fixed mass of gas is directly proportional to its absolute temperature at constant pressure?",
+     "options": {
+      "A": "Boyle's law",
+      "B": "Avogadro's law",
+      "C": "Charles's law",
+      "D": "Graham's law"
+     },
+     "answer": "C",
+     "explanation": "Charles's law: V/T is constant when pressure is constant."
+    },
+    {
+     "id": "chem-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "Which of these gases diffuses fastest under the same conditions?",
+     "options": {
+      "A": "hydrogen",
+      "B": "carbon(IV) oxide",
+      "C": "chlorine",
+      "D": "oxygen"
+     },
+     "answer": "A",
+     "explanation": "By Graham's law, lighter gases diffuse faster, and hydrogen has the lowest molar mass."
+    },
+    {
+     "id": "chem-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equations",
+     "q": "Which equation is correctly balanced?",
+     "options": {
+      "A": "H₂ + O₂ → H₂O",
+      "B": "2H₂ + 2O₂ → 2H₂O",
+      "C": "H₂ + 2O₂ → 2H₂O",
+      "D": "2H₂ + O₂ → 2H₂O"
+     },
+     "answer": "D",
+     "explanation": "There are 4 hydrogen atoms and 2 oxygen atoms on each side."
+    },
+    {
+     "id": "chem-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "The reaction between an acid and a base to form salt and water is called:",
+     "options": {
+      "A": "neutralisation",
+      "B": "oxidation",
+      "C": "esterification",
+      "D": "hydrolysis"
+     },
+     "answer": "A",
+     "explanation": "H⁺ ions from the acid combine with OH⁻ ions from the base to form water."
+    },
+    {
+     "id": "chem-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "What colour is phenolphthalein in an alkaline solution?",
+     "options": {
+      "A": "colourless",
+      "B": "yellow",
+      "C": "pink",
+      "D": "blue"
+     },
+     "answer": "C",
+     "explanation": "Phenolphthalein is colourless in acids and turns pink in alkalis."
+    },
+    {
+     "id": "chem-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "Acids turn blue litmus paper:",
+     "options": {
+      "A": "white",
+      "B": "yellow",
+      "C": "red",
+      "D": "green"
+     },
+     "answer": "C",
+     "explanation": "Litmus is red in acidic solutions and blue in alkaline solutions."
+    },
+    {
+     "id": "chem-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "Which pH value shows a strongly acidic solution?",
+     "options": {
+      "A": "1",
+      "B": "7",
+      "C": "9",
+      "D": "13"
+     },
+     "answer": "A",
+     "explanation": "The lower the pH below 7, the more acidic the solution."
+    },
+    {
+     "id": "chem-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "In terms of electrons, oxidation is the:",
+     "options": {
+      "A": "loss of electrons",
+      "B": "loss of neutrons",
+      "C": "gain of protons",
+      "D": "gain of electrons"
+     },
+     "answer": "A",
+     "explanation": "Remember 'OIL RIG': Oxidation Is Loss, Reduction Is Gain of electrons."
+    },
+    {
+     "id": "chem-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "What is the oxidation number of manganese in KMnO₄?",
+     "options": {
+      "A": "+6",
+      "B": "+4",
+      "C": "+7",
+      "D": "+2"
+     },
+     "answer": "C",
+     "explanation": "K is +1 and the four O atoms total −8, so Mn must be +7 for the compound to be neutral."
+    },
+    {
+     "id": "chem-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "What is the oxidation number of sulphur in H₂SO₄?",
+     "options": {
+      "A": "+2",
+      "B": "−2",
+      "C": "+4",
+      "D": "+6"
+     },
+     "answer": "D",
+     "explanation": "The two H atoms give +2 and the four O atoms give −8, so S = +6."
+    },
+    {
+     "id": "chem-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrolysis",
+     "q": "During electrolysis, positive ions (cations) move towards the:",
+     "options": {
+      "A": "surface of the electrolyte",
+      "B": "salt bridge",
+      "C": "anode",
+      "D": "cathode"
+     },
+     "answer": "D",
+     "explanation": "The cathode is the negative electrode, so it attracts positive ions."
+    },
+    {
+     "id": "chem-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrolysis",
+     "q": "Which gas is given off at the cathode during the electrolysis of acidified water?",
+     "options": {
+      "A": "hydrogen",
+      "B": "sulphur(IV) oxide",
+      "C": "oxygen",
+      "D": "chlorine"
+     },
+     "answer": "A",
+     "explanation": "H⁺ ions gain electrons at the cathode to form hydrogen gas; oxygen is given off at the anode."
+    },
+    {
+     "id": "chem-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rates of reaction",
+     "q": "A catalyst increases the rate of a chemical reaction by:",
+     "options": {
+      "A": "providing a route with lower activation energy",
+      "B": "increasing the mass of the reactants",
+      "C": "being used up in the reaction",
+      "D": "raising the temperature of the mixture"
+     },
+     "answer": "A",
+     "explanation": "A catalyst lowers the energy barrier and is chemically unchanged at the end of the reaction."
+    },
+    {
+     "id": "chem-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical equilibrium",
+     "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), what is the effect of increasing the pressure?",
+     "options": {
+      "A": "the reaction stops",
+      "B": "less ammonia is formed",
+      "C": "the position of equilibrium does not change",
+      "D": "more ammonia is formed"
+     },
+     "answer": "D",
+     "explanation": "The forward reaction reduces 4 moles of gas to 2 moles, so higher pressure favours it (Le Chatelier's principle)."
+    },
+    {
+     "id": "chem-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industrial chemistry",
+     "q": "Which catalyst is used in the Haber process for making ammonia?",
+     "options": {
+      "A": "vanadium(V) oxide",
+      "B": "nickel",
+      "C": "iron",
+      "D": "platinum"
+     },
+     "answer": "C",
+     "explanation": "Finely divided iron speeds up the reaction between nitrogen and hydrogen."
+    },
+    {
+     "id": "chem-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industrial chemistry",
+     "q": "Which catalyst is commonly used in the Contact process for making sulphuric acid?",
+     "options": {
+      "A": "vanadium(V) oxide",
+      "B": "aluminium oxide",
+      "C": "iron",
+      "D": "nickel"
+     },
+     "answer": "A",
+     "explanation": "Vanadium(V) oxide speeds up the oxidation of sulphur(IV) oxide to sulphur(VI) oxide."
+    },
+    {
+     "id": "chem-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Water",
+     "q": "Hardness in water is caused by dissolved:",
+     "options": {
+      "A": "chloride ions only",
+      "B": "calcium and magnesium ions",
+      "C": "oxygen gas",
+      "D": "sodium ions"
+     },
+     "answer": "B",
+     "explanation": "Calcium and magnesium ions react with soap to form scum, so the soap does not lather easily."
+    },
+    {
+     "id": "chem-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Water",
+     "q": "Temporary hardness of water can be removed by:",
+     "options": {
+      "A": "sedimentation",
+      "B": "chlorination",
+      "C": "filtration",
+      "D": "boiling"
+     },
+     "answer": "D",
+     "explanation": "Boiling breaks down dissolved hydrogencarbonates and precipitates calcium carbonate."
+    },
+    {
+     "id": "chem-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "What is the general formula of the alkanes?",
+     "options": {
+      "A": "CₙH₂ₙ₋₂",
+      "B": "CₙH₂ₙ₊₂",
+      "C": "CₙH₂ₙ",
+      "D": "CₙH₂ₙ₊₁OH"
+     },
+     "answer": "B",
+     "explanation": "Alkanes are saturated hydrocarbons; for example methane is CH₄ and ethane is C₂H₆."
+    },
+    {
+     "id": "chem-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Which functional group is found in all alkanols (alcohols)?",
+     "options": {
+      "A": "–OH",
+      "B": "C=C",
+      "C": "–CHO",
+      "D": "–COOH"
+     },
+     "answer": "A",
+     "explanation": "Alkanols contain the hydroxyl group, for example ethanol, C₂H₅OH."
+    },
+    {
+     "id": "chem-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Ethene decolourises bromine water because it:",
+     "options": {
+      "A": "is an alkanol",
+      "B": "is unsaturated",
+      "C": "is saturated",
+      "D": "is an ionic compound"
+     },
+     "answer": "B",
+     "explanation": "The carbon-carbon double bond in ethene reacts with bromine in an addition reaction."
+    },
+    {
+     "id": "chem-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "What is the IUPAC name of CH₃COOH?",
+     "options": {
+      "A": "ethanoic acid",
+      "B": "ethanol",
+      "C": "methanoic acid",
+      "D": "propanoic acid"
+     },
+     "answer": "A",
+     "explanation": "It has two carbon atoms and the –COOH group, so it is ethanoic acid (the acid in vinegar)."
+    },
+    {
+     "id": "chem-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "The reaction between an alkanoic acid and an alkanol to form a sweet-smelling compound is called:",
+     "options": {
+      "A": "cracking",
+      "B": "esterification",
+      "C": "polymerisation",
+      "D": "saponification"
+     },
+     "answer": "B",
+     "explanation": "The product is an ester, and water is also formed."
+    },
+    {
+     "id": "chem-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Soap is made by boiling fats or oils with:",
+     "options": {
+      "A": "hydrochloric acid",
+      "B": "ethanol",
+      "C": "sodium hydroxide",
+      "D": "sodium chloride"
+     },
+     "answer": "C",
+     "explanation": "This process is called saponification; it produces soap and glycerol."
+    },
+    {
+     "id": "chem-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Polythene is made by the polymerisation of:",
+     "options": {
+      "A": "propanoic acid",
+      "B": "ethane",
+      "C": "chloroethene",
+      "D": "ethene"
+     },
+     "answer": "D",
+     "explanation": "Many ethene molecules join together by addition polymerisation to form poly(ethene)."
+    },
+    {
+     "id": "chem-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "Which method best recovers common salt from salt solution?",
+     "options": {
+      "A": "sublimation",
+      "B": "decantation",
+      "C": "evaporation",
+      "D": "filtration"
+     },
+     "answer": "C",
+     "explanation": "Heating drives off the water and leaves the dissolved salt behind."
+    },
+    {
+     "id": "chem-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "Which method is used to separate the different dyes in black ink?",
+     "options": {
+      "A": "filtration",
+      "B": "sieving",
+      "C": "chromatography",
+      "D": "distillation"
+     },
+     "answer": "C",
+     "explanation": "The dyes travel at different speeds through the paper and separate."
+    },
+    {
+     "id": "chem-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "Fractional distillation of crude oil separates its components according to their:",
+     "options": {
+      "A": "densities",
+      "B": "boiling points",
+      "C": "solubilities in water",
+      "D": "colours"
+     },
+     "answer": "B",
+     "explanation": "Fractions with lower boiling points rise higher in the column before they condense."
+    },
+    {
+     "id": "chem-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tests for gases",
+     "q": "Which gas relights a glowing splint?",
+     "options": {
+      "A": "carbon(IV) oxide",
+      "B": "oxygen",
+      "C": "hydrogen",
+      "D": "nitrogen"
+     },
+     "answer": "B",
+     "explanation": "Oxygen supports combustion, so a glowing splint bursts into flame."
+    },
+    {
+     "id": "chem-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tests for gases",
+     "q": "Which gas burns with a squeaky 'pop' when a lighted splint is placed near it?",
+     "options": {
+      "A": "hydrogen",
+      "B": "ammonia",
+      "C": "chlorine",
+      "D": "oxygen"
+     },
+     "answer": "A",
+     "explanation": "Hydrogen reacts explosively with oxygen in the air, which makes the 'pop' sound."
+    },
+    {
+     "id": "chem-050",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Metals",
+     "q": "For iron to rust, which substances must be present?",
+     "options": {
+      "A": "oxygen only",
+      "B": "both water and oxygen",
+      "C": "carbon(IV) oxide only",
+      "D": "water only"
+     },
+     "answer": "B",
+     "explanation": "Rust is hydrated iron(III) oxide, which forms only when both water and oxygen are present."
+    },
+    {
+     "id": "chem-051",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Carbon",
+     "q": "Diamond and graphite are:",
+     "options": {
+      "A": "compounds of carbon",
+      "B": "ores of carbon",
+      "C": "allotropes of carbon",
+      "D": "isotopes of carbon"
+     },
+     "answer": "C",
+     "explanation": "Allotropes are different structural forms of the same element in the same physical state."
+    }
+   ]
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "questions": [
+    {
+     "id": "phy-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Units",
+     "q": "What is the SI unit of force?",
+     "options": {
+      "A": "joule",
+      "B": "watt",
+      "C": "newton",
+      "D": "pascal"
+     },
+     "answer": "C",
+     "explanation": "Force is measured in newtons, where 1 N = 1 kg·m/s²."
+    },
+    {
+     "id": "phy-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "A car travels 120 km in 2 hours. What is its average speed?",
+     "options": {
+      "A": "40 km/h",
+      "B": "60 km/h",
+      "C": "80 km/h",
+      "D": "240 km/h"
+     },
+     "answer": "B",
+     "explanation": "Speed = distance ÷ time = 120 ÷ 2 = 60 km/h."
+    },
+    {
+     "id": "phy-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electricity",
+     "q": "A conductor carries a current of 2 A and has a resistance of 5 Ω. What is the voltage across it?",
+     "options": {
+      "A": "2.5 V",
+      "B": "7 V",
+      "C": "10 V",
+      "D": "0.4 V"
+     },
+     "answer": "C",
+     "explanation": "By Ohm's law, V = IR = 2 × 5 = 10 V."
+    },
+    {
+     "id": "phy-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Units",
+     "q": "What is the SI unit of electric current?",
+     "options": {
+      "A": "volt",
+      "B": "ampere",
+      "C": "ohm",
+      "D": "coulomb"
+     },
+     "answer": "B",
+     "explanation": "Current is measured in amperes."
+    },
+    {
+     "id": "phy-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "In which medium does light travel fastest?",
+     "options": {
+      "A": "water",
+      "B": "glass",
+      "C": "air",
+      "D": "vacuum"
+     },
+     "answer": "D",
+     "explanation": "Light travels fastest in a vacuum, at about 3 × 10⁸ m/s."
+    },
+    {
+     "id": "phy-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Energy",
+     "q": "Which expression gives the kinetic energy of a moving object?",
+     "options": {
+      "A": "mgh",
+      "B": "½mv²",
+      "C": "mv",
+      "D": "Ft"
+     },
+     "answer": "B",
+     "explanation": "Kinetic energy is half the mass multiplied by the square of the speed."
+    },
+    {
+     "id": "phy-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scalars and vectors",
+     "q": "Which of these is a scalar quantity?",
+     "options": {
+      "A": "force",
+      "B": "velocity",
+      "C": "mass",
+      "D": "acceleration"
+     },
+     "answer": "C",
+     "explanation": "A scalar has size (magnitude) only; mass has no direction."
+    },
+    {
+     "id": "phy-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scalars and vectors",
+     "q": "Which of these is a vector quantity?",
+     "options": {
+      "A": "displacement",
+      "B": "time",
+      "C": "distance",
+      "D": "speed"
+     },
+     "answer": "A",
+     "explanation": "Displacement has both magnitude and direction."
+    },
+    {
+     "id": "phy-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "A car accelerates uniformly from rest to 20 m/s in 5 s. What is its acceleration?",
+     "options": {
+      "A": "100 m/s²",
+      "B": "4 m/s²",
+      "C": "0.25 m/s²",
+      "D": "25 m/s²"
+     },
+     "answer": "B",
+     "explanation": "a = (v − u) ÷ t = (20 − 0) ÷ 5 = 4 m/s²."
+    },
+    {
+     "id": "phy-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "A body starts from rest and accelerates uniformly at 2 m/s² for 5 s. How far does it travel?",
+     "options": {
+      "A": "12.5 m",
+      "B": "10 m",
+      "C": "50 m",
+      "D": "25 m"
+     },
+     "answer": "D",
+     "explanation": "s = ut + ½at² = 0 + ½ × 2 × 5² = 25 m."
+    },
+    {
+     "id": "phy-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forces",
+     "q": "What is the weight of a 5 kg mass? (g = 10 m/s²)",
+     "options": {
+      "A": "500 N",
+      "B": "50 N",
+      "C": "5 N",
+      "D": "0.5 N"
+     },
+     "answer": "B",
+     "explanation": "Weight = mass × g = 5 × 10 = 50 N."
+    },
+    {
+     "id": "phy-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Newton's laws",
+     "q": "The tendency of a body to remain at rest or in uniform motion unless acted on by a force is called:",
+     "options": {
+      "A": "momentum",
+      "B": "friction",
+      "C": "inertia",
+      "D": "impulse"
+     },
+     "answer": "C",
+     "explanation": "This is Newton's first law of motion, also called the law of inertia."
+    },
+    {
+     "id": "phy-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Newton's laws",
+     "q": "A rocket moves forward by pushing hot gases backwards. Which law best explains this?",
+     "options": {
+      "A": "Ohm's law",
+      "B": "Hooke's law",
+      "C": "Newton's third law of motion",
+      "D": "Newton's first law of motion"
+     },
+     "answer": "C",
+     "explanation": "For every action there is an equal and opposite reaction."
+    },
+    {
+     "id": "phy-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Momentum",
+     "q": "What is the momentum of a 2 kg body moving at 3 m/s?",
+     "options": {
+      "A": "18 kg m/s",
+      "B": "6 kg m/s",
+      "C": "5 kg m/s",
+      "D": "1.5 kg m/s"
+     },
+     "answer": "B",
+     "explanation": "Momentum = mass × velocity = 2 × 3 = 6 kg m/s."
+    },
+    {
+     "id": "phy-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "How much work is done in lifting a 10 kg load through a height of 2 m? (g = 10 m/s²)",
+     "options": {
+      "A": "50 J",
+      "B": "100 J",
+      "C": "200 J",
+      "D": "20 J"
+     },
+     "answer": "C",
+     "explanation": "Work = force × distance = (10 × 10) × 2 = 200 J."
+    },
+    {
+     "id": "phy-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "A machine does 600 J of work in 30 s. What is its power?",
+     "options": {
+      "A": "20 W",
+      "B": "0.05 W",
+      "C": "18,000 W",
+      "D": "630 W"
+     },
+     "answer": "A",
+     "explanation": "Power = work ÷ time = 600 ÷ 30 = 20 W."
+    },
+    {
+     "id": "phy-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "What is the potential energy of a 2 kg object 5 m above the ground? (g = 10 m/s²)",
+     "options": {
+      "A": "50 J",
+      "B": "10 J",
+      "C": "100 J",
+      "D": "1,000 J"
+     },
+     "answer": "C",
+     "explanation": "PE = mgh = 2 × 10 × 5 = 100 J."
+    },
+    {
+     "id": "phy-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "A machine has a mechanical advantage of 4 and a velocity ratio of 5. What is its efficiency?",
+     "options": {
+      "A": "125%",
+      "B": "9%",
+      "C": "20%",
+      "D": "80%"
+     },
+     "answer": "D",
+     "explanation": "Efficiency = MA ÷ VR × 100% = 4 ÷ 5 × 100% = 80%."
+    },
+    {
+     "id": "phy-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure",
+     "q": "A force of 100 N acts on an area of 2 m². What pressure does it produce?",
+     "options": {
+      "A": "200 Pa",
+      "B": "0.02 Pa",
+      "C": "50 Pa",
+      "D": "102 Pa"
+     },
+     "answer": "C",
+     "explanation": "Pressure = force ÷ area = 100 ÷ 2 = 50 Pa."
+    },
+    {
+     "id": "phy-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Density",
+     "q": "An object has a mass of 600 g and a volume of 200 cm³. What is its density?",
+     "options": {
+      "A": "400 g/cm³",
+      "B": "1,200 g/cm³",
+      "C": "0.33 g/cm³",
+      "D": "3 g/cm³"
+     },
+     "answer": "D",
+     "explanation": "Density = mass ÷ volume = 600 ÷ 200 = 3 g/cm³."
+    },
+    {
+     "id": "phy-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Flotation",
+     "q": "According to the principle of flotation, a floating object displaces:",
+     "options": {
+      "A": "twice its weight of the fluid",
+      "B": "its own volume of the fluid",
+      "C": "half its weight of the fluid",
+      "D": "its own weight of the fluid"
+     },
+     "answer": "D",
+     "explanation": "An object floats when the upthrust, equal to the weight of fluid displaced, equals its own weight."
+    },
+    {
+     "id": "phy-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "A spring stretches 2 cm under a load of 4 N. How far will it stretch under 10 N, within its elastic limit?",
+     "options": {
+      "A": "8 cm",
+      "B": "20 cm",
+      "C": "4 cm",
+      "D": "5 cm"
+     },
+     "answer": "D",
+     "explanation": "By Hooke's law, extension is proportional to load: 2 cm per 4 N is 0.5 cm per N, so 10 N gives 5 cm."
+    },
+    {
+     "id": "phy-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "What is the SI unit of temperature?",
+     "options": {
+      "A": "calorie",
+      "B": "joule",
+      "C": "kelvin",
+      "D": "degree Celsius"
+     },
+     "answer": "C",
+     "explanation": "The kelvin is the SI base unit of thermodynamic temperature."
+    },
+    {
+     "id": "phy-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "How much heat is needed to raise the temperature of 2 kg of water by 10 °C? (Specific heat capacity of water = 4,200 J/kg K)",
+     "options": {
+      "A": "8,400 J",
+      "B": "84,000 J",
+      "C": "840 J",
+      "D": "42,000 J"
+     },
+     "answer": "B",
+     "explanation": "Q = mcΔθ = 2 × 4,200 × 10 = 84,000 J."
+    },
+    {
+     "id": "phy-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "By which method does heat from the Sun reach the Earth through space?",
+     "options": {
+      "A": "convection",
+      "B": "radiation",
+      "C": "conduction",
+      "D": "evaporation"
+     },
+     "answer": "B",
+     "explanation": "Radiation needs no medium, so it can travel through the vacuum of space."
+    },
+    {
+     "id": "phy-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "At what temperature does pure water boil at standard atmospheric pressure?",
+     "options": {
+      "A": "100 °C",
+      "B": "0 °C",
+      "C": "37 °C",
+      "D": "273 °C"
+     },
+     "answer": "A",
+     "explanation": "At 760 mmHg (standard atmospheric pressure), pure water boils at 100 °C."
+    },
+    {
+     "id": "phy-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "A wave has a frequency of 50 Hz and a wavelength of 2 m. What is its speed?",
+     "options": {
+      "A": "25 m/s",
+      "B": "0.04 m/s",
+      "C": "100 m/s",
+      "D": "52 m/s"
+     },
+     "answer": "C",
+     "explanation": "v = fλ = 50 × 2 = 100 m/s."
+    },
+    {
+     "id": "phy-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "Sound cannot travel through:",
+     "options": {
+      "A": "steel",
+      "B": "air",
+      "C": "a vacuum",
+      "D": "water"
+     },
+     "answer": "C",
+     "explanation": "Sound is a mechanical wave and needs a material medium to travel."
+    },
+    {
+     "id": "phy-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "Which of these is a transverse wave?",
+     "options": {
+      "A": "sound wave in air",
+      "B": "compression wave in a spring",
+      "C": "light wave",
+      "D": "ultrasound wave"
+     },
+     "answer": "C",
+     "explanation": "In light waves the vibrations are at right angles to the direction of travel; the others are longitudinal."
+    },
+    {
+     "id": "phy-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "A boy shouts in front of a cliff and hears the echo 2 s later. If sound travels at 340 m/s, how far away is the cliff?",
+     "options": {
+      "A": "340 m",
+      "B": "680 m",
+      "C": "1,360 m",
+      "D": "170 m"
+     },
+     "answer": "A",
+     "explanation": "The sound travels to the cliff and back: distance = (340 × 2) ÷ 2 = 340 m."
+    },
+    {
+     "id": "phy-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "A ray of light strikes a plane mirror at an angle of incidence of 30°. What is the angle of reflection?",
+     "options": {
+      "A": "60°",
+      "B": "15°",
+      "C": "30°",
+      "D": "90°"
+     },
+     "answer": "C",
+     "explanation": "By the laws of reflection, the angle of reflection equals the angle of incidence."
+    },
+    {
+     "id": "phy-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "Light travels at 3 × 10⁸ m/s in a vacuum and 2 × 10⁸ m/s in glass. What is the refractive index of the glass?",
+     "options": {
+      "A": "6.0",
+      "B": "1.5",
+      "C": "0.67",
+      "D": "1.0"
+     },
+     "answer": "B",
+     "explanation": "n = speed in vacuum ÷ speed in glass = 3 ÷ 2 = 1.5."
+    },
+    {
+     "id": "phy-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "A lens that is thicker at the centre than at the edges is a:",
+     "options": {
+      "A": "diverging (concave) lens",
+      "B": "prism",
+      "C": "converging (convex) lens",
+      "D": "plane mirror"
+     },
+     "answer": "C",
+     "explanation": "A convex lens bends parallel rays inwards to meet at a focus."
+    },
+    {
+     "id": "phy-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "Short-sightedness (myopia) is corrected using a:",
+     "options": {
+      "A": "diverging (concave) lens",
+      "B": "prism",
+      "C": "plane mirror",
+      "D": "converging (convex) lens"
+     },
+     "answer": "A",
+     "explanation": "A concave lens spreads the rays slightly so that the eye focuses them on the retina."
+    },
+    {
+     "id": "phy-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electricity",
+     "q": "What is the total resistance of a 2 Ω resistor and a 3 Ω resistor connected in series?",
+     "options": {
+      "A": "1 Ω",
+      "B": "6 Ω",
+      "C": "5 Ω",
+      "D": "1.2 Ω"
+     },
+     "answer": "C",
+     "explanation": "In series, resistances add: 2 + 3 = 5 Ω."
+    },
+    {
+     "id": "phy-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electricity",
+     "q": "What is the total resistance of a 6 Ω resistor and a 3 Ω resistor connected in parallel?",
+     "options": {
+      "A": "2 Ω",
+      "B": "18 Ω",
+      "C": "4.5 Ω",
+      "D": "9 Ω"
+     },
+     "answer": "A",
+     "explanation": "R = (6 × 3) ÷ (6 + 3) = 18 ÷ 9 = 2 Ω."
+    },
+    {
+     "id": "phy-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electricity",
+     "q": "An appliance draws a current of 2 A from a 240 V supply. What is its power?",
+     "options": {
+      "A": "480 W",
+      "B": "120 W",
+      "C": "242 W",
+      "D": "960 W"
+     },
+     "answer": "A",
+     "explanation": "P = VI = 240 × 2 = 480 W."
+    },
+    {
+     "id": "phy-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electricity",
+     "q": "A current of 3 A flows for 10 s. How much charge passes?",
+     "options": {
+      "A": "30 C",
+      "B": "0.3 C",
+      "C": "3.3 C",
+      "D": "13 C"
+     },
+     "answer": "A",
+     "explanation": "Q = It = 3 × 10 = 30 C."
+    },
+    {
+     "id": "phy-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electricity",
+     "q": "Electricity distribution companies bill domestic users for energy in:",
+     "options": {
+      "A": "volts",
+      "B": "kilowatt-hours",
+      "C": "amperes",
+      "D": "kilowatts"
+     },
+     "answer": "B",
+     "explanation": "One kilowatt-hour is the energy used by a 1 kW appliance in one hour."
+    },
+    {
+     "id": "phy-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electromagnetism",
+     "q": "Which device converts mechanical energy into electrical energy?",
+     "options": {
+      "A": "generator (dynamo)",
+      "B": "loudspeaker",
+      "C": "electric motor",
+      "D": "electric bulb"
+     },
+     "answer": "A",
+     "explanation": "A generator rotates a coil in a magnetic field to induce a current."
+    },
+    {
+     "id": "phy-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electromagnetism",
+     "q": "A transformer has 1,000 turns on its primary coil and 100 turns on its secondary coil. If the input voltage is 240 V, what is the output voltage?",
+     "options": {
+      "A": "2.4 V",
+      "B": "24 V",
+      "C": "2,400 V",
+      "D": "240 V"
+     },
+     "answer": "B",
+     "explanation": "Vs ÷ Vp = Ns ÷ Np, so Vs = 240 × 100 ÷ 1,000 = 24 V."
+    },
+    {
+     "id": "phy-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Magnetism",
+     "q": "When two like magnetic poles are brought close together, they:",
+     "options": {
+      "A": "repel each other",
+      "B": "lose their magnetism",
+      "C": "do not affect each other",
+      "D": "attract each other"
+     },
+     "answer": "A",
+     "explanation": "Like poles repel and unlike poles attract."
+    },
+    {
+     "id": "phy-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Radioactivity",
+     "q": "An alpha particle is the same as a:",
+     "options": {
+      "A": "neutron",
+      "B": "fast electron",
+      "C": "helium nucleus",
+      "D": "photon of light"
+     },
+     "answer": "C",
+     "explanation": "An alpha particle has 2 protons and 2 neutrons."
+    },
+    {
+     "id": "phy-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Radioactivity",
+     "q": "Which radiation is the most penetrating?",
+     "options": {
+      "A": "beta particles",
+      "B": "gamma rays",
+      "C": "protons",
+      "D": "alpha particles"
+     },
+     "answer": "B",
+     "explanation": "Gamma rays are high-energy electromagnetic waves and need thick lead or concrete to stop them."
+    },
+    {
+     "id": "phy-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Radioactivity",
+     "q": "A radioactive substance has a half-life of 2 days. What fraction of it remains after 6 days?",
+     "options": {
+      "A": "1/6",
+      "B": "1/3",
+      "C": "1/8",
+      "D": "1/4"
+     },
+     "answer": "C",
+     "explanation": "6 days is 3 half-lives, so ½ × ½ × ½ = 1/8 remains."
+    },
+    {
+     "id": "phy-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic physics",
+     "q": "What is the charge on an electron?",
+     "options": {
+      "A": "+1.6 × 10⁻¹⁹ C",
+      "B": "−9.1 × 10⁻³¹ C",
+      "C": "−1.6 × 10⁻¹⁹ C",
+      "D": "6.02 × 10²³ C"
+     },
+     "answer": "C",
+     "explanation": "An electron carries a negative charge of about 1.6 × 10⁻¹⁹ coulombs."
+    },
+    {
+     "id": "phy-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Measurement",
+     "q": "Which instrument is most suitable for measuring the diameter of a thin wire?",
+     "options": {
+      "A": "measuring tape",
+      "B": "micrometer screw gauge",
+      "C": "metre rule",
+      "D": "spring balance"
+     },
+     "answer": "B",
+     "explanation": "A micrometer screw gauge can measure to about 0.01 mm."
+    },
+    {
+     "id": "phy-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oscillations",
+     "q": "For small swings, the period of a simple pendulum depends on its:",
+     "options": {
+      "A": "material of the bob",
+      "B": "mass of the bob",
+      "C": "colour of the string",
+      "D": "length"
+     },
+     "answer": "D",
+     "explanation": "T = 2π√(l/g), so the period depends on the length and on g, not on the mass."
+    },
+    {
+     "id": "phy-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Units",
+     "q": "What is the SI unit of frequency?",
+     "options": {
+      "A": "metre",
+      "B": "decibel",
+      "C": "hertz",
+      "D": "second"
+     },
+     "answer": "C",
+     "explanation": "One hertz is one complete oscillation per second."
+    }
+   ]
+  },
+  {
+   "id": "economics",
+   "name": "Economics",
+   "questions": [
+    {
+     "id": "eco-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scarcity",
+     "q": "Economics is mainly concerned with which problem?",
+     "options": {
+      "A": "inflation only",
+      "B": "scarcity",
+      "C": "unemployment only",
+      "D": "taxation only"
+     },
+     "answer": "B",
+     "explanation": "Unlimited wants meet limited resources, which forces people to make choices."
+    },
+    {
+     "id": "eco-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "According to the law of demand, when price rises and other factors stay the same, quantity demanded:",
+     "options": {
+      "A": "rises",
+      "B": "stays the same",
+      "C": "falls",
+      "D": "doubles"
+     },
+     "answer": "C",
+     "explanation": "Buyers generally purchase less of a good when its price increases."
+    },
+    {
+     "id": "eco-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Opportunity cost",
+     "q": "The opportunity cost of a choice is:",
+     "options": {
+      "A": "its money price",
+      "B": "the total cost of production",
+      "C": "the next best alternative given up",
+      "D": "the government tax on it"
+     },
+     "answer": "C",
+     "explanation": "It is the value of the best alternative that is forgone."
+    },
+    {
+     "id": "eco-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "Inflation refers to:",
+     "options": {
+      "A": "a fall in the general price level",
+      "B": "a sustained rise in the general price level",
+      "C": "a rise in exports",
+      "D": "a fall in interest rates"
+     },
+     "answer": "B",
+     "explanation": "Inflation is a continuing increase in average prices, which reduces purchasing power."
+    },
+    {
+     "id": "eco-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "Which of these is NOT one of the four factors of production?",
+     "options": {
+      "A": "land",
+      "B": "labour",
+      "C": "money",
+      "D": "enterprise"
+     },
+     "answer": "C",
+     "explanation": "Money is used to buy factors but is not itself a factor; the four are land, labour, capital and enterprise."
+    },
+    {
+     "id": "eco-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "A monopoly is a market with:",
+     "options": {
+      "A": "many sellers",
+      "B": "a single seller",
+      "C": "a single buyer",
+      "D": "government-set prices only"
+     },
+     "answer": "B",
+     "explanation": "A monopolist is the only supplier of a product that has no close substitutes."
+    },
+    {
+     "id": "eco-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "A production possibility curve shows:",
+     "options": {
+      "A": "the profit of a firm",
+      "B": "the combinations of two goods an economy can produce with its resources",
+      "C": "how prices change over time",
+      "D": "the demand for a single good"
+     },
+     "answer": "B",
+     "explanation": "Points on the curve are the maximum outputs possible when all resources are fully and efficiently used."
+    },
+    {
+     "id": "eco-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "A scale of preference is:",
+     "options": {
+      "A": "a list of wants arranged in order of importance",
+      "B": "a list of prices in a market",
+      "C": "a government budget",
+      "D": "a record of a firm's sales"
+     },
+     "answer": "A",
+     "explanation": "It helps a consumer decide which wants to satisfy first with limited income."
+    },
+    {
+     "id": "eco-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Which of these is a free good?",
+     "options": {
+      "A": "electricity",
+      "B": "air",
+      "C": "bread",
+      "D": "a textbook"
+     },
+     "answer": "B",
+     "explanation": "A free good is available in unlimited supply and has no price; air is the classic example."
+    },
+    {
+     "id": "eco-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "According to the law of supply, when the price of a good rises and other things stay the same, quantity supplied:",
+     "options": {
+      "A": "stays the same",
+      "B": "falls",
+      "C": "becomes zero",
+      "D": "rises"
+     },
+     "answer": "D",
+     "explanation": "Higher prices make production more profitable, so sellers offer more."
+    },
+    {
+     "id": "eco-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Price determination",
+     "q": "Equilibrium price is the price at which:",
+     "options": {
+      "A": "quantity demanded equals quantity supplied",
+      "B": "supply is at its lowest",
+      "C": "demand is at its highest",
+      "D": "the government fixes the price"
+     },
+     "answer": "A",
+     "explanation": "At equilibrium there is neither a shortage nor a surplus."
+    },
+    {
+     "id": "eco-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Price determination",
+     "q": "If the government fixes a maximum price below the equilibrium price, the likely result is:",
+     "options": {
+      "A": "a fall in demand",
+      "B": "a shortage",
+      "C": "a surplus",
+      "D": "a higher equilibrium price"
+     },
+     "answer": "B",
+     "explanation": "At the lower price, buyers want more than sellers are willing to supply."
+    },
+    {
+     "id": "eco-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "The price of a good rises by 10% and the quantity demanded falls by 20%. Ignoring the sign, what is the price elasticity of demand?",
+     "options": {
+      "A": "1",
+      "B": "0.5",
+      "C": "2",
+      "D": "20"
+     },
+     "answer": "C",
+     "explanation": "PED = % change in quantity demanded ÷ % change in price = 20 ÷ 10 = 2."
+    },
+    {
+     "id": "eco-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "The demand for a necessity such as salt is usually:",
+     "options": {
+      "A": "perfectly elastic",
+      "B": "elastic",
+      "C": "unitary",
+      "D": "inelastic"
+     },
+     "answer": "D",
+     "explanation": "People buy roughly the same amount of a necessity even when its price changes."
+    },
+    {
+     "id": "eco-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "Which pair of goods are complements?",
+     "options": {
+      "A": "butter and margarine",
+      "B": "tea and coffee",
+      "C": "car and petrol",
+      "D": "beef and chicken"
+     },
+     "answer": "C",
+     "explanation": "Complementary goods are used together, so demand for one depends on the other."
+    },
+    {
+     "id": "eco-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "Which pair of goods are substitutes?",
+     "options": {
+      "A": "pen and ink",
+      "B": "bread and butter",
+      "C": "butter and margarine",
+      "D": "car and petrol"
+     },
+     "answer": "C",
+     "explanation": "Substitutes can be used in place of each other."
+    },
+    {
+     "id": "eco-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "Which of these would shift the demand curve for a normal good to the right?",
+     "options": {
+      "A": "a rise in the price of a complement",
+      "B": "a fall in consumers' income",
+      "C": "a rise in the good's own price",
+      "D": "a rise in consumers' income"
+     },
+     "answer": "D",
+     "explanation": "Higher income raises demand at every price; a change in the good's own price only moves along the curve."
+    },
+    {
+     "id": "eco-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Utility",
+     "q": "In economics, utility refers to:",
+     "options": {
+      "A": "the usefulness of a good to producers only",
+      "B": "the cost of producing a good",
+      "C": "the satisfaction derived from consuming a good",
+      "D": "the price of a good"
+     },
+     "answer": "C",
+     "explanation": "Utility is the satisfaction a consumer gets from a good or service."
+    },
+    {
+     "id": "eco-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Utility",
+     "q": "The law of diminishing marginal utility states that as more units of a good are consumed:",
+     "options": {
+      "A": "total satisfaction falls at once",
+      "B": "the price of the good falls",
+      "C": "the satisfaction from each unit stays the same",
+      "D": "the extra satisfaction from each additional unit falls"
+     },
+     "answer": "D",
+     "explanation": "Each additional unit gives less extra satisfaction than the one before."
+    },
+    {
+     "id": "eco-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "Which of these is a fixed cost for a factory?",
+     "options": {
+      "A": "packaging materials",
+      "B": "raw materials",
+      "C": "fuel for machines",
+      "D": "rent on the factory building"
+     },
+     "answer": "D",
+     "explanation": "Fixed costs do not change with the level of output in the short run."
+    },
+    {
+     "id": "eco-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "A firm's fixed cost is ₦500 and its variable cost is ₦300. What is its total cost?",
+     "options": {
+      "A": "₦800",
+      "B": "₦200",
+      "C": "₦150,000",
+      "D": "₦1,500"
+     },
+     "answer": "A",
+     "explanation": "Total cost = fixed cost + variable cost = 500 + 300 = ₦800."
+    },
+    {
+     "id": "eco-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "A firm produces 50 units at a total cost of ₦1,000. What is the average cost?",
+     "options": {
+      "A": "₦1,050",
+      "B": "₦50",
+      "C": "₦950",
+      "D": "₦20"
+     },
+     "answer": "D",
+     "explanation": "Average cost = total cost ÷ output = 1,000 ÷ 50 = ₦20."
+    },
+    {
+     "id": "eco-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "Marginal cost is:",
+     "options": {
+      "A": "total cost divided by output",
+      "B": "the cost of raw materials only",
+      "C": "the addition to total cost from producing one more unit",
+      "D": "fixed cost plus variable cost"
+     },
+     "answer": "C",
+     "explanation": "Marginal cost measures how much total cost changes when output rises by one unit."
+    },
+    {
+     "id": "eco-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "A feature of perfect competition is:",
+     "options": {
+      "A": "products that are very different",
+      "B": "a single seller",
+      "C": "many buyers and sellers of an identical product",
+      "D": "a few large firms"
+     },
+     "answer": "C",
+     "explanation": "Because the products are identical and firms are many, no single firm can set the price."
+    },
+    {
+     "id": "eco-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "A major advantage of division of labour is:",
+     "options": {
+      "A": "increased output through specialisation",
+      "B": "boredom from repetitive work",
+      "C": "risk of unemployment",
+      "D": "loss of craftsmanship"
+     },
+     "answer": "A",
+     "explanation": "Workers become faster and more skilled when each focuses on one task."
+    },
+    {
+     "id": "eco-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "The reward for the entrepreneur is:",
+     "options": {
+      "A": "wages",
+      "B": "interest",
+      "C": "profit",
+      "D": "rent"
+     },
+     "answer": "C",
+     "explanation": "The entrepreneur bears the risk of the business and earns profit."
+    },
+    {
+     "id": "eco-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "The reward for land as a factor of production is:",
+     "options": {
+      "A": "wages",
+      "B": "rent",
+      "C": "interest",
+      "D": "profit"
+     },
+     "answer": "B",
+     "explanation": "Land earns rent, labour earns wages, capital earns interest and enterprise earns profit."
+    },
+    {
+     "id": "eco-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "Which of these is an example of capital as a factor of production?",
+     "options": {
+      "A": "a river",
+      "B": "a worker's skill",
+      "C": "a farmer's land",
+      "D": "a machine in a factory"
+     },
+     "answer": "D",
+     "explanation": "Capital is man-made goods used to produce other goods."
+    },
+    {
+     "id": "eco-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Labour",
+     "q": "A worker who moves from teaching to banking shows:",
+     "options": {
+      "A": "geographical mobility of labour",
+      "B": "occupational mobility of labour",
+      "C": "division of labour",
+      "D": "labour turnover in one job"
+     },
+     "answer": "B",
+     "explanation": "Occupational mobility is the ease with which workers change from one job to another."
+    },
+    {
+     "id": "eco-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "The main problem of barter that the use of money removes is:",
+     "options": {
+      "A": "the need for a double coincidence of wants",
+      "B": "heavy taxation",
+      "C": "inflation",
+      "D": "high prices"
+     },
+     "answer": "A",
+     "explanation": "In barter, each trader must want exactly what the other offers; money removes that need."
+    },
+    {
+     "id": "eco-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "In Nigeria, the institution responsible for issuing the national currency is the:",
+     "options": {
+      "A": "Federal Ministry of Finance",
+      "B": "Central Bank of Nigeria",
+      "C": "Nigeria Deposit Insurance Corporation",
+      "D": "commercial banks"
+     },
+     "answer": "B",
+     "explanation": "The Central Bank of Nigeria is the sole issuer of the naira."
+    },
+    {
+     "id": "eco-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "Which institution accepts deposits from the public and gives loans to them?",
+     "options": {
+      "A": "the Ministry of Finance",
+      "B": "a commercial bank",
+      "C": "the stock exchange",
+      "D": "the central bank"
+     },
+     "answer": "B",
+     "explanation": "Commercial banks take deposits and lend to individuals and businesses."
+    },
+    {
+     "id": "eco-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Capital market",
+     "q": "A stock exchange is a market for:",
+     "options": {
+      "A": "buying and selling securities such as shares",
+      "B": "short-term loans between banks only",
+      "C": "buying and selling foodstuffs",
+      "D": "exchanging foreign currencies only"
+     },
+     "answer": "A",
+     "explanation": "Companies and governments raise long-term funds on the capital market through securities."
+    },
+    {
+     "id": "eco-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "Demand-pull inflation occurs when:",
+     "options": {
+      "A": "production costs rise",
+      "B": "the government reduces spending",
+      "C": "too much money chases too few goods",
+      "D": "imports become cheaper"
+     },
+     "answer": "C",
+     "explanation": "Total demand exceeds the available supply of goods, so prices are pulled up."
+    },
+    {
+     "id": "eco-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Unemployment",
+     "q": "Unemployment that occurs when workers are between jobs is called:",
+     "options": {
+      "A": "structural unemployment",
+      "B": "cyclical unemployment",
+      "C": "seasonal unemployment",
+      "D": "frictional unemployment"
+     },
+     "answer": "D",
+     "explanation": "Frictional unemployment is short-term and happens while people search for new jobs."
+    },
+    {
+     "id": "eco-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "Gross Domestic Product (GDP) is the total value of:",
+     "options": {
+      "A": "goods imported into a country",
+      "B": "final goods and services produced within a country in a given period",
+      "C": "all goods produced by citizens abroad only",
+      "D": "money printed by the central bank"
+     },
+     "answer": "B",
+     "explanation": "GDP measures output produced inside the country's borders, usually in a year."
+    },
+    {
+     "id": "eco-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "A country's national income is ₦10 billion and its population is 2 million. What is the per capita income?",
+     "options": {
+      "A": "₦20,000",
+      "B": "₦5,000",
+      "C": "₦500",
+      "D": "₦50,000"
+     },
+     "answer": "B",
+     "explanation": "Per capita income = national income ÷ population = 10,000,000,000 ÷ 2,000,000 = ₦5,000."
+    },
+    {
+     "id": "eco-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "Which of these is a direct tax?",
+     "options": {
+      "A": "import duty",
+      "B": "personal income tax",
+      "C": "value added tax",
+      "D": "excise duty"
+     },
+     "answer": "B",
+     "explanation": "A direct tax is paid straight to the government by the person on whom it is levied."
+    },
+    {
+     "id": "eco-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "A progressive tax is one in which:",
+     "options": {
+      "A": "everyone pays the same amount",
+      "B": "the tax rate falls as income rises",
+      "C": "only companies pay",
+      "D": "the tax rate rises as income rises"
+     },
+     "answer": "D",
+     "explanation": "Higher earners pay a higher percentage of their income."
+    },
+    {
+     "id": "eco-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "A budget deficit occurs when:",
+     "options": {
+      "A": "prices fall continuously",
+      "B": "government revenue is greater than expenditure",
+      "C": "exports are greater than imports",
+      "D": "government expenditure is greater than government revenue"
+     },
+     "answer": "D",
+     "explanation": "The shortfall is usually financed by borrowing."
+    },
+    {
+     "id": "eco-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "The balance of trade is the difference between the value of a country's:",
+     "options": {
+      "A": "visible exports and visible imports",
+      "B": "taxes and government spending",
+      "C": "births and deaths",
+      "D": "savings and investment"
+     },
+     "answer": "A",
+     "explanation": "It covers trade in physical goods only."
+    },
+    {
+     "id": "eco-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "The theory of comparative advantage is associated with:",
+     "options": {
+      "A": "David Ricardo",
+      "B": "Thomas Malthus",
+      "C": "John Maynard Keynes",
+      "D": "Adam Smith"
+     },
+     "answer": "A",
+     "explanation": "Ricardo showed that countries gain by specialising in goods they produce at a lower opportunity cost."
+    },
+    {
+     "id": "eco-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "According to Thomas Malthus, population tends to grow:",
+     "options": {
+      "A": "only when food is scarce",
+      "B": "geometrically while food supply grows arithmetically",
+      "C": "arithmetically while food supply grows geometrically",
+      "D": "at the same rate as food supply"
+     },
+     "answer": "B",
+     "explanation": "Malthus warned that population would outstrip food supply unless checked."
+    },
+    {
+     "id": "eco-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "Optimum population is the population size at which:",
+     "options": {
+      "A": "output per head is at its maximum",
+      "B": "the death rate is zero",
+      "C": "the country has the most people",
+      "D": "everyone works in agriculture"
+     },
+     "answer": "A",
+     "explanation": "At the optimum, the available resources give the highest income per person."
+    },
+    {
+     "id": "eco-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "Limited liability means that shareholders:",
+     "options": {
+      "A": "can lose only the amount they invested in the company",
+      "B": "must pay all the company's debts personally",
+      "C": "are not responsible for anything",
+      "D": "cannot sell their shares"
+     },
+     "answer": "A",
+     "explanation": "Shareholders' personal property is protected if the company fails."
+    },
+    {
+     "id": "eco-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "A major disadvantage of a sole proprietorship is:",
+     "options": {
+      "A": "keeping all the profit",
+      "B": "close contact with customers",
+      "C": "quick decision-making",
+      "D": "unlimited liability"
+     },
+     "answer": "D",
+     "explanation": "The owner's personal property can be used to pay the business's debts."
+    },
+    {
+     "id": "eco-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic integration",
+     "q": "The Economic Community of West African States (ECOWAS) was established in:",
+     "options": {
+      "A": "1960",
+      "B": "1999",
+      "C": "1975",
+      "D": "1963"
+     },
+     "answer": "C",
+     "explanation": "ECOWAS was formed by the Treaty of Lagos in May 1975."
+    },
+    {
+     "id": "eco-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic integration",
+     "q": "Nigeria is a member of OPEC, an organisation of countries that export:",
+     "options": {
+      "A": "groundnuts",
+      "B": "cocoa",
+      "C": "petroleum",
+      "D": "gold"
+     },
+     "answer": "C",
+     "explanation": "OPEC stands for the Organization of the Petroleum Exporting Countries."
+    }
+   ]
+  },
+  {
+   "id": "government",
+   "name": "Government",
+   "questions": [
+    {
+     "id": "gov-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Systems of government",
+     "q": "Nigeria operates which system of government?",
+     "options": {
+      "A": "unitary",
+      "B": "federal",
+      "C": "confederal",
+      "D": "monarchy"
+     },
+     "answer": "B",
+     "explanation": "Power is shared between the federal government and the states, and Nigeria has 36 states and the Federal Capital Territory."
+    },
+    {
+     "id": "gov-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organs of government",
+     "q": "Which organ of government makes laws?",
+     "options": {
+      "A": "judiciary",
+      "B": "executive",
+      "C": "legislature",
+      "D": "police"
+     },
+     "answer": "C",
+     "explanation": "The legislature is responsible for making laws."
+    },
+    {
+     "id": "gov-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "The supreme law of Nigeria is the:",
+     "options": {
+      "A": "Penal Code",
+      "B": "Electoral Act",
+      "C": "Finance Act",
+      "D": "Constitution"
+     },
+     "answer": "D",
+     "explanation": "Any law that is inconsistent with the Constitution is void to the extent of the inconsistency."
+    },
+    {
+     "id": "gov-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "The rule of law means that:",
+     "options": {
+      "A": "the leader is above the law",
+      "B": "only the poor must obey the law",
+      "C": "everyone, including government officials, is subject to the law",
+      "D": "law applies only in cities"
+     },
+     "answer": "C",
+     "explanation": "No one is above the law, and laws apply equally to all."
+    },
+    {
+     "id": "gov-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship and voting",
+     "q": "The right of every eligible citizen to vote is called:",
+     "options": {
+      "A": "franchise",
+      "B": "tenure",
+      "C": "referendum",
+      "D": "ordinance"
+     },
+     "answer": "A",
+     "explanation": "Franchise is the right to vote in elections."
+    },
+    {
+     "id": "gov-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "Which two chambers make up Nigeria's National Assembly?",
+     "options": {
+      "A": "Senate and House of Representatives",
+      "B": "Supreme Court and Senate",
+      "C": "House of Assembly and Executive Council",
+      "D": "Council of State and Judiciary"
+     },
+     "answer": "A",
+     "explanation": "The National Assembly is bicameral, made up of the Senate and the House of Representatives."
+    },
+    {
+     "id": "gov-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Sovereignty is best defined as:",
+     "options": {
+      "A": "the power of the police to arrest",
+      "B": "the supreme power of a state to make and enforce laws without outside control",
+      "C": "the authority of traditional rulers",
+      "D": "the right of citizens to vote"
+     },
+     "answer": "B",
+     "explanation": "A sovereign state has final authority over its own territory and affairs."
+    },
+    {
+     "id": "gov-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Power that is accepted as rightful and legitimate is called:",
+     "options": {
+      "A": "force",
+      "B": "authority",
+      "C": "influence",
+      "D": "coercion"
+     },
+     "answer": "B",
+     "explanation": "Authority is legitimate power that people accept and obey willingly."
+    },
+    {
+     "id": "gov-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "The definition of democracy as 'government of the people, by the people, for the people' is credited to:",
+     "options": {
+      "A": "Aristotle",
+      "B": "Abraham Lincoln",
+      "C": "Baron de Montesquieu",
+      "D": "A. V. Dicey"
+     },
+     "answer": "B",
+     "explanation": "Lincoln used the phrase in his Gettysburg Address in 1863."
+    },
+    {
+     "id": "gov-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation of powers",
+     "q": "The theory of separation of powers is mainly associated with:",
+     "options": {
+      "A": "A. V. Dicey",
+      "B": "Karl Marx",
+      "C": "Thomas Hobbes",
+      "D": "Baron de Montesquieu"
+     },
+     "answer": "D",
+     "explanation": "Montesquieu argued that the legislative, executive and judicial powers should be held by separate bodies."
+    },
+    {
+     "id": "gov-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Checks and balances",
+     "q": "The President's power to veto a bill passed by the legislature is an example of:",
+     "options": {
+      "A": "fusion of powers",
+      "B": "judicial review",
+      "C": "checks and balances",
+      "D": "delegated legislation"
+     },
+     "answer": "C",
+     "explanation": "Each arm of government can limit the actions of the others."
+    },
+    {
+     "id": "gov-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "Which of these is a fundamental human right in Nigeria's Constitution?",
+     "options": {
+      "A": "the right to life",
+      "B": "the right to free housing",
+      "C": "the right to avoid paying tax",
+      "D": "the right to a government job"
+     },
+     "answer": "A",
+     "explanation": "Chapter IV of the Constitution protects rights such as life, dignity, personal liberty and fair hearing."
+    },
+    {
+     "id": "gov-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "Citizenship acquired by a foreigner after living in a country for a required period and meeting legal conditions is citizenship by:",
+     "options": {
+      "A": "naturalisation",
+      "B": "birth",
+      "C": "descent",
+      "D": "honour"
+     },
+     "answer": "A",
+     "explanation": "Naturalisation is granted by the state to qualified foreigners who apply."
+    },
+    {
+     "id": "gov-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Systems of government",
+     "q": "In a unitary system of government:",
+     "options": {
+      "A": "regions can leave freely",
+      "B": "each state has its own constitution",
+      "C": "power is shared equally between two levels of government",
+      "D": "power is concentrated in the central government"
+     },
+     "answer": "D",
+     "explanation": "Any local units exist at the will of the central government."
+    },
+    {
+     "id": "gov-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Systems of government",
+     "q": "In a presidential system like Nigeria's, the President is:",
+     "options": {
+      "A": "the head of the judiciary",
+      "B": "both head of state and head of government",
+      "C": "only a ceremonial head of state",
+      "D": "chosen by the legislature from among its members"
+     },
+     "answer": "B",
+     "explanation": "The executive President holds both roles and is separate from the legislature."
+    },
+    {
+     "id": "gov-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Systems of government",
+     "q": "In a parliamentary system, the head of government is the:",
+     "options": {
+      "A": "Chief Justice",
+      "B": "Speaker of the House",
+      "C": "Prime Minister",
+      "D": "ceremonial head of state"
+     },
+     "answer": "C",
+     "explanation": "The Prime Minister leads the majority party in parliament and heads the government."
+    },
+    {
+     "id": "gov-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Systems of government",
+     "q": "A system in which the head of state inherits the position is called a:",
+     "options": {
+      "A": "republic",
+      "B": "oligarchy",
+      "C": "democracy",
+      "D": "monarchy"
+     },
+     "answer": "D",
+     "explanation": "In a monarchy the throne usually passes within a royal family."
+    },
+    {
+     "id": "gov-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Systems of government",
+     "q": "Government by a small group of people is called:",
+     "options": {
+      "A": "monarchy",
+      "B": "democracy",
+      "C": "oligarchy",
+      "D": "anarchy"
+     },
+     "answer": "C",
+     "explanation": "Oligarchy comes from Greek words meaning 'rule by a few'."
+    },
+    {
+     "id": "gov-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "A legislature made up of two chambers is described as:",
+     "options": {
+      "A": "bicameral",
+      "B": "unicameral",
+      "C": "federal",
+      "D": "bilateral"
+     },
+     "answer": "A",
+     "explanation": "Nigeria's National Assembly, with the Senate and House of Representatives, is bicameral."
+    },
+    {
+     "id": "gov-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "How many members does Nigeria's Senate have?",
+     "options": {
+      "A": "36",
+      "B": "109",
+      "C": "360",
+      "D": "774"
+     },
+     "answer": "B",
+     "explanation": "Each of the 36 states elects 3 senators and the FCT elects 1, which makes 109."
+    },
+    {
+     "id": "gov-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "How many members does Nigeria's House of Representatives have?",
+     "options": {
+      "A": "469",
+      "B": "774",
+      "C": "109",
+      "D": "360"
+     },
+     "answer": "D",
+     "explanation": "The House has 360 members, each elected from a federal constituency."
+    },
+    {
+     "id": "gov-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "A law made by a body other than the legislature, under powers given to it by the legislature, is called:",
+     "options": {
+      "A": "delegated legislation",
+      "B": "judicial precedent",
+      "C": "a referendum",
+      "D": "a constitution"
+     },
+     "answer": "A",
+     "explanation": "Examples include bye-laws made by local governments."
+    },
+    {
+     "id": "gov-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian history",
+     "q": "Nigeria became independent on:",
+     "options": {
+      "A": "12 June 1993",
+      "B": "1 October 1963",
+      "C": "29 May 1999",
+      "D": "1 October 1960"
+     },
+     "answer": "D",
+     "explanation": "Nigeria gained independence from Britain on 1 October 1960."
+    },
+    {
+     "id": "gov-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian history",
+     "q": "Nigeria became a republic in:",
+     "options": {
+      "A": "1960",
+      "B": "1966",
+      "C": "1963",
+      "D": "1979"
+     },
+     "answer": "C",
+     "explanation": "On 1 October 1963 a Nigerian President replaced the British monarch as head of state."
+    },
+    {
+     "id": "gov-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian history",
+     "q": "The Northern and Southern Protectorates of Nigeria were amalgamated in 1914 by:",
+     "options": {
+      "A": "Oliver Lyttelton",
+      "B": "Sir John Macpherson",
+      "C": "Lord Frederick Lugard",
+      "D": "Sir Arthur Richards"
+     },
+     "answer": "C",
+     "explanation": "Lugard became the first Governor-General of the amalgamated Nigeria."
+    },
+    {
+     "id": "gov-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Colonial administration",
+     "q": "Indirect rule was a British colonial system in which Nigeria was governed:",
+     "options": {
+      "A": "through traditional rulers",
+      "B": "by elected Nigerian presidents",
+      "C": "directly by British officers in every village",
+      "D": "by the League of Nations"
+     },
+     "answer": "A",
+     "explanation": "It worked best in the North, where emirs already ran organised administrations."
+    },
+    {
+     "id": "gov-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutional development",
+     "q": "Which constitution introduced the elective principle in Nigeria in 1922?",
+     "options": {
+      "A": "Clifford Constitution",
+      "B": "Macpherson Constitution",
+      "C": "Lyttelton Constitution",
+      "D": "Richards Constitution"
+     },
+     "answer": "A",
+     "explanation": "It allowed a few elected members for Lagos and Calabar in the Legislative Council."
+    },
+    {
+     "id": "gov-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutional development",
+     "q": "Which constitution formally made Nigeria a federation in 1954?",
+     "options": {
+      "A": "Richards Constitution",
+      "B": "Independence Constitution",
+      "C": "Lyttelton Constitution",
+      "D": "Clifford Constitution"
+     },
+     "answer": "C",
+     "explanation": "The Lyttelton Constitution shared powers between the central government and the regions."
+    },
+    {
+     "id": "gov-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian history",
+     "q": "Who was Nigeria's first executive President, under the 1979 Constitution?",
+     "options": {
+      "A": "Olusegun Obasanjo",
+      "B": "Yakubu Gowon",
+      "C": "Nnamdi Azikiwe",
+      "D": "Shehu Shagari"
+     },
+     "answer": "D",
+     "explanation": "Shagari was elected in 1979 under the new presidential system."
+    },
+    {
+     "id": "gov-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian history",
+     "q": "Who was Nigeria's ceremonial President when the country became a republic in 1963?",
+     "options": {
+      "A": "Obafemi Awolowo",
+      "B": "Nnamdi Azikiwe",
+      "C": "Ahmadu Bello",
+      "D": "Abubakar Tafawa Balewa"
+     },
+     "answer": "B",
+     "explanation": "Azikiwe was head of state, while Tafawa Balewa was Prime Minister and head of government."
+    },
+    {
+     "id": "gov-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian history",
+     "q": "In which year did Abuja officially replace Lagos as Nigeria's capital?",
+     "options": {
+      "A": "1999",
+      "B": "1976",
+      "C": "1991",
+      "D": "1983"
+     },
+     "answer": "C",
+     "explanation": "The seat of government moved to Abuja in December 1991."
+    },
+    {
+     "id": "gov-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Which body conducts national elections in Nigeria?",
+     "options": {
+      "A": "Independent National Electoral Commission (INEC)",
+      "B": "National Assembly",
+      "C": "Supreme Court",
+      "D": "Nigeria Police Force"
+     },
+     "answer": "A",
+     "explanation": "INEC registers voters and parties and organises elections."
+    },
+    {
+     "id": "gov-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Voting in which each voter's choice is kept private is called:",
+     "options": {
+      "A": "open ballot",
+      "B": "referendum",
+      "C": "proxy voting",
+      "D": "secret ballot"
+     },
+     "answer": "D",
+     "explanation": "The secret ballot protects voters from pressure and intimidation."
+    },
+    {
+     "id": "gov-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "A direct vote by the electorate to decide a particular issue is called a:",
+     "options": {
+      "A": "referendum",
+      "B": "primary election",
+      "C": "by-election",
+      "D": "census"
+     },
+     "answer": "A",
+     "explanation": "In a referendum, voters accept or reject a specific proposal."
+    },
+    {
+     "id": "gov-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "A geographical area that elects a representative to a legislature is called a:",
+     "options": {
+      "A": "local government headquarters",
+      "B": "ward council",
+      "C": "constituency",
+      "D": "secretariat"
+     },
+     "answer": "C",
+     "explanation": "Each constituency sends its own representative to the legislature."
+    },
+    {
+     "id": "gov-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "The main aim of a political party is to:",
+     "options": {
+      "A": "influence government without contesting elections",
+      "B": "make laws for the courts",
+      "C": "conduct elections",
+      "D": "win elections and control the government"
+     },
+     "answer": "D",
+     "explanation": "Unlike pressure groups, political parties seek to take over the government."
+    },
+    {
+     "id": "gov-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure groups",
+     "q": "A pressure group differs from a political party because a pressure group:",
+     "options": {
+      "A": "is always banned",
+      "B": "contests elections to form the government",
+      "C": "seeks to influence government policy without trying to form the government",
+      "D": "has no members"
+     },
+     "answer": "C",
+     "explanation": "Examples include trade unions and professional associations."
+    },
+    {
+     "id": "gov-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Judiciary",
+     "q": "Which arm of government interprets the law?",
+     "options": {
+      "A": "judiciary",
+      "B": "executive",
+      "C": "legislature",
+      "D": "civil service"
+     },
+     "answer": "A",
+     "explanation": "Courts interpret laws and settle disputes."
+    },
+    {
+     "id": "gov-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Judiciary",
+     "q": "The highest court in Nigeria is the:",
+     "options": {
+      "A": "Court of Appeal",
+      "B": "Supreme Court",
+      "C": "Federal High Court",
+      "D": "Customary Court"
+     },
+     "answer": "B",
+     "explanation": "Decisions of the Supreme Court are final and binding on all other courts."
+    },
+    {
+     "id": "gov-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Judiciary",
+     "q": "Which of these helps to secure the independence of the judiciary?",
+     "options": {
+      "A": "removal of judges by the President alone",
+      "B": "security of tenure for judges",
+      "C": "appointment of judges by political parties",
+      "D": "judges sitting in the cabinet"
+     },
+     "answer": "B",
+     "explanation": "Judges who cannot be removed at will can decide cases without fear or favour."
+    },
+    {
+     "id": "gov-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Local government",
+     "q": "How many local government areas are recognised in Nigeria's Constitution?",
+     "options": {
+      "A": "360",
+      "B": "774",
+      "C": "36",
+      "D": "109"
+     },
+     "answer": "B",
+     "explanation": "The 1999 Constitution lists 774 local government areas."
+    },
+    {
+     "id": "gov-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public administration",
+     "q": "Which of these is a feature of the civil service?",
+     "options": {
+      "A": "short tenure of office",
+      "B": "political neutrality",
+      "C": "election of civil servants by the public",
+      "D": "open support for political parties"
+     },
+     "answer": "B",
+     "explanation": "Civil servants serve any government in power without taking sides."
+    },
+    {
+     "id": "gov-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public administration",
+     "q": "Nigeria's ombudsman, which investigates complaints against public officials, is the:",
+     "options": {
+      "A": "Code of Conduct Tribunal",
+      "B": "Public Complaints Commission",
+      "C": "National Population Commission",
+      "D": "Federal Character Commission"
+     },
+     "answer": "B",
+     "explanation": "The Public Complaints Commission looks into complaints of injustice by public officials."
+    },
+    {
+     "id": "gov-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Military rule",
+     "q": "Under military rule in Nigeria, laws were made mainly through:",
+     "options": {
+      "A": "bye-laws",
+      "B": "decrees",
+      "C": "referendums",
+      "D": "bills passed by the National Assembly"
+     },
+     "answer": "B",
+     "explanation": "Military governments suspended parts of the constitution and ruled by decree."
+    },
+    {
+     "id": "gov-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political ideologies",
+     "q": "An economic system in which the state owns most of the means of production is called:",
+     "options": {
+      "A": "laissez-faire",
+      "B": "feudalism",
+      "C": "capitalism",
+      "D": "socialism"
+     },
+     "answer": "D",
+     "explanation": "Under socialism, major industries and resources are owned and controlled by the state."
+    },
+    {
+     "id": "gov-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political ideologies",
+     "q": "Feudalism is a system in which:",
+     "options": {
+      "A": "everyone owns land equally",
+      "B": "the state owns all businesses",
+      "C": "land is given in return for loyalty and service",
+      "D": "citizens elect their lords"
+     },
+     "answer": "C",
+     "explanation": "Lords granted land to vassals, who served and paid tribute in return."
+    },
+    {
+     "id": "gov-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International relations",
+     "q": "The United Nations Organisation was founded in:",
+     "options": {
+      "A": "1919",
+      "B": "1975",
+      "C": "1945",
+      "D": "1963"
+     },
+     "answer": "C",
+     "explanation": "The UN was set up after the Second World War to keep international peace."
+    },
+    {
+     "id": "gov-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International relations",
+     "q": "In 2002 the African Union (AU) replaced the:",
+     "options": {
+      "A": "Commonwealth of Nations",
+      "B": "Organisation of African Unity (OAU)",
+      "C": "League of Nations",
+      "D": "ECOWAS"
+     },
+     "answer": "B",
+     "explanation": "The OAU was founded in 1963 and was replaced by the AU in 2002."
+    },
+    {
+     "id": "gov-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International relations",
+     "q": "Where is the headquarters of the ECOWAS Commission?",
+     "options": {
+      "A": "Dakar",
+      "B": "Accra",
+      "C": "Lagos",
+      "D": "Abuja"
+     },
+     "answer": "D",
+     "explanation": "The ECOWAS Commission is based in Abuja, Nigeria."
+    },
+    {
+     "id": "gov-050",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Foreign policy",
+     "q": "Saying that Africa is the centrepiece of Nigeria's foreign policy means that Nigeria:",
+     "options": {
+      "A": "controls the governments of other African states",
+      "B": "trades only with African countries",
+      "C": "has no relations with countries outside Africa",
+      "D": "gives priority to African affairs in its foreign relations"
+     },
+     "answer": "D",
+     "explanation": "Nigeria has long put African unity, peace and development first in its foreign relations."
+    }
+   ]
+  }
+ ]
+}
