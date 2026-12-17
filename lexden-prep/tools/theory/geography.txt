@@ -1,0 +1,219 @@
+# Geography theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
+
+@ geo-t01 | WAEC/NECO | The Earth and its movements
+(a) | 2 | State two effects of the rotation of the Earth.
+- Day and night
+- Time difference between places on different longitudes
+- Deflection of winds and ocean currents (Coriolis force)
+- Apparent movement of the Sun from east to west
+- Daily rise and fall of tides
+(b) | 3 | State three effects of the revolution of the Earth.
+- Changes of seasons
+- Varying lengths of day and night
+- Changes in the altitude of the midday Sun
+- The leap year (every fourth year)
+- Perihelion and aphelion
+(c) | 3 | Give three proofs that the Earth is spherical.
+- Circumnavigation of the Earth
+- The ship's mast is seen before the hull as it approaches
+- Circular shadow of the Earth on the Moon during a lunar eclipse
+- Photographs from space/satellites
+- The horizon widens with increasing altitude
+- Sunrise and sunset occur at different times in different places
+(d) | 2 | When it is 12 noon at Greenwich (0°), find the local time at a town on longitude 75°W.
+- Difference = 75 × 4 minutes = 300 minutes = 5 hours
+- West is behind: 12 noon − 5 hours = 7:00 a.m.
+! Show the working: degrees × 4 minutes, then add for east and subtract for west.
+
+@ geo-t02 | WAEC/NECO | Map reading
+> A topographical map has a scale of 1:50,000.
+(a) | 2 | Convert the scale to a statement scale.
+- 1 cm represents 50,000 cm
+- 1 cm represents 0.5 km (500 m)
+(b) | 2 | A road on the map measures 12.4 cm. Calculate its length on the ground in kilometres.
+- 12.4 × 0.5 km
+- = 6.2 km
+(c) | 3 | State three methods of showing relief on topographical maps.
+- Contour lines
+- Spot heights
+- Trigonometrical stations
+- Layer tinting/colouring
+- Hill shading
+- Hachures
+(d) | 3 | Describe how contours show (i) a steep slope (ii) a gentle slope (iii) a valley.
+- Steep slope: contours are close together
+- Gentle slope: contours are far apart
+- Valley: V-shaped contours with the V pointing to higher ground (upstream)
+! Use correct terms: "closely spaced", "widely spaced", "V pointing uphill".
+
+@ geo-t03 | WAEC/NECO | Rocks
+(a) | 3 | Name the three main classes of rocks.
+- Igneous rocks
+- Sedimentary rocks
+- Metamorphic rocks
+(b) | 4 | Describe four characteristics of sedimentary rocks.
+- They are formed in layers (stratified)
+- They may contain fossils
+- They are usually porous/permeable
+- They are formed from deposited sediments compressed together
+- They are relatively soft and easily eroded
+- They are non-crystalline
+(c) | 3 | Give the metamorphic rock formed from each of: limestone, shale, sandstone.
+- Limestone → marble
+- Shale/clay → slate
+- Sandstone → quartzite
+(d) | 2 | State two economic importance of rocks.
+- Building materials (granite, limestone, marble)
+- Source of minerals (tin, coal, iron ore)
+- Raw materials for cement (limestone)
+- Source of petroleum and natural gas
+- Formation of soil
+- Tourist attractions (Olumo Rock, Zuma Rock)
+
+@ geo-t04 | WAEC/NECO | Earth movements and volcanism
+(a) | 4 | With the aid of a diagram, explain how a rift valley is formed.
+- Tensional forces act on the crust
+- Two parallel normal faults develop
+- The middle block sinks/subsides between the faults
+- Leaving steep sides (fault scarps) on both sides
+! A labelled diagram showing the two faults, the sunken block and arrows for tension earns marks.
+(b) | 3 | Name three features formed by intrusive volcanic activity.
+- Batholith
+- Dyke
+- Sill
+- Laccolith
+- Lopolith
+- Phacolith
+(c) | 3 | State three effects of volcanic eruptions on human activities.
+- Loss of lives and property
+- Fertile volcanic soils for agriculture
+- Tourist attraction
+- Formation of minerals/precious stones
+- Geothermal energy
+- Pollution of air by gases and ash
+
+@ geo-t05 | WAEC/NECO | Rivers
+(a) | 3 | Name three processes of river erosion.
+- Hydraulic action
+- Abrasion/corrasion
+- Attrition
+- Solution/corrosion
+(b) | 4 | Describe four features of the youthful (upper) stage of a river.
+- Steep gradient and fast flow
+- Narrow V-shaped valley
+- Waterfalls and rapids
+- Interlocking spurs
+- Potholes
+- Vertical (down) erosion dominant
+(c) | 3 | Explain how an oxbow lake is formed.
+- Erosion on the outer bank and deposition on the inner bank enlarge a meander
+- The meander neck narrows
+- During a flood, the river cuts through the neck and takes a straight course
+- Deposition seals off the old meander loop, forming an oxbow lake
+! Three clear stages: meander grows → neck is cut → loop sealed off.
+
+@ geo-t06 | WAEC/NECO | Weather and climate
+(a) | 4 | Name the instruments used for measuring: rainfall, wind speed, atmospheric pressure, relative humidity.
+- Rainfall: rain gauge
+- Wind speed: anemometer
+- Pressure: barometer
+- Relative humidity: hygrometer (wet-and-dry bulb thermometer)
+(b) | 3 | Describe how relief rainfall occurs.
+- Moist air from the sea is forced to rise over a mountain/highland
+- It cools as it rises and condenses to form clouds
+- Rain falls on the windward side
+- The air descends dry on the leeward side, creating a rain shadow
+(c) | 3 | State three factors that influence climate.
+- Latitude
+- Altitude
+- Distance from the sea (continentality)
+- Ocean currents
+- Prevailing winds
+- Relief
+- Vegetation and cloud cover
+
+@ geo-t07 | WAEC/NECO | Vegetation of the world
+(a) | 4 | Describe four characteristics of the tropical rainforest.
+- Tall evergreen trees
+- Trees grow in layers/storeys
+- Many species of trees in a small area
+- Trees have buttress roots
+- Hardwoods (mahogany, iroko, obeche)
+- Thick undergrowth where light reaches; climbers and epiphytes
+(b) | 3 | State three ways desert plants are adapted to their environment.
+- Long roots to reach underground water
+- Thick waxy cuticles/small leaves to reduce water loss
+- Leaves reduced to spines
+- Store water in fleshy stems (succulents)
+- Short life cycle after rain
+(c) | 3 | State three economic importance of the savanna vegetation.
+- Grazing for livestock
+- Cultivation of grains (millet, sorghum, maize)
+- Game reserves and tourism
+- Source of fuelwood
+- Thatching materials
+
+@ geo-t08 | WAEC/NECO | Nigeria: relief, drainage and climate
+(a) | 2 | Name two plateaus in Nigeria.
+- Jos Plateau
+- Mambilla Plateau
+- Obudu Plateau
+- Udi Plateau
+- Adamawa Highlands
+(b) | 3 | Name three rivers that flow into the River Niger in Nigeria.
+- River Benue
+- River Kaduna
+- River Sokoto
+- River Anambra
+- River Gongola (into Benue)
+(c) | 4 | Explain two air masses that influence the climate of Nigeria.
+- Tropical maritime air mass (south-west monsoon) from the Atlantic Ocean
+- It is warm and moist and brings rain
+- Tropical continental air mass (north-east trade wind) from the Sahara
+- It is dry and dusty and brings the harmattan
+(d) | 1 | Name the boundary zone between these two air masses.
+- Inter-Tropical Discontinuity (ITD) / Inter-Tropical Convergence Zone
+
+@ geo-t09 | WAEC/NECO | Population and settlement
+(a) | 2 | A state has a population of 6,000,000 and an area of 30,000 km². Calculate its population density.
+- 6,000,000 ÷ 30,000
+- = 200 persons per km²
+(b) | 4 | State four factors that influence population distribution.
+- Climate
+- Relief
+- Soil fertility
+- Availability of water
+- Mineral resources
+- Employment/industries
+- Transport and communication
+- Security and government policy
+(c) | 4 | State four problems caused by rural–urban migration in cities.
+- Overcrowding and slums
+- Unemployment
+- Increase in crime
+- Traffic congestion
+- Pressure on social amenities
+- Pollution and poor sanitation
+
+@ geo-t10 | WAEC/NECO | Industry, transport and the environment
+(a) | 4 | State four factors that influence the location of industries.
+- Raw materials
+- Power supply
+- Labour
+- Market
+- Capital
+- Transport
+- Water supply
+- Government policy
+(b) | 3 | State three advantages of rail transport over road transport.
+- Carries bulky goods over long distances cheaply
+- Less traffic congestion
+- Safer/fewer accidents
+- Less pollution per load
+(c) | 3 | State three measures to control desertification in northern Nigeria.
+- Afforestation/shelterbelts
+- Controlled grazing
+- Irrigation and water conservation
+- Use of alternative fuels to reduce tree felling
+- Public education
+- Enforcement of environmental laws

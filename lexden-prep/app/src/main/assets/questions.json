@@ -50027,6 +50027,5560 @@
      "difficulty": "hard"
     }
    ]
+  },
+  {
+   "id": "geography",
+   "name": "Geography",
+   "questions": [
+    {
+     "id": "geo-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The Earth's shape is best described as",
+     "options": {
+      "A": "a perfect sphere",
+      "B": "an oblate spheroid",
+      "C": "a flat disc",
+      "D": "a cube"
+     },
+     "answer": "B",
+     "explanation": "Flattened at the poles.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The planet nearest to the Sun is",
+     "options": {
+      "A": "Earth",
+      "B": "Venus",
+      "C": "Mercury",
+      "D": "Mars"
+     },
+     "answer": "C",
+     "explanation": "First planet.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The largest planet in the solar system is",
+     "options": {
+      "A": "Earth",
+      "B": "Neptune",
+      "C": "Jupiter",
+      "D": "Saturn"
+     },
+     "answer": "C",
+     "explanation": "A gas giant.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The planet known as the \"red planet\" is",
+     "options": {
+      "A": "Venus",
+      "B": "Jupiter",
+      "C": "Mars",
+      "D": "Mercury"
+     },
+     "answer": "C",
+     "explanation": "Iron oxide on its surface.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The Earth's only natural satellite is the",
+     "options": {
+      "A": "Venus",
+      "B": "Sun",
+      "C": "Mars",
+      "D": "Moon"
+     },
+     "answer": "D",
+     "explanation": "It causes tides.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "Evidence that the Earth is spherical includes",
+     "options": {
+      "A": "the presence of oceans",
+      "B": "the rising of the Moon",
+      "C": "the flat horizon",
+      "D": "the circular shadow on the Moon during a lunar eclipse"
+     },
+     "answer": "D",
+     "explanation": "Only a sphere casts a round shadow every time.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The Earth rotates from",
+     "options": {
+      "A": "south to north",
+      "B": "north to south",
+      "C": "west to east",
+      "D": "east to west"
+     },
+     "answer": "C",
+     "explanation": "So the Sun appears to rise in the east.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The Earth completes one revolution round the Sun in about",
+     "options": {
+      "A": "24 hours",
+      "B": "30 days",
+      "C": "29½ days",
+      "D": "365¼ days"
+     },
+     "answer": "D",
+     "explanation": "One year.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "Which of these is caused by the rotation of the Earth?",
+     "options": {
+      "A": "seasons",
+      "B": "perihelion",
+      "C": "leap year",
+      "D": "day and night"
+     },
+     "answer": "D",
+     "explanation": "Spinning on its axis.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "Which of these is caused by the revolution of the Earth?",
+     "options": {
+      "A": "day and night",
+      "B": "deflection of winds",
+      "C": "sunrise",
+      "D": "seasons"
+     },
+     "answer": "D",
+     "explanation": "Plus the tilt of the axis.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The Earth's axis is inclined to the plane of its orbit at",
+     "options": {
+      "A": "45°",
+      "B": "90°",
+      "C": "23½°",
+      "D": "66½°"
+     },
+     "answer": "D",
+     "explanation": "Tilted 23½° from the vertical.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The deflection of winds to the right in the northern hemisphere is due to",
+     "options": {
+      "A": "the Coriolis force",
+      "B": "gravity",
+      "C": "the Moon",
+      "D": "revolution"
+     },
+     "answer": "A",
+     "explanation": "Caused by rotation.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-013",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "On 21 March and 23 September, the overhead Sun is at the",
+     "options": {
+      "A": "Tropic of Cancer",
+      "B": "Equator",
+      "C": "Tropic of Capricorn",
+      "D": "Arctic Circle"
+     },
+     "answer": "B",
+     "explanation": "Equinoxes: equal day and night.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The Earth is nearest to the Sun on about 3 January, a position called",
+     "options": {
+      "A": "solstice",
+      "B": "perihelion",
+      "C": "aphelion",
+      "D": "equinox"
+     },
+     "answer": "B",
+     "explanation": "Aphelion is farthest (4 July).",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "The longest day in the southern hemisphere occurs on",
+     "options": {
+      "A": "21 June",
+      "B": "23 September",
+      "C": "22 December",
+      "D": "21 March"
+     },
+     "answer": "C",
+     "explanation": "Southern summer solstice.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-016",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "An eclipse of the Sun occurs when the",
+     "options": {
+      "A": "Earth comes between the Sun and the Moon",
+      "B": "Moon comes between the Sun and the Earth",
+      "C": "Moon is full",
+      "D": "Sun comes between the Earth and the Moon"
+     },
+     "answer": "B",
+     "explanation": "Solar eclipse.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-017",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The Earth",
+     "q": "Spring tides occur when",
+     "options": {
+      "A": "the Sun and Moon are at right angles",
+      "B": "there is no Moon",
+      "C": "the Moon is in its first quarter only",
+      "D": "the Sun, Moon and Earth are in a straight line"
+     },
+     "answer": "D",
+     "explanation": "Highest high tides.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "The Equator is on latitude",
+     "options": {
+      "A": "90°",
+      "B": "180°",
+      "C": "0°",
+      "D": "23½°N"
+     },
+     "answer": "C",
+     "explanation": "Divides the Earth into two hemispheres.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "The Prime Meridian passes through",
+     "options": {
+      "A": "Paris",
+      "B": "Greenwich",
+      "C": "Lagos",
+      "D": "New York"
+     },
+     "answer": "B",
+     "explanation": "Longitude 0°.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "Lines of longitude are also called",
+     "options": {
+      "A": "tropics",
+      "B": "isobars",
+      "C": "parallels",
+      "D": "meridians"
+     },
+     "answer": "D",
+     "explanation": "They meet at the poles.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "The Tropic of Cancer is on latitude",
+     "options": {
+      "A": "0°",
+      "B": "23½°S",
+      "C": "66½°N",
+      "D": "23½°N"
+     },
+     "answer": "D",
+     "explanation": "Northern tropic.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "The Arctic Circle is on latitude",
+     "options": {
+      "A": "23½°N",
+      "B": "66½°N",
+      "C": "66½°S",
+      "D": "90°N"
+     },
+     "answer": "B",
+     "explanation": "Land of the midnight Sun.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "A difference of 15° of longitude equals a time difference of",
+     "options": {
+      "A": "15 minutes",
+      "B": "1 hour",
+      "C": "24 hours",
+      "D": "4 minutes"
+     },
+     "answer": "B",
+     "explanation": "360° ÷ 24.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "When it is 12 noon at Greenwich, the time at a place on 60°E is",
+     "options": {
+      "A": "1:00 p.m.",
+      "B": "4:00 p.m.",
+      "C": "8:00 a.m.",
+      "D": "6:00 p.m."
+     },
+     "answer": "B",
+     "explanation": "60 × 4 = 240 min ahead.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "When it is 12 noon at Greenwich, the time at a place on 45°W is",
+     "options": {
+      "A": "9:00 a.m.",
+      "B": "12:45 p.m.",
+      "C": "11:15 a.m.",
+      "D": "3:00 p.m."
+     },
+     "answer": "A",
+     "explanation": "45 × 4 = 180 min behind.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "Town A is on 30°E and town B is on 15°W. When it is 2:00 p.m. at A, the time at B is",
+     "options": {
+      "A": "5:00 p.m.",
+      "B": "11:00 a.m.",
+      "C": "1:00 p.m.",
+      "D": "12:00 noon"
+     },
+     "answer": "B",
+     "explanation": "45° difference = 3 hours; B is west.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "The local time of a town is 4 hours ahead of Greenwich. Its longitude is",
+     "options": {
+      "A": "60°E",
+      "B": "4°E",
+      "C": "40°E",
+      "D": "60°W"
+     },
+     "answer": "A",
+     "explanation": "4 × 15°.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "A traveller crossing the International Date Line from east to west",
+     "options": {
+      "A": "adds a day to the date",
+      "B": "loses one hour",
+      "C": "repeats a day",
+      "D": "changes nothing"
+     },
+     "answer": "A",
+     "explanation": "Going west skips a day.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-029",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Latitude and longitude",
+     "q": "The International Date Line roughly follows longitude",
+     "options": {
+      "A": "90°W",
+      "B": "90°E",
+      "C": "0°",
+      "D": "180°"
+     },
+     "answer": "D",
+     "explanation": "Opposite Greenwich.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The ratio of map distance to ground distance is the",
+     "options": {
+      "A": "scale",
+      "B": "grid",
+      "C": "bearing",
+      "D": "contour"
+     },
+     "answer": "A",
+     "explanation": "Shows reduction.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The scale written as 1:50,000 is a",
+     "options": {
+      "A": "linear scale",
+      "B": "statement scale",
+      "C": "representative fraction",
+      "D": "bearing"
+     },
+     "answer": "C",
+     "explanation": "RF.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "A scale of 1:50,000 means 1 cm on the map represents",
+     "options": {
+      "A": "50 m",
+      "B": "0.5 km",
+      "C": "5 km",
+      "D": "50 km"
+     },
+     "answer": "B",
+     "explanation": "50,000 cm = 500 m.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "On a map of scale 1:100,000, a distance of 7 cm represents",
+     "options": {
+      "A": "0.7 km",
+      "B": "700 km",
+      "C": "7 km",
+      "D": "70 km"
+     },
+     "answer": "C",
+     "explanation": "1 cm = 1 km.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The statement \"1 cm represents 2 km\" written as an RF is",
+     "options": {
+      "A": "1:200,000",
+      "B": "1:20,000",
+      "C": "1:2,000",
+      "D": "1:2,000,000"
+     },
+     "answer": "A",
+     "explanation": "2 km = 200,000 cm.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "Which scale shows the greatest detail?",
+     "options": {
+      "A": "1:1,000,000",
+      "B": "1:250,000",
+      "C": "1:50,000",
+      "D": "1:10,000"
+     },
+     "answer": "D",
+     "explanation": "Largest scale.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "A square plot measures 2 cm by 2 cm on a map of scale 1:50,000. Its area on the ground is",
+     "options": {
+      "A": "1 km²",
+      "B": "2 km²",
+      "C": "0.5 km²",
+      "D": "4 km²"
+     },
+     "answer": "A",
+     "explanation": "Each side is 1 km.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-037",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "A rectangle measures 4 cm × 3 cm on a 1:25,000 map. Its ground area is",
+     "options": {
+      "A": "3 km²",
+      "B": "0.75 km²",
+      "C": "1.5 km²",
+      "D": "12 km²"
+     },
+     "answer": "B",
+     "explanation": "1 km × 0.75 km.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "Bearings are measured",
+     "options": {
+      "A": "from east",
+      "B": "clockwise from north",
+      "C": "anticlockwise from north",
+      "D": "clockwise from south"
+     },
+     "answer": "B",
+     "explanation": "Three-figure bearings.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The bearing of south-west is",
+     "options": {
+      "A": "315°",
+      "B": "135°",
+      "C": "045°",
+      "D": "225°"
+     },
+     "answer": "D",
+     "explanation": "Halfway between 180° and 270°.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The back bearing of 135° is",
+     "options": {
+      "A": "135°",
+      "B": "315°",
+      "C": "045°",
+      "D": "225°"
+     },
+     "answer": "B",
+     "explanation": "Add 180°.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The bearing of A from B is 300°. The bearing of B from A is",
+     "options": {
+      "A": "120°",
+      "B": "240°",
+      "C": "060°",
+      "D": "300°"
+     },
+     "answer": "A",
+     "explanation": "300 − 180.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "In a six-figure grid reference, the first three figures are the",
+     "options": {
+      "A": "eastings",
+      "B": "northings",
+      "C": "bearings",
+      "D": "spot heights"
+     },
+     "answer": "A",
+     "explanation": "Along the corridor first.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "Lines on a map joining places of equal height are",
+     "options": {
+      "A": "contours",
+      "B": "isotherms",
+      "C": "isohyets",
+      "D": "isobars"
+     },
+     "answer": "A",
+     "explanation": "Relief lines.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "Closely spaced contours indicate a",
+     "options": {
+      "A": "plain",
+      "B": "gentle slope",
+      "C": "plateau top",
+      "D": "steep slope"
+     },
+     "answer": "D",
+     "explanation": "Rapid height change.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "A slope whose contours are close at the top and wide apart at the bottom is",
+     "options": {
+      "A": "convex",
+      "B": "stepped",
+      "C": "uniform",
+      "D": "concave"
+     },
+     "answer": "D",
+     "explanation": "Steep upper slope.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "V-shaped contours pointing towards higher ground show a",
+     "options": {
+      "A": "valley",
+      "B": "spur",
+      "C": "ridge",
+      "D": "col"
+     },
+     "answer": "A",
+     "explanation": "Spurs point downhill.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "A low point or saddle between two hills is a",
+     "options": {
+      "A": "col",
+      "B": "knoll",
+      "C": "escarpment",
+      "D": "spur"
+     },
+     "answer": "A",
+     "explanation": "Often used by roads.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "A highland with one steep slope and one gentle slope is",
+     "options": {
+      "A": "an escarpment (cuesta)",
+      "B": "a plateau",
+      "C": "a conical hill",
+      "D": "a col"
+     },
+     "answer": "A",
+     "explanation": "Scarp and dip slopes.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The gradient between two points 3 km apart differing in height by 150 m is",
+     "options": {
+      "A": "1 in 2",
+      "B": "1 in 20",
+      "C": "1 in 50",
+      "D": "1 in 200"
+     },
+     "answer": "B",
+     "explanation": "150 : 3,000.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-050",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "A point on a map with its exact height written beside it is a",
+     "options": {
+      "A": "spot height",
+      "B": "trigonometrical station",
+      "C": "contour",
+      "D": "bench mark only"
+     },
+     "answer": "A",
+     "explanation": "A dot and number.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-051",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "Showing relief by drawing short lines in the direction of the slope is",
+     "options": {
+      "A": "hachuring",
+      "B": "contouring",
+      "C": "layer tinting",
+      "D": "hill shading"
+     },
+     "answer": "A",
+     "explanation": "Thicker lines on steeper slopes.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-052",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "Two points are intervisible when",
+     "options": {
+      "A": "they are 1 km apart",
+      "B": "they are on a river",
+      "C": "they are on the same contour",
+      "D": "no higher ground lies between them"
+     },
+     "answer": "D",
+     "explanation": "Checked with a cross-section.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-053",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Map reading",
+     "q": "The vertical interval between contours is the",
+     "options": {
+      "A": "contour interval",
+      "B": "bearing",
+      "C": "gradient",
+      "D": "scale"
+     },
+     "answer": "A",
+     "explanation": "e.g. 50 m.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-054",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Structure of the Earth",
+     "q": "The outermost layer of the Earth is the",
+     "options": {
+      "A": "core",
+      "B": "crust",
+      "C": "mantle",
+      "D": "nife"
+     },
+     "answer": "B",
+     "explanation": "Thinnest layer.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-055",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Structure of the Earth",
+     "q": "The crust under the oceans is made mainly of",
+     "options": {
+      "A": "sima (silica and magnesium)",
+      "B": "granite only",
+      "C": "nife",
+      "D": "sial"
+     },
+     "answer": "A",
+     "explanation": "Heavier than sial.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-056",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Structure of the Earth",
+     "q": "The core of the Earth is made mainly of",
+     "options": {
+      "A": "carbon",
+      "B": "silica and aluminium",
+      "C": "nickel and iron",
+      "D": "silica and magnesium"
+     },
+     "answer": "C",
+     "explanation": "Nife.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-057",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Structure of the Earth",
+     "q": "The boundary between the crust and the mantle is the",
+     "options": {
+      "A": "Equator",
+      "B": "Gutenberg discontinuity",
+      "C": "Mohorovičić discontinuity (Moho)",
+      "D": "asthenosphere"
+     },
+     "answer": "C",
+     "explanation": "Gutenberg separates mantle and core.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-058",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Rocks formed from cooled molten magma are",
+     "options": {
+      "A": "metamorphic rocks",
+      "B": "sedimentary rocks",
+      "C": "organic rocks",
+      "D": "igneous rocks"
+     },
+     "answer": "D",
+     "explanation": "Fire rocks.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-059",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Granite is an example of",
+     "options": {
+      "A": "a sedimentary rock",
+      "B": "an intrusive igneous rock",
+      "C": "an extrusive igneous rock",
+      "D": "a metamorphic rock"
+     },
+     "answer": "B",
+     "explanation": "Coarse crystals.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-060",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Basalt is an example of",
+     "options": {
+      "A": "a metamorphic rock",
+      "B": "a sedimentary rock",
+      "C": "an intrusive igneous rock",
+      "D": "an extrusive igneous rock"
+     },
+     "answer": "D",
+     "explanation": "Fine-grained lava rock.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-061",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Slate is formed by the metamorphism of",
+     "options": {
+      "A": "shale",
+      "B": "limestone",
+      "C": "granite",
+      "D": "sandstone"
+     },
+     "answer": "A",
+     "explanation": "Clay rock.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-062",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Coal is an example of",
+     "options": {
+      "A": "a metamorphic rock",
+      "B": "a volcanic rock",
+      "C": "an igneous rock",
+      "D": "an organically formed sedimentary rock"
+     },
+     "answer": "D",
+     "explanation": "From plant remains.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-063",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Quartzite is formed from",
+     "options": {
+      "A": "shale",
+      "B": "limestone",
+      "C": "basalt",
+      "D": "sandstone"
+     },
+     "answer": "D",
+     "explanation": "Metamorphism.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-064",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Limestone is chemically composed mainly of",
+     "options": {
+      "A": "sodium chloride",
+      "B": "silica",
+      "C": "iron oxide",
+      "D": "calcium carbonate"
+     },
+     "answer": "D",
+     "explanation": "CaCO₃.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-065",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Gneiss is formed by the metamorphism of",
+     "options": {
+      "A": "sandstone",
+      "B": "granite",
+      "C": "coal",
+      "D": "limestone"
+     },
+     "answer": "B",
+     "explanation": "Banded rock.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-066",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Rocks that have fossils and are arranged in layers are",
+     "options": {
+      "A": "metamorphic rocks",
+      "B": "volcanic rocks",
+      "C": "sedimentary rocks",
+      "D": "igneous rocks"
+     },
+     "answer": "C",
+     "explanation": "Strata.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-067",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Rocks of the Basement Complex in Nigeria are mainly",
+     "options": {
+      "A": "igneous and metamorphic",
+      "B": "sedimentary only",
+      "C": "volcanic only",
+      "D": "organic"
+     },
+     "answer": "A",
+     "explanation": "Oldest rocks.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-068",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rocks",
+     "q": "Olumo Rock in Abeokuta is an example of",
+     "options": {
+      "A": "a sand dune",
+      "B": "a rift valley",
+      "C": "a volcano",
+      "D": "an inselberg (granite dome)"
+     },
+     "answer": "D",
+     "explanation": "Residual hill.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-069",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "The up-fold of a rock layer is a",
+     "options": {
+      "A": "rift",
+      "B": "anticline",
+      "C": "syncline",
+      "D": "fault"
+     },
+     "answer": "B",
+     "explanation": "Arch shape.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-070",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "The down-fold of a rock layer is a",
+     "options": {
+      "A": "syncline",
+      "B": "dyke",
+      "C": "anticline",
+      "D": "horst"
+     },
+     "answer": "A",
+     "explanation": "Trough shape.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-071",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "Fold mountains are formed by",
+     "options": {
+      "A": "deposition",
+      "B": "wind erosion",
+      "C": "compressional forces",
+      "D": "tensional forces"
+     },
+     "answer": "C",
+     "explanation": "e.g. the Alps.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-072",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "An example of fold mountains is the",
+     "options": {
+      "A": "Kilimanjaro",
+      "B": "Atlas Mountains",
+      "C": "Jos Plateau",
+      "D": "Ruwenzori"
+     },
+     "answer": "B",
+     "explanation": "North-west Africa.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-073",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "A crack in the crust along which rocks have moved is a",
+     "options": {
+      "A": "fold",
+      "B": "sill",
+      "C": "fault",
+      "D": "dyke"
+     },
+     "answer": "C",
+     "explanation": "Caused by tension or compression.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-074",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "A block of land raised between two parallel faults is a",
+     "options": {
+      "A": "rift valley",
+      "B": "horst (block mountain)",
+      "C": "syncline",
+      "D": "anticline"
+     },
+     "answer": "B",
+     "explanation": "e.g. Ruwenzori.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-075",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "A rift valley is formed when",
+     "options": {
+      "A": "land rises between two faults",
+      "B": "land sinks between two parallel faults",
+      "C": "a river cuts deeply",
+      "D": "rock folds upward"
+     },
+     "answer": "B",
+     "explanation": "Graben.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-076",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "The point on the surface directly above the origin of an earthquake is the",
+     "options": {
+      "A": "vent",
+      "B": "focus",
+      "C": "crater",
+      "D": "epicentre"
+     },
+     "answer": "D",
+     "explanation": "Focus is underground.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-077",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "The instrument for recording earthquakes is the",
+     "options": {
+      "A": "barograph",
+      "B": "seismograph",
+      "C": "thermograph",
+      "D": "hygrometer"
+     },
+     "answer": "B",
+     "explanation": "Seismic waves.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-078",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Earth movements",
+     "q": "The scale for measuring earthquake magnitude is the",
+     "options": {
+      "A": "Beaufort scale",
+      "B": "Fahrenheit scale",
+      "C": "Mohs scale",
+      "D": "Richter scale"
+     },
+     "answer": "D",
+     "explanation": "Beaufort measures wind.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-079",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volcanism",
+     "q": "A vertical sheet of igneous rock cutting across rock layers is a",
+     "options": {
+      "A": "batholith",
+      "B": "laccolith",
+      "C": "sill",
+      "D": "dyke"
+     },
+     "answer": "D",
+     "explanation": "Sill is horizontal.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-080",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volcanism",
+     "q": "A horizontal sheet of igneous rock between layers is a",
+     "options": {
+      "A": "crater",
+      "B": "dyke",
+      "C": "sill",
+      "D": "batholith"
+     },
+     "answer": "C",
+     "explanation": "Lies along bedding planes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-081",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volcanism",
+     "q": "A large dome-shaped intrusion that pushes up overlying rocks is a",
+     "options": {
+      "A": "lopolith",
+      "B": "sill",
+      "C": "dyke",
+      "D": "laccolith"
+     },
+     "answer": "D",
+     "explanation": "Mushroom-shaped.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-082",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volcanism",
+     "q": "A very large depression formed by the collapse of a volcanic cone is a",
+     "options": {
+      "A": "vent",
+      "B": "geyser",
+      "C": "caldera",
+      "D": "crater"
+     },
+     "answer": "C",
+     "explanation": "Bigger than a crater.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-083",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volcanism",
+     "q": "A volcano that has erupted in recent times is",
+     "options": {
+      "A": "intrusive",
+      "B": "dormant",
+      "C": "active",
+      "D": "extinct"
+     },
+     "answer": "C",
+     "explanation": "e.g. Mount Cameroon.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-084",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volcanism",
+     "q": "A hot spring that throws out jets of water and steam at intervals is a",
+     "options": {
+      "A": "caldera",
+      "B": "geyser",
+      "C": "fumarole",
+      "D": "crater lake"
+     },
+     "answer": "B",
+     "explanation": "e.g. Old Faithful.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-085",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volcanism",
+     "q": "Kilimanjaro is an example of a",
+     "options": {
+      "A": "fold mountain",
+      "B": "dormant volcano",
+      "C": "residual hill",
+      "D": "block mountain"
+     },
+     "answer": "B",
+     "explanation": "Highest in Africa.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-086",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weathering",
+     "q": "The breakdown of rocks in their original place is",
+     "options": {
+      "A": "weathering",
+      "B": "erosion",
+      "C": "transportation",
+      "D": "deposition"
+     },
+     "answer": "A",
+     "explanation": "No movement.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-087",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weathering",
+     "q": "Exfoliation (onion weathering) is caused mainly by",
+     "options": {
+      "A": "glaciers",
+      "B": "carbonic acid",
+      "C": "alternate heating and cooling",
+      "D": "plant roots"
+     },
+     "answer": "C",
+     "explanation": "Desert areas.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-088",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weathering",
+     "q": "Limestone is weathered mainly by",
+     "options": {
+      "A": "exfoliation",
+      "B": "carbonation",
+      "C": "hydration only",
+      "D": "frost action"
+     },
+     "answer": "B",
+     "explanation": "Rainwater with CO₂.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-089",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weathering",
+     "q": "Weathering is fastest in the",
+     "options": {
+      "A": "temperate grasslands",
+      "B": "hot wet tropics",
+      "C": "polar regions",
+      "D": "cold deserts"
+     },
+     "answer": "B",
+     "explanation": "Chemical weathering needs heat and water.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-090",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weathering",
+     "q": "Underground features of limestone areas include",
+     "options": {
+      "A": "stalactites and stalagmites",
+      "B": "deltas",
+      "C": "oxbow lakes",
+      "D": "sand dunes"
+     },
+     "answer": "A",
+     "explanation": "Karst landscape.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-091",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The place where a river begins is its",
+     "options": {
+      "A": "confluence",
+      "B": "delta",
+      "C": "mouth",
+      "D": "source"
+     },
+     "answer": "D",
+     "explanation": "Often in highlands.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-092",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The point where two rivers meet is a",
+     "options": {
+      "A": "distributary",
+      "B": "confluence",
+      "C": "tributary",
+      "D": "source"
+     },
+     "answer": "B",
+     "explanation": "e.g. Lokoja.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-093",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "A smaller river that flows into a main river is a",
+     "options": {
+      "A": "distributary",
+      "B": "tributary",
+      "C": "meander",
+      "D": "estuary"
+     },
+     "answer": "B",
+     "explanation": "Distributaries flow out.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-094",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The area drained by a river and its tributaries is the",
+     "options": {
+      "A": "watershed",
+      "B": "floodplain",
+      "C": "drainage basin",
+      "D": "delta"
+     },
+     "answer": "C",
+     "explanation": "Catchment.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-095",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The high land separating two drainage basins is the",
+     "options": {
+      "A": "watershed (divide)",
+      "B": "confluence",
+      "C": "col",
+      "D": "floodplain"
+     },
+     "answer": "A",
+     "explanation": "Water divide.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-096",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "Waterfalls are features of the",
+     "options": {
+      "A": "youthful stage of a river",
+      "B": "delta",
+      "C": "old stage",
+      "D": "mature stage only"
+     },
+     "answer": "A",
+     "explanation": "Steep gradient.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-097",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "A V-shaped valley is formed mainly by",
+     "options": {
+      "A": "deposition",
+      "B": "glaciation",
+      "C": "lateral erosion",
+      "D": "vertical erosion in the youthful stage"
+     },
+     "answer": "D",
+     "explanation": "Downcutting.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-098",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The bending of a river across its floodplain is a",
+     "options": {
+      "A": "levee",
+      "B": "meander",
+      "C": "gorge",
+      "D": "delta"
+     },
+     "answer": "B",
+     "explanation": "Loops.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-099",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "Raised banks built by deposition along a river in its old stage are",
+     "options": {
+      "A": "levees",
+      "B": "spurs",
+      "C": "terraces",
+      "D": "gorges"
+     },
+     "answer": "A",
+     "explanation": "Built during floods.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-100",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The process in which particles bounce along the riverbed is",
+     "options": {
+      "A": "saltation",
+      "B": "suspension",
+      "C": "solution",
+      "D": "traction"
+     },
+     "answer": "A",
+     "explanation": "Bouncing.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-101",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The wearing down of the load itself as particles collide is",
+     "options": {
+      "A": "corrosion",
+      "B": "hydraulic action",
+      "C": "attrition",
+      "D": "abrasion"
+     },
+     "answer": "C",
+     "explanation": "Load gets smaller and rounder.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-102",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "A delta is likely to form where",
+     "options": {
+      "A": "the sea has strong currents",
+      "B": "a river carries much load into a calm sea",
+      "C": "the coast is rocky and deep",
+      "D": "the river has little load"
+     },
+     "answer": "B",
+     "explanation": "Deposition exceeds removal.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-103",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The Niger Delta is an example of a(n)",
+     "options": {
+      "A": "estuarine delta",
+      "B": "cuspate delta",
+      "C": "arcuate delta",
+      "D": "bird's-foot delta"
+     },
+     "answer": "C",
+     "explanation": "Fan-shaped.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-104",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "The Mississippi Delta is an example of a",
+     "options": {
+      "A": "cuspate delta",
+      "B": "estuary",
+      "C": "arcuate delta",
+      "D": "bird's-foot delta"
+     },
+     "answer": "D",
+     "explanation": "Long distributaries.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-105",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "A river that has cut back into another river's basin and captured its water shows",
+     "options": {
+      "A": "river capture",
+      "B": "meandering",
+      "C": "braiding",
+      "D": "rejuvenation"
+     },
+     "answer": "A",
+     "explanation": "Piracy.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-106",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rivers",
+     "q": "A funnel-shaped river mouth where tides enter is a(n)",
+     "options": {
+      "A": "estuary",
+      "B": "delta",
+      "C": "levee",
+      "D": "lagoon"
+     },
+     "answer": "A",
+     "explanation": "e.g. Thames estuary.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-107",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coastal landforms",
+     "q": "A steep rock face along the coast is a",
+     "options": {
+      "A": "beach",
+      "B": "lagoon",
+      "C": "cliff",
+      "D": "spit"
+     },
+     "answer": "C",
+     "explanation": "Wave erosion.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-108",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coastal landforms",
+     "q": "An isolated pillar of rock left in the sea after erosion is a",
+     "options": {
+      "A": "bar",
+      "B": "arch",
+      "C": "stack",
+      "D": "spit"
+     },
+     "answer": "C",
+     "explanation": "Arch collapses.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-109",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coastal landforms",
+     "q": "A narrow ridge of sand attached to land at one end and extending into the sea is a",
+     "options": {
+      "A": "cliff",
+      "B": "spit",
+      "C": "stack",
+      "D": "bar"
+     },
+     "answer": "B",
+     "explanation": "Longshore drift.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-110",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coastal landforms",
+     "q": "A stretch of water cut off from the sea by a sand bar is a",
+     "options": {
+      "A": "creek",
+      "B": "bay",
+      "C": "lagoon",
+      "D": "estuary"
+     },
+     "answer": "C",
+     "explanation": "e.g. Lagos Lagoon.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-111",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coastal landforms",
+     "q": "The movement of sand along the coast by waves is",
+     "options": {
+      "A": "attrition",
+      "B": "upwelling",
+      "C": "swash only",
+      "D": "longshore drift"
+     },
+     "answer": "D",
+     "explanation": "Oblique waves.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-112",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Coastal landforms",
+     "q": "A wave that moves material up the beach is the",
+     "options": {
+      "A": "backwash",
+      "B": "tsunami",
+      "C": "rip current",
+      "D": "swash"
+     },
+     "answer": "D",
+     "explanation": "Backwash returns.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-113",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Deserts",
+     "q": "Wind erosion by sand particles blasting rocks is",
+     "options": {
+      "A": "solution",
+      "B": "attrition",
+      "C": "deflation",
+      "D": "abrasion"
+     },
+     "answer": "D",
+     "explanation": "Sand-blasting.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-114",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Deserts",
+     "q": "The removal of loose sand and dust by wind is",
+     "options": {
+      "A": "deflation",
+      "B": "abrasion",
+      "C": "saltation",
+      "D": "hydration"
+     },
+     "answer": "A",
+     "explanation": "Forms depressions.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-115",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Deserts",
+     "q": "A longitudinal sand dune parallel to the wind is a",
+     "options": {
+      "A": "zeugen",
+      "B": "yardang",
+      "C": "barchan",
+      "D": "seif"
+     },
+     "answer": "D",
+     "explanation": "Sword-like.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-116",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Deserts",
+     "q": "A dry river valley in the desert is a",
+     "options": {
+      "A": "wadi",
+      "B": "oasis",
+      "C": "playa",
+      "D": "mesa"
+     },
+     "answer": "A",
+     "explanation": "Flows after rain.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-117",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Deserts",
+     "q": "A rock pedestal undercut by wind abrasion is a",
+     "options": {
+      "A": "mesa",
+      "B": "mushroom rock (pedestal rock)",
+      "C": "butte",
+      "D": "inselberg"
+     },
+     "answer": "B",
+     "explanation": "Narrow base.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-118",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Deserts",
+     "q": "An area in the desert where underground water reaches the surface is a(n)",
+     "options": {
+      "A": "oasis",
+      "B": "playa",
+      "C": "wadi",
+      "D": "erg"
+     },
+     "answer": "A",
+     "explanation": "Supports settlements.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-119",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Glaciation",
+     "q": "A large mass of moving ice is a",
+     "options": {
+      "A": "glacier",
+      "B": "iceberg",
+      "C": "moraine",
+      "D": "fjord"
+     },
+     "answer": "A",
+     "explanation": "Moves slowly downhill.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-120",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Glaciation",
+     "q": "Material deposited by a glacier is called",
+     "options": {
+      "A": "loess",
+      "B": "alluvium",
+      "C": "moraine",
+      "D": "laterite"
+     },
+     "answer": "C",
+     "explanation": "Till.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-121",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Glaciation",
+     "q": "A U-shaped valley is formed by",
+     "options": {
+      "A": "river erosion",
+      "B": "wind erosion",
+      "C": "glacial erosion",
+      "D": "faulting"
+     },
+     "answer": "C",
+     "explanation": "Ice widens the valley.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-122",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Glaciation",
+     "q": "A drowned glaciated valley along a coast is a",
+     "options": {
+      "A": "fjord",
+      "B": "ria",
+      "C": "estuary",
+      "D": "lagoon"
+     },
+     "answer": "A",
+     "explanation": "e.g. Norway.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-123",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "The condition of the atmosphere at a place over a short time is",
+     "options": {
+      "A": "season",
+      "B": "climate",
+      "C": "vegetation",
+      "D": "weather"
+     },
+     "answer": "D",
+     "explanation": "Day-to-day.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-124",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "The average weather conditions of a place over about 35 years is",
+     "options": {
+      "A": "climate",
+      "B": "humidity",
+      "C": "season",
+      "D": "weather"
+     },
+     "answer": "A",
+     "explanation": "Long-term.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-125",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Rainfall is measured with a",
+     "options": {
+      "A": "anemometer",
+      "B": "rain gauge",
+      "C": "hygrometer",
+      "D": "barometer"
+     },
+     "answer": "B",
+     "explanation": "Collects rain.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-126",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Atmospheric pressure is measured with a",
+     "options": {
+      "A": "barometer",
+      "B": "wind vane",
+      "C": "rain gauge",
+      "D": "thermometer"
+     },
+     "answer": "A",
+     "explanation": "Millibars.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-127",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Wind speed is measured with a(n)",
+     "options": {
+      "A": "anemometer",
+      "B": "barometer",
+      "C": "wind vane",
+      "D": "hygrometer"
+     },
+     "answer": "A",
+     "explanation": "Rotating cups.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-128",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Wind direction is shown by a",
+     "options": {
+      "A": "anemometer",
+      "B": "wind vane",
+      "C": "barometer",
+      "D": "thermometer"
+     },
+     "answer": "B",
+     "explanation": "Points to where wind comes from.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-129",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "The box in which thermometers are kept at a weather station is the",
+     "options": {
+      "A": "barograph",
+      "B": "Campbell–Stokes recorder",
+      "C": "Stevenson screen",
+      "D": "rain gauge"
+     },
+     "answer": "C",
+     "explanation": "Louvred white box.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-130",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Sunshine duration is measured with the",
+     "options": {
+      "A": "hygrometer",
+      "B": "anemometer",
+      "C": "Campbell–Stokes sunshine recorder",
+      "D": "barometer"
+     },
+     "answer": "C",
+     "explanation": "Glass ball burns a card.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-131",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Six's thermometer records",
+     "options": {
+      "A": "pressure",
+      "B": "maximum and minimum temperatures",
+      "C": "humidity",
+      "D": "rainfall"
+     },
+     "answer": "B",
+     "explanation": "U-shaped with indices.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-132",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "A wind is named after the",
+     "options": {
+      "A": "direction from which it blows",
+      "B": "direction to which it blows",
+      "C": "temperature",
+      "D": "speed"
+     },
+     "answer": "A",
+     "explanation": "A west wind blows from the west.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-133",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Lines on a map joining places of equal temperature are",
+     "options": {
+      "A": "isotherms",
+      "B": "isohyets",
+      "C": "isobars",
+      "D": "isohels"
+     },
+     "answer": "A",
+     "explanation": "Temperature.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-134",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Lines joining places of equal rainfall are",
+     "options": {
+      "A": "isoneph",
+      "B": "isohyets",
+      "C": "isotherms",
+      "D": "isobars"
+     },
+     "answer": "B",
+     "explanation": "Rainfall.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-135",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Lines joining places with equal sunshine are",
+     "options": {
+      "A": "isonephs",
+      "B": "isohyets",
+      "C": "isohels",
+      "D": "isotherms"
+     },
+     "answer": "C",
+     "explanation": "Sunshine.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-136",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "The scale used to estimate wind force is the",
+     "options": {
+      "A": "Mohs scale",
+      "B": "Richter scale",
+      "C": "Beaufort scale",
+      "D": "Celsius scale"
+     },
+     "answer": "C",
+     "explanation": "0–12.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-137",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "The mean monthly temperatures of a town range from 21 °C to 29 °C. The annual range is",
+     "options": {
+      "A": "4 °C",
+      "B": "8 °C",
+      "C": "25 °C",
+      "D": "50 °C"
+     },
+     "answer": "B",
+     "explanation": "29 − 21.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-138",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "Temperature at sea level is 30 °C. At about 6.5 °C per 1,000 m, the temperature at 2,000 m is about",
+     "options": {
+      "A": "36.5 °C",
+      "B": "17 °C",
+      "C": "23.5 °C",
+      "D": "13 °C"
+     },
+     "answer": "B",
+     "explanation": "30 − 13.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-139",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "The amount of water vapour in the air compared with the maximum it can hold is",
+     "options": {
+      "A": "relative humidity",
+      "B": "absolute humidity",
+      "C": "precipitation",
+      "D": "dew point"
+     },
+     "answer": "A",
+     "explanation": "Percentage.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-140",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weather",
+     "q": "The temperature at which air becomes saturated is the",
+     "options": {
+      "A": "freezing point",
+      "B": "lapse rate",
+      "C": "boiling point",
+      "D": "dew point"
+     },
+     "answer": "D",
+     "explanation": "Condensation begins.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-141",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "Rainfall caused by intense heating of the ground and rising air is",
+     "options": {
+      "A": "cyclonic rainfall",
+      "B": "relief rainfall",
+      "C": "frontal rainfall",
+      "D": "convectional rainfall"
+     },
+     "answer": "D",
+     "explanation": "Afternoon thunderstorms.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-142",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "The dry side of a mountain that receives little rain is the",
+     "options": {
+      "A": "windward side",
+      "B": "rain shadow (leeward side)",
+      "C": "crater",
+      "D": "valley floor"
+     },
+     "answer": "B",
+     "explanation": "Descending air warms.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-143",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "Frontal rainfall is common in",
+     "options": {
+      "A": "the Sahel",
+      "B": "hot deserts",
+      "C": "temperate regions",
+      "D": "equatorial regions"
+     },
+     "answer": "C",
+     "explanation": "Warm and cold fronts.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-144",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "Temperature generally decreases with",
+     "options": {
+      "A": "nearness to the Equator",
+      "B": "decrease in altitude",
+      "C": "increase in humidity",
+      "D": "increase in altitude"
+     },
+     "answer": "D",
+     "explanation": "Lapse rate.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-145",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "Coastal areas have a smaller annual temperature range than inland areas because of",
+     "options": {
+      "A": "more sunshine",
+      "B": "higher altitude",
+      "C": "the moderating influence of the sea",
+      "D": "less rainfall"
+     },
+     "answer": "C",
+     "explanation": "Maritime effect.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-146",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "A warm ocean current tends to make coastal areas",
+     "options": {
+      "A": "desert-like",
+      "B": "windless",
+      "C": "colder and drier",
+      "D": "warmer and wetter"
+     },
+     "answer": "D",
+     "explanation": "e.g. North Atlantic Drift.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-147",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "The cold Benguela current contributes to the formation of the",
+     "options": {
+      "A": "Gobi Desert",
+      "B": "Sahara Desert",
+      "C": "Namib Desert",
+      "D": "Kalahari only"
+     },
+     "answer": "C",
+     "explanation": "Cold currents cause dry coasts.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-148",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "The Canary current is a",
+     "options": {
+      "A": "warm current in the Gulf of Guinea",
+      "B": "cold current off north-west Africa",
+      "C": "warm current off East Africa",
+      "D": "cold current in the Indian Ocean"
+     },
+     "answer": "B",
+     "explanation": "Linked to dry Saharan coast.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-149",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "The belt of calm and low pressure near the Equator is the",
+     "options": {
+      "A": "doldrums",
+      "B": "trade winds",
+      "C": "horse latitudes",
+      "D": "westerlies"
+     },
+     "answer": "A",
+     "explanation": "Rising air.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-150",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate",
+     "q": "Winds blowing from the subtropical high pressure belt towards the Equator are the",
+     "options": {
+      "A": "monsoons only",
+      "B": "westerlies",
+      "C": "polar easterlies",
+      "D": "trade winds"
+     },
+     "answer": "D",
+     "explanation": "North-east and south-east trades.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-151",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate regions",
+     "q": "The equatorial climate is characterised by",
+     "options": {
+      "A": "high temperatures and rain throughout the year",
+      "B": "very low humidity",
+      "C": "cold winters",
+      "D": "a long dry season"
+     },
+     "answer": "A",
+     "explanation": "Double rainfall maxima.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-152",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate regions",
+     "q": "The Mediterranean climate has",
+     "options": {
+      "A": "rain all year",
+      "B": "monsoon rains",
+      "C": "cold dry winters",
+      "D": "hot dry summers and mild wet winters"
+     },
+     "answer": "D",
+     "explanation": "Western margins 30°–40°.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-153",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate regions",
+     "q": "The climate with a large daily range of temperature and very little rainfall is the",
+     "options": {
+      "A": "monsoon climate",
+      "B": "equatorial climate",
+      "C": "hot desert climate",
+      "D": "Mediterranean climate"
+     },
+     "answer": "C",
+     "explanation": "Clear skies.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-154",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate regions",
+     "q": "The monsoon climate is best developed in",
+     "options": {
+      "A": "South America",
+      "B": "South and South-East Asia",
+      "C": "West Africa only",
+      "D": "Europe"
+     },
+     "answer": "B",
+     "explanation": "Seasonal reversal of winds.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-155",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Climate regions",
+     "q": "The tundra climate is found mainly",
+     "options": {
+      "A": "in the Sahara",
+      "B": "at the Equator",
+      "C": "in the Mediterranean",
+      "D": "north of the Arctic Circle"
+     },
+     "answer": "D",
+     "explanation": "Very cold.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-156",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "The vegetation of tall grasses with scattered trees is",
+     "options": {
+      "A": "tundra",
+      "B": "rainforest",
+      "C": "taiga",
+      "D": "savanna"
+     },
+     "answer": "D",
+     "explanation": "Tropical grassland.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-157",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "Mahogany, iroko and obeche are found in the",
+     "options": {
+      "A": "tundra",
+      "B": "tropical rainforest",
+      "C": "savanna",
+      "D": "desert"
+     },
+     "answer": "B",
+     "explanation": "Hardwoods.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-158",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "The baobab tree is typical of the",
+     "options": {
+      "A": "mangrove swamp",
+      "B": "tundra",
+      "C": "savanna",
+      "D": "rainforest"
+     },
+     "answer": "C",
+     "explanation": "Stores water in its trunk.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-159",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "Mangrove trees have",
+     "options": {
+      "A": "waxy needles",
+      "B": "no roots",
+      "C": "stilt (prop) roots and breathing roots",
+      "D": "buttress roots only"
+     },
+     "answer": "C",
+     "explanation": "Salty swamps.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-160",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "The coniferous forest of cool temperate lands is also called the",
+     "options": {
+      "A": "pampas",
+      "B": "taiga",
+      "C": "steppe",
+      "D": "savanna"
+     },
+     "answer": "B",
+     "explanation": "Softwoods.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-161",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "The temperate grasslands of South America are the",
+     "options": {
+      "A": "veld",
+      "B": "prairies",
+      "C": "steppes",
+      "D": "pampas"
+     },
+     "answer": "D",
+     "explanation": "Argentina.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-162",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "The temperate grasslands of North America are the",
+     "options": {
+      "A": "prairies",
+      "B": "pampas",
+      "C": "downs",
+      "D": "veld"
+     },
+     "answer": "A",
+     "explanation": "Wheat belt.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-163",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "The temperate grasslands of South Africa are the",
+     "options": {
+      "A": "veld",
+      "B": "pampas",
+      "C": "steppes",
+      "D": "llanos"
+     },
+     "answer": "A",
+     "explanation": "Highveld.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-164",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "Coniferous trees are adapted to cold climates by having",
+     "options": {
+      "A": "buttress roots",
+      "B": "fleshy stems",
+      "C": "needle-shaped leaves and a conical shape",
+      "D": "broad leaves"
+     },
+     "answer": "C",
+     "explanation": "Shed snow; reduce water loss.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-165",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetation",
+     "q": "Trees in the tropical rainforest have buttress roots mainly for",
+     "options": {
+      "A": "support",
+      "B": "breathing",
+      "C": "absorbing salt",
+      "D": "storing water"
+     },
+     "answer": "A",
+     "explanation": "Shallow soils.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-166",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soils",
+     "q": "The soil type common in tropical areas with heavy rainfall is",
+     "options": {
+      "A": "podzol",
+      "B": "tundra soil",
+      "C": "laterite (latosol)",
+      "D": "chernozem"
+     },
+     "answer": "C",
+     "explanation": "Red, leached.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-167",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soils",
+     "q": "The very fertile black soil of temperate grasslands is",
+     "options": {
+      "A": "loess",
+      "B": "podzol",
+      "C": "laterite",
+      "D": "chernozem"
+     },
+     "answer": "D",
+     "explanation": "Rich in humus.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-168",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soils",
+     "q": "Fine wind-blown dust deposited as fertile soil is",
+     "options": {
+      "A": "moraine",
+      "B": "laterite",
+      "C": "loess",
+      "D": "alluvium"
+     },
+     "answer": "C",
+     "explanation": "e.g. northern China.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-169",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oceans",
+     "q": "The largest ocean is the",
+     "options": {
+      "A": "Atlantic Ocean",
+      "B": "Arctic Ocean",
+      "C": "Pacific Ocean",
+      "D": "Indian Ocean"
+     },
+     "answer": "C",
+     "explanation": "Covers a third of the Earth.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-170",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oceans",
+     "q": "The regular rise and fall of the sea level is",
+     "options": {
+      "A": "currents",
+      "B": "tsunamis",
+      "C": "tides",
+      "D": "waves"
+     },
+     "answer": "C",
+     "explanation": "Moon's pull.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-171",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oceans",
+     "q": "The gently sloping sea floor near the coast is the",
+     "options": {
+      "A": "abyssal plain",
+      "B": "continental shelf",
+      "C": "ocean deep",
+      "D": "continental slope"
+     },
+     "answer": "B",
+     "explanation": "Rich fishing grounds.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-172",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oceans",
+     "q": "Rich fishing grounds are found on continental shelves mainly because",
+     "options": {
+      "A": "shallow water allows plankton to grow",
+      "B": "there are no currents",
+      "C": "water is very deep",
+      "D": "water is always warm"
+     },
+     "answer": "A",
+     "explanation": "Sunlight reaches the bottom.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-173",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oceans",
+     "q": "The Grand Banks of Newfoundland are rich fishing grounds because of the meeting of the",
+     "options": {
+      "A": "Kuroshio and Oyashio currents",
+      "B": "Guinea and Benguela currents",
+      "C": "warm Gulf Stream and cold Labrador current",
+      "D": "Benguela and Canary currents"
+     },
+     "answer": "C",
+     "explanation": "Mixing favours plankton.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-174",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oceans",
+     "q": "A huge sea wave caused by an undersea earthquake is a",
+     "options": {
+      "A": "tsunami",
+      "B": "tide",
+      "C": "backwash",
+      "D": "swell"
+     },
+     "answer": "A",
+     "explanation": "Seismic sea wave.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-175",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Nigeria is bounded on the west by",
+     "options": {
+      "A": "Niger",
+      "B": "Cameroon",
+      "C": "Chad",
+      "D": "Benin Republic"
+     },
+     "answer": "D",
+     "explanation": "Western neighbour.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-176",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Nigeria is bounded on the east by",
+     "options": {
+      "A": "Benin",
+      "B": "Togo",
+      "C": "Ghana",
+      "D": "Cameroon"
+     },
+     "answer": "D",
+     "explanation": "Eastern neighbour.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-177",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Nigeria lies approximately between latitudes",
+     "options": {
+      "A": "10°S and 20°N",
+      "B": "14°N and 24°N",
+      "C": "0° and 10°N",
+      "D": "4°N and 14°N"
+     },
+     "answer": "D",
+     "explanation": "Tropical country.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-178",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The Rivers Niger and Benue meet at",
+     "options": {
+      "A": "Lokoja",
+      "B": "Jebba",
+      "C": "Makurdi",
+      "D": "Onitsha"
+     },
+     "answer": "A",
+     "explanation": "Kogi State.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-179",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The highest point in Nigeria is",
+     "options": {
+      "A": "Obudu Plateau",
+      "B": "Chappal Waddi on the Mambilla Plateau",
+      "C": "Shere Hills",
+      "D": "Idanre Hills"
+     },
+     "answer": "B",
+     "explanation": "About 2,419 m.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-180",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The Jos Plateau is important for the mining of",
+     "options": {
+      "A": "tin and columbite",
+      "B": "limestone",
+      "C": "petroleum",
+      "D": "coal"
+     },
+     "answer": "A",
+     "explanation": "Younger granites.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-181",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Lake Chad is located in the",
+     "options": {
+      "A": "north-east of Nigeria",
+      "B": "north-west",
+      "C": "south-west",
+      "D": "south-east"
+     },
+     "answer": "A",
+     "explanation": "Shared with Chad, Niger, Cameroon.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-182",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The dry, dusty wind that blows over Nigeria from December to February is the",
+     "options": {
+      "A": "sirocco",
+      "B": "foehn",
+      "C": "south-west monsoon",
+      "D": "harmattan"
+     },
+     "answer": "D",
+     "explanation": "From the Sahara.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-183",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The rainy season in Nigeria is brought by the",
+     "options": {
+      "A": "harmattan",
+      "B": "north-east trade wind",
+      "C": "south-west monsoon (tropical maritime air)",
+      "D": "polar air"
+     },
+     "answer": "C",
+     "explanation": "From the Atlantic.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-184",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The boundary between the tropical maritime and tropical continental air masses is the",
+     "options": {
+      "A": "Benue Trough",
+      "B": "Equator",
+      "C": "Tropic of Cancer",
+      "D": "Inter-Tropical Discontinuity (ITD)"
+     },
+     "answer": "D",
+     "explanation": "Moves north and south with the seasons.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-185",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Rainfall in Nigeria generally",
+     "options": {
+      "A": "decreases from east to west only",
+      "B": "is equal everywhere",
+      "C": "increases from south to north",
+      "D": "decreases from south to north"
+     },
+     "answer": "D",
+     "explanation": "Coast is wettest.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-186",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The \"little dry season\" (August break) is experienced mainly in",
+     "options": {
+      "A": "southern Nigeria",
+      "B": "the Sahel",
+      "C": "northern Nigeria",
+      "D": "Lake Chad"
+     },
+     "answer": "A",
+     "explanation": "Brief break in rains.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-187",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The vegetation belt with the largest area in Nigeria is the",
+     "options": {
+      "A": "mangrove swamp",
+      "B": "Guinea savanna",
+      "C": "Sahel savanna",
+      "D": "montane forest"
+     },
+     "answer": "B",
+     "explanation": "Middle belt.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-188",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Mangrove swamp forest in Nigeria is found in the",
+     "options": {
+      "A": "Niger Delta and coastal areas",
+      "B": "Chad Basin",
+      "C": "Sokoto Plains",
+      "D": "Jos Plateau"
+     },
+     "answer": "A",
+     "explanation": "Salt water.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-189",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The vegetation zone of north-eastern Nigeria near Lake Chad is the",
+     "options": {
+      "A": "Guinea savanna",
+      "B": "Sahel savanna",
+      "C": "mangrove",
+      "D": "rainforest"
+     },
+     "answer": "B",
+     "explanation": "Driest zone.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-190",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Montane vegetation in Nigeria is found on the",
+     "options": {
+      "A": "Jos, Mambilla and Obudu plateaus",
+      "B": "Niger Delta",
+      "C": "Sokoto Plains",
+      "D": "coastal lagoons"
+     },
+     "answer": "A",
+     "explanation": "Highland vegetation.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-191",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Crude oil in Nigeria is found mainly in the",
+     "options": {
+      "A": "Niger Delta",
+      "B": "Sokoto Basin",
+      "C": "Benue Trough only",
+      "D": "Jos Plateau"
+     },
+     "answer": "A",
+     "explanation": "Sedimentary basin.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-192",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Iron ore is mined at",
+     "options": {
+      "A": "Abakaliki",
+      "B": "Ewekoro",
+      "C": "Itakpe",
+      "D": "Enugu"
+     },
+     "answer": "C",
+     "explanation": "Kogi State.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-193",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Limestone for cement is quarried at",
+     "options": {
+      "A": "Ewekoro",
+      "B": "Ilesha",
+      "C": "Itakpe",
+      "D": "Jos"
+     },
+     "answer": "A",
+     "explanation": "Ogun State.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-194",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Lead and zinc are mined at",
+     "options": {
+      "A": "Ewekoro",
+      "B": "Abakaliki",
+      "C": "Jos",
+      "D": "Enugu"
+     },
+     "answer": "B",
+     "explanation": "Ebonyi State.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-195",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Bitumen deposits in Nigeria are found mainly in",
+     "options": {
+      "A": "Kano State",
+      "B": "Borno State",
+      "C": "Ondo State",
+      "D": "Plateau State"
+     },
+     "answer": "C",
+     "explanation": "Tar sands.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-196",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The Ajaokuta Steel Company is located in",
+     "options": {
+      "A": "Kaduna State",
+      "B": "Kogi State",
+      "C": "Rivers State",
+      "D": "Delta State"
+     },
+     "answer": "B",
+     "explanation": "Uses Itakpe iron ore.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-197",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Kainji Dam is located on the River",
+     "options": {
+      "A": "Niger",
+      "B": "Ogun",
+      "C": "Benue",
+      "D": "Kaduna"
+     },
+     "answer": "A",
+     "explanation": "Hydroelectric power.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-198",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Shiroro Dam is on the River",
+     "options": {
+      "A": "Sokoto",
+      "B": "Niger",
+      "C": "Kaduna",
+      "D": "Benue"
+     },
+     "answer": "C",
+     "explanation": "Niger State.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-199",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Cocoa is grown mainly in",
+     "options": {
+      "A": "north-western Nigeria",
+      "B": "south-western Nigeria",
+      "C": "the Sahel",
+      "D": "north-eastern Nigeria"
+     },
+     "answer": "B",
+     "explanation": "Ondo, Osun, Ogun.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-200",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Groundnut was formerly grown in large quantities around",
+     "options": {
+      "A": "Port Harcourt",
+      "B": "Ibadan",
+      "C": "Kano",
+      "D": "Enugu"
+     },
+     "answer": "C",
+     "explanation": "Groundnut pyramids.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-201",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Oil palm is grown mainly in",
+     "options": {
+      "A": "south-eastern Nigeria",
+      "B": "the Chad Basin",
+      "C": "north-western Nigeria",
+      "D": "the Sahel"
+     },
+     "answer": "A",
+     "explanation": "Rainforest belt.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-202",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The Nigerian seaport located on Lagos Lagoon is",
+     "options": {
+      "A": "Apapa",
+      "B": "Warri",
+      "C": "Onne",
+      "D": "Calabar"
+     },
+     "answer": "A",
+     "explanation": "Busiest port.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-203",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "A major oil-exporting terminal in Nigeria is",
+     "options": {
+      "A": "Kano",
+      "B": "Jos",
+      "C": "Kaduna",
+      "D": "Bonny"
+     },
+     "answer": "D",
+     "explanation": "Rivers State.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-204",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The Mambilla Plateau is located in",
+     "options": {
+      "A": "Plateau State",
+      "B": "Cross River State",
+      "C": "Taraba State",
+      "D": "Kaduna State"
+     },
+     "answer": "C",
+     "explanation": "Cattle and tea.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-205",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Obudu Cattle Ranch is in",
+     "options": {
+      "A": "Ogun State",
+      "B": "Cross River State",
+      "C": "Plateau State",
+      "D": "Taraba State"
+     },
+     "answer": "B",
+     "explanation": "Tourist resort.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-206",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "The Benue Trough is mainly made of",
+     "options": {
+      "A": "volcanic rocks",
+      "B": "granite only",
+      "C": "metamorphic rocks only",
+      "D": "sedimentary rocks"
+     },
+     "answer": "D",
+     "explanation": "Rift basin.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-207",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigeria",
+     "q": "Gully erosion is most severe in",
+     "options": {
+      "A": "Borno and Yobe",
+      "B": "Sokoto and Kebbi",
+      "C": "Anambra and Imo states",
+      "D": "Lagos and Ogun"
+     },
+     "answer": "C",
+     "explanation": "Sandy soils, heavy rain.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-208",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The longest river in Africa is the",
+     "options": {
+      "A": "Zambezi",
+      "B": "Niger",
+      "C": "Congo",
+      "D": "Nile"
+     },
+     "answer": "D",
+     "explanation": "Flows into the Mediterranean.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-209",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The largest hot desert in the world is the",
+     "options": {
+      "A": "Gobi",
+      "B": "Sahara",
+      "C": "Kalahari",
+      "D": "Namib"
+     },
+     "answer": "B",
+     "explanation": "North Africa.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-210",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The highest mountain in Africa is",
+     "options": {
+      "A": "Kilimanjaro",
+      "B": "Mount Kenya",
+      "C": "Ruwenzori",
+      "D": "Mount Cameroon"
+     },
+     "answer": "A",
+     "explanation": "About 5,895 m.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-211",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The largest lake in Africa is",
+     "options": {
+      "A": "Lake Tanganyika",
+      "B": "Lake Victoria",
+      "C": "Lake Chad",
+      "D": "Lake Volta"
+     },
+     "answer": "B",
+     "explanation": "Source of the White Nile.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-212",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The Aswan High Dam is on the River",
+     "options": {
+      "A": "Nile",
+      "B": "Congo",
+      "C": "Zambezi",
+      "D": "Volta"
+     },
+     "answer": "A",
+     "explanation": "Egypt.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-213",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The Kariba Dam is on the River",
+     "options": {
+      "A": "Zambezi",
+      "B": "Nile",
+      "C": "Niger",
+      "D": "Orange"
+     },
+     "answer": "A",
+     "explanation": "Zambia–Zimbabwe.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-214",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "Victoria Falls is on the River",
+     "options": {
+      "A": "Niger",
+      "B": "Congo",
+      "C": "Nile",
+      "D": "Zambezi"
+     },
+     "answer": "D",
+     "explanation": "Mosi-oa-Tunya.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-215",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The deepest lake in Africa is",
+     "options": {
+      "A": "Lake Tanganyika",
+      "B": "Lake Victoria",
+      "C": "Lake Malawi",
+      "D": "Lake Chad"
+     },
+     "answer": "A",
+     "explanation": "Rift valley lake.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-216",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The African river with the greatest volume of water is the",
+     "options": {
+      "A": "Congo",
+      "B": "Orange",
+      "C": "Niger",
+      "D": "Nile"
+     },
+     "answer": "A",
+     "explanation": "Equatorial rainfall all year.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-217",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The Copperbelt is shared by",
+     "options": {
+      "A": "Nigeria and Niger",
+      "B": "Ghana and Togo",
+      "C": "Zambia and DR Congo",
+      "D": "Kenya and Uganda"
+     },
+     "answer": "C",
+     "explanation": "Copper mining.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-218",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The Gezira Scheme in Sudan produces mainly",
+     "options": {
+      "A": "cocoa",
+      "B": "rubber",
+      "C": "cotton",
+      "D": "tea"
+     },
+     "answer": "C",
+     "explanation": "Irrigated between the Blue and White Niles.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-219",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The leading producer of cocoa in the world is",
+     "options": {
+      "A": "Côte d'Ivoire",
+      "B": "Brazil",
+      "C": "Nigeria",
+      "D": "Cameroon"
+     },
+     "answer": "A",
+     "explanation": "Ghana is second.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-220",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "Gold and diamonds are mined in large quantities in",
+     "options": {
+      "A": "Niger",
+      "B": "Chad",
+      "C": "South Africa",
+      "D": "Mali only"
+     },
+     "answer": "C",
+     "explanation": "Witwatersrand.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-221",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "Tea is a major export crop of",
+     "options": {
+      "A": "Mali",
+      "B": "Niger",
+      "C": "Libya",
+      "D": "Kenya"
+     },
+     "answer": "D",
+     "explanation": "Highlands.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-222",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "Lake Volta was created by the construction of the",
+     "options": {
+      "A": "Kainji Dam",
+      "B": "Kariba Dam",
+      "C": "Akosombo Dam",
+      "D": "Aswan Dam"
+     },
+     "answer": "C",
+     "explanation": "Ghana.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-223",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Africa",
+     "q": "The Kalahari Desert is located mainly in",
+     "options": {
+      "A": "Somalia",
+      "B": "Botswana",
+      "C": "Mali",
+      "D": "Egypt"
+     },
+     "answer": "B",
+     "explanation": "Southern Africa.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-224",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "World regions",
+     "q": "The Ruhr industrial region is in",
+     "options": {
+      "A": "Britain",
+      "B": "Japan",
+      "C": "France",
+      "D": "Germany"
+     },
+     "answer": "D",
+     "explanation": "Coal and steel.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-225",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "World regions",
+     "q": "The Panama Canal links the",
+     "options": {
+      "A": "Atlantic and Indian Oceans",
+      "B": "Mediterranean and Red Sea",
+      "C": "Pacific and Indian Oceans",
+      "D": "Atlantic and Pacific Oceans"
+     },
+     "answer": "D",
+     "explanation": "Central America.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-226",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "World regions",
+     "q": "The Suez Canal links the",
+     "options": {
+      "A": "Black Sea and Caspian",
+      "B": "Red Sea and Indian Ocean",
+      "C": "Mediterranean Sea and the Red Sea",
+      "D": "Atlantic and Pacific"
+     },
+     "answer": "C",
+     "explanation": "Egypt.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-227",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "World regions",
+     "q": "The St Lawrence Seaway links the Great Lakes to the",
+     "options": {
+      "A": "Gulf of Mexico",
+      "B": "Arctic Ocean",
+      "C": "Pacific Ocean",
+      "D": "Atlantic Ocean"
+     },
+     "answer": "D",
+     "explanation": "North America.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-228",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "The number of people per square kilometre is",
+     "options": {
+      "A": "population density",
+      "B": "birth rate",
+      "C": "census",
+      "D": "population growth"
+     },
+     "answer": "A",
+     "explanation": "People ÷ area.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-229",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "An official count of people in a country is a",
+     "options": {
+      "A": "survey",
+      "B": "sample",
+      "C": "census",
+      "D": "register only"
+     },
+     "answer": "C",
+     "explanation": "Usually every 10 years.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-230",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "A country with 50 million people and an area of 250,000 km² has a density of",
+     "options": {
+      "A": "500 per km²",
+      "B": "20 per km²",
+      "C": "200 per km²",
+      "D": "50 per km²"
+     },
+     "answer": "C",
+     "explanation": "50,000,000 ÷ 250,000.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-231",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "Birth rate is expressed as the number of births per",
+     "options": {
+      "A": "100 people per year",
+      "B": "1,000 people per year",
+      "C": "10,000 people per day",
+      "D": "family"
+     },
+     "answer": "B",
+     "explanation": "Crude birth rate.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-232",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "Natural increase is",
+     "options": {
+      "A": "birth rate minus death rate",
+      "B": "death rate minus birth rate",
+      "C": "immigration minus emigration",
+      "D": "births plus deaths"
+     },
+     "answer": "A",
+     "explanation": "Excludes migration.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-233",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "A population pyramid with a broad base and narrow top indicates",
+     "options": {
+      "A": "low birth rate",
+      "B": "an ageing population",
+      "C": "high birth rate and low life expectancy",
+      "D": "zero growth"
+     },
+     "answer": "C",
+     "explanation": "Developing country.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-234",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "When the population is too large for the resources available, the area is",
+     "options": {
+      "A": "depopulated",
+      "B": "underpopulated",
+      "C": "overpopulated",
+      "D": "optimally populated"
+     },
+     "answer": "C",
+     "explanation": "Pressure on resources.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-235",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "A country whose resources can support more people than it has is",
+     "options": {
+      "A": "underpopulated",
+      "B": "optimum",
+      "C": "overpopulated",
+      "D": "densely populated"
+     },
+     "answer": "A",
+     "explanation": "Resources unused.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-236",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "The movement of people into a country to live is",
+     "options": {
+      "A": "immigration",
+      "B": "rural–urban drift",
+      "C": "transhumance",
+      "D": "emigration"
+     },
+     "answer": "A",
+     "explanation": "Coming in.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-237",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "The seasonal movement of herders and their animals between highland and lowland pastures is",
+     "options": {
+      "A": "transhumance",
+      "B": "emigration",
+      "C": "nomadism only",
+      "D": "urbanisation"
+     },
+     "answer": "A",
+     "explanation": "Seasonal migration.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-238",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "A major cause of rural–urban migration in Nigeria is",
+     "options": {
+      "A": "lower rents in cities",
+      "B": "search for jobs and amenities in cities",
+      "C": "fewer schools in cities",
+      "D": "better farmland in cities"
+     },
+     "answer": "B",
+     "explanation": "Pull factors.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-239",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "Dependency ratio compares",
+     "options": {
+      "A": "rural with urban people",
+      "B": "births with deaths",
+      "C": "dependants (young and old) with the working population",
+      "D": "men with women"
+     },
+     "answer": "C",
+     "explanation": "Burden on workers.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-240",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "A settlement where most people are engaged in farming is",
+     "options": {
+      "A": "a city",
+      "B": "a conurbation",
+      "C": "an urban settlement",
+      "D": "a rural settlement"
+     },
+     "answer": "D",
+     "explanation": "Villages.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-241",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "Houses clustered together around a central point form a",
+     "options": {
+      "A": "linear settlement",
+      "B": "nucleated settlement",
+      "C": "isolated settlement",
+      "D": "dispersed settlement"
+     },
+     "answer": "B",
+     "explanation": "Compact.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-242",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "A settlement stretched along a road or river is",
+     "options": {
+      "A": "linear",
+      "B": "nucleated",
+      "C": "dispersed",
+      "D": "circular"
+     },
+     "answer": "A",
+     "explanation": "Ribbon pattern.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-243",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "Scattered farmhouses far apart form a",
+     "options": {
+      "A": "conurbation",
+      "B": "dispersed settlement",
+      "C": "nucleated settlement",
+      "D": "linear settlement"
+     },
+     "answer": "B",
+     "explanation": "Isolated homesteads.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-244",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "A continuous built-up area formed when towns grow and merge is a",
+     "options": {
+      "A": "conurbation",
+      "B": "hamlet",
+      "C": "suburb only",
+      "D": "village"
+     },
+     "answer": "A",
+     "explanation": "e.g. Lagos metropolis.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-245",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "A major function of Abuja is",
+     "options": {
+      "A": "fishing",
+      "B": "administrative (federal capital)",
+      "C": "farming only",
+      "D": "mining"
+     },
+     "answer": "B",
+     "explanation": "Seat of government.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-246",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "Port Harcourt is important mainly as a(n)",
+     "options": {
+      "A": "mining town for tin",
+      "B": "administrative capital of Nigeria",
+      "C": "cocoa town",
+      "D": "port and oil industry centre"
+     },
+     "answer": "D",
+     "explanation": "Rivers State.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-247",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "The hinterland of a port is the",
+     "options": {
+      "A": "sea area",
+      "B": "harbour wall",
+      "C": "dock only",
+      "D": "area it serves inland"
+     },
+     "answer": "D",
+     "explanation": "Source of exports.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-248",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Settlement",
+     "q": "An urban problem in Nigerian cities is",
+     "options": {
+      "A": "shortage of people",
+      "B": "too much farmland",
+      "C": "lack of buildings",
+      "D": "slums and traffic congestion"
+     },
+     "answer": "D",
+     "explanation": "Rapid growth.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-249",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "Industries that extract raw materials from nature are",
+     "options": {
+      "A": "secondary industries",
+      "B": "primary (extractive) industries",
+      "C": "tertiary industries",
+      "D": "quaternary industries"
+     },
+     "answer": "B",
+     "explanation": "Mining, farming, fishing.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-250",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "Manufacturing is a",
+     "options": {
+      "A": "extractive industry",
+      "B": "primary industry",
+      "C": "secondary industry",
+      "D": "tertiary industry"
+     },
+     "answer": "C",
+     "explanation": "Changes raw materials.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-251",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "Banking and transport are examples of",
+     "options": {
+      "A": "primary industries",
+      "B": "tertiary industries",
+      "C": "secondary industries",
+      "D": "extractive industries"
+     },
+     "answer": "B",
+     "explanation": "Services.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-252",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "Cement factories are usually located near",
+     "options": {
+      "A": "coal mines",
+      "B": "oil wells",
+      "C": "limestone deposits",
+      "D": "rivers only"
+     },
+     "answer": "C",
+     "explanation": "Bulky, weight-losing raw material.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-253",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "Industries that lose weight during processing tend to locate near",
+     "options": {
+      "A": "raw materials",
+      "B": "the market",
+      "C": "the coast",
+      "D": "the city centre only"
+     },
+     "answer": "A",
+     "explanation": "Reduce transport cost.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-254",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "Bread making is usually located near the",
+     "options": {
+      "A": "market",
+      "B": "power station",
+      "C": "raw materials",
+      "D": "port"
+     },
+     "answer": "A",
+     "explanation": "Perishable product.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-255",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "The concentration of related industries in one area is",
+     "options": {
+      "A": "dispersal",
+      "B": "primary production",
+      "C": "decentralisation",
+      "D": "agglomeration"
+     },
+     "answer": "D",
+     "explanation": "Shared services.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-256",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industry",
+     "q": "A major problem of manufacturing in Nigeria is",
+     "options": {
+      "A": "lack of markets",
+      "B": "too much electricity",
+      "C": "erratic power supply",
+      "D": "low population"
+     },
+     "answer": "C",
+     "explanation": "High costs.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-257",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Power",
+     "q": "Electricity generated from falling water is",
+     "options": {
+      "A": "solar power",
+      "B": "nuclear power",
+      "C": "thermal power",
+      "D": "hydroelectric power"
+     },
+     "answer": "D",
+     "explanation": "Dams.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-258",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Power",
+     "q": "A thermal power station burns",
+     "options": {
+      "A": "coal, gas or oil",
+      "B": "sunlight",
+      "C": "wind",
+      "D": "water"
+     },
+     "answer": "A",
+     "explanation": "Steam turbines.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-259",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Power",
+     "q": "Egbin power station in Lagos State uses mainly",
+     "options": {
+      "A": "natural gas",
+      "B": "falling water",
+      "C": "coal",
+      "D": "wind"
+     },
+     "answer": "A",
+     "explanation": "Thermal plant.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-260",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "The most common mode of transport in Nigeria is",
+     "options": {
+      "A": "rail",
+      "B": "road",
+      "C": "air",
+      "D": "pipeline"
+     },
+     "answer": "B",
+     "explanation": "Widest network.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "geo-261",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "The cheapest mode of transport for bulky goods over long distances is",
+     "options": {
+      "A": "road transport",
+      "B": "air transport",
+      "C": "water transport",
+      "D": "pipeline for solids"
+     },
+     "answer": "C",
+     "explanation": "Large loads.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-262",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "The fastest mode of transport over long distances is",
+     "options": {
+      "A": "road",
+      "B": "air",
+      "C": "water",
+      "D": "rail"
+     },
+     "answer": "B",
+     "explanation": "Expensive.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-263",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "Petroleum products are transported most cheaply over land by",
+     "options": {
+      "A": "lorry",
+      "B": "rail only",
+      "C": "air",
+      "D": "pipeline"
+     },
+     "answer": "D",
+     "explanation": "Continuous flow.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-264",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "A disadvantage of air transport is that it",
+     "options": {
+      "A": "is expensive and carries small loads",
+      "B": "cannot cross oceans",
+      "C": "is very slow",
+      "D": "needs no airports"
+     },
+     "answer": "A",
+     "explanation": "High cost.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-265",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "A major problem of inland water transport in Nigeria is",
+     "options": {
+      "A": "seasonal low water levels and sandbanks",
+      "B": "too many ports",
+      "C": "lack of rivers",
+      "D": "deep water everywhere"
+     },
+     "answer": "A",
+     "explanation": "Shallow in dry season.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-266",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "The Lagos–Ibadan standard gauge railway is an example of",
+     "options": {
+      "A": "pipeline transport",
+      "B": "modernisation of rail transport",
+      "C": "air transport",
+      "D": "inland water transport"
+     },
+     "answer": "B",
+     "explanation": "Standard gauge.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-267",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Transport",
+     "q": "The Trans-Sahara highway links",
+     "options": {
+      "A": "Dakar and Nairobi",
+      "B": "Lagos and Cairo",
+      "C": "Accra and Cape Town",
+      "D": "Lagos and Algiers"
+     },
+     "answer": "D",
+     "explanation": "Trans-African highway.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-268",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trade",
+     "q": "Trade between countries is",
+     "options": {
+      "A": "wholesale trade",
+      "B": "internal trade",
+      "C": "international trade",
+      "D": "retail trade"
+     },
+     "answer": "C",
+     "explanation": "Imports and exports.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-269",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trade",
+     "q": "Nigeria's main export is",
+     "options": {
+      "A": "crude oil",
+      "B": "groundnut",
+      "C": "tin",
+      "D": "cocoa"
+     },
+     "answer": "A",
+     "explanation": "Over 80% of export earnings.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-270",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trade",
+     "q": "The organisation that promotes trade among West African countries is",
+     "options": {
+      "A": "NAFTA",
+      "B": "ECOWAS",
+      "C": "EU",
+      "D": "OPEC"
+     },
+     "answer": "B",
+     "explanation": "Formed 1975.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-271",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trade",
+     "q": "ECOWAS was established in",
+     "options": {
+      "A": "1960",
+      "B": "1963",
+      "C": "1975",
+      "D": "1999"
+     },
+     "answer": "C",
+     "explanation": "Treaty of Lagos.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-272",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Trade",
+     "q": "The African Continental Free Trade Area aims to",
+     "options": {
+      "A": "create a single market for Africa",
+      "B": "issue one currency immediately",
+      "C": "build railways only",
+      "D": "fix oil prices"
+     },
+     "answer": "A",
+     "explanation": "AfCFTA.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-273",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "The cutting down of forests without replanting is",
+     "options": {
+      "A": "afforestation",
+      "B": "deforestation",
+      "C": "reforestation",
+      "D": "conservation"
+     },
+     "answer": "B",
+     "explanation": "Loss of forest.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-274",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "A major environmental problem in northern Nigeria is",
+     "options": {
+      "A": "gully erosion only",
+      "B": "mangrove loss",
+      "C": "desertification",
+      "D": "coastal erosion"
+     },
+     "answer": "C",
+     "explanation": "Sahel.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-275",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Oil spillage is a major environmental problem in the",
+     "options": {
+      "A": "Chad Basin",
+      "B": "Niger Delta",
+      "C": "Sokoto Plains",
+      "D": "Jos Plateau"
+     },
+     "answer": "B",
+     "explanation": "Pollution of water and land.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-276",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Gas flaring in the Niger Delta mainly causes",
+     "options": {
+      "A": "soil formation",
+      "B": "earthquakes",
+      "C": "air pollution and acid rain",
+      "D": "desertification"
+     },
+     "answer": "C",
+     "explanation": "Burning gas.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-277",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "The increase in the Earth's temperature due to greenhouse gases is",
+     "options": {
+      "A": "ozone formation",
+      "B": "global warming",
+      "C": "weathering",
+      "D": "desertification"
+     },
+     "answer": "B",
+     "explanation": "Carbon dioxide and methane.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-278",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "The main greenhouse gas from burning fossil fuels is",
+     "options": {
+      "A": "carbon dioxide",
+      "B": "oxygen",
+      "C": "nitrogen",
+      "D": "argon"
+     },
+     "answer": "A",
+     "explanation": "CO₂.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-279",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "The Great Green Wall project aims to",
+     "options": {
+      "A": "stop the spread of the Sahara by planting trees",
+      "B": "protect the coast",
+      "C": "build a wall against floods",
+      "D": "increase oil production"
+     },
+     "answer": "A",
+     "explanation": "Across the Sahel.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-280",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Flooding in Nigerian cities is made worse by",
+     "options": {
+      "A": "good drainage",
+      "B": "blocked drains and building on floodplains",
+      "C": "low rainfall",
+      "D": "afforestation"
+     },
+     "answer": "B",
+     "explanation": "Poor planning.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-281",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Planting trees where there were none before is",
+     "options": {
+      "A": "lumbering",
+      "B": "reforestation",
+      "C": "afforestation",
+      "D": "deforestation"
+     },
+     "answer": "C",
+     "explanation": "New forests.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-282",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "GIS",
+     "q": "GIS stands for",
+     "options": {
+      "A": "General Information Service",
+      "B": "Global Imaging Satellite",
+      "C": "Geographic Information System",
+      "D": "Geological Inspection Survey"
+     },
+     "answer": "C",
+     "explanation": "Computer mapping.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-283",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "GIS",
+     "q": "Collecting information about the Earth from satellites without contact is",
+     "options": {
+      "A": "remote sensing",
+      "B": "interviewing",
+      "C": "census",
+      "D": "ground survey"
+     },
+     "answer": "A",
+     "explanation": "Satellite imagery.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-284",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "GIS",
+     "q": "In GIS, data stored as points, lines and polygons is",
+     "options": {
+      "A": "vector data",
+      "B": "attribute data only",
+      "C": "metadata",
+      "D": "raster data"
+     },
+     "answer": "A",
+     "explanation": "Raster uses cells.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-285",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "GIS",
+     "q": "A GIS component that refers to the computer, scanner and printer is",
+     "options": {
+      "A": "data",
+      "B": "software",
+      "C": "hardware",
+      "D": "people"
+     },
+     "answer": "C",
+     "explanation": "Physical parts.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-286",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "GIS",
+     "q": "A use of GIS is",
+     "options": {
+      "A": "measuring rainfall directly",
+      "B": "treating patients",
+      "C": "cooking food",
+      "D": "mapping the spread of diseases"
+     },
+     "answer": "D",
+     "explanation": "Spatial analysis.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-287",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "GIS",
+     "q": "GPS is used mainly to",
+     "options": {
+      "A": "draw contours manually",
+      "B": "count population",
+      "C": "measure temperature",
+      "D": "determine exact location"
+     },
+     "answer": "D",
+     "explanation": "Global Positioning System.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-288",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistical maps",
+     "q": "A map that uses dots to show the distribution of items is a",
+     "options": {
+      "A": "dot map",
+      "B": "isoline map",
+      "C": "flow map",
+      "D": "choropleth map"
+     },
+     "answer": "A",
+     "explanation": "Each dot is a quantity.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "geo-289",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistical maps",
+     "q": "A map that uses different shades for different densities is a",
+     "options": {
+      "A": "flow map",
+      "B": "choropleth map",
+      "C": "proportional circle map",
+      "D": "dot map"
+     },
+     "answer": "B",
+     "explanation": "Shading by area.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-290",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistical maps",
+     "q": "A map that shows the movement and volume of traffic with lines of varying thickness is a",
+     "options": {
+      "A": "flow map",
+      "B": "isopleth",
+      "C": "dot map",
+      "D": "choropleth"
+     },
+     "answer": "A",
+     "explanation": "Width = volume.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-291",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistical maps",
+     "q": "A divided circle that shows parts of a whole is a",
+     "options": {
+      "A": "pie chart",
+      "B": "bar graph",
+      "C": "line graph",
+      "D": "histogram"
+     },
+     "answer": "A",
+     "explanation": "Angles add to 360°.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "geo-292",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Statistical maps",
+     "q": "In a pie chart, cocoa forms 25% of exports. Its angle is",
+     "options": {
+      "A": "120°",
+      "B": "25°",
+      "C": "90°",
+      "D": "45°"
+     },
+     "answer": "C",
+     "explanation": "25% × 360°.",
+     "style": "waec",
+     "difficulty": "hard"
+    }
+   ]
   }
  ]
 }

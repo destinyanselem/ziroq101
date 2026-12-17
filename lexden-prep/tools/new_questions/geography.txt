@@ -1,0 +1,293 @@
+# topic | level | exams (ALL or WN) | question || correct || wrong | wrong | wrong || explanation
+The Earth | easy | ALL | The Earth's shape is best described as || an oblate spheroid || a perfect sphere | a flat disc | a cube || Flattened at the poles.
+The Earth | easy | ALL | The planet nearest to the Sun is || Mercury || Venus | Earth | Mars || First planet.
+The Earth | easy | ALL | The largest planet in the solar system is || Jupiter || Saturn | Neptune | Earth || A gas giant.
+The Earth | medium | ALL | The planet known as the "red planet" is || Mars || Venus | Jupiter | Mercury || Iron oxide on its surface.
+The Earth | medium | ALL | The Earth's only natural satellite is the || Moon || Sun | Mars | Venus || It causes tides.
+The Earth | medium | ALL | Evidence that the Earth is spherical includes || the circular shadow on the Moon during a lunar eclipse || the flat horizon | the rising of the Moon | the presence of oceans || Only a sphere casts a round shadow every time.
+The Earth | medium | ALL | The Earth rotates from || west to east || east to west | north to south | south to north || So the Sun appears to rise in the east.
+The Earth | medium | ALL | The Earth completes one revolution round the Sun in about || 365¼ days || 24 hours | 30 days | 29½ days || One year.
+The Earth | medium | ALL | Which of these is caused by the rotation of the Earth? || day and night || seasons | leap year | perihelion || Spinning on its axis.
+The Earth | medium | ALL | Which of these is caused by the revolution of the Earth? || seasons || day and night | deflection of winds | sunrise || Plus the tilt of the axis.
+The Earth | hard | ALL | The Earth's axis is inclined to the plane of its orbit at || 66½° || 23½° | 90° | 45° || Tilted 23½° from the vertical.
+The Earth | hard | ALL | The deflection of winds to the right in the northern hemisphere is due to || the Coriolis force || gravity | revolution | the Moon || Caused by rotation.
+The Earth | hard | ALL | On 21 March and 23 September, the overhead Sun is at the || Equator || Tropic of Cancer | Tropic of Capricorn | Arctic Circle || Equinoxes: equal day and night.
+The Earth | hard | ALL | The Earth is nearest to the Sun on about 3 January, a position called || perihelion || aphelion | equinox | solstice || Aphelion is farthest (4 July).
+The Earth | hard | ALL | The longest day in the southern hemisphere occurs on || 22 December || 21 June | 21 March | 23 September || Southern summer solstice.
+The Earth | medium | WN | An eclipse of the Sun occurs when the || Moon comes between the Sun and the Earth || Earth comes between the Sun and the Moon | Sun comes between the Earth and the Moon | Moon is full || Solar eclipse.
+The Earth | hard | WN | Spring tides occur when || the Sun, Moon and Earth are in a straight line || the Sun and Moon are at right angles | the Moon is in its first quarter only | there is no Moon || Highest high tides.
+Latitude and longitude | easy | ALL | The Equator is on latitude || 0° || 90° | 23½°N | 180° || Divides the Earth into two hemispheres.
+Latitude and longitude | easy | ALL | The Prime Meridian passes through || Greenwich || Lagos | Paris | New York || Longitude 0°.
+Latitude and longitude | medium | ALL | Lines of longitude are also called || meridians || parallels | isobars | tropics || They meet at the poles.
+Latitude and longitude | medium | ALL | The Tropic of Cancer is on latitude || 23½°N || 23½°S | 66½°N | 0° || Northern tropic.
+Latitude and longitude | medium | ALL | The Arctic Circle is on latitude || 66½°N || 66½°S | 23½°N | 90°N || Land of the midnight Sun.
+Latitude and longitude | medium | ALL | A difference of 15° of longitude equals a time difference of || 1 hour || 4 minutes | 15 minutes | 24 hours || 360° ÷ 24.
+Latitude and longitude | hard | ALL | When it is 12 noon at Greenwich, the time at a place on 60°E is || 4:00 p.m. || 8:00 a.m. | 1:00 p.m. | 6:00 p.m. || 60 × 4 = 240 min ahead.
+Latitude and longitude | hard | ALL | When it is 12 noon at Greenwich, the time at a place on 45°W is || 9:00 a.m. || 3:00 p.m. | 11:15 a.m. | 12:45 p.m. || 45 × 4 = 180 min behind.
+Latitude and longitude | hard | ALL | Town A is on 30°E and town B is on 15°W. When it is 2:00 p.m. at A, the time at B is || 11:00 a.m. || 5:00 p.m. | 1:00 p.m. | 12:00 noon || 45° difference = 3 hours; B is west.
+Latitude and longitude | hard | ALL | The local time of a town is 4 hours ahead of Greenwich. Its longitude is || 60°E || 60°W | 4°E | 40°E || 4 × 15°.
+Latitude and longitude | hard | ALL | A traveller crossing the International Date Line from east to west || adds a day to the date || repeats a day | changes nothing | loses one hour || Going west skips a day.
+Latitude and longitude | medium | WN | The International Date Line roughly follows longitude || 180° || 0° | 90°E | 90°W || Opposite Greenwich.
+Map reading | easy | ALL | The ratio of map distance to ground distance is the || scale || bearing | contour | grid || Shows reduction.
+Map reading | easy | ALL | The scale written as 1:50,000 is a || representative fraction || statement scale | linear scale | bearing || RF.
+Map reading | medium | ALL | A scale of 1:50,000 means 1 cm on the map represents || 0.5 km || 5 km | 50 km | 50 m || 50,000 cm = 500 m.
+Map reading | medium | ALL | On a map of scale 1:100,000, a distance of 7 cm represents || 7 km || 70 km | 0.7 km | 700 km || 1 cm = 1 km.
+Map reading | medium | ALL | The statement "1 cm represents 2 km" written as an RF is || 1:200,000 || 1:20,000 | 1:2,000 | 1:2,000,000 || 2 km = 200,000 cm.
+Map reading | medium | ALL | Which scale shows the greatest detail? || 1:10,000 || 1:50,000 | 1:250,000 | 1:1,000,000 || Largest scale.
+Map reading | hard | ALL | A square plot measures 2 cm by 2 cm on a map of scale 1:50,000. Its area on the ground is || 1 km² || 4 km² | 2 km² | 0.5 km² || Each side is 1 km.
+Map reading | hard | ALL | A rectangle measures 4 cm × 3 cm on a 1:25,000 map. Its ground area is || 0.75 km² || 3 km² | 12 km² | 1.5 km² || 1 km × 0.75 km.
+Map reading | medium | ALL | Bearings are measured || clockwise from north || anticlockwise from north | clockwise from south | from east || Three-figure bearings.
+Map reading | medium | ALL | The bearing of south-west is || 225° || 135° | 315° | 045° || Halfway between 180° and 270°.
+Map reading | hard | ALL | The back bearing of 135° is || 315° || 045° | 225° | 135° || Add 180°.
+Map reading | hard | ALL | The bearing of A from B is 300°. The bearing of B from A is || 120° || 060° | 240° | 300° || 300 − 180.
+Map reading | medium | ALL | In a six-figure grid reference, the first three figures are the || eastings || northings | spot heights | bearings || Along the corridor first.
+Map reading | medium | ALL | Lines on a map joining places of equal height are || contours || isobars | isohyets | isotherms || Relief lines.
+Map reading | medium | ALL | Closely spaced contours indicate a || steep slope || gentle slope | plain | plateau top || Rapid height change.
+Map reading | hard | ALL | A slope whose contours are close at the top and wide apart at the bottom is || concave || convex | uniform | stepped || Steep upper slope.
+Map reading | hard | ALL | V-shaped contours pointing towards higher ground show a || valley || spur | ridge | col || Spurs point downhill.
+Map reading | hard | ALL | A low point or saddle between two hills is a || col || spur | knoll | escarpment || Often used by roads.
+Map reading | hard | ALL | A highland with one steep slope and one gentle slope is || an escarpment (cuesta) || a plateau | a conical hill | a col || Scarp and dip slopes.
+Map reading | hard | ALL | The gradient between two points 3 km apart differing in height by 150 m is || 1 in 20 || 1 in 2 | 1 in 200 | 1 in 50 || 150 : 3,000.
+Map reading | medium | ALL | A point on a map with its exact height written beside it is a || spot height || contour | trigonometrical station | bench mark only || A dot and number.
+Map reading | hard | WN | Showing relief by drawing short lines in the direction of the slope is || hachuring || layer tinting | hill shading | contouring || Thicker lines on steeper slopes.
+Map reading | hard | WN | Two points are intervisible when || no higher ground lies between them || they are on the same contour | they are 1 km apart | they are on a river || Checked with a cross-section.
+Map reading | medium | WN | The vertical interval between contours is the || contour interval || scale | gradient | bearing || e.g. 50 m.
+Structure of the Earth | easy | ALL | The outermost layer of the Earth is the || crust || mantle | core | nife || Thinnest layer.
+Structure of the Earth | medium | ALL | The crust under the oceans is made mainly of || sima (silica and magnesium) || sial | nife | granite only || Heavier than sial.
+Structure of the Earth | medium | ALL | The core of the Earth is made mainly of || nickel and iron || silica and aluminium | silica and magnesium | carbon || Nife.
+Structure of the Earth | hard | ALL | The boundary between the crust and the mantle is the || Mohorovičić discontinuity (Moho) || Gutenberg discontinuity | Equator | asthenosphere || Gutenberg separates mantle and core.
+Rocks | easy | ALL | Rocks formed from cooled molten magma are || igneous rocks || sedimentary rocks | metamorphic rocks | organic rocks || Fire rocks.
+Rocks | medium | ALL | Granite is an example of || an intrusive igneous rock || a sedimentary rock | an extrusive igneous rock | a metamorphic rock || Coarse crystals.
+Rocks | medium | ALL | Basalt is an example of || an extrusive igneous rock || an intrusive igneous rock | a sedimentary rock | a metamorphic rock || Fine-grained lava rock.
+Rocks | medium | ALL | Slate is formed by the metamorphism of || shale || limestone | sandstone | granite || Clay rock.
+Rocks | medium | ALL | Coal is an example of || an organically formed sedimentary rock || an igneous rock | a metamorphic rock | a volcanic rock || From plant remains.
+Rocks | medium | ALL | Quartzite is formed from || sandstone || shale | limestone | basalt || Metamorphism.
+Rocks | hard | ALL | Limestone is chemically composed mainly of || calcium carbonate || silica | iron oxide | sodium chloride || CaCO₃.
+Rocks | hard | ALL | Gneiss is formed by the metamorphism of || granite || sandstone | limestone | coal || Banded rock.
+Rocks | hard | ALL | Rocks that have fossils and are arranged in layers are || sedimentary rocks || igneous rocks | metamorphic rocks | volcanic rocks || Strata.
+Rocks | hard | WN | Rocks of the Basement Complex in Nigeria are mainly || igneous and metamorphic || sedimentary only | volcanic only | organic || Oldest rocks.
+Rocks | hard | WN | Olumo Rock in Abeokuta is an example of || an inselberg (granite dome) || a sand dune | a volcano | a rift valley || Residual hill.
+Earth movements | easy | ALL | The up-fold of a rock layer is a || anticline || syncline | fault | rift || Arch shape.
+Earth movements | medium | ALL | The down-fold of a rock layer is a || syncline || anticline | horst | dyke || Trough shape.
+Earth movements | medium | ALL | Fold mountains are formed by || compressional forces || tensional forces | wind erosion | deposition || e.g. the Alps.
+Earth movements | medium | ALL | An example of fold mountains is the || Atlas Mountains || Jos Plateau | Ruwenzori | Kilimanjaro || North-west Africa.
+Earth movements | medium | ALL | A crack in the crust along which rocks have moved is a || fault || fold | dyke | sill || Caused by tension or compression.
+Earth movements | hard | ALL | A block of land raised between two parallel faults is a || horst (block mountain) || rift valley | syncline | anticline || e.g. Ruwenzori.
+Earth movements | hard | ALL | A rift valley is formed when || land sinks between two parallel faults || land rises between two faults | rock folds upward | a river cuts deeply || Graben.
+Earth movements | hard | ALL | The point on the surface directly above the origin of an earthquake is the || epicentre || focus | crater | vent || Focus is underground.
+Earth movements | hard | ALL | The instrument for recording earthquakes is the || seismograph || barograph | thermograph | hygrometer || Seismic waves.
+Earth movements | hard | ALL | The scale for measuring earthquake magnitude is the || Richter scale || Beaufort scale | Mohs scale | Fahrenheit scale || Beaufort measures wind.
+Volcanism | medium | ALL | A vertical sheet of igneous rock cutting across rock layers is a || dyke || sill | batholith | laccolith || Sill is horizontal.
+Volcanism | medium | ALL | A horizontal sheet of igneous rock between layers is a || sill || dyke | crater | batholith || Lies along bedding planes.
+Volcanism | hard | ALL | A large dome-shaped intrusion that pushes up overlying rocks is a || laccolith || dyke | sill | lopolith || Mushroom-shaped.
+Volcanism | hard | ALL | A very large depression formed by the collapse of a volcanic cone is a || caldera || crater | vent | geyser || Bigger than a crater.
+Volcanism | medium | ALL | A volcano that has erupted in recent times is || active || dormant | extinct | intrusive || e.g. Mount Cameroon.
+Volcanism | hard | ALL | A hot spring that throws out jets of water and steam at intervals is a || geyser || caldera | fumarole | crater lake || e.g. Old Faithful.
+Volcanism | hard | WN | Kilimanjaro is an example of a || dormant volcano || fold mountain | block mountain | residual hill || Highest in Africa.
+Weathering | easy | ALL | The breakdown of rocks in their original place is || weathering || erosion | deposition | transportation || No movement.
+Weathering | medium | ALL | Exfoliation (onion weathering) is caused mainly by || alternate heating and cooling || plant roots | carbonic acid | glaciers || Desert areas.
+Weathering | medium | ALL | Limestone is weathered mainly by || carbonation || exfoliation | frost action | hydration only || Rainwater with CO₂.
+Weathering | hard | ALL | Weathering is fastest in the || hot wet tropics || cold deserts | polar regions | temperate grasslands || Chemical weathering needs heat and water.
+Weathering | hard | WN | Underground features of limestone areas include || stalactites and stalagmites || sand dunes | oxbow lakes | deltas || Karst landscape.
+Rivers | easy | ALL | The place where a river begins is its || source || mouth | delta | confluence || Often in highlands.
+Rivers | easy | ALL | The point where two rivers meet is a || confluence || source | tributary | distributary || e.g. Lokoja.
+Rivers | medium | ALL | A smaller river that flows into a main river is a || tributary || distributary | estuary | meander || Distributaries flow out.
+Rivers | medium | ALL | The area drained by a river and its tributaries is the || drainage basin || watershed | delta | floodplain || Catchment.
+Rivers | medium | ALL | The high land separating two drainage basins is the || watershed (divide) || confluence | col | floodplain || Water divide.
+Rivers | medium | ALL | Waterfalls are features of the || youthful stage of a river || old stage | mature stage only | delta || Steep gradient.
+Rivers | medium | ALL | A V-shaped valley is formed mainly by || vertical erosion in the youthful stage || lateral erosion | deposition | glaciation || Downcutting.
+Rivers | medium | ALL | The bending of a river across its floodplain is a || meander || levee | delta | gorge || Loops.
+Rivers | hard | ALL | Raised banks built by deposition along a river in its old stage are || levees || spurs | terraces | gorges || Built during floods.
+Rivers | hard | ALL | The process in which particles bounce along the riverbed is || saltation || traction | suspension | solution || Bouncing.
+Rivers | hard | ALL | The wearing down of the load itself as particles collide is || attrition || abrasion | hydraulic action | corrosion || Load gets smaller and rounder.
+Rivers | hard | ALL | A delta is likely to form where || a river carries much load into a calm sea || the sea has strong currents | the river has little load | the coast is rocky and deep || Deposition exceeds removal.
+Rivers | hard | ALL | The Niger Delta is an example of a(n) || arcuate delta || bird's-foot delta | estuarine delta | cuspate delta || Fan-shaped.
+Rivers | hard | ALL | The Mississippi Delta is an example of a || bird's-foot delta || arcuate delta | estuary | cuspate delta || Long distributaries.
+Rivers | medium | WN | A river that has cut back into another river's basin and captured its water shows || river capture || meandering | braiding | rejuvenation || Piracy.
+Rivers | hard | WN | A funnel-shaped river mouth where tides enter is a(n) || estuary || delta | lagoon | levee || e.g. Thames estuary.
+Coastal landforms | medium | ALL | A steep rock face along the coast is a || cliff || beach | spit | lagoon || Wave erosion.
+Coastal landforms | medium | ALL | An isolated pillar of rock left in the sea after erosion is a || stack || arch | spit | bar || Arch collapses.
+Coastal landforms | medium | ALL | A narrow ridge of sand attached to land at one end and extending into the sea is a || spit || bar | stack | cliff || Longshore drift.
+Coastal landforms | hard | ALL | A stretch of water cut off from the sea by a sand bar is a || lagoon || estuary | bay | creek || e.g. Lagos Lagoon.
+Coastal landforms | hard | ALL | The movement of sand along the coast by waves is || longshore drift || attrition | upwelling | swash only || Oblique waves.
+Coastal landforms | hard | WN | A wave that moves material up the beach is the || swash || backwash | rip current | tsunami || Backwash returns.
+Deserts | medium | ALL | Wind erosion by sand particles blasting rocks is || abrasion || deflation | attrition | solution || Sand-blasting.
+Deserts | medium | ALL | The removal of loose sand and dust by wind is || deflation || abrasion | saltation | hydration || Forms depressions.
+Deserts | hard | ALL | A longitudinal sand dune parallel to the wind is a || seif || barchan | yardang | zeugen || Sword-like.
+Deserts | hard | ALL | A dry river valley in the desert is a || wadi || oasis | playa | mesa || Flows after rain.
+Deserts | hard | ALL | A rock pedestal undercut by wind abrasion is a || mushroom rock (pedestal rock) || inselberg | mesa | butte || Narrow base.
+Deserts | hard | WN | An area in the desert where underground water reaches the surface is a(n) || oasis || wadi | playa | erg || Supports settlements.
+Glaciation | medium | ALL | A large mass of moving ice is a || glacier || iceberg | moraine | fjord || Moves slowly downhill.
+Glaciation | hard | ALL | Material deposited by a glacier is called || moraine || alluvium | loess | laterite || Till.
+Glaciation | hard | ALL | A U-shaped valley is formed by || glacial erosion || river erosion | wind erosion | faulting || Ice widens the valley.
+Glaciation | hard | WN | A drowned glaciated valley along a coast is a || fjord || ria | lagoon | estuary || e.g. Norway.
+Weather | easy | ALL | The condition of the atmosphere at a place over a short time is || weather || climate | season | vegetation || Day-to-day.
+Weather | easy | ALL | The average weather conditions of a place over about 35 years is || climate || weather | season | humidity || Long-term.
+Weather | easy | ALL | Rainfall is measured with a || rain gauge || barometer | anemometer | hygrometer || Collects rain.
+Weather | medium | ALL | Atmospheric pressure is measured with a || barometer || thermometer | wind vane | rain gauge || Millibars.
+Weather | medium | ALL | Wind speed is measured with a(n) || anemometer || wind vane | barometer | hygrometer || Rotating cups.
+Weather | medium | ALL | Wind direction is shown by a || wind vane || anemometer | barometer | thermometer || Points to where wind comes from.
+Weather | medium | ALL | The box in which thermometers are kept at a weather station is the || Stevenson screen || rain gauge | Campbell–Stokes recorder | barograph || Louvred white box.
+Weather | medium | ALL | Sunshine duration is measured with the || Campbell–Stokes sunshine recorder || anemometer | hygrometer | barometer || Glass ball burns a card.
+Weather | hard | ALL | Six's thermometer records || maximum and minimum temperatures || humidity | pressure | rainfall || U-shaped with indices.
+Weather | hard | ALL | A wind is named after the || direction from which it blows || direction to which it blows | speed | temperature || A west wind blows from the west.
+Weather | medium | ALL | Lines on a map joining places of equal temperature are || isotherms || isobars | isohyets | isohels || Temperature.
+Weather | medium | ALL | Lines joining places of equal rainfall are || isohyets || isotherms | isobars | isoneph || Rainfall.
+Weather | hard | ALL | Lines joining places with equal sunshine are || isohels || isohyets | isonephs | isotherms || Sunshine.
+Weather | hard | ALL | The scale used to estimate wind force is the || Beaufort scale || Richter scale | Celsius scale | Mohs scale || 0–12.
+Weather | hard | ALL | The mean monthly temperatures of a town range from 21 °C to 29 °C. The annual range is || 8 °C || 25 °C | 50 °C | 4 °C || 29 − 21.
+Weather | hard | ALL | Temperature at sea level is 30 °C. At about 6.5 °C per 1,000 m, the temperature at 2,000 m is about || 17 °C || 23.5 °C | 13 °C | 36.5 °C || 30 − 13.
+Weather | hard | WN | The amount of water vapour in the air compared with the maximum it can hold is || relative humidity || absolute humidity | dew point | precipitation || Percentage.
+Weather | hard | WN | The temperature at which air becomes saturated is the || dew point || freezing point | boiling point | lapse rate || Condensation begins.
+Climate | medium | ALL | Rainfall caused by intense heating of the ground and rising air is || convectional rainfall || relief rainfall | frontal rainfall | cyclonic rainfall || Afternoon thunderstorms.
+Climate | medium | ALL | The dry side of a mountain that receives little rain is the || rain shadow (leeward side) || windward side | crater | valley floor || Descending air warms.
+Climate | medium | ALL | Frontal rainfall is common in || temperate regions || equatorial regions | hot deserts | the Sahel || Warm and cold fronts.
+Climate | medium | ALL | Temperature generally decreases with || increase in altitude || decrease in altitude | nearness to the Equator | increase in humidity || Lapse rate.
+Climate | hard | ALL | Coastal areas have a smaller annual temperature range than inland areas because of || the moderating influence of the sea || higher altitude | more sunshine | less rainfall || Maritime effect.
+Climate | hard | ALL | A warm ocean current tends to make coastal areas || warmer and wetter || colder and drier | windless | desert-like || e.g. North Atlantic Drift.
+Climate | hard | ALL | The cold Benguela current contributes to the formation of the || Namib Desert || Sahara Desert | Kalahari only | Gobi Desert || Cold currents cause dry coasts.
+Climate | hard | ALL | The Canary current is a || cold current off north-west Africa || warm current off East Africa | warm current in the Gulf of Guinea | cold current in the Indian Ocean || Linked to dry Saharan coast.
+Climate | hard | WN | The belt of calm and low pressure near the Equator is the || doldrums || horse latitudes | westerlies | trade winds || Rising air.
+Climate | hard | WN | Winds blowing from the subtropical high pressure belt towards the Equator are the || trade winds || westerlies | polar easterlies | monsoons only || North-east and south-east trades.
+Climate regions | medium | ALL | The equatorial climate is characterised by || high temperatures and rain throughout the year || cold winters | a long dry season | very low humidity || Double rainfall maxima.
+Climate regions | medium | ALL | The Mediterranean climate has || hot dry summers and mild wet winters || rain all year | cold dry winters | monsoon rains || Western margins 30°–40°.
+Climate regions | hard | ALL | The climate with a large daily range of temperature and very little rainfall is the || hot desert climate || equatorial climate | monsoon climate | Mediterranean climate || Clear skies.
+Climate regions | hard | ALL | The monsoon climate is best developed in || South and South-East Asia || West Africa only | Europe | South America || Seasonal reversal of winds.
+Climate regions | hard | WN | The tundra climate is found mainly || north of the Arctic Circle || at the Equator | in the Sahara | in the Mediterranean || Very cold.
+Vegetation | easy | ALL | The vegetation of tall grasses with scattered trees is || savanna || rainforest | tundra | taiga || Tropical grassland.
+Vegetation | medium | ALL | Mahogany, iroko and obeche are found in the || tropical rainforest || savanna | desert | tundra || Hardwoods.
+Vegetation | medium | ALL | The baobab tree is typical of the || savanna || rainforest | mangrove swamp | tundra || Stores water in its trunk.
+Vegetation | medium | ALL | Mangrove trees have || stilt (prop) roots and breathing roots || buttress roots only | no roots | waxy needles || Salty swamps.
+Vegetation | medium | ALL | The coniferous forest of cool temperate lands is also called the || taiga || steppe | pampas | savanna || Softwoods.
+Vegetation | hard | ALL | The temperate grasslands of South America are the || pampas || prairies | steppes | veld || Argentina.
+Vegetation | hard | ALL | The temperate grasslands of North America are the || prairies || pampas | downs | veld || Wheat belt.
+Vegetation | hard | ALL | The temperate grasslands of South Africa are the || veld || steppes | pampas | llanos || Highveld.
+Vegetation | hard | ALL | Coniferous trees are adapted to cold climates by having || needle-shaped leaves and a conical shape || broad leaves | buttress roots | fleshy stems || Shed snow; reduce water loss.
+Vegetation | hard | WN | Trees in the tropical rainforest have buttress roots mainly for || support || storing water | breathing | absorbing salt || Shallow soils.
+Soils | medium | ALL | The soil type common in tropical areas with heavy rainfall is || laterite (latosol) || podzol | chernozem | tundra soil || Red, leached.
+Soils | hard | ALL | The very fertile black soil of temperate grasslands is || chernozem || laterite | podzol | loess || Rich in humus.
+Soils | hard | WN | Fine wind-blown dust deposited as fertile soil is || loess || laterite | moraine | alluvium || e.g. northern China.
+Oceans | medium | ALL | The largest ocean is the || Pacific Ocean || Atlantic Ocean | Indian Ocean | Arctic Ocean || Covers a third of the Earth.
+Oceans | medium | ALL | The regular rise and fall of the sea level is || tides || waves | currents | tsunamis || Moon's pull.
+Oceans | hard | ALL | The gently sloping sea floor near the coast is the || continental shelf || continental slope | ocean deep | abyssal plain || Rich fishing grounds.
+Oceans | hard | ALL | Rich fishing grounds are found on continental shelves mainly because || shallow water allows plankton to grow || water is very deep | there are no currents | water is always warm || Sunlight reaches the bottom.
+Oceans | hard | WN | The Grand Banks of Newfoundland are rich fishing grounds because of the meeting of the || warm Gulf Stream and cold Labrador current || Benguela and Canary currents | Guinea and Benguela currents | Kuroshio and Oyashio currents || Mixing favours plankton.
+Oceans | hard | WN | A huge sea wave caused by an undersea earthquake is a || tsunami || tide | swell | backwash || Seismic sea wave.
+Nigeria | easy | ALL | Nigeria is bounded on the west by || Benin Republic || Cameroon | Chad | Niger || Western neighbour.
+Nigeria | easy | ALL | Nigeria is bounded on the east by || Cameroon || Benin | Togo | Ghana || Eastern neighbour.
+Nigeria | medium | ALL | Nigeria lies approximately between latitudes || 4°N and 14°N || 0° and 10°N | 10°S and 20°N | 14°N and 24°N || Tropical country.
+Nigeria | medium | ALL | The Rivers Niger and Benue meet at || Lokoja || Makurdi | Onitsha | Jebba || Kogi State.
+Nigeria | medium | ALL | The highest point in Nigeria is || Chappal Waddi on the Mambilla Plateau || Shere Hills | Obudu Plateau | Idanre Hills || About 2,419 m.
+Nigeria | medium | ALL | The Jos Plateau is important for the mining of || tin and columbite || coal | petroleum | limestone || Younger granites.
+Nigeria | medium | ALL | Lake Chad is located in the || north-east of Nigeria || south-west | south-east | north-west || Shared with Chad, Niger, Cameroon.
+Nigeria | medium | ALL | The dry, dusty wind that blows over Nigeria from December to February is the || harmattan || south-west monsoon | sirocco | foehn || From the Sahara.
+Nigeria | medium | ALL | The rainy season in Nigeria is brought by the || south-west monsoon (tropical maritime air) || north-east trade wind | harmattan | polar air || From the Atlantic.
+Nigeria | hard | ALL | The boundary between the tropical maritime and tropical continental air masses is the || Inter-Tropical Discontinuity (ITD) || Equator | Tropic of Cancer | Benue Trough || Moves north and south with the seasons.
+Nigeria | hard | ALL | Rainfall in Nigeria generally || decreases from south to north || increases from south to north | is equal everywhere | decreases from east to west only || Coast is wettest.
+Nigeria | hard | ALL | The "little dry season" (August break) is experienced mainly in || southern Nigeria || northern Nigeria | the Sahel | Lake Chad || Brief break in rains.
+Nigeria | medium | ALL | The vegetation belt with the largest area in Nigeria is the || Guinea savanna || mangrove swamp | Sahel savanna | montane forest || Middle belt.
+Nigeria | medium | ALL | Mangrove swamp forest in Nigeria is found in the || Niger Delta and coastal areas || Sokoto Plains | Jos Plateau | Chad Basin || Salt water.
+Nigeria | hard | ALL | The vegetation zone of north-eastern Nigeria near Lake Chad is the || Sahel savanna || rainforest | Guinea savanna | mangrove || Driest zone.
+Nigeria | hard | ALL | Montane vegetation in Nigeria is found on the || Jos, Mambilla and Obudu plateaus || Niger Delta | Sokoto Plains | coastal lagoons || Highland vegetation.
+Nigeria | medium | ALL | Crude oil in Nigeria is found mainly in the || Niger Delta || Jos Plateau | Sokoto Basin | Benue Trough only || Sedimentary basin.
+Nigeria | medium | ALL | Iron ore is mined at || Itakpe || Enugu | Ewekoro | Abakaliki || Kogi State.
+Nigeria | medium | ALL | Limestone for cement is quarried at || Ewekoro || Itakpe | Jos | Ilesha || Ogun State.
+Nigeria | hard | ALL | Lead and zinc are mined at || Abakaliki || Enugu | Jos | Ewekoro || Ebonyi State.
+Nigeria | hard | ALL | Bitumen deposits in Nigeria are found mainly in || Ondo State || Kano State | Plateau State | Borno State || Tar sands.
+Nigeria | hard | ALL | The Ajaokuta Steel Company is located in || Kogi State || Delta State | Kaduna State | Rivers State || Uses Itakpe iron ore.
+Nigeria | medium | ALL | Kainji Dam is located on the River || Niger || Benue | Kaduna | Ogun || Hydroelectric power.
+Nigeria | hard | ALL | Shiroro Dam is on the River || Kaduna || Niger | Benue | Sokoto || Niger State.
+Nigeria | hard | ALL | Cocoa is grown mainly in || south-western Nigeria || north-western Nigeria | north-eastern Nigeria | the Sahel || Ondo, Osun, Ogun.
+Nigeria | hard | ALL | Groundnut was formerly grown in large quantities around || Kano || Ibadan | Enugu | Port Harcourt || Groundnut pyramids.
+Nigeria | hard | ALL | Oil palm is grown mainly in || south-eastern Nigeria || north-western Nigeria | the Sahel | the Chad Basin || Rainforest belt.
+Nigeria | medium | ALL | The Nigerian seaport located on Lagos Lagoon is || Apapa || Calabar | Warri | Onne || Busiest port.
+Nigeria | hard | ALL | A major oil-exporting terminal in Nigeria is || Bonny || Kano | Kaduna | Jos || Rivers State.
+Nigeria | hard | WN | The Mambilla Plateau is located in || Taraba State || Plateau State | Cross River State | Kaduna State || Cattle and tea.
+Nigeria | hard | WN | Obudu Cattle Ranch is in || Cross River State || Taraba State | Plateau State | Ogun State || Tourist resort.
+Nigeria | hard | WN | The Benue Trough is mainly made of || sedimentary rocks || granite only | volcanic rocks | metamorphic rocks only || Rift basin.
+Nigeria | hard | WN | Gully erosion is most severe in || Anambra and Imo states || Sokoto and Kebbi | Lagos and Ogun | Borno and Yobe || Sandy soils, heavy rain.
+Africa | easy | ALL | The longest river in Africa is the || Nile || Congo | Niger | Zambezi || Flows into the Mediterranean.
+Africa | medium | ALL | The largest hot desert in the world is the || Sahara || Kalahari | Namib | Gobi || North Africa.
+Africa | medium | ALL | The highest mountain in Africa is || Kilimanjaro || Mount Kenya | Mount Cameroon | Ruwenzori || About 5,895 m.
+Africa | medium | ALL | The largest lake in Africa is || Lake Victoria || Lake Chad | Lake Tanganyika | Lake Volta || Source of the White Nile.
+Africa | medium | ALL | The Aswan High Dam is on the River || Nile || Congo | Volta | Zambezi || Egypt.
+Africa | medium | ALL | The Kariba Dam is on the River || Zambezi || Nile | Niger | Orange || Zambia–Zimbabwe.
+Africa | medium | ALL | Victoria Falls is on the River || Zambezi || Nile | Congo | Niger || Mosi-oa-Tunya.
+Africa | hard | ALL | The deepest lake in Africa is || Lake Tanganyika || Lake Victoria | Lake Chad | Lake Malawi || Rift valley lake.
+Africa | hard | ALL | The African river with the greatest volume of water is the || Congo || Nile | Niger | Orange || Equatorial rainfall all year.
+Africa | hard | ALL | The Copperbelt is shared by || Zambia and DR Congo || Ghana and Togo | Nigeria and Niger | Kenya and Uganda || Copper mining.
+Africa | hard | ALL | The Gezira Scheme in Sudan produces mainly || cotton || cocoa | rubber | tea || Irrigated between the Blue and White Niles.
+Africa | hard | ALL | The leading producer of cocoa in the world is || Côte d'Ivoire || Nigeria | Brazil | Cameroon || Ghana is second.
+Africa | hard | ALL | Gold and diamonds are mined in large quantities in || South Africa || Niger | Chad | Mali only || Witwatersrand.
+Africa | hard | ALL | Tea is a major export crop of || Kenya || Niger | Mali | Libya || Highlands.
+Africa | hard | WN | Lake Volta was created by the construction of the || Akosombo Dam || Kainji Dam | Kariba Dam | Aswan Dam || Ghana.
+Africa | hard | WN | The Kalahari Desert is located mainly in || Botswana || Egypt | Mali | Somalia || Southern Africa.
+World regions | hard | ALL | The Ruhr industrial region is in || Germany || France | Britain | Japan || Coal and steel.
+World regions | hard | WN | The Panama Canal links the || Atlantic and Pacific Oceans || Mediterranean and Red Sea | Atlantic and Indian Oceans | Pacific and Indian Oceans || Central America.
+World regions | hard | ALL | The Suez Canal links the || Mediterranean Sea and the Red Sea || Atlantic and Pacific | Black Sea and Caspian | Red Sea and Indian Ocean || Egypt.
+World regions | hard | WN | The St Lawrence Seaway links the Great Lakes to the || Atlantic Ocean || Pacific Ocean | Gulf of Mexico | Arctic Ocean || North America.
+Population | easy | ALL | The number of people per square kilometre is || population density || population growth | birth rate | census || People ÷ area.
+Population | medium | ALL | An official count of people in a country is a || census || survey | sample | register only || Usually every 10 years.
+Population | medium | ALL | A country with 50 million people and an area of 250,000 km² has a density of || 200 per km² || 50 per km² | 500 per km² | 20 per km² || 50,000,000 ÷ 250,000.
+Population | medium | ALL | Birth rate is expressed as the number of births per || 1,000 people per year || 100 people per year | 10,000 people per day | family || Crude birth rate.
+Population | medium | ALL | Natural increase is || birth rate minus death rate || death rate minus birth rate | immigration minus emigration | births plus deaths || Excludes migration.
+Population | hard | ALL | A population pyramid with a broad base and narrow top indicates || high birth rate and low life expectancy || an ageing population | low birth rate | zero growth || Developing country.
+Population | hard | ALL | When the population is too large for the resources available, the area is || overpopulated || underpopulated | optimally populated | depopulated || Pressure on resources.
+Population | hard | ALL | A country whose resources can support more people than it has is || underpopulated || overpopulated | optimum | densely populated || Resources unused.
+Population | hard | ALL | The movement of people into a country to live is || immigration || emigration | rural–urban drift | transhumance || Coming in.
+Population | hard | ALL | The seasonal movement of herders and their animals between highland and lowland pastures is || transhumance || nomadism only | emigration | urbanisation || Seasonal migration.
+Population | medium | WN | A major cause of rural–urban migration in Nigeria is || search for jobs and amenities in cities || better farmland in cities | lower rents in cities | fewer schools in cities || Pull factors.
+Population | hard | WN | Dependency ratio compares || dependants (young and old) with the working population || men with women | rural with urban people | births with deaths || Burden on workers.
+Settlement | easy | ALL | A settlement where most people are engaged in farming is || a rural settlement || an urban settlement | a conurbation | a city || Villages.
+Settlement | medium | ALL | Houses clustered together around a central point form a || nucleated settlement || dispersed settlement | linear settlement | isolated settlement || Compact.
+Settlement | medium | ALL | A settlement stretched along a road or river is || linear || nucleated | dispersed | circular || Ribbon pattern.
+Settlement | medium | ALL | Scattered farmhouses far apart form a || dispersed settlement || nucleated settlement | linear settlement | conurbation || Isolated homesteads.
+Settlement | hard | ALL | A continuous built-up area formed when towns grow and merge is a || conurbation || hamlet | village | suburb only || e.g. Lagos metropolis.
+Settlement | hard | ALL | A major function of Abuja is || administrative (federal capital) || mining | fishing | farming only || Seat of government.
+Settlement | hard | ALL | Port Harcourt is important mainly as a(n) || port and oil industry centre || mining town for tin | administrative capital of Nigeria | cocoa town || Rivers State.
+Settlement | hard | WN | The hinterland of a port is the || area it serves inland || sea area | harbour wall | dock only || Source of exports.
+Settlement | medium | WN | An urban problem in Nigerian cities is || slums and traffic congestion || shortage of people | too much farmland | lack of buildings || Rapid growth.
+Industry | easy | ALL | Industries that extract raw materials from nature are || primary (extractive) industries || secondary industries | tertiary industries | quaternary industries || Mining, farming, fishing.
+Industry | medium | ALL | Manufacturing is a || secondary industry || primary industry | tertiary industry | extractive industry || Changes raw materials.
+Industry | medium | ALL | Banking and transport are examples of || tertiary industries || primary industries | secondary industries | extractive industries || Services.
+Industry | medium | ALL | Cement factories are usually located near || limestone deposits || coal mines | oil wells | rivers only || Bulky, weight-losing raw material.
+Industry | hard | ALL | Industries that lose weight during processing tend to locate near || raw materials || the market | the coast | the city centre only || Reduce transport cost.
+Industry | hard | ALL | Bread making is usually located near the || market || raw materials | power station | port || Perishable product.
+Industry | hard | ALL | The concentration of related industries in one area is || agglomeration || decentralisation | dispersal | primary production || Shared services.
+Industry | hard | WN | A major problem of manufacturing in Nigeria is || erratic power supply || too much electricity | low population | lack of markets || High costs.
+Power | medium | ALL | Electricity generated from falling water is || hydroelectric power || thermal power | solar power | nuclear power || Dams.
+Power | hard | ALL | A thermal power station burns || coal, gas or oil || water | wind | sunlight || Steam turbines.
+Power | hard | WN | Egbin power station in Lagos State uses mainly || natural gas || coal | falling water | wind || Thermal plant.
+Transport | easy | ALL | The most common mode of transport in Nigeria is || road || rail | air | pipeline || Widest network.
+Transport | medium | ALL | The cheapest mode of transport for bulky goods over long distances is || water transport || air transport | road transport | pipeline for solids || Large loads.
+Transport | medium | ALL | The fastest mode of transport over long distances is || air || rail | road | water || Expensive.
+Transport | medium | ALL | Petroleum products are transported most cheaply over land by || pipeline || air | lorry | rail only || Continuous flow.
+Transport | hard | ALL | A disadvantage of air transport is that it || is expensive and carries small loads || is very slow | cannot cross oceans | needs no airports || High cost.
+Transport | hard | ALL | A major problem of inland water transport in Nigeria is || seasonal low water levels and sandbanks || too many ports | deep water everywhere | lack of rivers || Shallow in dry season.
+Transport | hard | ALL | The Lagos–Ibadan standard gauge railway is an example of || modernisation of rail transport || pipeline transport | air transport | inland water transport || Standard gauge.
+Transport | hard | WN | The Trans-Sahara highway links || Lagos and Algiers || Lagos and Cairo | Dakar and Nairobi | Accra and Cape Town || Trans-African highway.
+Trade | medium | ALL | Trade between countries is || international trade || internal trade | retail trade | wholesale trade || Imports and exports.
+Trade | medium | ALL | Nigeria's main export is || crude oil || cocoa | groundnut | tin || Over 80% of export earnings.
+Trade | hard | ALL | The organisation that promotes trade among West African countries is || ECOWAS || OPEC | EU | NAFTA || Formed 1975.
+Trade | hard | ALL | ECOWAS was established in || 1975 || 1963 | 1999 | 1960 || Treaty of Lagos.
+Trade | hard | WN | The African Continental Free Trade Area aims to || create a single market for Africa || fix oil prices | build railways only | issue one currency immediately || AfCFTA.
+Environment | medium | ALL | The cutting down of forests without replanting is || deforestation || afforestation | reforestation | conservation || Loss of forest.
+Environment | medium | ALL | A major environmental problem in northern Nigeria is || desertification || coastal erosion | mangrove loss | gully erosion only || Sahel.
+Environment | medium | ALL | Oil spillage is a major environmental problem in the || Niger Delta || Sokoto Plains | Jos Plateau | Chad Basin || Pollution of water and land.
+Environment | hard | ALL | Gas flaring in the Niger Delta mainly causes || air pollution and acid rain || desertification | earthquakes | soil formation || Burning gas.
+Environment | hard | ALL | The increase in the Earth's temperature due to greenhouse gases is || global warming || ozone formation | desertification | weathering || Carbon dioxide and methane.
+Environment | hard | ALL | The main greenhouse gas from burning fossil fuels is || carbon dioxide || oxygen | nitrogen | argon || CO₂.
+Environment | hard | WN | The Great Green Wall project aims to || stop the spread of the Sahara by planting trees || build a wall against floods | protect the coast | increase oil production || Across the Sahel.
+Environment | hard | WN | Flooding in Nigerian cities is made worse by || blocked drains and building on floodplains || afforestation | good drainage | low rainfall || Poor planning.
+Environment | medium | WN | Planting trees where there were none before is || afforestation || deforestation | reforestation | lumbering || New forests.
+GIS | medium | ALL | GIS stands for || Geographic Information System || Global Imaging Satellite | Geological Inspection Survey | General Information Service || Computer mapping.
+GIS | medium | ALL | Collecting information about the Earth from satellites without contact is || remote sensing || ground survey | census | interviewing || Satellite imagery.
+GIS | hard | ALL | In GIS, data stored as points, lines and polygons is || vector data || raster data | attribute data only | metadata || Raster uses cells.
+GIS | hard | ALL | A GIS component that refers to the computer, scanner and printer is || hardware || software | data | people || Physical parts.
+GIS | hard | ALL | A use of GIS is || mapping the spread of diseases || cooking food | measuring rainfall directly | treating patients || Spatial analysis.
+GIS | hard | WN | GPS is used mainly to || determine exact location || measure temperature | count population | draw contours manually || Global Positioning System.
+Statistical maps | medium | ALL | A map that uses dots to show the distribution of items is a || dot map || choropleth map | flow map | isoline map || Each dot is a quantity.
+Statistical maps | hard | ALL | A map that uses different shades for different densities is a || choropleth map || dot map | flow map | proportional circle map || Shading by area.
+Statistical maps | hard | ALL | A map that shows the movement and volume of traffic with lines of varying thickness is a || flow map || dot map | choropleth | isopleth || Width = volume.
+Statistical maps | hard | WN | A divided circle that shows parts of a whole is a || pie chart || bar graph | line graph | histogram || Angles add to 360°.
+Statistical maps | hard | WN | In a pie chart, cocoa forms 25% of exports. Its angle is || 90° || 25° | 45° | 120° || 25% × 360°.
