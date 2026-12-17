@@ -1,0 +1,199 @@
+# topic | level | exams (ALL or WN) | question || correct || wrong | wrong | wrong || explanation
+Number bases | easy | ALL | Convert 111₂ to base ten. || 7 || 6 | 8 | 111 || 4 + 2 + 1 = 7.
+Number bases | easy | ALL | Convert 25 to base 2. || 11001₂ || 10011₂ | 11010₂ | 10101₂ || 25 = 16 + 8 + 1.
+Number bases | medium | ALL | Convert 213₄ to base ten. || 39 || 27 | 35 | 41 || 2×16 + 1×4 + 3 = 39.
+Number bases | medium | ALL | Add 101₂ and 111₂. || 1100₂ || 1010₂ | 1110₂ | 212₂ || 5 + 7 = 12 = 1100₂.
+Number bases | medium | ALL | Convert 64 to base 8. || 100₈ || 80₈ | 64₈ | 1000₈ || 64 = 1 × 8².
+Number bases | hard | ALL | If 124ₓ = 39₁₀, find x. || 5 || 4 | 6 | 7 || x² + 2x + 4 = 39 → x² + 2x − 35 = 0 → x = 5.
+Number bases | hard | ALL | Convert 43₅ to base 3. || 212₃ || 121₃ | 211₃ | 202₃ || 43₅ = 23; 23 = 2×9 + 1×3 + 2.
+Number bases | medium | WN | Subtract 1011₂ from 11010₂. || 1111₂ || 1101₂ | 1011₂ | 10001₂ || 26 − 11 = 15 = 1111₂.
+Number bases | hard | ALL | Multiply 12₃ by 2₃. || 101₃ || 24₃ | 21₃ | 110₃ || 5 × 2 = 10 = 1×9 + 0×3 + 1.
+Indices | easy | ALL | Simplify 2³ × 2⁴. || 2⁷ || 2¹² | 4⁷ | 2¹ || Add the indices.
+Indices | easy | ALL | Evaluate 8^(1/3). || 2 || 4 | 8/3 | 1/2 || ∛8 = 2.
+Indices | medium | ALL | Evaluate (1/27)^(−2/3). || 9 || 1/9 | −9 | 3 || = 27^(2/3) = 9.
+Indices | medium | ALL | Simplify (x³)² ÷ x⁴. || x² || x | x⁵ | x¹⁰ || x⁶ ÷ x⁴.
+Indices | medium | ALL | Solve 5^(x − 1) = 125. || 4 || 3 | 2 | 5 || x − 1 = 3.
+Indices | hard | ALL | Solve 4ˣ = 8^(x − 1). || 3 || 1 | 2 | −3 || 2^(2x) = 2^(3x − 3) → x = 3.
+Indices | hard | ALL | Simplify (81^(3/4) × 27^(−1/3)) ÷ 9^(1/2). || 3 || 9 | 1 | 27 || 27 × 1/3 ÷ 3 = 3.
+Indices | medium | WN | Evaluate 3⁰ + 3⁻¹. || 4/3 || 1/3 | 0 | 3 || 1 + 1/3.
+Logarithms | easy | ALL | Evaluate log₁₀ 1000. || 3 || 2 | 10 | 100 || 10³ = 1000.
+Logarithms | medium | ALL | Evaluate log₂ 64. || 6 || 8 | 32 | 4 || 2⁶ = 64.
+Logarithms | medium | ALL | Simplify log 5 + log 20. || 2 || 1 | log 25 | 100 || log 100 = 2.
+Logarithms | medium | ALL | If log₃ x = 4, find x. || 81 || 12 | 64 | 7 || x = 3⁴.
+Logarithms | hard | ALL | Simplify (log 27) ÷ (log 9). || 3/2 || 3 | 2/3 | log 3 || 3 log 3 ÷ 2 log 3.
+Logarithms | hard | ALL | Solve log₂(x + 3) = 3. || 5 || 6 | 3 | 8 || x + 3 = 8.
+Logarithms | hard | ALL | If log 2 = 0.3010, find log 8. || 0.9030 || 0.6020 | 2.4080 | 0.0903 || 3 × 0.3010.
+Logarithms | medium | WN | Evaluate log₅ (1/25). || −2 || 2 | −1/2 | 1/2 || 5⁻² = 1/25.
+Surds | easy | ALL | Simplify √72. || 6√2 || 8√3 | 2√6 | 36√2 || √36 × √2.
+Surds | medium | ALL | Simplify √50 − √18. || 2√2 || √32 | 8√2 | 4√2 || 5√2 − 3√2.
+Surds | medium | ALL | Rationalise 6/√3. || 2√3 || √3 | 6√3 | 3√2 || 6√3/3.
+Surds | hard | ALL | Simplify (√3 + √2)(√3 − √2). || 1 || 5 | √6 | 3 − √2 || 3 − 2.
+Surds | hard | ALL | Rationalise 1/(2 − √3). || 2 + √3 || 2 − √3 | (2 + √3)/7 | 1 || Denominator 4 − 3 = 1.
+Surds | medium | WN | Simplify 2√3 × 3√3. || 18 || 6√3 | 6 | 9 || 6 × 3.
+Fractions | easy | ALL | Simplify 2/3 + 1/4. || 11/12 || 3/7 | 3/12 | 2/12 || 8/12 + 3/12.
+Fractions | easy | ALL | Evaluate 1½ ÷ ¾. || 2 || 9/8 | 1/2 | 3 || 3/2 × 4/3.
+Fractions | medium | ALL | Simplify (2⅓ − 1½) × 6/5. || 1 || 5/6 | 6/5 | 2 || 5/6 × 6/5.
+Fractions | medium | ALL | Express 0.375 as a fraction in its lowest terms. || 3/8 || 375/100 | 3/4 | 15/40 || 375/1000.
+Fractions | medium | WN | Arrange 2/3, 3/5 and 5/8 in ascending order. || 3/5, 5/8, 2/3 || 2/3, 3/5, 5/8 | 5/8, 3/5, 2/3 | 3/5, 2/3, 5/8 || 0.6, 0.625, 0.667.
+Percentages | easy | ALL | Express 3/20 as a percentage. || 15% || 3% | 20% | 60% || 3/20 × 100.
+Percentages | medium | ALL | Increase ₦2,500 by 12%. || ₦2,800 || ₦2,512 | ₦2,200 | ₦3,000 || 2500 × 1.12.
+Percentages | medium | ALL | A worker's salary rose from ₦40,000 to ₦46,000. The percentage increase is || 15% || 6% | 13% | 87% || 6000/40000 × 100.
+Percentages | hard | ALL | A price is increased by 10% and then reduced by 10%. The overall change is || a 1% decrease || no change | a 1% increase | a 10% decrease || 1.1 × 0.9 = 0.99.
+Percentages | medium | WN | 30% of a number is 45. Find the number. || 150 || 135 | 13.5 | 75 || 45 ÷ 0.3.
+Ratio and proportion | easy | ALL | Simplify the ratio 45 : 60. || 3 : 4 || 9 : 12 | 4 : 3 | 15 : 20 || Divide by 15.
+Ratio and proportion | medium | ALL | If 6 men can build a wall in 10 days, how many days will 4 men take? || 15 || 6.7 | 12 | 20 || 60 man-days ÷ 4.
+Ratio and proportion | medium | ALL | ₦7,200 is shared among A, B and C in the ratio 3 : 4 : 5. What is B's share? || ₦2,400 || ₦1,800 | ₦3,000 | ₦2,880 || 4/12 × 7200.
+Ratio and proportion | medium | WN | A map has a scale of 1 : 50,000. A distance of 4 cm on the map represents || 2 km || 20 km | 200 m | 0.2 km || 200,000 cm = 2 km.
+Simple interest | medium | ALL | Find the time for ₦8,000 to earn ₦1,200 simple interest at 5% per annum. || 3 years || 2 years | 4 years | 5 years || T = 100I/(PR) = 120000/40000.
+Simple interest | medium | ALL | At what rate will ₦6,000 amount to ₦7,080 in 3 years at simple interest? || 6% || 5% | 8% | 18% || I = 1080; R = 1080×100/(6000×3).
+Compound interest | hard | ALL | Find the compound interest on ₦20,000 at 5% per annum for 2 years. || ₦2,050 || ₦2,000 | ₦22,050 | ₦1,050 || 20000 × 1.05² = 22,050.
+Compound interest | hard | WN | ₦50,000 is invested at 10% compound interest. What is the amount after 3 years? || ₦66,550 || ₦65,000 | ₦66,000 | ₦55,000 || 50000 × 1.331.
+Profit and loss | easy | ALL | A radio bought for ₦5,000 was sold for ₦6,000. Find the profit percent. || 20% || 16⅔% | 10% | 25% || 1000/5000 × 100.
+Profit and loss | medium | ALL | By selling a shirt for ₦3,600 a trader loses 10%. Find the cost price. || ₦4,000 || ₦3,240 | ₦3,960 | ₦3,800 || 90% = 3600.
+Profit and loss | medium | WN | A trader gives a 5% discount on a marked price of ₦12,000. How much does the customer pay? || ₦11,400 || ₦11,600 | ₦600 | ₦12,600 || 12000 × 0.95.
+Depreciation | hard | ALL | A machine worth ₦800,000 depreciates by 20% each year. Its value after 2 years is || ₦512,000 || ₦480,000 | ₦640,000 | ₦320,000 || 800000 × 0.8².
+Linear equations | easy | ALL | Solve 2(x − 3) = 10. || 8 || 2 | 13/2 | 7 || x − 3 = 5.
+Linear equations | medium | ALL | Solve x/2 + x/3 = 10. || 12 || 6 | 10 | 5 || 5x/6 = 10.
+Linear equations | medium | ALL | Solve (2x + 1)/3 = (x − 1)/2. || −5 || 5 | 1 | −1 || 4x + 2 = 3x − 3.
+Linear equations | medium | WN | The sum of three consecutive integers is 72. The largest is || 25 || 24 | 23 | 26 || n + n + 1 + n + 2 = 72 → n = 23.
+Simultaneous equations | medium | ALL | Solve 3x + 2y = 12 and x − y = −1. || x = 2, y = 3 || x = 3, y = 2 | x = 4, y = 0 | x = 1, y = 2 || From x = y − 1: 3y − 3 + 2y = 12 → y = 3.
+Simultaneous equations | medium | ALL | If 2a + b = 10 and a + 2b = 11, find a + b. || 7 || 21 | 6 | 8 || Add: 3a + 3b = 21.
+Simultaneous equations | hard | ALL | Five pens and three books cost ₦1,900; two pens and one book cost ₦700. What is the cost of a pen? || ₦200 || ₦300 | ₦100 | ₦250 || Multiply the second by 3: 6p + 3b = 2100; subtract: p = 200.
+Algebra | easy | ALL | Expand (x + 3)(x − 5). || x² − 2x − 15 || x² + 2x − 15 | x² − 15 | x² − 8x − 15 || x² − 5x + 3x − 15.
+Algebra | medium | ALL | Factorise 6x² − 7x − 3. || (3x + 1)(2x − 3) || (3x − 1)(2x + 3) | (6x + 1)(x − 3) | (2x + 1)(3x − 3) || 6x² − 9x + 2x − 3.
+Algebra | medium | ALL | Simplify (x² − 9)/(x + 3). || x − 3 || x + 3 | x − 9 | x² − 3 || Difference of two squares.
+Algebra | medium | ALL | Make t the subject of v = u + at. || t = (v − u)/a || t = (v + u)/a | t = a(v − u) | t = v − u − a || Subtract u, divide by a.
+Algebra | hard | ALL | Simplify 1/(x − 1) − 1/(x + 1). || 2/(x² − 1) || 2x/(x² − 1) | 0 | 2/(x − 1) || [(x + 1) − (x − 1)]/(x² − 1).
+Algebra | hard | ALL | If x + 1/x = 3, find x² + 1/x². || 7 || 9 | 11 | 5 || (x + 1/x)² − 2 = 9 − 2.
+Algebra | medium | WN | Evaluate 2x² − 3y when x = −2 and y = 4. || −4 || 20 | 4 | −20 || 8 − 12.
+Quadratic equations | easy | ALL | Solve x² − 16 = 0. || x = ±4 || x = 4 only | x = 16 | x = ±8 || x² = 16.
+Quadratic equations | medium | ALL | Solve x² + x − 12 = 0. || x = 3 or −4 || x = −3 or 4 | x = 2 or −6 | x = 6 or −2 || (x + 4)(x − 3) = 0.
+Quadratic equations | medium | ALL | Find the product of the roots of 3x² − 5x − 6 = 0. || −2 || 2 | 5/3 | −5/3 || c/a = −6/3.
+Quadratic equations | medium | ALL | Form a quadratic equation whose roots are 2 and −5. || x² + 3x − 10 = 0 || x² − 3x − 10 = 0 | x² + 3x + 10 = 0 | x² − 7x + 10 = 0 || Sum −3, product −10.
+Quadratic equations | hard | ALL | What must be added to x² − 10x to make it a perfect square? || 25 || 100 | 10 | 5 || (10/2)² = 25.
+Quadratic equations | hard | ALL | The equation 2x² − 4x + k = 0 has equal roots. Find k. || 2 || 4 | 8 | −2 || 16 = 8k.
+Quadratic equations | hard | WN | Solve 2x² − 7x + 3 = 0. || x = 3 or 1/2 || x = −3 or −1/2 | x = 3 or −1/2 | x = 1 or 3/2 || (2x − 1)(x − 3) = 0.
+Polynomials | hard | ALL | Find the remainder when x³ − 2x² + 3x − 4 is divided by (x − 2). || 2 || 0 | −2 | 6 || f(2) = 8 − 8 + 6 − 4.
+Polynomials | hard | ALL | If (x − 1) is a factor of x³ + kx − 5, find k. || 4 || −4 | 5 | 6 || 1 + k − 5 = 0.
+Variation | medium | ALL | y varies inversely as x. When x = 4, y = 6. Find y when x = 8. || 3 || 12 | 2 | 48 || k = 24.
+Variation | medium | ALL | P varies directly as the square of Q. If P = 20 when Q = 2, find P when Q = 3. || 45 || 30 | 60 | 15 || k = 5; P = 5 × 9.
+Variation | hard | ALL | x varies jointly as y and z. If x = 12 when y = 2 and z = 3, find x when y = 5 and z = 4. || 40 || 20 | 60 | 30 || k = 2; x = 2 × 20.
+Variation | hard | WN | The cost C of a party is partly constant and partly varies as the number of guests n. C = ₦30,000 for 20 guests and ₦50,000 for 40 guests. Find C for 50 guests. || ₦60,000 || ₦62,500 | ₦55,000 | ₦70,000 || C = 10000 + 1000n.
+Sets | easy | ALL | If A = {1, 2, 3, 4} and B = {3, 4, 5}, find A ∩ B. || {3, 4} || {1, 2, 3, 4, 5} | {1, 2} | {5} || Common elements.
+Sets | medium | ALL | If n(A) = 15, n(B) = 12 and n(A ∩ B) = 5, find n(A ∪ B). || 22 || 27 | 32 | 17 || 15 + 12 − 5.
+Sets | medium | ALL | How many subsets has a set with 5 elements? || 32 || 25 | 10 | 5 || 2⁵.
+Sets | hard | ALL | In a group of 60 people, 35 drink tea, 30 drink coffee and 10 drink neither. How many drink both? || 15 || 5 | 10 | 25 || 50 drink at least one: 35 + 30 − 50.
+Sets | medium | WN | If U = {1, 2, …, 10} and P = {even numbers}, find n(P′). || 5 || 10 | 4 | 6 || The odd numbers: 1, 3, 5, 7, 9.
+Inequalities | medium | ALL | Solve 3x − 7 ≤ 8. || x ≤ 5 || x ≥ 5 | x ≤ 1/3 | x ≤ 15 || 3x ≤ 15.
+Inequalities | hard | ALL | Find the range of values of x for which −3 < 2x + 1 < 7. || −2 < x < 3 || −1 < x < 4 | −2 < x < 4 | −4 < x < 6 || Subtract 1, divide by 2.
+Inequalities | hard | WN | Solve x² − 5x + 4 < 0. || 1 < x < 4 || x < 1 or x > 4 | −4 < x < −1 | x > 4 || (x − 1)(x − 4) < 0 between the roots.
+Sequences | easy | ALL | The next term of 2, 5, 8, 11, … is || 14 || 13 | 15 | 16 || d = 3.
+Sequences | medium | ALL | Find the sum of the first 10 terms of 1, 3, 5, … || 100 || 50 | 90 | 110 || Sum of the first n odd numbers = n².
+Sequences | medium | ALL | The nth term of a sequence is 3n − 2. Find the 15th term. || 43 || 45 | 41 | 13 || 45 − 2.
+Sequences | medium | ALL | The 6th term of the GP 3, 6, 12, … is || 96 || 48 | 192 | 36 || 3 × 2⁵.
+Sequences | hard | ALL | Which term of the AP 7, 11, 15, … is 87? || 21st || 20th | 22nd | 19th || 7 + 4(n − 1) = 87 → n = 21.
+Sequences | hard | ALL | The sum to infinity of a GP is 20 and the first term is 5. Find the common ratio. || 3/4 || 1/4 | 4 | 1/2 || 5/(1 − r) = 20.
+Sequences | medium | WN | Insert the arithmetic mean between 8 and 20. || 14 || 12 | 16 | 28 || (8 + 20)/2.
+Matrices | easy | ALL | Find the determinant of (4 1; 2 3). || 10 || 14 | 12 | 2 || 12 − 2.
+Matrices | medium | ALL | If A = (1 2; 0 1) and B = (3 0; 1 2), find A + B. || (4 2; 1 3) || (3 0; 0 2) | (4 2; 0 3) | (3 4; 1 2) || Add corresponding entries.
+Matrices | medium | ALL | Find x if the matrix (x 4; 2 2) is singular. || 4 || 2 | 8 | −4 || 2x − 8 = 0.
+Matrices | hard | ALL | Find the inverse of (2 1; 5 3). || (3 −1; −5 2) || (−3 1; 5 −2) | (2 −1; −5 3) | (3 1; 5 2) || det = 1; swap diagonal, change signs of the others.
+Matrices | hard | ALL | If (2 3; 1 4)(x; y) = (8; 9), find x. || 1 || 2 | 3 | −1 || 2x + 3y = 8 and x + 4y = 9 give y = 2, x = 1.
+Matrices | medium | WN | Evaluate 3(1 −2; 0 4). || (3 −6; 0 12) || (4 1; 3 7) | (3 −2; 0 4) | (1 −6; 0 12) || Multiply every entry by 3.
+Binary operations | medium | ALL | If a * b = a² − b, evaluate 3 * 4. || 5 || 13 | −1 | 12 || 9 − 4.
+Binary operations | hard | ALL | The operation * is defined by a * b = a + b + 2. Find the identity element. || −2 || 0 | 2 | 1 || a + e + 2 = a.
+Binary operations | hard | ALL | Under the operation a * b = ab/2, find the inverse of 4 (the identity is 2). || 1 || 2 | 1/4 | 1/2 || 4x/2 = 2 → x = 1.
+Binary operations | medium | WN | If x ⊕ y = 2x + 3y, evaluate (1 ⊕ 2) ⊕ 1. || 19 || 11 | 17 | 8 || 1 ⊕ 2 = 8; 8 ⊕ 1 = 16 + 3.
+Modular arithmetic | medium | ALL | Find the value of 3 × 5 (mod 7). || 1 || 8 | 15 | 2 || 15 = 2 × 7 + 1.
+Modular arithmetic | medium | ALL | Today is Tuesday. What day will it be 100 days from today? || Thursday || Tuesday | Wednesday | Friday || 100 = 14 × 7 + 2; Tuesday + 2.
+Modular arithmetic | hard | WN | Solve 2x ≡ 3 (mod 5). || x = 4 || x = 3 | x = 1 | x = 2 || 2 × 4 = 8 ≡ 3.
+Geometry | easy | ALL | Two angles on a straight line are 3x and 2x. Find x. || 36° || 72° | 30° | 18° || 5x = 180.
+Geometry | easy | ALL | Each interior angle of a regular hexagon is || 120° || 108° | 135° | 60° || Exterior angle 60°.
+Geometry | medium | ALL | How many sides has a regular polygon whose exterior angle is 24°? || 15 || 12 | 18 | 24 || 360 ÷ 24.
+Geometry | medium | ALL | The angles of a triangle are in the ratio 2 : 3 : 4. The largest angle is || 80° || 60° | 40° | 90° || 4/9 × 180.
+Geometry | medium | ALL | ABCD is a cyclic quadrilateral with angle A = 75°. Find angle C. || 105° || 75° | 15° | 285° || Opposite angles add to 180°.
+Geometry | medium | ALL | An exterior angle of a triangle is 110°. One interior opposite angle is 45°. Find the other. || 65° || 70° | 25° | 135° || 110 − 45.
+Geometry | hard | ALL | The angle subtended at the circumference by a chord is 35°. The angle at the centre on the same arc is || 70° || 35° | 17.5° | 145° || Twice the angle at the circumference.
+Geometry | hard | ALL | Two similar triangles have corresponding sides 3 cm and 6 cm. The ratio of their areas is || 1 : 4 || 1 : 2 | 1 : 8 | 1 : 3 || (3/6)² = 1/4.
+Geometry | hard | ALL | A tangent from a point 13 cm from the centre of a circle of radius 5 cm has length || 12 cm || 8 cm | 18 cm | 10 cm || √(169 − 25).
+Geometry | medium | WN | The sum of the interior angles of a polygon is 1440°. How many sides has it? || 10 || 8 | 12 | 9 || (n − 2) × 180 = 1440.
+Mensuration | easy | ALL | Find the perimeter of a rectangle 8 cm by 5 cm. || 26 cm || 40 cm | 13 cm | 21 cm || 2(8 + 5).
+Mensuration | easy | ALL | The circumference of a circle of diameter 14 cm is (π = 22/7) || 44 cm || 88 cm | 154 cm | 22 cm || πd.
+Mensuration | medium | ALL | Find the area of a trapezium with parallel sides 6 cm and 10 cm, 5 cm apart. || 40 cm² || 80 cm² | 30 cm² | 50 cm² || ½ × 16 × 5.
+Mensuration | medium | ALL | The length of an arc of a circle of radius 7 cm subtending 90° at the centre is (π = 22/7) || 11 cm || 22 cm | 38.5 cm | 44 cm || ¼ × 44.
+Mensuration | medium | ALL | Find the volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7). || 1540 cm³ || 440 cm³ | 4400 cm³ | 154 cm³ || 154 × 10.
+Mensuration | medium | ALL | The total surface area of a cube is 150 cm². Find the length of a side. || 5 cm || 25 cm | 6 cm | 10 cm || 6s² = 150.
+Mensuration | hard | ALL | Find the volume of a sphere of radius 3 cm in terms of π. || 36π cm³ || 12π cm³ | 27π cm³ | 108π cm³ || ⁴⁄₃π × 27.
+Mensuration | hard | ALL | The curved surface area of a cone of radius 7 cm and slant height 10 cm is (π = 22/7) || 220 cm² || 154 cm² | 440 cm² | 374 cm² || πrl = 22/7 × 70.
+Mensuration | hard | ALL | A cylinder and a cone have the same base and height. The ratio of their volumes is || 3 : 1 || 1 : 3 | 2 : 1 | 1 : 1 || The cone is one-third of the cylinder.
+Mensuration | hard | ALL | The area of a triangle with sides 5 cm and 8 cm and included angle 30° is || 10 cm² || 20 cm² | 40 cm² | 17.3 cm² || ½ × 5 × 8 × ½.
+Mensuration | medium | WN | A rectangular tank 2 m by 1.5 m by 1 m holds how many litres when full? || 3000 || 300 | 30,000 | 4.5 || 3 m³ = 3000 litres.
+Coordinate geometry | easy | ALL | Find the gradient of the line y = 4x − 3. || 4 || −3 | 3 | −4 || y = mx + c.
+Coordinate geometry | medium | ALL | Find the distance between (1, 1) and (7, 9). || 10 || 14 | 8 | 100 || √(36 + 64).
+Coordinate geometry | medium | ALL | Find the equation of the line with gradient 2 passing through (1, 5). || y = 2x + 3 || y = 2x + 5 | y = 2x − 3 | y = x + 4 || 5 = 2 + c.
+Coordinate geometry | medium | ALL | The line 3y = 6x − 9 cuts the y-axis at || (0, −3) || (0, 3) | (0, −9) | (−3, 0) || y = 2x − 3.
+Coordinate geometry | hard | ALL | Find k if the lines y = 3x + 1 and ky = −x + 4 are perpendicular. || 3 || −3 | 1/3 | −1/3 || Gradient of the second is −1/k; 3 × (−1/k) = −1.
+Coordinate geometry | hard | WN | The line through (2, k) and (5, 7) has gradient 2. Find k. || 1 || 3 | 4 | −1 || (7 − k)/3 = 2.
+Functions | medium | ALL | If f(x) = 2x² − 3, find f(−2). || 5 || −11 | 11 | 13 || 8 − 3.
+Functions | hard | ALL | If f(x) = 3x − 1 and g(x) = x², find f(g(2)). || 11 || 25 | 9 | 15 || g(2) = 4; f(4) = 11.
+Functions | hard | WN | Find the inverse of f(x) = (x + 5)/2. || f⁻¹(x) = 2x − 5 || f⁻¹(x) = 2x + 5 | f⁻¹(x) = (x − 5)/2 | f⁻¹(x) = 2/(x + 5) || y = (x + 5)/2 → x = 2y − 5.
+Trigonometry | easy | ALL | In a right-angled triangle, the side opposite the right angle is the || hypotenuse || adjacent | opposite | base || It is the longest side.
+Trigonometry | medium | ALL | If tan θ = 5/12, find sin θ (θ acute). || 5/13 || 12/13 | 5/12 | 13/5 || 5-12-13 triangle.
+Trigonometry | medium | ALL | Evaluate sin 30° + cos 60°. || 1 || ½ | √3 | 0 || ½ + ½.
+Trigonometry | medium | ALL | A ladder 10 m long leans against a wall making 60° with the ground. How high up the wall does it reach? || 5√3 m || 5 m | 10√3 m | 20 m || 10 sin 60°.
+Trigonometry | hard | ALL | In triangle ABC, a = 7 cm, b = 5 cm and C = 60°. Find c. || √39 cm || √109 cm | 6 cm | √74 cm || c² = 49 + 25 − 70 × ½ = 39.
+Trigonometry | hard | ALL | Find the values of θ between 0° and 360° for which sin θ = −½. || 210° and 330° || 30° and 150° | 150° and 210° | 240° and 300° || Sine is negative in the 3rd and 4th quadrants.
+Trigonometry | hard | ALL | Simplify (1 − cos²θ)/sin θ. || sin θ || cos θ | tan θ | 1 || 1 − cos²θ = sin²θ.
+Trigonometry | medium | WN | From a point 30 m from the foot of a tower, the angle of elevation of the top is 45°. The height of the tower is || 30 m || 15 m | 30√2 m | 60 m || tan 45° = 1.
+Bearings | easy | ALL | The bearing of due east is || 090° || 180° | 270° | 000° || Measured clockwise from north.
+Bearings | medium | ALL | The bearing of A from B is 065°. What is the bearing of B from A? || 245° || 115° | 295° | 065° || Add 180°.
+Bearings | medium | ALL | A man walks 3 km north, then 4 km east. How far is he from his starting point? || 5 km || 7 km | 1 km | 12 km || Pythagoras.
+Bearings | hard | WN | A man walks 3 km north and then 4 km east. Find his bearing from the start, to the nearest degree. || 053° || 037° | 127° | 143° || tan θ = 4/3 → θ = 53.1° east of north.
+Statistics | easy | ALL | Find the median of 3, 8, 5, 9, 1. || 5 || 8 | 3 | 5.2 || Arranged: 1, 3, 5, 8, 9.
+Statistics | easy | ALL | Find the range of 12, 7, 19, 4, 15. || 15 || 19 | 11 | 12 || 19 − 4.
+Statistics | medium | ALL | The mean of five numbers is 8. Four of them are 5, 7, 9 and 10. Find the fifth. || 9 || 8 | 6 | 40 || 40 − 31.
+Statistics | medium | ALL | The mean of x, x + 2 and x + 4 is 7. Find x. || 5 || 7 | 3 | 6 || 3x + 6 = 21.
+Statistics | medium | ALL | In a pie chart, a sector of 120° represents 40 students. How many students are represented altogether? || 120 || 360 | 160 | 80 || 120° is one-third.
+Statistics | hard | ALL | Find the variance of 2, 4, 6. || 8/3 || 4 | 2 | 16/3 || Mean 4; (4 + 0 + 4)/3.
+Statistics | hard | ALL | The standard deviation of 1, 3, 5, 7, 9 is || 2√2 || 8 | 4 | √5 || Mean 5; variance (16 + 4 + 0 + 4 + 16)/5 = 8.
+Statistics | hard | ALL | On a cumulative frequency curve for 80 students, the median is read at the || 40th student || 80th student | 20th student | 60th student || n/2.
+Statistics | medium | WN | Which of these is NOT a measure of central tendency? || range || mean | median | mode || Range measures spread.
+Probability | easy | ALL | A letter is chosen at random from the word MATHEMATICS. What is the probability that it is M? || 2/11 || 1/11 | 2/9 | 1/2 || Two Ms out of 11 letters.
+Probability | medium | ALL | The probability that it will rain tomorrow is 0.35. What is the probability that it will not rain? || 0.65 || 0.35 | 0.5 | 1.35 || 1 − 0.35.
+Probability | medium | ALL | A card is drawn from a pack of 52 playing cards. Find the probability that it is a king. || 1/13 || 1/52 | 4/13 | 1/4 || 4 kings out of 52.
+Probability | medium | ALL | Two dice are thrown. What is the probability of getting a double? || 1/6 || 1/36 | 1/3 | 1/12 || 6 doubles out of 36.
+Probability | hard | ALL | The probabilities that A and B pass an exam are 2/3 and 3/5. Find the probability that only one of them passes. || 7/15 || 2/5 | 8/15 | 1/5 || (2/3)(2/5) + (1/3)(3/5) = 4/15 + 3/15.
+Probability | hard | ALL | A box has 4 red and 6 white balls. Two are drawn without replacement. Find P(one of each colour). || 8/15 || 12/25 | 4/15 | 24/45 || 2 × (4/10 × 6/9) = 48/90.
+Probability | medium | WN | A number is selected from 1 to 20. What is the probability that it is a prime number? || 2/5 || 1/2 | 9/20 | 7/20 || 2, 3, 5, 7, 11, 13, 17, 19: 8 out of 20.
+Permutation and combination | medium | ALL | In how many ways can 4 people sit in a row? || 24 || 16 | 12 | 4 || 4!.
+Permutation and combination | medium | ALL | Evaluate ⁶P₂. || 30 || 15 | 12 | 36 || 6 × 5.
+Permutation and combination | hard | ALL | In how many ways can the letters of the word ABUJA be arranged? || 60 || 120 | 24 | 30 || 5!/2!.
+Permutation and combination | hard | ALL | A team of 3 boys and 2 girls is chosen from 5 boys and 4 girls. In how many ways can this be done? || 60 || 120 | 20 | 126 || ⁵C₃ × ⁴C₂ = 10 × 6.
+Permutation and combination | hard | WN | How many different 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5 if no digit is repeated? || 60 || 125 | 10 | 15 || 5 × 4 × 3.
+Calculus | easy | ALL | Differentiate y = x⁴. || 4x³ || x³ | 4x⁴ | 3x⁴ || Bring down the power.
+Calculus | medium | ALL | Find dy/dx if y = 2x³ − 4x + 1. || 6x² − 4 || 6x² − 4x | 2x² − 4 | 6x³ − 4 || Differentiate term by term.
+Calculus | medium | ALL | Find the gradient of the curve y = x² − 3x at the point x = 2. || 1 || −2 | 4 | 7 || dy/dx = 2x − 3 = 1.
+Calculus | medium | ALL | Evaluate ∫₀² 3x² dx. || 8 || 12 | 6 | 4 || [x³] from 0 to 2.
+Calculus | hard | ALL | Find the minimum value of y = x² − 4x + 7. || 3 || 2 | 7 | −4 || At x = 2, y = 4 − 8 + 7.
+Calculus | hard | ALL | The displacement of a particle is s = t³ − 2t². Find its velocity at t = 3 s. || 15 m/s || 9 m/s | 27 m/s | 21 m/s || v = 3t² − 4t = 27 − 12.
+Calculus | hard | ALL | Differentiate y = sin x + cos x. || cos x − sin x || cos x + sin x | −cos x − sin x | sin x − cos x || d(cos x) = −sin x.
+Calculus | hard | ALL | Find ∫(4x + 3) dx. || 2x² + 3x + C || 4x² + 3x + C | 2x² + C | 4 + C || ∫4x = 2x².
+Calculus | hard | WN | Find the area under the curve y = 2x from x = 1 to x = 4. || 15 || 16 | 8 | 30 || [x²] from 1 to 4 = 16 − 1.
+Standard form | easy | ALL | Express 345,000 in standard form. || 3.45 × 10⁵ || 3.45 × 10⁴ | 34.5 × 10⁴ | 345 × 10³ || Move the point 5 places.
+Standard form | medium | ALL | Evaluate (3 × 10⁴) × (4 × 10⁻²). || 1.2 × 10³ || 1.2 × 10⁴ | 1.2 × 10² | 7 × 10² || 12 × 10² = 1.2 × 10³.
+Approximation | easy | ALL | Round 0.06548 to 2 significant figures. || 0.065 || 0.066 | 0.07 | 0.0655 || The digit after 6 and 5 is 4, so it rounds down to 0.065.
+Approximation | medium | ALL | Round 2,547 to the nearest hundred. || 2,500 || 2,600 | 2,550 | 3,000 || 47 is less than 50.
+Percentage error | medium | ALL | A boy estimated 50 kg as 48 kg. Find the percentage error. || 4% || 2% | 4.2% | 96% || 2/50 × 100.
+Number theory | easy | ALL | Which of these is a prime number? || 29 || 21 | 27 | 39 || 29 has only the factors 1 and 29.
+Number theory | medium | ALL | Find the HCF of 36 and 48. || 12 || 6 | 144 | 4 || 36 = 2²×3², 48 = 2⁴×3.
+Number theory | medium | ALL | The LCM of two numbers is 60 and their HCF is 4. If one number is 12, find the other. || 20 || 15 | 5 | 48 || 12 × n = 60 × 4.
+Number theory | medium | WN | Express 0.4̇ (0.444…) as a fraction. || 4/9 || 2/5 | 4/10 | 4/99 || 10x − x = 4.
+Rates | medium | ALL | A car travels 180 km in 2½ hours. Find its average speed. || 72 km/h || 90 km/h | 60 km/h | 45 km/h || 180 ÷ 2.5.
+Rates | medium | WN | Convert 72 km/h to m/s. || 20 m/s || 7.2 m/s | 2 m/s | 259.2 m/s || 72 × 1000/3600.
+Bearings | hard | ALL | Town Q is 8 km due east of P and town R is 6 km due north of P. Find the distance QR. || 10 km || 14 km | 2 km | 48 km || √(64 + 36).
+Statistics | medium | ALL | The scores 4, x, 7, 9 and 10 have a mean of 7. Find x. || 5 || 6 | 7 | 4 || 35 − 30.
+Statistics | hard | WN | Find the mode of the distribution: score 1, 2, 3, 4 with frequencies 3, 7, 7, 2. || 2 and 3 (bimodal) || 2 | 3 | 7 || Two scores share the highest frequency.
+Probability | hard | ALL | Three coins are tossed. What is the probability of getting at least one head? || 7/8 || 1/8 | 3/8 | 1/2 || 1 − P(no head) = 1 − 1/8.
+Mensuration | hard | WN | The radius of a circle is increased from 3 cm to 6 cm. By what factor is its area increased? || 4 || 2 | 3 | 8 || Area ∝ r²: (6/3)² = 4.
+Algebra | hard | ALL | If 9x² + kx + 4 is a perfect square, find the positive value of k. || 12 || 6 | 36 | 18 || (3x + 2)² = 9x² + 12x + 4.
+Geometry | hard | WN | The diagonals of a rhombus are 12 cm and 16 cm. Find the length of a side. || 10 cm || 14 cm | 20 cm | 8 cm || Diagonals bisect at right angles: √(6² + 8²).

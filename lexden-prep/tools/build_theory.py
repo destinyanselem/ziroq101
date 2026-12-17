@@ -4,9 +4,11 @@ import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "app", "src", "main", "assets", "theory.json")
-NAMES = {"chemistry": "Chemistry", "physics": "Physics", "biology": "Biology", "mathematics": "Mathematics",
-         "english": "English", "economics": "Economics", "government": "Government"}
-ORDER = ["english", "mathematics", "biology", "chemistry", "physics", "economics", "government"]
+NAMES = {"english": "English Language", "mathematics": "Mathematics", "biology": "Biology", "chemistry": "Chemistry",
+         "physics": "Physics", "economics": "Economics", "government": "Government", "civic": "Civic Education",
+         "computer": "Computer Studies", "agric": "Agricultural Science", "geography": "Geography",
+         "animalhusbandry": "Animal Husbandry"}
+ORDER = list(NAMES)
 
 
 def parse(path):
@@ -28,10 +30,14 @@ def parse(path):
             q["stem"] = (q["stem"] + "\n" if q["stem"] else "") + line[2:].strip()
         elif re.match(r"^\(\w", line):
             f = [x.strip() for x in line.split("|", 2)]
-            if len(f) != 3 or not f[1].isdigit():
+            # Marks may be written "20/2": 20 marks, 2 marks for each point ticked.
+            m = re.fullmatch(r"(\d+)(?:/(\d+))?", f[1]) if len(f) == 3 else None
+            if not m:
                 errors.append(f"{where}: part needs (label) | marks | question")
                 continue
-            part = {"label": f[0], "marks": int(f[1]), "q": f[2], "points": []}
+            part = {"label": f[0], "marks": int(m.group(1)), "q": f[2], "points": []}
+            if m.group(2):
+                part["each"] = int(m.group(2))
             q["parts"].append(part)
         elif line.startswith("- "):
             part["points"].append(line[2:].strip())
@@ -47,7 +53,7 @@ def parse(path):
         if not q["parts"]:
             errors.append(f"{q['id']}: no parts")
         for p in q["parts"]:
-            if len(p["points"]) < p["marks"]:
+            if len(p["points"]) * p.get("each", 1) < p["marks"]:
                 errors.append(f"{q['id']} {p['label']}: {p['marks']} marks but only {len(p['points'])} points")
     return qs, errors
 

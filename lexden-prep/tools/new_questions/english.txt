@@ -1,0 +1,159 @@
+# topic | level | exams (ALL or WN) | question || correct || wrong | wrong | wrong || explanation
+Lexis: synonyms | easy | ALL | Choose the option nearest in meaning to the word in capitals: The teacher was FURIOUS when she saw the broken window. || very angry || very sad | surprised | calm || Furious means extremely angry.
+Lexis: synonyms | easy | ALL | Choose the option nearest in meaning to the word in capitals: The children were DELIGHTED with their gifts. || very pleased || confused | disappointed | afraid || Delighted means very happy.
+Lexis: synonyms | easy | ALL | Choose the option nearest in meaning to the word in capitals: The road to the village is very NARROW. || thin || long | rough | wide || Narrow: small from side to side.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The witness gave a LUCID account of the accident. || clear || long | confusing | false || Lucid means easy to understand.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The government has promised to ALLEVIATE the suffering of the flood victims. || reduce || increase | ignore | study || Alleviate means make less severe.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The manager is known for his FRUGAL lifestyle. || thrifty || extravagant | lazy | noisy || Frugal: careful with money.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The students were told to be PUNCTUAL. || on time || polite | quiet | neat || Punctual: arriving at the right time.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The old man's story was quite PLAUSIBLE. || believable || boring | funny | strange || Plausible: likely to be true.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The chairman's remarks were rather AMBIGUOUS. || unclear || rude | brief | honest || Ambiguous: having more than one meaning.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The army launched a RELENTLESS attack on the rebels. || unceasing || weak | sudden | careless || Relentless: not stopping.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: Ada's success in the examination was not FORTUITOUS. || accidental || deserved | expected | surprising || Fortuitous: happening by chance.
+Lexis: synonyms | hard | ALL | Choose the option nearest in meaning to the word in capitals: The speaker's argument was full of FALLACIES. || false ideas || facts | jokes | quotations || A fallacy is a mistaken belief or faulty reasoning.
+Lexis: synonyms | hard | ALL | Choose the option nearest in meaning to the word in capitals: Despite his wealth, the chief remained UNASSUMING. || modest || proud | wealthy | unhappy || Unassuming: not showing off.
+Lexis: synonyms | hard | ALL | Choose the option nearest in meaning to the word in capitals: The committee's report was a mere PALLIATIVE. || temporary relief || permanent cure | serious threat | final decision || A palliative eases a problem without solving it.
+Lexis: synonyms | hard | ALL | Choose the option nearest in meaning to the word in capitals: The minister was accused of NEPOTISM. || favouring relatives || stealing money | telling lies | breaking the law || Nepotism: giving jobs to family members.
+Lexis: synonyms | hard | ALL | Choose the option nearest in meaning to the word in capitals: Her EPHEMERAL fame disappeared within months. || short-lived || lasting | great | unexpected || Ephemeral: lasting a very short time.
+Lexis: synonyms | hard | ALL | Choose the option nearest in meaning to the word in capitals: The lawyer tried to OBFUSCATE the issue. || make unclear || make clear | settle | discuss || Obfuscate: confuse deliberately.
+Lexis: synonyms | medium | WN | Choose the option nearest in meaning to the word in capitals: The villagers ABHOR theft. || hate || encourage | report | punish || Abhor: detest.
+Lexis: synonyms | medium | WN | Choose the option nearest in meaning to the word in capitals: The thief was APPREHENDED by the police. || arrested || released | chased | questioned || Apprehend: catch and arrest.
+Lexis: synonyms | medium | WN | Choose the option nearest in meaning to the word in capitals: The doctor's advice was very SALUTARY. || beneficial || harmful | expensive | strange || Salutary: producing a good effect.
+Lexis: synonyms | hard | WN | Choose the option nearest in meaning to the word in capitals: The principal gave a CURSORY look at the report. || hasty || careful | angry | long || Cursory: quick and not thorough.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The new policy will ENHANCE productivity. || improve || reduce | measure | stop || Enhance: increase or improve.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The boy gave a VAGUE answer. || unclear || correct | quick | loud || Vague: not clearly expressed.
+Lexis: synonyms | medium | ALL | Choose the option nearest in meaning to the word in capitals: The trader was DILIGENT in his work. || hardworking || careless | dishonest | slow || Diligent: showing care and effort.
+Lexis: synonyms | hard | ALL | Choose the option nearest in meaning to the words in capitals: The meeting was CALLED OFF because of the rain. || cancelled || postponed | started | ended early || Call off means cancel.
+Lexis: antonyms | easy | ALL | Choose the option opposite in meaning to the word in capitals: The water in the pot was HOT. || cold || warm | boiling | clean || Hot ↔ cold.
+Lexis: antonyms | easy | ALL | Choose the option opposite in meaning to the word in capitals: The shop is always CROWDED on Saturdays. || empty || busy | noisy | open || Crowded ↔ empty.
+Lexis: antonyms | easy | ALL | Choose the option opposite in meaning to the word in capitals: Ngozi is a very GENEROUS girl. || stingy || kind | rich | beautiful || Generous ↔ stingy (mean).
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The soldier's behaviour was COWARDLY. || brave || shameful | foolish | careless || Cowardly ↔ brave.
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The new teacher is quite LENIENT. || strict || kind | young | friendly || Lenient ↔ strict.
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The man's illness is CHRONIC. || acute || serious | long-lasting | painful || Chronic (long-lasting) ↔ acute (sudden, short).
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The audience was HOSTILE to the speaker. || friendly || angry | quiet | large || Hostile ↔ friendly.
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The price of rice has become EXORBITANT. || moderate || high | fixed | unknown || Exorbitant (too high) ↔ moderate/reasonable.
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: Her answer was quite RELEVANT to the question. || unrelated || correct | suitable | important || Relevant ↔ irrelevant/unrelated.
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The headmaster's decision was ARBITRARY. || reasoned || sudden | unfair | final || Arbitrary (random, without reason) ↔ reasoned.
+Lexis: antonyms | hard | ALL | Choose the option opposite in meaning to the word in capitals: The speaker's words were full of HUMILITY. || arrogance || modesty | wisdom | kindness || Humility ↔ arrogance/pride.
+Lexis: antonyms | hard | ALL | Choose the option opposite in meaning to the word in capitals: The boy is known for his TACITURN nature. || talkative || silent | gentle | stubborn || Taciturn (saying little) ↔ talkative.
+Lexis: antonyms | hard | ALL | Choose the option opposite in meaning to the word in capitals: The leader was praised for his MAGNANIMITY. || meanness || generosity | courage | wisdom || Magnanimity (generosity of spirit) ↔ meanness/pettiness.
+Lexis: antonyms | hard | ALL | Choose the option opposite in meaning to the word in capitals: The economy is now in a state of STAGNATION. || growth || decline | collapse | crisis || Stagnation (no growth) ↔ growth.
+Lexis: antonyms | hard | ALL | Choose the option opposite in meaning to the word in capitals: The witness's account was CORROBORATED by the video. || contradicted || confirmed | recorded | supported || Corroborate (confirm) ↔ contradict.
+Lexis: antonyms | medium | WN | Choose the option opposite in meaning to the word in capitals: The house was built on a FIRM foundation. || weak || strong | deep | concrete || Firm ↔ weak/unstable.
+Lexis: antonyms | medium | WN | Choose the option opposite in meaning to the word in capitals: Our team's victory was DECISIVE. || narrow || clear | final | easy || Decisive (clear, convincing) ↔ narrow.
+Lexis: antonyms | hard | WN | Choose the option opposite in meaning to the word in capitals: Chidi's handwriting is LEGIBLE. || unreadable || neat | beautiful | clear || Legible ↔ illegible/unreadable.
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The farmer's harvest this year was ABUNDANT. || scanty || plentiful | early | rich || Abundant ↔ scanty/scarce.
+Lexis: antonyms | medium | ALL | Choose the option opposite in meaning to the word in capitals: The chief's son is very HUMBLE. || proud || polite | poor | quiet || Humble ↔ proud.
+Lexis: antonyms | hard | ALL | Choose the option opposite in meaning to the word in capitals: The new law will PROHIBIT street trading. || permit || stop | control | tax || Prohibit ↔ permit.
+Structure | easy | ALL | Choose the option that best completes the sentence: She ___ to school every day. || walks || walk | walking | have walked || Third person singular takes -s.
+Structure | easy | ALL | Choose the option that best completes the sentence: My father and my uncle ___ farmers. || are || is | was | has been || Two subjects joined by "and" are plural.
+Structure | easy | ALL | Choose the option that best completes the sentence: The book is ___ the table. || on || in | at | into || "On" for a surface.
+Structure | medium | ALL | Choose the option that best completes the sentence: Each of the girls ___ given a prize. || was || were | have been | are || "Each" is singular.
+Structure | medium | ALL | Choose the option that best completes the sentence: The man, together with his wives, ___ arrived. || has || have | were | are || "Together with" does not change the singular subject.
+Structure | medium | ALL | Choose the option that best completes the sentence: If I ___ you, I would apologise. || were || was | am | had been || Subjunctive "were" in an imagined condition.
+Structure | medium | ALL | Choose the option that best completes the sentence: The news ___ very encouraging. || was || were | are | have been || "News" is singular.
+Structure | medium | ALL | Choose the option that best completes the sentence: He prefers rice ___ beans. || to || than | over | from || "Prefer … to".
+Structure | medium | ALL | Choose the option that best completes the sentence: We have been waiting ___ two hours. || for || since | from | during || "For" + a length of time.
+Structure | medium | ALL | Choose the option that best completes the sentence: Not only the students but also the teacher ___ late. || was || were | are | have been || The verb agrees with the nearer subject, "teacher".
+Structure | medium | ALL | Choose the option that best completes the sentence: Hardly had he left ___ the visitors arrived. || when || than | then | before || "Hardly … when".
+Structure | medium | ALL | Choose the option that best completes the sentence: The boy ___ I gave the book has travelled. || to whom || whom | who | which || "Gave the book to whom".
+Structure | medium | ALL | Choose the option that best completes the sentence: Twenty kilometres ___ a long distance to walk. || is || are | were | have been || A distance treated as one amount is singular.
+Structure | medium | ALL | Choose the option that best completes the sentence: Ada is good ___ mathematics. || at || in | on | with || "Good at".
+Structure | medium | ALL | Choose the option that best completes the sentence: The thief was charged ___ armed robbery. || with || of | for | about || "Charged with" but "accused of".
+Structure | hard | ALL | Choose the option that best completes the sentence: The committee ___ divided in their opinions. || were || was | is | has been || When members act as individuals, a collective noun takes a plural verb.
+Structure | hard | ALL | Choose the option that best completes the sentence: I would have helped you if you ___ me. || had asked || asked | have asked | would ask || Third conditional: if + past perfect.
+Structure | hard | ALL | Choose the option that best completes the sentence: He talks as if he ___ the owner of the house. || were || is | was being | has been || Unreal comparison: "as if" + were.
+Structure | hard | ALL | Choose the option that best completes the sentence: Neither of the two candidates ___ qualified. || is || are | were | have been || "Neither of" takes a singular verb in formal English.
+Structure | hard | ALL | Choose the option that best completes the sentence: The doctor advised that he ___ smoking. || stop || stops | stopped | will stop || Subjunctive after "advise that".
+Structure | hard | ALL | Choose the option that best completes the sentence: It was ___ an interesting film that we watched it twice. || such || so | very | too || "Such + a/an + adjective + noun … that".
+Structure | hard | ALL | Choose the option that best completes the sentence: Little ___ that the police were watching him. || did he know || he knew | he did know | knew he || Negative adverb at the start causes inversion.
+Structure | medium | WN | Choose the option that best completes the sentence: The students ___ to the zoo last week. || went || go | have gone | goes || "Last week" needs the simple past.
+Structure | medium | WN | Choose the option that best completes the sentence: Bola has ___ her homework. || done || did | do | doing || "Has" + past participle.
+Structure | medium | WN | Choose the option that best completes the sentence: The money was divided ___ the two brothers. || between || among | with | to || "Between" for two.
+Structure | medium | WN | Choose the option that best completes the sentence: This is the house ___ I was born. || where || which | whom | when || "Where" for a place.
+Structure | hard | WN | Choose the option that best completes the sentence: The thief, ___ was caught yesterday, has confessed. || who || which | whom | whose || "Who" is the subject of "was caught".
+Structure | hard | ALL | Choose the option that best completes the sentence: Either you or I ___ to blame. || am || are | is | were || The verb agrees with the nearer subject, "I".
+Structure | hard | ALL | Choose the option that best completes the sentence: Physics ___ his best subject. || is || are | were | have been || Subjects ending in -ics are singular.
+Concord | medium | ALL | Choose the option that best completes the sentence: A number of students ___ absent today. || are || is | was | has been || "A number of" is plural.
+Concord | medium | ALL | Choose the option that best completes the sentence: The scissors ___ on the table. || are || is | was | has been || "Scissors" is plural.
+Concord | hard | ALL | Choose the option that best completes the sentence: Every boy and every girl ___ to bring a pen. || is || are | were | have || "Every … and every" is singular.
+Tenses | medium | ALL | Choose the option that best completes the sentence: I ___ him since 2020. || have not seen || did not see | do not see | had not seen || "Since" needs the present perfect.
+Tenses | medium | ALL | Choose the option that best completes the sentence: While I ___ my food, the light went off. || was eating || ate | am eating | had eaten || Past continuous for an action in progress.
+Tenses | hard | ALL | Choose the option that best completes the sentence: By next year, I ___ in this school for five years. || will have been || will be | have been | would be || Future perfect.
+Question tags | medium | ALL | Choose the correct question tag: She has finished her work, ___? || hasn't she || doesn't she | isn't she | didn't she || Same helping verb, negative tag.
+Question tags | medium | ALL | Choose the correct question tag: You never come late, ___? || do you || don't you | are you | aren't you || "Never" makes the statement negative.
+Question tags | hard | ALL | Choose the correct question tag: Nobody saw the thief, ___? || did they || didn't they | did he | saw they || "Nobody" is negative and takes "they".
+Question tags | hard | WN | Choose the correct question tag: There is no water in the tank, ___? || is there || isn't there | is it | isn't it || Negative statement with "there".
+Prepositions | medium | ALL | Choose the option that best completes the sentence: The students congratulated Ada ___ her success. || on || for | at | about || "Congratulate on".
+Prepositions | medium | ALL | Choose the option that best completes the sentence: Your bag is different ___ mine. || from || than | to | with || "Different from".
+Prepositions | medium | ALL | Choose the option that best completes the sentence: All citizens must abide ___ the law. || by || with | in | to || "Abide by".
+Prepositions | hard | ALL | Choose the option that best completes the sentence: The two students were found guilty and the principal dealt ___ them. || with || on | about | for || "Deal with" a person or problem.
+Pronouns | medium | ALL | Choose the option that best completes the sentence: It is ___ who broke the plate. || I || me | mine | myself || Formal English uses the subject form after "be".
+Pronouns | medium | ALL | Choose the option that best completes the sentence: Everyone should mind ___ own business. || his or her || their own | our | its || "Everyone" is singular.
+Spelling | medium | ALL | Choose the correctly spelt word. || embarrass || embarass | embbarass | embarras || Double r, double s.
+Spelling | medium | ALL | Choose the correctly spelt word. || necessary || neccessary | necesary | neccesary || One c, double s.
+Spelling | medium | ALL | Choose the correctly spelt word. || occurrence || occurence | ocurrence | occurrance || Double c, double r, -ence.
+Spelling | hard | ALL | Choose the correctly spelt word. || privilege || priviledge | privelege | privilage || No d.
+Spelling | hard | WN | Choose the correctly spelt word. || conscientious || conscientous | consciencious | concientious || con-sci-en-tious.
+Idioms | easy | ALL | Choose the option that best explains the expression: The exam was a piece of cake. || very easy || very difficult | delicious | long || "A piece of cake" means easy.
+Idioms | medium | ALL | Choose the option that best explains the expression: The two friends decided to bury the hatchet. || make peace || fight again | dig a hole | hide a weapon || Stop quarrelling.
+Idioms | medium | ALL | Choose the option that best explains the expression: Tunde spilled the beans about the surprise party. || revealed the secret || cooked beans | ruined the party | cancelled the party || To spill the beans is to tell a secret.
+Idioms | medium | ALL | Choose the option that best explains the expression: The new governor promised to turn over a new leaf. || change for the better || plant new trees | write a new book | resign || Begin to behave better.
+Idioms | medium | ALL | Choose the option that best explains the expression: The students were all ears as the principal spoke. || listening attentively || making noise | sleeping | covering their ears || Paying close attention.
+Idioms | medium | ALL | Choose the option that best explains the expression: Okon has a chip on his shoulder about his poor background. || feels bitter and resentful || is very proud | is injured | is ashamed and quiet || He has a grievance.
+Idioms | hard | ALL | Choose the option that best explains the expression: The new refinery turned out to be a white elephant. || a costly but useless project || a big success | a white building | a symbol of peace || It costs much but gives little benefit.
+Idioms | hard | ALL | Choose the option that best explains the expression: His explanation did not hold water. || was not convincing || was very clear | was too long | was about water || It could not be believed.
+Idioms | hard | ALL | Choose the option that best explains the expression: The opposition party is trying to fish in troubled waters. || take advantage of a difficult situation || solve a crisis | go fishing | avoid trouble || Gain from others' troubles.
+Idioms | hard | ALL | Choose the option that best explains the expression: The lawyer was told not to beat about the bush. || to avoid talking indirectly || to clear the bush | to stop arguing | to speak loudly || Get to the point.
+Idioms | hard | ALL | Choose the option that best explains the expression: The manager gave him the cold shoulder. || ignored him deliberately || gave him cold water | treated him well | sacked him || To be unfriendly on purpose.
+Idioms | medium | WN | Choose the option that best explains the expression: The trader paid through the nose for the goods. || paid far too much || paid in cash | paid late | did not pay || Overpaid.
+Idioms | medium | WN | Choose the option that best explains the expression: Bisi is the apple of her father's eye. || her father's favourite || always hungry | very beautiful | troublesome || Most loved.
+Idioms | hard | WN | Choose the option that best explains the expression: The athlete threw in the towel after the second lap. || gave up || won easily | fell down | changed lanes || Admit defeat.
+Idioms | medium | ALL | Choose the option that best explains the expression: The plan is still up in the air. || undecided || successful | very high | cancelled || Not yet settled.
+Figures of speech | easy | ALL | "She sings like a nightingale" is an example of || simile || metaphor | personification | irony || Comparison with "like".
+Figures of speech | medium | ALL | "The trees danced in the wind" is an example of || personification || simile | hyperbole | metaphor || Trees are given a human action.
+Figures of speech | medium | ALL | "I have told you a thousand times!" is an example of || hyperbole || euphemism | litotes | oxymoron || Deliberate exaggeration.
+Figures of speech | medium | ALL | "The old man has passed on" uses || euphemism || hyperbole | irony | metonymy || A gentle way of saying "died".
+Figures of speech | hard | ALL | "An open secret" is an example of || oxymoron || simile | alliteration | apostrophe || Two contradictory words together.
+Figures of speech | hard | ALL | "The pen is mightier than the sword" uses || metonymy || simile | onomatopoeia | personification || "Pen" stands for writing and "sword" for war.
+Figures of speech | hard | WN | "The bees buzzed in the garden" contains an example of || onomatopoeia || hyperbole | oxymoron | irony || "Buzzed" imitates the sound.
+Oral English: vowels | easy | ALL | Choose the word that has the same vowel sound as the one in 'feet'. || key || fit | fat | foot || /iː/.
+Oral English: vowels | medium | ALL | Choose the word that has the same vowel sound as the one in 'car'. || heart || cat | care | caught || /ɑː/.
+Oral English: vowels | medium | ALL | Choose the word that has the same vowel sound as the one in 'saw'. || caught || cot | cut | cart || /ɔː/.
+Oral English: vowels | medium | ALL | Choose the word that has the same vowel sound as the one in 'boy'. || noise || buy | bow | toe || /ɔɪ/.
+Oral English: vowels | medium | ALL | Choose the word that has the same vowel sound as the one in 'go'. || toe || got | gone | do || /əʊ/ in "toe".
+Oral English: vowels | hard | ALL | Choose the word that has the same vowel sound as the one in 'hair'. || bear || here | hear | hire || /eə/.
+Oral English: vowels | hard | ALL | Choose the word that has the same vowel sound as the one in 'shoe'. || through || though | tough | thought || /uː/.
+Oral English: vowels | hard | ALL | Choose the word that has the same vowel sound as the one in 'fern'. || turn || farm | fan | fun || /ɜː/.
+Oral English: vowels | hard | ALL | Choose the word that has the same vowel sound as the one in 'pull'. || wood || pool | pole | pal || /ʊ/.
+Oral English: vowels | medium | WN | Choose the word that has a different vowel sound from the others. || bread || seat | meet | piece || "Bread" has /e/; the others have /iː/.
+Oral English: consonants | medium | ALL | Which word contains the consonant sound /tʃ/? || nature || machine | character | ship || "Nature" has /tʃ/.
+Oral English: consonants | medium | ALL | Which word begins with the consonant sound /ð/? || there || thin | thank | throw || /ð/ is voiced.
+Oral English: consonants | medium | ALL | Which word contains the consonant sound /ŋ/? || singer || danger | snow | ginger || "Singer" has /ŋ/ with no /g/.
+Oral English: consonants | hard | ALL | The letters 'ch' in 'chemistry' are pronounced as || /k/ || /tʃ/ | /ʃ/ | /dʒ/ || As in "character".
+Oral English: consonants | hard | ALL | The letter 's' in 'pleasure' is pronounced as || /ʒ/ || /s/ | /z/ | /ʃ/ || As in "measure".
+Oral English: consonants | medium | ALL | In which word is the letter 'p' silent? || psychology || paper | apple | happy || Silent p before s.
+Oral English: consonants | hard | WN | The final sound of 'watched' is || /t/ || /d/ | /ɪd/ | /ed/ || -ed after a voiceless sound is /t/.
+Oral English: consonants | hard | WN | The final sound of 'buses' is || /ɪz/ || /s/ | /z/ | /es/ || After s, the plural ending is /ɪz/.
+Oral English: stress | medium | ALL | Which word is stressed on the FIRST syllable? || teacher || today | agree | police || TEAcher.
+Oral English: stress | medium | ALL | Which word is stressed on the SECOND syllable? || believe || bottle | market | water || beLIEVE.
+Oral English: stress | medium | ALL | Which word is stressed on the THIRD syllable? || understand || interesting | beautiful | yesterday || un-der-STAND; the others are stressed on the first syllable.
+Oral English: stress | hard | ALL | In the word 'economic', the stressed syllable is || -nom- || e- | -co- | -ic || ecoNOmic: stress falls just before -ic.
+Oral English: stress | hard | ALL | Which word has its stress on the first syllable when it is a noun? || record || retain | receive | report || REcord (noun) / reCORD (verb).
+Oral English: stress | hard | ALL | Which word is stressed on the second syllable? || photographer || photograph | furniture | comfortable || phoTOgrapher.
+Oral English: stress | medium | WN | Which word is stressed on the FIRST syllable? || market || hotel | begin | complete || MARket.
+Oral English: emphatic stress | medium | ALL | "The GIRL broke the plate." Which question does this answer? || Did the boy break the plate? || What did the girl break? | Did the girl buy the plate? | Whose plate was broken? || The stressed word corrects "boy".
+Oral English: emphatic stress | medium | ALL | "Ade travelled to Kano by TRAIN." Which question does this answer? || Did Ade travel to Kano by road? || Who travelled to Kano by train? | Did Ade travel to Lagos by train? | When did Ade travel? || "Train" corrects the means of travel.
+Oral English: emphatic stress | hard | ALL | "My SISTER bought a new car yesterday." Which question does this answer? || Did your brother buy a new car yesterday? || Did your sister buy an old car? | When did your sister buy a car? | Did your sister sell a car? || "Sister" corrects who bought it.
+Oral English: emphatic stress | hard | WN | "We will meet on FRIDAY." Which question does this answer? || Will we meet on Thursday? || Who will meet on Friday? | Where will we meet? | Will they meet on Friday? || "Friday" corrects the day.
+Oral English: rhymes | medium | ALL | Choose the word that rhymes with 'weight'. || late || height | wit | white || /eɪt/.
+Oral English: rhymes | medium | ALL | Choose the word that rhymes with 'blood'. || mud || food | good | wood || /ʌd/.
+Oral English: rhymes | hard | ALL | Choose the word that rhymes with 'said'. || bed || paid | raid | maid || /ed/.
+Oral English: rhymes | hard | WN | Choose the word that rhymes with 'through'. || flew || though | rough | trough || /uː/.
+Vocabulary | medium | ALL | A person who studies the stars and planets is a(n) || astronomer || astrologer | geologist | biologist || Astrology claims to tell fortunes; astronomy is the science.
+Vocabulary | medium | ALL | A word that means "a medicine that works against poison" is || antidote || anecdote | antibody | antonym || Antidote counters poison.
+Vocabulary | medium | ALL | A person who cannot read or write is || illiterate || ignorant | eligible | illegible || Illiterate.
+Vocabulary | hard | ALL | The killing of one's brother is || fratricide || patricide | suicide | genocide || Frater = brother.
+Vocabulary | hard | WN | A speech made by a character alone on stage revealing his thoughts is a || soliloquy || dialogue | epilogue | prologue || A soliloquy is spoken alone.
+Vocabulary | medium | ALL | Which word belongs to the register of banking? || overdraft || prescription | verdict | offside || An overdraft lets a customer spend more than his balance.
+Vocabulary | medium | ALL | Which word belongs to the register of medicine? || diagnosis || affidavit | dividend | tackle || A diagnosis identifies an illness.

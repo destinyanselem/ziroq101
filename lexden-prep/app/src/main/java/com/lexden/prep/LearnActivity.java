@@ -13,17 +13,6 @@ import java.util.List;
 
 /** Study hub: subjects, the lessons in a subject with progress and review dates, and the labs. */
 public class LearnActivity extends Activity {
-    private static final String[][] COMING = {
-            {"Biology", "Cells, nutrition, transport, genetics, ecology"},
-            {"Mathematics", "Number, algebra, geometry, trigonometry, statistics, calculus"},
-            {"English Language", "Comprehension, summary, lexis, structure, oral English, essays"},
-            {"Agricultural Science", "Soil, crops, farm tools, pests, agricultural economics"},
-            {"Animal Husbandry", "Livestock breeds, housing, feeding, health and products"},
-            {"Geography", "Map reading, physical and human geography, Nigeria and Africa"},
-            {"Civic Education", "Values, citizenship, rights, the constitution, democracy"},
-            {"Computer Science", "Hardware, software, data, networks, programming basics"},
-            {"Data Processing", "Files, databases, spreadsheets, word processing, ICT"}
-    };
     static final String[][] LABS = {
             {"chem-bench", "Chemistry bench (free play)", "Mix real reagents, heat, test gases and do flame tests. See the colours, precipitates and equations."},
             {"chem-qa", "Salt analysis practical", "An unknown salt, like the WAEC/NECO practical. Test it, record observations and identify the ions."},
@@ -173,15 +162,6 @@ public class LearnActivity extends Activity {
                 ui.link, v -> startActivity(intent(this, true))));
         body.addView(lab, ui.full(8));
 
-        body.addView(ui.heading("Coming next"), ui.full(20));
-        LinearLayout soon = ui.panel();
-        for (int i = 0; i < COMING.length; i++) {
-            if (i > 0) soon.addView(ui.divider());
-            soon.addView(ui.text(COMING[i][0], 15, ui.fg));
-            soon.addView(ui.text(COMING[i][1], 12, ui.muted));
-        }
-        body.addView(soon, ui.full(8));
-
         body.addView(ui.text("How the lessons work: each one starts with the big idea and an everyday picture, then "
                 + "explains step by step with worked examples. Quick checks test you straight away, and the app "
                 + "brings a lesson back for review the next day if you missed a check, or a week later if you got "
@@ -226,8 +206,10 @@ public class LearnActivity extends Activity {
         LinearLayout more = ui.panel();
         more.addView(ui.navRow("Theory questions (WAEC/NECO)", "Written answers with marking schemes", ui.link,
                 v -> startActivity(TheoryActivity.intent(this, sid))));
-        more.addView(ui.divider());
-        more.addView(ui.navRow("Virtual lab", "Practicals for this subject", ui.link, v -> startActivity(intent(this, true))));
+        if ("chemistry".equals(sid) || "physics".equals(sid)) {
+            more.addView(ui.divider());
+            more.addView(ui.navRow("Virtual lab", "Practicals for this subject", ui.link, v -> startActivity(intent(this, true))));
+        }
         body.addView(more, ui.full(8));
     }
 

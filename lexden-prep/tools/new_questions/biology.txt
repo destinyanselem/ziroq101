@@ -1,0 +1,207 @@
+# topic | level | exams (ALL or WN = WAEC/NECO style) | question || correct || wrong | wrong | wrong || explanation
+Living things | easy | ALL | Which of the following is a characteristic of ALL living things? || They respire || They photosynthesise | They move from place to place | They have a skeleton || Every living cell respires to release energy; only green plants photosynthesise.
+Living things | easy | ALL | The ability of an organism to respond to changes in its environment is called || irritability || excretion | locomotion | growth || Irritability (sensitivity) is response to a stimulus.
+Living things | medium | ALL | Which of the following organisms shows characteristics of both living and non-living things? || virus || bacterium | yeast | Amoeba || Viruses crystallise outside cells but reproduce inside living cells.
+Living things | medium | WN | Growth in living things differs from growth in crystals because living things grow by || intussusception (from within) || accretion (adding layers outside) | heating | evaporation || Living things take in food and build new cells from inside.
+Cell biology | easy | ALL | The cell organelle responsible for protein synthesis is the || ribosome || lysosome | mitochondrion | vacuole || Ribosomes join amino acids into proteins.
+Cell biology | easy | ALL | The jelly-like substance in which cell organelles are found is the || cytoplasm || nucleoplasm | cell sap | plasma || Most reactions of the cell happen in the cytoplasm.
+Cell biology | medium | ALL | Which organelle contains digestive enzymes that break down worn-out parts of the cell? || lysosome || ribosome | centriole | Golgi body || Lysosomes are "suicide bags" holding hydrolytic enzymes.
+Cell biology | medium | ALL | The Golgi apparatus is mainly concerned with || packaging and secretion of substances || energy release | protein synthesis only | cell division || It modifies, packs and sends out proteins and other products.
+Cell biology | medium | ALL | The cell wall of fungi is made of || chitin || cellulose | lignin | pectin || Plant walls are cellulose; fungal walls are chitin.
+Cell biology | hard | ALL | Which of the following lacks a true nucleus? || bacterium || yeast | Amoeba | Spirogyra || Bacteria are prokaryotes; their DNA lies free in the cytoplasm.
+Cell biology | medium | ALL | Centrioles are involved in || formation of spindle fibres during cell division || photosynthesis | storage of food | protein synthesis || Centrioles organise the spindle in animal cells.
+Cell biology | hard | ALL | During which stage of mitosis do chromosomes line up at the equator of the cell? || metaphase || prophase | anaphase | telophase || PMAT: prophase, metaphase (middle), anaphase (apart), telophase.
+Cell biology | medium | ALL | Mitosis produces daughter cells that are || identical to the parent cell and diploid || haploid and different | four in number | gametes only || Mitosis keeps the chromosome number; meiosis halves it.
+Cell biology | hard | ALL | Meiosis is important because it || halves the chromosome number and produces variation || doubles the chromosome number | produces identical cells | repairs damaged tissues || Gametes are haploid; crossing over brings variation.
+Cell biology | medium | WN | A tissue made of elongated cells that can contract is || muscle tissue || epithelial tissue | connective tissue | nervous tissue || Muscle cells contract to cause movement.
+Cell processes | easy | ALL | The movement of molecules from a region of higher concentration to a region of lower concentration is || diffusion || osmosis | active transport | transpiration || Diffusion needs no energy and no membrane.
+Cell processes | medium | ALL | A plant cell that has lost water and whose cytoplasm has pulled away from the cell wall is said to be || plasmolysed || turgid | haemolysed | crenated || Plasmolysis happens in a hypertonic solution.
+Cell processes | medium | ALL | Which of the following requires energy from respiration? || active transport || osmosis | diffusion | imbibition || Active transport moves substances against the gradient using ATP.
+Cell processes | medium | ALL | The shrinking of red blood cells in a concentrated salt solution is called || crenation || haemolysis | plasmolysis | turgidity || Water leaves the cells by osmosis.
+Cell processes | hard | ALL | Water moves from cell X to cell Y by osmosis. This means that cell Y has || a lower water potential than cell X || a higher water potential than cell X | the same concentration as X | no cell sap || Water moves down the water potential gradient.
+Cell processes | medium | WN | The absorption of water by dry seeds before germination is || imbibition || plasmolysis | transpiration | guttation || Dry cell walls and proteins soak up water.
+Cell processes | hard | ALL | Which factor would NOT increase the rate of diffusion? || decreasing the surface area || increasing temperature | increasing the concentration gradient | reducing the distance || A smaller area slows diffusion.
+Classification | easy | ALL | The fungus used in making bread and beer is || yeast || Rhizopus | mushroom | Mucor || Yeast ferments sugar, releasing CO₂ and ethanol.
+Classification | easy | ALL | Which of the following is a mammal? || bat || pigeon | lizard | toad || Bats have hair and feed their young with milk.
+Classification | medium | ALL | Which of the following is an amphibian? || toad || turtle | crocodile | lizard || Amphibians (frogs, toads) live on land and in water and lay eggs in water.
+Classification | medium | ALL | Organisms whose body is made up of two cell layers and which have tentacles belong to || Coelenterata || Annelida | Platyhelminthes | Nematoda || Hydra and jellyfish are coelenterates.
+Classification | medium | ALL | The earthworm belongs to the phylum || Annelida || Arthropoda | Mollusca | Nematoda || Annelids are segmented worms.
+Classification | medium | ALL | Which plant group produces naked seeds? || gymnosperms || angiosperms | bryophytes | pteridophytes || Gymnosperms (e.g. pine) have seeds not enclosed in an ovary.
+Classification | medium | ALL | Spores are produced in the sori on the underside of the leaves of || ferns || mosses | maize | Spirogyra || Ferns are pteridophytes.
+Classification | hard | ALL | An insect differs from a spider in having || three pairs of legs and three body parts || four pairs of legs | no antennae | two body parts || Insects: 3 pairs of legs; spiders: 4 pairs.
+Classification | hard | ALL | The correct order of the taxonomic levels from the largest to the smallest is || kingdom, phylum, class, order, family, genus, species || kingdom, class, phylum, order, genus, family, species | phylum, kingdom, class, family, order, genus, species | species, genus, family, order, class, phylum, kingdom || "King Philip Came Over For Good Soup".
+Classification | medium | WN | Which of the following has a mantle and a muscular foot? || snail || earthworm | cockroach | Hydra || These features belong to molluscs.
+Classification | medium | ALL | The causative organism of malaria belongs to the kingdom || Protista || Monera | Fungi | Animalia || Plasmodium is a single-celled eukaryote (protozoan).
+Classification | hard | ALL | Which of the following characteristics is common to birds and reptiles? || they lay eggs with shells || they are warm-blooded | they have feathers | they have a four-chambered heart in all cases || Both lay shelled (amniotic) eggs; birds are warm-blooded, reptiles are not.
+Photosynthesis | easy | ALL | The green pigment that traps light energy in plants is || chlorophyll || haemoglobin | carotene | melanin || Chlorophyll is in the chloroplasts.
+Photosynthesis | medium | ALL | The main product of the light reaction of photosynthesis that is released into the air is || oxygen || glucose | carbon(IV) oxide | starch || Photolysis of water releases O₂.
+Photosynthesis | medium | ALL | The dark reaction of photosynthesis takes place in the || stroma || grana | cytoplasm | mitochondria || The Calvin cycle runs in the stroma.
+Photosynthesis | medium | ALL | A plant is kept in darkness for 48 hours before an experiment on photosynthesis in order to || remove starch from its leaves || kill the leaves | increase its chlorophyll | let it absorb more CO₂ || Destarching makes sure any starch found later was made during the experiment.
+Photosynthesis | hard | ALL | In an experiment to show that CO₂ is needed for photosynthesis, a leaf is enclosed in a flask containing || sodium hydroxide or soda lime || lime water | sodium hydrogencarbonate | iodine || These absorb CO₂ from the air in the flask.
+Photosynthesis | medium | WN | The raw materials for photosynthesis are || carbon(IV) oxide and water || oxygen and glucose | starch and water | chlorophyll and light || Light and chlorophyll are conditions, not raw materials.
+Photosynthesis | hard | ALL | At the compensation point || the rate of photosynthesis equals the rate of respiration || photosynthesis stops | respiration stops | the plant releases only oxygen || There is no net exchange of O₂ or CO₂.
+Plant physiology | easy | ALL | The loss of water vapour from the aerial parts of a plant is called || transpiration || guttation | respiration | translocation || Most of it is lost through stomata.
+Plant physiology | medium | ALL | Which condition increases the rate of transpiration? || dry windy weather || high humidity | darkness | low temperature || Wind and dry air keep the concentration gradient steep.
+Plant physiology | medium | ALL | The instrument used to measure the rate of water uptake by a leafy shoot is the || potometer || auxanometer | klinostat | hygrometer || The potometer measures water uptake, which is about equal to transpiration.
+Plant physiology | medium | ALL | The movement of manufactured food in the phloem is || translocation || transpiration | osmosis | guttation || Sugars move from leaves to growing and storage regions.
+Plant physiology | hard | ALL | Guard cells open the stoma when they || take in water and become turgid || lose water | become flaccid | lose chloroplasts || Turgid guard cells bend apart because of their thick inner walls.
+Plant physiology | medium | WN | Deficiency of nitrogen in plants causes || stunted growth and yellowing of leaves || purple leaves only | strong root growth | early flowering || N is needed for proteins and chlorophyll.
+Plant physiology | hard | ALL | Which mineral element is part of the chlorophyll molecule? || magnesium || iron | calcium | potassium || Mg is at the centre of chlorophyll; iron is needed to make it but is not part of it.
+Nutrition | easy | ALL | The food class needed mainly for growth and repair of tissues is || protein || carbohydrate | fat | vitamin || Proteins build new cells.
+Nutrition | easy | ALL | Kwashiorkor is caused by a deficiency of || protein || vitamin C | carbohydrate | iodine || It shows as swollen belly, oedema and reddish hair.
+Nutrition | medium | ALL | Night blindness results from a deficiency of vitamin || A || B1 | C | K || Vitamin A forms the visual pigment in rods.
+Nutrition | medium | ALL | The vitamin needed for normal blood clotting is vitamin || K || A | C | E || Vitamin K is needed to make prothrombin.
+Nutrition | medium | ALL | Beriberi is caused by lack of || vitamin B1 (thiamine) || vitamin D | vitamin A | iron || Polished rice lacks thiamine.
+Nutrition | medium | ALL | A diet that contains all the classes of food in the right proportion is || a balanced diet || a carbohydrate diet | roughage | a vegetarian diet || A balanced diet keeps the body healthy.
+Nutrition | hard | ALL | An organism that obtains its food from dead and decaying organic matter is a || saprophyte || parasite | holozoic feeder | symbiont || Mushrooms and Rhizopus are saprophytes.
+Nutrition | medium | WN | The mode of nutrition in which animals ingest solid food is || holozoic || saprophytic | autotrophic | chemosynthetic || Holozoic nutrition involves ingestion, digestion, absorption and egestion.
+Nutrition | hard | ALL | Insectivorous plants such as the pitcher plant trap insects mainly to obtain || nitrogen || carbon | water | oxygen || They grow in nitrogen-poor soils.
+Food tests | easy | ALL | When iodine solution is added to a food sample and it turns blue-black, the food contains || starch || protein | fat | glucose || Iodine tests for starch.
+Food tests | medium | ALL | The Biuret test is used to detect || protein || starch | reducing sugar | fat || A violet colour shows protein.
+Food tests | medium | ALL | A translucent spot on paper indicates the presence of || fats and oils || protein | starch | vitamin C || Oil makes paper translucent.
+Food tests | hard | ALL | Sucrose gives a brick-red precipitate with Benedict's solution only after it has been || boiled with dilute hydrochloric acid and neutralised || mixed with iodine | cooled in ice | added to sodium chloride || Acid hydrolyses sucrose (a non-reducing sugar) to glucose and fructose.
+Food tests | medium | WN | DCPIP solution is used to test for || vitamin C || vitamin A | protein | fat || Vitamin C decolourises blue DCPIP.
+Digestion | easy | ALL | The enzyme in saliva is || ptyalin (salivary amylase) || pepsin | lipase | trypsin || It begins starch digestion in the mouth.
+Digestion | medium | ALL | Bile is produced by the || liver || gall bladder | pancreas | duodenum || It is stored in the gall bladder.
+Digestion | medium | ALL | Hydrochloric acid in the stomach || kills germs and provides an acid medium for pepsin || digests fats | emulsifies fats | neutralises bile || Pepsin works best at about pH 2.
+Digestion | medium | ALL | The end products of fat digestion are || fatty acids and glycerol || amino acids | glucose | maltose || Lipase splits fats.
+Digestion | medium | ALL | The wave-like contraction of the gut wall that pushes food along is || peristalsis || egestion | absorption | assimilation || Circular and longitudinal muscles contract alternately.
+Digestion | hard | ALL | Fatty acids and glycerol are absorbed into the || lacteals || blood capillaries | hepatic portal vein directly | stomach wall || Lacteals are part of the lymphatic system.
+Digestion | medium | ALL | Which teeth are used for grinding food? || molars || incisors | canines | none of these || Molars and premolars have broad cusps.
+Digestion | hard | ALL | The enzyme rennin acts on || caseinogen in milk || starch | fats | maltose || It clots milk protein in young mammals.
+Digestion | medium | WN | Undigested food leaves the body through the anus in a process called || egestion || excretion | ingestion | assimilation || Egestion removes faeces.
+Digestion | hard | ALL | The ruminant stomach chamber in which cellulose is digested by bacteria is the || rumen || abomasum | omasum | reticulum only || Microbes in the rumen produce cellulase.
+Circulation | easy | ALL | The largest artery in the body is the || aorta || pulmonary artery | vena cava | carotid artery || It carries blood from the left ventricle.
+Circulation | easy | ALL | The chamber of the heart that receives deoxygenated blood from the body is the || right atrium || left atrium | right ventricle | left ventricle || Venae cavae enter the right atrium.
+Circulation | medium | ALL | Valves in veins || prevent backflow of blood || increase blood pressure | carry oxygen | make blood clot || Blood in veins is under low pressure.
+Circulation | medium | ALL | The tricuspid valve lies between the || right atrium and right ventricle || left atrium and left ventricle | right ventricle and pulmonary artery | left ventricle and aorta || The bicuspid (mitral) valve is on the left.
+Circulation | medium | ALL | Exchange of materials between blood and tissues occurs in the || capillaries || arteries | veins | arterioles || Capillary walls are one cell thick.
+Circulation | hard | ALL | Blood from the intestine goes to the liver through the || hepatic portal vein || hepatic artery | hepatic vein | renal vein || It carries absorbed food.
+Circulation | hard | ALL | The pacemaker of the heart is the || sino-atrial node || tricuspid valve | aorta | bundle of His only || The SA node starts each heartbeat.
+Circulation | medium | WN | Lymph returns to the blood through the || thoracic duct into a vein near the heart || renal artery | pulmonary vein | hepatic portal vein || The thoracic duct joins the subclavian vein.
+Blood | easy | ALL | The pigment that carries oxygen in red blood cells is || haemoglobin || chlorophyll | melanin | myoglobin || Haemoglobin forms oxyhaemoglobin in the lungs.
+Blood | medium | ALL | Blood cells that help in clotting are || platelets || red blood cells | lymphocytes | phagocytes || Platelets release thrombokinase.
+Blood | medium | ALL | Mature mammalian red blood cells have no || nucleus || cell membrane | haemoglobin | cytoplasm || More space for haemoglobin.
+Blood | medium | ALL | White blood cells that engulf bacteria are || phagocytes || lymphocytes | platelets | erythrocytes || Phagocytosis destroys germs.
+Blood | hard | ALL | Fibrinogen is converted to fibrin by || thrombin || thrombokinase | prothrombin | vitamin K || Thrombin forms from prothrombin with Ca²⁺ ions.
+Blood | medium | WN | The liquid part of blood is || plasma || serum | lymph | tissue fluid || Serum is plasma without clotting factors.
+Blood groups | medium | ALL | A person with blood group AB can receive blood from || all the ABO groups || group AB only | group O only | groups A and B only || AB has no anti-a or anti-b antibodies.
+Blood groups | hard | ALL | A man of blood group A married a woman of blood group B. Their child CANNOT have blood group || none — all of A, B, AB and O are possible || O | AB | A || If both parents are heterozygous (AO × BO), the children can be A, B, AB or O.
+Blood groups | medium | WN | A person of blood group O has || no antigens on the red cells and both antibodies in the plasma || both antigens and no antibodies | antigen A and antibody b | antigen B and antibody a || So O can give to all ABO groups.
+Respiration | easy | ALL | Lime water turns milky in the presence of || carbon(IV) oxide || oxygen | nitrogen | water vapour || CaCO₃ forms.
+Respiration | medium | ALL | Anaerobic respiration in human muscles produces || lactic acid || ethanol | carbon(IV) oxide and water | glucose || Lactic acid causes muscle fatigue.
+Respiration | medium | ALL | The energy-carrying molecule produced in respiration is || ATP || DNA | ADP only | RNA || ATP is the energy currency of cells.
+Respiration | medium | ALL | Glycolysis takes place in the || cytoplasm || mitochondria | nucleus | ribosomes || Glucose is split into pyruvate in the cytoplasm.
+Respiration | hard | ALL | The total number of ATP molecules produced from complete aerobic respiration of one glucose molecule is about || 38 || 2 | 12 | 100 || Anaerobic gives only 2.
+Respiration | medium | ALL | Gaseous exchange in insects takes place through the || tracheal system and spiracles || gills | lungs | skin only || Air enters through spiracles.
+Respiration | hard | ALL | The respiratory quotient of fat is about || 0.7 || 1.0 | 0.9 | 2.0 || Fats need more oxygen for each CO₂ released.
+Respiration | medium | WN | Woody stems exchange gases through || lenticels || stomata | root hairs | hydathodes || Lenticels are pores in the bark.
+Respiration | hard | ALL | Which of the following is the correct path of air into the lungs? || nostril → pharynx → larynx → trachea → bronchus → bronchiole → alveolus || nostril → larynx → pharynx → bronchus → trachea → alveolus | mouth → oesophagus → trachea → alveolus | nostril → trachea → larynx → bronchiole → bronchus → alveolus || Air passes the pharynx, then larynx, then trachea.
+Excretion | easy | ALL | The main nitrogenous waste excreted by mammals is || urea || ammonia | uric acid | carbon(IV) oxide || Urea is made in the liver.
+Excretion | medium | ALL | The functional unit of the kidney is the || nephron || neurone | alveolus | glomerulus only || Each kidney has about a million nephrons.
+Excretion | medium | ALL | Ultrafiltration in the kidney takes place in the || Bowman's capsule || loop of Henle | collecting duct | ureter || High pressure in the glomerulus forces fluid into the capsule.
+Excretion | medium | ALL | Urine is carried from the kidney to the bladder by the || ureter || urethra | renal vein | renal artery || The urethra carries urine out of the body.
+Excretion | hard | ALL | Which of the following is normally NOT found in the glomerular filtrate? || plasma proteins || glucose | urea | salts || Proteins are too large to be filtered.
+Excretion | hard | ALL | Birds and insects excrete nitrogen mainly as uric acid because it || is insoluble and saves water || is very toxic | needs a lot of water to remove | is a gas || Uric acid can be excreted as a paste.
+Excretion | medium | WN | The excretory organ of Amoeba is the || contractile vacuole || nephridium | flame cell | Malpighian tubule || It also removes excess water.
+Excretion | medium | ALL | In plants, waste products may be stored in || leaves that later fall off || the root hairs | the xylem only | chloroplasts || Leaf fall removes stored wastes.
+Excretion | hard | ALL | A person who drinks a lot of water will produce || a large volume of dilute urine || a small volume of concentrated urine | no urine | urine containing glucose || Less ADH is released, so less water is reabsorbed.
+Excretion | medium | ALL | Insulin is produced by the || islets of Langerhans in the pancreas || liver | adrenal gland | pituitary gland || Beta cells of the islets secrete insulin.
+Excretion | hard | ALL | Diabetes mellitus may be detected by the presence of || glucose in the urine || protein in the blood | urea in the urine | water in the urine || Without enough insulin, blood glucose is too high and spills into urine.
+Skeleton | easy | ALL | The skeleton of an insect is made of || chitin || bone | cartilage | cellulose || Arthropods have a chitinous exoskeleton.
+Skeleton | medium | ALL | The first cervical vertebra, which supports the skull, is the || atlas || axis | sacrum | coccyx || The atlas allows nodding.
+Skeleton | medium | ALL | The knee joint is an example of a || hinge joint || ball-and-socket joint | pivot joint | gliding joint || It moves in one plane.
+Skeleton | medium | ALL | Bones are joined to other bones at joints by || ligaments || tendons | cartilage only | muscles || Ligaments are strong and slightly elastic.
+Skeleton | medium | ALL | The pectoral girdle consists of the || scapula and clavicle || ilium and ischium | femur and tibia | sternum and ribs || The pelvic girdle is ilium, ischium and pubis.
+Skeleton | hard | ALL | The vertebra with a large flat centrum and a long transverse process, found in the lower back, is the || lumbar vertebra || cervical vertebra | thoracic vertebra | atlas || Lumbar vertebrae carry the body weight.
+Skeleton | hard | ALL | Which pair of muscles works antagonistically at the elbow? || biceps and triceps || deltoid and pectoral | hamstring and gastrocnemius | intercostals and diaphragm || One flexes and the other extends the arm.
+Skeleton | medium | WN | The hydrostatic skeleton is found in || the earthworm || the cockroach | the snail | the toad || Fluid under pressure supports its body.
+Skeleton | hard | ALL | Lignin is deposited in the walls of || xylem vessels and sclerenchyma || parenchyma | collenchyma | phloem sieve tubes || Lignin gives strength and support.
+Coordination | easy | ALL | The part of the brain concerned with intelligence and memory is the || cerebrum || cerebellum | medulla oblongata | pons || The cerebrum is the largest part of the brain.
+Coordination | easy | ALL | A sudden automatic response to a stimulus is a || reflex action || voluntary action | tropism | taxis || Examples: knee jerk, blinking.
+Coordination | medium | ALL | The neurone that carries impulses from the receptor to the central nervous system is the || sensory neurone || motor neurone | relay neurone | effector || Motor neurones carry impulses to effectors.
+Coordination | medium | ALL | The gap between two neurones is the || synapse || axon | dendrite | myelin sheath || Chemical transmitters cross the synapse.
+Coordination | medium | ALL | Breathing and heartbeat are controlled by the || medulla oblongata || cerebrum | cerebellum | olfactory lobe || The medulla controls involuntary actions.
+Coordination | medium | ALL | The hormone responsible for the "fight or flight" response is || adrenaline || insulin | thyroxine | oestrogen || It raises heart rate and blood sugar.
+Coordination | medium | ALL | Light-sensitive cells for colour vision are the || cones || rods | ciliary cells | choroid cells || Rods work in dim light.
+Coordination | hard | ALL | When a person looks at a near object, the || ciliary muscles contract and the lens becomes more convex || ciliary muscles relax and the lens becomes thinner | pupil widens | suspensory ligaments tighten || This is accommodation for near vision.
+Coordination | medium | ALL | The part of the ear concerned with balance is the || semicircular canal || cochlea | ossicles | eardrum || The cochlea detects sound.
+Coordination | hard | ALL | The growth of a plant shoot towards light is caused by || auxin collecting on the shaded side || auxin collecting on the lit side | gravity | water on the lit side || Shaded-side cells elongate more, bending the shoot.
+Coordination | medium | ALL | Lack of thyroxine in children leads to || cretinism || diabetes | goitre in all cases | gigantism || Thyroxine controls growth and metabolism.
+Coordination | medium | WN | The response of a tendril coiling round a support is || thigmotropism || phototropism | geotropism | hydrotropism || Tropism in response to touch.
+Coordination | hard | ALL | The image formed on the retina is || real, inverted and diminished || virtual and upright | real, upright and magnified | virtual and inverted || The brain interprets it the right way up.
+Coordination | hard | ALL | Long-sightedness is corrected by using a || convex (converging) lens || concave lens | plane mirror | prism || The eye focuses near objects behind the retina.
+Coordination | medium | ALL | The master gland of the body is the || pituitary gland || thyroid gland | adrenal gland | pancreas || It controls many other glands.
+Reproduction in plants | easy | ALL | The male part of a flower is the || stamen || carpel | sepal | petal || A stamen is the anther and filament.
+Reproduction in plants | easy | ALL | The transfer of pollen grains from the anther to the stigma is || pollination || fertilisation | germination | dispersal || Fertilisation follows pollination.
+Reproduction in plants | medium | ALL | Self-pollination is the transfer of pollen || to the stigma of the same flower or another flower on the same plant || to a flower on another plant of the same species | by insects only | to a different species || Cross-pollination involves two plants.
+Reproduction in plants | medium | ALL | The coconut fruit is dispersed by || water || wind | explosive mechanism | animals only || Its fibrous mesocarp traps air so it floats.
+Reproduction in plants | medium | ALL | Which of the following is a stem tuber? || Irish potato || sweet potato | carrot | cassava root || It has buds (eyes) and scale leaves.
+Reproduction in plants | medium | ALL | Ginger reproduces vegetatively by means of a || rhizome || bulb | corm | sucker || A rhizome is an underground horizontal stem.
+Reproduction in plants | hard | ALL | In flowering plants, double fertilisation produces || a zygote and a triploid endosperm nucleus || two zygotes | two embryos | a seed coat and fruit || One male nucleus fuses with the egg; the other with the polar nuclei.
+Reproduction in plants | medium | ALL | The type of germination in which the cotyledons are carried above the ground is || epigeal || hypogeal | vivipary | dormancy || Bean shows epigeal germination.
+Reproduction in plants | hard | ALL | A fruit formed from a single flower with many free carpels, such as the custard apple, is || an aggregate fruit || a simple fruit | a multiple fruit | a false fruit || Pineapple is a multiple (composite) fruit.
+Reproduction in plants | medium | WN | Which of the following is a false fruit? || cashew || mango | orange | tomato || The swollen "apple" of cashew is the receptacle, not the ovary.
+Reproduction in plants | medium | ALL | Maize grain is a fruit because it || develops from an ovary and has two scars || has a seed coat only | has no endosperm | grows underground || The maize grain is a caryopsis (pericarp fused with seed coat).
+Reproduction in humans | easy | ALL | The male reproductive cells are produced in the || testes || prostate gland | scrotum only | seminal vesicle || Testes make sperm and testosterone.
+Reproduction in humans | medium | ALL | The structure through which a foetus obtains food and oxygen from its mother is the || placenta || amnion | uterus wall only | cervix || Exchange occurs without mixing the two bloods.
+Reproduction in humans | medium | ALL | Ovulation in a regular 28-day cycle usually occurs around day || 14 || 1 | 5 | 28 || LH surge triggers ovulation midway.
+Reproduction in humans | medium | ALL | The hormone that maintains the lining of the uterus during pregnancy is || progesterone || FSH | testosterone | adrenaline || Made by the corpus luteum and later the placenta.
+Reproduction in humans | hard | ALL | The fluid that protects the foetus from mechanical shock is the || amniotic fluid || seminal fluid | tissue fluid | lymph || It surrounds the foetus inside the amnion.
+Reproduction in humans | medium | WN | Which of these is a barrier method of family planning? || condom || pill | injectable | IUD || It prevents sperm from reaching the egg and protects against STIs.
+Reproduction in humans | hard | ALL | Identical twins are formed when || one zygote splits into two || two eggs are fertilised by two sperms | one egg is fertilised by two sperms | the placenta divides || They have the same genes.
+Genetics | easy | ALL | The father of genetics is || Gregor Mendel || Charles Darwin | Jean Lamarck | Robert Hooke || Mendel worked on garden peas.
+Genetics | medium | ALL | An organism with two identical alleles for a trait is said to be || homozygous || heterozygous | hybrid | recessive only || TT or tt.
+Genetics | medium | ALL | The phenotypic ratio of a monohybrid cross between two heterozygous parents is || 3 : 1 || 1 : 2 : 1 | 1 : 1 | 9 : 3 : 3 : 1 || Three show the dominant trait, one the recessive.
+Genetics | medium | ALL | The sex of a child is determined by the || father's sperm || mother's egg | mother's age | number of autosomes || Sperm carry X or Y.
+Genetics | hard | ALL | A test cross is a cross between an organism showing the dominant trait and one that is || homozygous recessive || homozygous dominant | heterozygous | a hybrid || The offspring reveal the unknown genotype.
+Genetics | hard | ALL | A cross between a tall plant (Tt) and a short plant (tt) gives || 1 tall : 1 short || all tall | 3 tall : 1 short | all short || Tt × tt → Tt, Tt, tt, tt.
+Genetics | medium | ALL | The base that pairs with adenine in DNA is || thymine || guanine | cytosine | uracil || A–T and G–C.
+Genetics | hard | ALL | In RNA, thymine is replaced by || uracil || adenine | cytosine | guanine || RNA uses A, U, G, C.
+Genetics | medium | WN | Which of the following is an example of continuous variation? || height || blood group | ability to roll the tongue | sex || Height shows a range of values.
+Genetics | hard | ALL | A colour-blind man marries a woman who is homozygous normal. What proportion of their sons will be colour-blind? || none || all | half | one quarter || Sons get their X from the normal mother.
+Genetics | medium | ALL | A sudden heritable change in a gene is a || mutation || variation | adaptation | hybridisation || Mutations can be caused by radiation or chemicals.
+Genetics | hard | ALL | The number of chromosomes in a normal human body cell is || 46 || 23 | 44 | 48 || 23 pairs; gametes have 23.
+Evolution | easy | ALL | The theory of evolution by natural selection was proposed by || Charles Darwin || Lamarck | Mendel | Pasteur || With Alfred Wallace.
+Evolution | medium | ALL | Preserved remains of organisms that lived long ago are || fossils || vestigial organs | embryos | mutants || Fossils give evidence of evolution.
+Evolution | medium | ALL | The appendix in man is an example of a || vestigial organ || homologous organ | analogous organ | sense organ || It is reduced and has little function.
+Evolution | hard | ALL | The development of resistance to insecticides by mosquitoes is an example of || natural selection || use and disuse | inheritance of acquired characters | special creation || Resistant individuals survive and breed.
+Evolution | medium | WN | The wings of a butterfly and of a bird are || analogous structures || homologous structures | vestigial structures | fossils || Same function, different origin.
+Adaptation | easy | ALL | Plants that grow in deserts are called || xerophytes || hydrophytes | mesophytes | halophytes || They are adapted to little water.
+Adaptation | medium | ALL | The colour of an animal that makes it blend with its surroundings is || camouflage || mimicry | warning colouration | courtship || e.g. the chameleon and the grasshopper in grass.
+Adaptation | medium | ALL | Plants that grow in salty marshes are || halophytes || xerophytes | epiphytes | hydrophytes || Mangroves are halophytes.
+Adaptation | hard | ALL | The breathing roots of mangrove plants are called || pneumatophores || prop roots | tap roots | tendrils || They grow up out of the waterlogged mud.
+Adaptation | medium | WN | Which feature helps a fish to move through water? || streamlined body || dry scaly skin | hollow bones | fur || It reduces water resistance.
+Ecology | easy | ALL | Organisms that make their own food are called || producers || consumers | decomposers | parasites || Green plants are producers.
+Ecology | easy | ALL | The place where an organism lives is its || habitat || niche | community | population || e.g. a pond.
+Ecology | medium | ALL | All the organisms of one species living in an area form a || population || community | ecosystem | biome || A community is many species together.
+Ecology | medium | ALL | Fungi and bacteria that break down dead organisms are || decomposers || producers | herbivores | predators || They return nutrients to the soil.
+Ecology | medium | ALL | Lichen is an association between || an alga and a fungus || a fungus and a moss | a bacterium and a legume | two fungi || A mutualistic relationship.
+Ecology | medium | ALL | The quadrat is used to estimate the || population of plants in an area || speed of wind | rainfall | humidity || Count plants in sample squares.
+Ecology | hard | ALL | Which of the following is always upright? || pyramid of energy || pyramid of numbers | pyramid of biomass in water | all of these || Energy is always lost at each level.
+Ecology | hard | ALL | In a food chain, the trophic level with the least energy is the || top carnivore || producer | primary consumer | herbivore || About 90% is lost at each step.
+Ecology | medium | ALL | The vegetation zone found in the far north of Nigeria is || Sahel savanna || rainforest | mangrove swamp | Guinea savanna || It is the driest zone.
+Ecology | medium | ALL | Which instrument measures the clarity of water in a pond? || Secchi disc || hygrometer | anemometer | wind vane || The depth at which it disappears is recorded.
+Ecology | hard | ALL | The gradual replacement of one community by another until a stable community forms is || ecological succession || competition | predation | adaptation || The final community is the climax.
+Ecology | medium | WN | Conversion of nitrites to nitrates in the soil is done by || Nitrobacter || Nitrosomonas | Rhizobium | Pseudomonas || This is nitrification.
+Ecology | hard | ALL | The removal of carbon(IV) oxide from the atmosphere is mainly by || photosynthesis || respiration | burning | decay || Green plants fix CO₂ into sugar.
+Ecology | medium | ALL | Dodder on a host plant is an example of || parasitism || mutualism | commensalism | saprophytism || Dodder takes food from its host.
+Ecology | hard | ALL | The main cause of eutrophication of lakes is || fertiliser and sewage runoff rich in nitrates and phosphates || oil spillage | soil erosion only | acid rain only || Algal blooms then use up oxygen when they decay.
+Ecology | medium | ALL | Which of the following is a renewable natural resource? || forest || crude oil | coal | iron ore || Forests can be replanted.
+Ecology | medium | WN | The rainfall of an area is measured with a || rain gauge || barometer | thermometer | hygrometer || It collects rain in a measuring cylinder.
+Diseases | easy | ALL | The organism that causes malaria is || Plasmodium || Trypanosoma | Entamoeba | Vibrio || Transmitted by Anopheles.
+Diseases | medium | ALL | Sleeping sickness is transmitted by || tsetse fly || mosquito | housefly | blackfly || It carries Trypanosoma.
+Diseases | medium | ALL | River blindness is transmitted by || blackfly (Simulium) || tsetse fly | mosquito | snail || The worm Onchocerca damages the eye.
+Diseases | medium | ALL | Which disease is caused by a virus? || measles || tuberculosis | cholera | typhoid || TB, cholera and typhoid are bacterial.
+Diseases | medium | ALL | The intermediate host of the liver fluke and Schistosoma is the || water snail || mosquito | pig | cow || Bilharzia spreads in snail-infested water.
+Diseases | hard | ALL | The disease that can be prevented by the BCG vaccine is || tuberculosis || polio | measles | malaria || BCG is given at birth.
+Diseases | medium | WN | AIDS is caused by || HIV || HBV | Plasmodium | a bacterium || HIV attacks lymphocytes (CD4 cells).
+Diseases | hard | ALL | Which of the following diseases is spread by droplets from coughing and sneezing? || tuberculosis || cholera | malaria | guinea worm || TB spreads through the air.
+Immunity | medium | ALL | Antibodies are produced by || lymphocytes || platelets | red blood cells | phagocytes || Lymphocytes recognise antigens.
+Immunity | medium | ALL | Substances that cause the body to produce antibodies are || antigens || antibiotics | vaccines only | hormones || Antigens are foreign molecules.
+Immunity | hard | ALL | Antibodies passed from a mother to her baby through breast milk give || natural passive immunity || artificial passive immunity | natural active immunity | artificial active immunity || The baby does not make them itself.
+Immunity | medium | WN | Antibiotics are effective against || bacteria || viruses | all germs | worms || They do not kill viruses.
+Biochemistry | medium | ALL | Enzymes are || proteins that speed up chemical reactions || carbohydrates | fats that store energy | vitamins || They are biological catalysts.
+Biochemistry | hard | ALL | Enzymes lose their activity at high temperatures because they are || denatured || activated | saturated | inhibited permanently by acid || Heat changes the shape of the active site.
+Biochemistry | medium | ALL | Starch, glycogen and cellulose are all || polysaccharides || monosaccharides | disaccharides | proteins || They are made of glucose units.
+Biochemistry | medium | WN | Sucrose is made of || glucose and fructose || glucose and glucose | glucose and galactose | fructose only || Maltose is glucose + glucose; lactose is glucose + galactose.

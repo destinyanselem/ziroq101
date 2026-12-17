@@ -188,6 +188,7 @@ public class TheoryActivity extends Activity {
             JSONObject part = parts.optJSONObject(i);
             final String key = String.valueOf(i);
             int marks = part.optInt("marks");
+            int each = Math.max(1, part.optInt("each", 1));
             JSONArray points = part.optJSONArray("points");
             int n = points == null ? 0 : points.length();
             boolean[] t = ticks.get(key);
@@ -236,8 +237,11 @@ public class TheoryActivity extends Activity {
                     render(scroll.getScrollY());
                 }), ui.full(10));
             } else {
-                p.addView(ui.bold(n > marks ? "Marking scheme — any " + marks + " of these, 1 mark each. Tick what you wrote:"
-                        : "Marking scheme — tick each point you made:", 13, ui.amber()), ui.full(12));
+                String how;
+                if (n * each > marks) how = "Marking scheme — any " + marks / each + " of these, " + each + (each == 1 ? " mark" : " marks") + " each. Tick what you wrote:";
+                else if (each > 1) how = "Marking scheme — " + each + " marks for each point. Tick each point you made:";
+                else how = "Marking scheme — tick each point you made:";
+                p.addView(ui.bold(how, 13, ui.amber()), ui.full(12));
                 int ticked = 0;
                 for (int k = 0; k < n; k++) {
                     final int pk = k;
@@ -255,7 +259,7 @@ public class TheoryActivity extends Activity {
                     });
                     p.addView(row, ui.full(6));
                 }
-                int score = Math.min(marks, ticked);
+                int score = Math.min(marks, ticked * each);
                 got += score;
                 p.addView(ui.bold("Your mark: " + score + " / " + marks, 14, ui.scoreColor(score * 100 / Math.max(1, marks))), ui.full(8));
                 if (!part.optString("note").isEmpty()) p.addView(ui.callout("EXAMINER'S TIP", part.optString("note"), ui.link), ui.full(8));

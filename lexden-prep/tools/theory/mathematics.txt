@@ -1,0 +1,173 @@
+# Mathematics theory questions in the WAEC/NECO Paper 2 style. Marks follow the M (method) / A (accuracy) idea.
+
+@ math-t01 | WAEC/NECO | Indices and logarithms
+(a) | 3 | Simplify (27^(2/3) × 16^(3/4)) ÷ 4^(1/2).
+- 27^(2/3) = 9
+- 16^(3/4) = 8
+- (9 × 8) ÷ 2 = 36
+(b) | 3 | Solve 3^(2x − 1) = 27^(x − 2).
+- 27^(x − 2) = 3^(3x − 6)
+- 2x − 1 = 3x − 6
+- x = 5
+(c) | 4 | Without using tables, simplify (log 8 + log 27) ÷ log 6.
+- log 8 + log 27 = log (8 × 27) = log 216
+- 216 = 6³
+- log 216 = 3 log 6
+- (3 log 6) ÷ log 6 = 3
+! Show the law you are using at each step; the method marks are given even if the final answer slips.
+
+@ math-t02 | WAEC/NECO | Commercial arithmetic
+(a) | 4 | A man invested ₦250,000 at 8% per annum compound interest. Calculate, to the nearest naira, the amount at the end of 3 years.
+- A = P(1 + R/100)ⁿ written
+- = 250000 × (1.08)³
+- (1.08)³ = 1.259712
+- A = ₦314,928
+(b) | 4 | A trader sold a television for ₦57,500 and made a profit of 15%. Find (i) the cost price (ii) the selling price that would give a profit of 20%.
+- 115% of cost = ₦57,500
+- Cost price = 57500 × 100/115 = ₦50,000
+- 120% of 50,000 written
+- Selling price = ₦60,000
+(c) | 3 | A car bought for ₦4,000,000 depreciates by 10% each year. Find its value after 2 years.
+- Value = 4,000,000 × (0.9)²
+- = 4,000,000 × 0.81
+- = ₦3,240,000
+
+@ math-t03 | WAEC/NECO | Quadratic equations
+(a) | 3 | Solve 3x² − 5x − 2 = 0.
+- (3x + 1)(x − 2) = 0 (or formula with correct substitution)
+- x = 2
+- x = −1/3
+(b) | 4 | Using the formula, solve 2x² + 5x − 1 = 0, correct to two decimal places.
+- x = [−5 ± √(25 + 8)] / 4
+- √33 = 5.745
+- x = 0.19
+- x = −2.69
+(c) | 4 | The sum of a number and its square is 42. Form an equation and find the positive number.
+- Let the number be x: x² + x = 42
+- x² + x − 42 = 0
+- (x + 7)(x − 6) = 0
+- Positive number = 6
+
+@ math-t04 | WAEC/NECO | Mensuration
+> Take π = 22/7.
+(a) | 4 | A cylindrical tank of diameter 1.4 m and height 2.5 m is full of water. Calculate the volume of water in litres.
+- r = 0.7 m
+- V = πr²h = 22/7 × 0.49 × 2.5
+- = 3.85 m³
+- = 3,850 litres
+(b) | 4 | A sector of a circle of radius 14 cm subtends an angle of 135° at the centre. Calculate (i) the length of the arc (ii) the area of the sector.
+- Arc = 135/360 × 2 × 22/7 × 14
+- = 33 cm
+- Area = 135/360 × 22/7 × 14²
+- = 231 cm²
+(c) | 4 | A cone has base radius 6 cm and height 8 cm. Calculate (i) its slant height (ii) its curved surface area, in terms of π.
+- l = √(6² + 8²)
+- = 10 cm
+- Curved surface area = πrl = π × 6 × 10
+- = 60π cm²
+
+@ math-t05 | WAEC/NECO | Trigonometry and bearings
+(a) | 4 | From the top of a 40 m building, the angle of depression of a car on level ground is 32°. How far is the car from the foot of the building, correct to the nearest metre?
+- Diagram/right triangle with angle 32° at the car (alternate angles)
+- tan 32° = 40/d
+- d = 40 ÷ 0.6249
+- = 64 m
+(b) | 5 | A boat sails 12 km on a bearing of 060° from P to Q, then 9 km on a bearing of 150° from Q to R. (i) Show that angle PQR = 90°. (ii) Calculate PR. (iii) Find the bearing of R from P, to the nearest degree.
+- Angle PQR = 180° − 60° − 30° = 90° (back bearing 240° and 150° differ by 90°)
+- PR = √(12² + 9²) = 15 km
+- tan(QPR) = 9/12, so angle QPR = 36.87° ≈ 37°
+- Bearing of R from P = 060° + 37°
+- = 097°
+! Bearings must be given as three figures measured clockwise from north.
+
+@ math-t06 | WAEC/NECO | Statistics
+> The marks of 40 students in a test: 10–19: 2, 20–29: 5, 30–39: 9, 40–49: 12, 50–59: 8, 60–69: 4.
+(a) | 4 | Calculate the mean mark.
+- Class mid-points 14.5, 24.5, 34.5, 44.5, 54.5, 64.5
+- Σfx = 29 + 122.5 + 310.5 + 534 + 436 + 258 = 1690
+- Σf = 40
+- Mean = 1690 ÷ 40 = 42.25
+(b) | 2 | State the modal class.
+- Highest frequency is 12
+- Modal class 40–49
+(c) | 3 | If a student is chosen at random, find the probability that the student scored at least 50.
+- Number scoring 50 and above = 8 + 4 = 12
+- P = 12/40
+- = 3/10
+(d) | 2 | What angle would represent the 50–59 class on a pie chart?
+- 8/40 × 360°
+- = 72°
+
+@ math-t07 | WAEC/NECO | Circle geometry
+> O is the centre of a circle. A, B, C and D are points on the circle. Angle AOC = 140°, with B on the major arc and D on the minor arc.
+(a) | 2 | Find angle ABC, giving a reason.
+- Angle at the centre = twice the angle at the circumference
+- Angle ABC = 70°
+(b) | 2 | Find angle ADC, giving a reason.
+- ABCD is a cyclic quadrilateral (opposite angles sum to 180°)
+- Angle ADC = 110°
+(c) | 2 | Find angle OAC.
+- Triangle OAC is isosceles (OA = OC, radii)
+- Angle OAC = (180° − 140°)/2 = 20°
+(d) | 3 | Prove that the angle subtended by an arc at the centre is twice the angle it subtends at the circumference.
+- Join the point on the circumference through O to the far side, forming two isosceles triangles (radii equal)
+- The exterior angle of each isosceles triangle at O equals twice its base angle
+- Adding the two parts gives angle at centre = 2 × angle at circumference
+
+@ math-t08 | WAEC/NECO | Probability
+> A bag contains 5 red, 3 blue and 2 green balls. Two balls are picked one after the other without replacement.
+(a) | 2 | Find the probability that both balls are red.
+- 5/10 × 4/9
+- = 2/9
+(b) | 3 | Find the probability that the two balls are of different colours.
+- P(same colour) = (5×4 + 3×2 + 2×1)/(10×9) = 28/90
+- P(different) = 1 − 28/90
+- = 62/90 = 31/45
+(c) | 3 | Find the probability that at least one ball is blue.
+- P(no blue) = 7/10 × 6/9 = 42/90
+- P(at least one blue) = 1 − 42/90
+- = 48/90 = 8/15
+
+@ math-t09 | WAEC/NECO | Coordinate geometry and graphs
+(a) | 4 | Find the equation of the line passing through (2, −1) and (−2, 7).
+- Gradient = (7 − (−1))/(−2 − 2)
+- = −2
+- y + 1 = −2(x − 2)
+- y = −2x + 3
+(b) | 3 | Find the equation of the line through (1, 4) perpendicular to the line in (a).
+- Perpendicular gradient = 1/2
+- y − 4 = ½(x − 1)
+- 2y = x + 7
+(c) | 3 | Find the coordinates of the point where the two lines meet.
+- −2x + 3 = (x + 7)/2 → −4x + 6 = x + 7
+- x = −1/5
+- y = 17/5
+
+@ math-t10 | WAEC/NECO | Variation and sequences
+(a) | 4 | P varies directly as Q and inversely as the square of R. When Q = 6 and R = 3, P = 4. Find P when Q = 10 and R = 5.
+- P = kQ/R²
+- 4 = 6k/9 → k = 6
+- P = 6 × 10/25
+- = 2.4
+(b) | 4 | The 3rd term of an AP is 11 and the 8th term is 31. Find (i) the common difference (ii) the first term (iii) the sum of the first 20 terms.
+- a + 2d = 11 and a + 7d = 31 → 5d = 20, d = 4
+- a = 3
+- S₂₀ = 20/2 [2(3) + 19(4)]
+- = 10 × 82 = 820
+(c) | 3 | The second and fifth terms of a GP are 6 and 162. Find the common ratio and the first term.
+- ar = 6 and ar⁴ = 162 → r³ = 27
+- r = 3
+- a = 2
+
+@ math-t11 | WAEC/NECO | Sets and Venn diagrams
+> In a class of 50 students, 28 offer Biology, 25 offer Chemistry and 20 offer Physics. 10 offer Biology and Chemistry, 8 offer Chemistry and Physics, 9 offer Biology and Physics, and 4 offer all three.
+(a) | 3 | Draw a Venn diagram to show this information.
+- Three overlapping circles in a rectangle labelled B, C, P with 4 in the centre
+- Two-subject-only regions: B∩C only 6, C∩P only 4, B∩P only 5
+- One-subject-only regions: B only 13, C only 11, P only 7
+(b) | 2 | How many students offer none of the three subjects?
+- Total in circles = 13 + 11 + 7 + 6 + 4 + 5 + 4 = 50
+- None = 0
+(c) | 2 | How many offer exactly one subject?
+- 13 + 11 + 7
+- = 31

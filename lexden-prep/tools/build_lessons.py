@@ -21,10 +21,10 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "lessons")
 OUT = os.path.join(HERE, "..", "app", "src", "main", "assets", "lessons.json")
-NAMES = {"chemistry": "Chemistry", "physics": "Physics", "biology": "Biology", "mathematics": "Mathematics",
-         "english": "English Language", "civic": "Civic Education", "computer": "Computer Science",
-         "dataprocessing": "Data Processing", "agric": "Agricultural Science",
-         "animalhusbandry": "Animal Husbandry", "geography": "Geography"}
+NAMES = {"english": "English Language", "mathematics": "Mathematics", "biology": "Biology", "chemistry": "Chemistry",
+         "physics": "Physics", "economics": "Economics", "government": "Government", "civic": "Civic Education",
+         "computer": "Computer Studies", "agric": "Agricultural Science", "geography": "Geography",
+         "animalhusbandry": "Animal Husbandry"}
 LABS = {"chem-bench", "chem-qa", "titration", "circuit", "pendulum", "generator"}
 BLOCKS = {"KEY": "key", "PIC": "picture", "TEXT": "text", "TIP": "tip", "TRAP": "trap"}
 

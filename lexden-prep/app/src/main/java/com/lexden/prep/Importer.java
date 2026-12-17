@@ -393,6 +393,11 @@ final class Importer {
         alias(m, "biology", "bio");
         alias(m, "chemistry", "chem");
         alias(m, "physics", "phy");
+        alias(m, "civic", "civiceducation", "civics", "civ");
+        alias(m, "computer", "computerstudies", "computerscience", "ict", "cmp");
+        alias(m, "agric", "agriculturalscience", "agriculture", "agricscience", "agr");
+        alias(m, "geography", "geo");
+        alias(m, "animalhusbandry", "livestock", "livestockfarming", "ah");
         return m;
     }
 
