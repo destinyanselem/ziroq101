@@ -38900,6 +38900,5579 @@
      "difficulty": "medium"
     }
    ]
+  },
+  {
+   "id": "computer",
+   "name": "Computer Studies",
+   "questions": [
+    {
+     "id": "cmp-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "The earliest known counting device is the",
+     "options": {
+      "A": "Pascaline",
+      "B": "slide rule",
+      "C": "calculator",
+      "D": "abacus"
+     },
+     "answer": "D",
+     "explanation": "It uses beads on rods.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "Who is known as the father of the computer?",
+     "options": {
+      "A": "Bill Gates",
+      "B": "Blaise Pascal",
+      "C": "Charles Babbage",
+      "D": "John Napier"
+     },
+     "answer": "C",
+     "explanation": "He designed the analytical engine.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "The first computer programmer is generally regarded as",
+     "options": {
+      "A": "Alan Turing",
+      "B": "Charles Babbage",
+      "C": "Ada Lovelace",
+      "D": "Herman Hollerith"
+     },
+     "answer": "C",
+     "explanation": "She wrote algorithms for the analytical engine.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "Napier's bones were used for",
+     "options": {
+      "A": "typing",
+      "B": "printing",
+      "C": "multiplication",
+      "D": "storing data"
+     },
+     "answer": "C",
+     "explanation": "John Napier, 1617.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "The Pascaline was invented by",
+     "options": {
+      "A": "Joseph Jacquard",
+      "B": "Blaise Pascal",
+      "C": "Gottfried Leibniz",
+      "D": "Charles Babbage"
+     },
+     "answer": "B",
+     "explanation": "A mechanical adding machine.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "Punched cards were first used to control the patterns of a",
+     "options": {
+      "A": "typewriter",
+      "B": "calculator",
+      "C": "weaving loom",
+      "D": "printer"
+     },
+     "answer": "C",
+     "explanation": "Jacquard loom.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "Herman Hollerith's tabulating machine was used to process the",
+     "options": {
+      "A": "bank accounts",
+      "B": "weather data",
+      "C": "school results",
+      "D": "US census"
+     },
+     "answer": "D",
+     "explanation": "1890 US census.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "ENIAC was a computer of the",
+     "options": {
+      "A": "third generation",
+      "B": "first generation",
+      "C": "second generation",
+      "D": "fourth generation"
+     },
+     "answer": "B",
+     "explanation": "It used vacuum tubes.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "Third-generation computers were built with",
+     "options": {
+      "A": "integrated circuits",
+      "B": "microprocessors",
+      "C": "vacuum tubes",
+      "D": "transistors"
+     },
+     "answer": "A",
+     "explanation": "ICs.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-010",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "Fourth-generation computers are characterised by the use of",
+     "options": {
+      "A": "microprocessors",
+      "B": "vacuum tubes",
+      "C": "magnetic drums",
+      "D": "transistors only"
+     },
+     "answer": "A",
+     "explanation": "VLSI chips.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "Fifth-generation computers are based mainly on",
+     "options": {
+      "A": "artificial intelligence",
+      "B": "punched cards",
+      "C": "vacuum tubes",
+      "D": "transistors"
+     },
+     "answer": "A",
+     "explanation": "Natural language, expert systems.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-012",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "The slide rule was invented by",
+     "options": {
+      "A": "Blaise Pascal",
+      "B": "John Napier",
+      "C": "William Oughtred",
+      "D": "Charles Babbage"
+     },
+     "answer": "C",
+     "explanation": "Based on logarithms.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-013",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "First-generation computers produced a lot of heat because they used",
+     "options": {
+      "A": "transistors",
+      "B": "integrated circuits",
+      "C": "vacuum tubes",
+      "D": "microchips"
+     },
+     "answer": "C",
+     "explanation": "Valves got very hot.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "The smallest type of computer in common use is the",
+     "options": {
+      "A": "microcomputer",
+      "B": "mainframe",
+      "C": "supercomputer",
+      "D": "minicomputer"
+     },
+     "answer": "A",
+     "explanation": "PCs, laptops, phones.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "The fastest and most powerful type of computer is the",
+     "options": {
+      "A": "microcomputer",
+      "B": "minicomputer",
+      "C": "mainframe",
+      "D": "supercomputer"
+     },
+     "answer": "D",
+     "explanation": "Used for weather and research.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "A computer that combines the features of analog and digital computers is",
+     "options": {
+      "A": "hybrid",
+      "B": "super",
+      "C": "micro",
+      "D": "mainframe"
+     },
+     "answer": "A",
+     "explanation": "e.g. ICU monitoring.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "Which of these is an example of an analog device?",
+     "options": {
+      "A": "ATM",
+      "B": "laptop",
+      "C": "calculator",
+      "D": "speedometer"
+     },
+     "answer": "D",
+     "explanation": "It measures continuously.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "A computer designed to perform only one specific task is a",
+     "options": {
+      "A": "general-purpose computer",
+      "B": "supercomputer",
+      "C": "special-purpose computer",
+      "D": "mainframe"
+     },
+     "answer": "C",
+     "explanation": "e.g. a washing machine controller.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "Large organisations such as banks use which type of computer to process many transactions?",
+     "options": {
+      "A": "mainframe",
+      "B": "calculator",
+      "C": "microcomputer",
+      "D": "analog computer"
+     },
+     "answer": "A",
+     "explanation": "Many users at once.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-020",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "A laptop is an example of a",
+     "options": {
+      "A": "minicomputer",
+      "B": "supercomputer",
+      "C": "mainframe",
+      "D": "microcomputer"
+     },
+     "answer": "D",
+     "explanation": "Personal computer.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-021",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Characteristics of computers",
+     "q": "The ability of a computer to work for long hours without tiredness is",
+     "options": {
+      "A": "speed",
+      "B": "versatility",
+      "C": "diligence",
+      "D": "accuracy"
+     },
+     "answer": "C",
+     "explanation": "No fatigue.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Characteristics of computers",
+     "q": "\"Garbage in, garbage out\" means that",
+     "options": {
+      "A": "computers produce waste",
+      "B": "output is always correct",
+      "C": "wrong input gives wrong output",
+      "D": "computers make errors on their own"
+     },
+     "answer": "C",
+     "explanation": "Computers depend on input.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-023",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Characteristics of computers",
+     "q": "The ability of a computer to perform different kinds of tasks is",
+     "options": {
+      "A": "diligence",
+      "B": "storage",
+      "C": "versatility",
+      "D": "accuracy"
+     },
+     "answer": "C",
+     "explanation": "Many uses.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "The physical parts of a computer that can be touched are called",
+     "options": {
+      "A": "liveware",
+      "B": "software",
+      "C": "firmware",
+      "D": "hardware"
+     },
+     "answer": "D",
+     "explanation": "e.g. keyboard.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "The people who use and operate computers are called",
+     "options": {
+      "A": "liveware (humanware)",
+      "B": "software",
+      "C": "hardware",
+      "D": "firmware"
+     },
+     "answer": "A",
+     "explanation": "Users, programmers, operators.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "Software permanently stored in ROM is",
+     "options": {
+      "A": "malware",
+      "B": "shareware",
+      "C": "freeware",
+      "D": "firmware"
+     },
+     "answer": "D",
+     "explanation": "e.g. the BIOS.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-027",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "The unit that houses the motherboard, CPU and power supply is the",
+     "options": {
+      "A": "system unit",
+      "B": "monitor",
+      "C": "keyboard",
+      "D": "printer"
+     },
+     "answer": "A",
+     "explanation": "The casing.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "Which port is commonly used to connect a flash drive?",
+     "options": {
+      "A": "USB",
+      "B": "HDMI",
+      "C": "PS/2",
+      "D": "VGA"
+     },
+     "answer": "A",
+     "explanation": "Universal Serial Bus.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-029",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "The component that converts AC mains power into DC for the computer is the",
+     "options": {
+      "A": "stabiliser",
+      "B": "modem",
+      "C": "power supply unit",
+      "D": "UPS"
+     },
+     "answer": "C",
+     "explanation": "PSU.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "Which of these is an input device?",
+     "options": {
+      "A": "speaker",
+      "B": "keyboard",
+      "C": "printer",
+      "D": "monitor"
+     },
+     "answer": "B",
+     "explanation": "It enters data.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "A pointing device that controls the cursor on screen is a",
+     "options": {
+      "A": "scanner",
+      "B": "mouse",
+      "C": "plotter",
+      "D": "printer"
+     },
+     "answer": "B",
+     "explanation": "Point and click.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "Banks use which device to read numbers printed on cheques?",
+     "options": {
+      "A": "MICR",
+      "B": "OMR",
+      "C": "barcode reader",
+      "D": "OCR"
+     },
+     "answer": "A",
+     "explanation": "Magnetic ink character recognition.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "The device used in supermarkets to read product codes is a",
+     "options": {
+      "A": "light pen",
+      "B": "joystick",
+      "C": "barcode reader",
+      "D": "plotter"
+     },
+     "answer": "C",
+     "explanation": "Reads black-and-white stripes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "A scanner converts",
+     "options": {
+      "A": "text into speech",
+      "B": "digital into analog",
+      "C": "printed images and documents into digital form",
+      "D": "sound into text"
+     },
+     "answer": "C",
+     "explanation": "Image capture.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "A device mainly used for playing computer games is a",
+     "options": {
+      "A": "plotter",
+      "B": "scanner",
+      "C": "joystick",
+      "D": "MICR"
+     },
+     "answer": "C",
+     "explanation": "Game controller.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-036",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "OCR software is used to",
+     "options": {
+      "A": "read magnetic ink",
+      "B": "print documents",
+      "C": "read shaded boxes",
+      "D": "convert scanned printed text into editable text"
+     },
+     "answer": "D",
+     "explanation": "Optical Character Recognition.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-037",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "Which of these is both an input and an output device?",
+     "options": {
+      "A": "printer",
+      "B": "touch screen",
+      "C": "keyboard",
+      "D": "microphone"
+     },
+     "answer": "B",
+     "explanation": "Displays and accepts touch.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-038",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "A light pen is used to",
+     "options": {
+      "A": "print pictures",
+      "B": "scan barcodes",
+      "C": "draw or select directly on a screen",
+      "D": "type text"
+     },
+     "answer": "C",
+     "explanation": "Light-sensitive pointing device.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "Which device produces a hardcopy output?",
+     "options": {
+      "A": "monitor",
+      "B": "speaker",
+      "C": "printer",
+      "D": "projector"
+     },
+     "answer": "C",
+     "explanation": "Printed paper.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "Output displayed on a screen is called",
+     "options": {
+      "A": "printout",
+      "B": "hardcopy",
+      "C": "softcopy",
+      "D": "plot"
+     },
+     "answer": "C",
+     "explanation": "It cannot be held.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "Which printer is an impact printer?",
+     "options": {
+      "A": "laser printer",
+      "B": "thermal printer",
+      "C": "dot-matrix printer",
+      "D": "inkjet printer"
+     },
+     "answer": "C",
+     "explanation": "Pins strike a ribbon.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "Which printer uses toner and a laser beam?",
+     "options": {
+      "A": "inkjet",
+      "B": "daisy wheel",
+      "C": "dot-matrix",
+      "D": "laser printer"
+     },
+     "answer": "D",
+     "explanation": "High-quality, fast.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "A device used to produce large architectural drawings and maps is a",
+     "options": {
+      "A": "plotter",
+      "B": "scanner",
+      "C": "dot-matrix printer",
+      "D": "projector"
+     },
+     "answer": "A",
+     "explanation": "Pens draw lines.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-044",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "VDU stands for",
+     "options": {
+      "A": "Visual Data Utility",
+      "B": "Variable Display Unit",
+      "C": "Visual Display Unit",
+      "D": "Video Data Unit"
+     },
+     "answer": "C",
+     "explanation": "The monitor.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-045",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Central processing unit",
+     "q": "The brain of the computer is the",
+     "options": {
+      "A": "hard disk",
+      "B": "keyboard",
+      "C": "CPU",
+      "D": "monitor"
+     },
+     "answer": "C",
+     "explanation": "Central Processing Unit.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-046",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Central processing unit",
+     "q": "The part of the CPU that coordinates and controls all operations is the",
+     "options": {
+      "A": "register",
+      "B": "cache",
+      "C": "ALU",
+      "D": "control unit"
+     },
+     "answer": "D",
+     "explanation": "It directs the flow of data.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Central processing unit",
+     "q": "Logical comparisons such as \"greater than\" are carried out by the",
+     "options": {
+      "A": "hard disk",
+      "B": "control unit",
+      "C": "RAM",
+      "D": "ALU"
+     },
+     "answer": "D",
+     "explanation": "Arithmetic and Logic Unit.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Central processing unit",
+     "q": "The speed of a processor is measured in",
+     "options": {
+      "A": "gigabytes",
+      "B": "pixels",
+      "C": "gigahertz (GHz)",
+      "D": "dots per inch"
+     },
+     "answer": "C",
+     "explanation": "Clock speed.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Central processing unit",
+     "q": "Small high-speed storage locations inside the CPU are",
+     "options": {
+      "A": "RAM chips",
+      "B": "ports",
+      "C": "hard disks",
+      "D": "registers"
+     },
+     "answer": "D",
+     "explanation": "e.g. accumulator, program counter.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-050",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Central processing unit",
+     "q": "The cycle in which the CPU gets an instruction, decodes it and carries it out is the",
+     "options": {
+      "A": "boot cycle",
+      "B": "fetch–decode–execute cycle",
+      "C": "input–output cycle",
+      "D": "data cycle"
+     },
+     "answer": "B",
+     "explanation": "Machine cycle.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-051",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Central processing unit",
+     "q": "The register that holds the address of the next instruction is the",
+     "options": {
+      "A": "program counter",
+      "B": "instruction register",
+      "C": "memory data register",
+      "D": "accumulator"
+     },
+     "answer": "A",
+     "explanation": "Also called the instruction pointer.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-052",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Memory",
+     "q": "RAM stands for",
+     "options": {
+      "A": "Read Access Memory",
+      "B": "Random Access Memory",
+      "C": "Random Active Module",
+      "D": "Rapid Action Memory"
+     },
+     "answer": "B",
+     "explanation": "Main memory.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-053",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Memory",
+     "q": "ROM is described as non-volatile because",
+     "options": {
+      "A": "its content is not lost when power is off",
+      "B": "it is external",
+      "C": "it is very fast",
+      "D": "it can be changed easily"
+     },
+     "answer": "A",
+     "explanation": "Permanent.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-054",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Memory",
+     "q": "The instructions that start up a computer are stored in",
+     "options": {
+      "A": "cache",
+      "B": "RAM",
+      "C": "registers",
+      "D": "ROM (BIOS)"
+     },
+     "answer": "D",
+     "explanation": "Booting firmware.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-055",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Memory",
+     "q": "A type of ROM that can be erased using ultraviolet light is",
+     "options": {
+      "A": "EPROM",
+      "B": "EEPROM",
+      "C": "RAM",
+      "D": "PROM"
+     },
+     "answer": "A",
+     "explanation": "Erasable PROM.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-056",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Memory",
+     "q": "Cache memory is used to",
+     "options": {
+      "A": "back up data",
+      "B": "store files permanently",
+      "C": "connect networks",
+      "D": "speed up access to frequently used data"
+     },
+     "answer": "D",
+     "explanation": "Between CPU and RAM.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-057",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Memory",
+     "q": "EEPROM can be erased",
+     "options": {
+      "A": "by heating",
+      "B": "with ultraviolet light",
+      "C": "electrically",
+      "D": "never"
+     },
+     "answer": "C",
+     "explanation": "Electrically Erasable PROM.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-058",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "Which of these is a secondary storage device?",
+     "options": {
+      "A": "RAM",
+      "B": "hard disk",
+      "C": "ROM",
+      "D": "register"
+     },
+     "answer": "B",
+     "explanation": "Stores data permanently.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-059",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "A CD-ROM is an example of",
+     "options": {
+      "A": "cache",
+      "B": "primary memory",
+      "C": "magnetic storage",
+      "D": "optical storage"
+     },
+     "answer": "D",
+     "explanation": "Read by laser.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-060",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "Magnetic tape uses which method of access?",
+     "options": {
+      "A": "indexed access",
+      "B": "sequential access",
+      "C": "random access",
+      "D": "direct access"
+     },
+     "answer": "B",
+     "explanation": "Data read in order.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-061",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "Which storage device has no moving parts?",
+     "options": {
+      "A": "hard disk drive",
+      "B": "solid-state drive",
+      "C": "magnetic tape",
+      "D": "floppy disk"
+     },
+     "answer": "B",
+     "explanation": "Flash memory.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-062",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "Which has the largest storage capacity?",
+     "options": {
+      "A": "CD",
+      "B": "DVD single layer",
+      "C": "Blu-ray disc",
+      "D": "floppy disk"
+     },
+     "answer": "C",
+     "explanation": "Blu-ray holds about 25 GB per layer.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-063",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "The process of preparing a new disk for use by organising it into tracks and sectors is",
+     "options": {
+      "A": "formatting",
+      "B": "scanning",
+      "C": "defragmenting",
+      "D": "booting"
+     },
+     "answer": "A",
+     "explanation": "It also erases data.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-064",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "The smallest unit of data in a computer is a",
+     "options": {
+      "A": "word",
+      "B": "byte",
+      "C": "nibble",
+      "D": "bit"
+     },
+     "answer": "D",
+     "explanation": "0 or 1.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-065",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "1 kilobyte is equal to",
+     "options": {
+      "A": "1024 bytes",
+      "B": "1000 bits",
+      "C": "100 bytes",
+      "D": "8 bits"
+     },
+     "answer": "A",
+     "explanation": "2¹⁰.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-066",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "A nibble consists of",
+     "options": {
+      "A": "16 bits",
+      "B": "2 bits",
+      "C": "4 bits",
+      "D": "8 bits"
+     },
+     "answer": "C",
+     "explanation": "Half a byte.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-067",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "How many bytes are in 1 megabyte?",
+     "options": {
+      "A": "8,192",
+      "B": "1,024",
+      "C": "1,000",
+      "D": "1,048,576"
+     },
+     "answer": "D",
+     "explanation": "1024 × 1024.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-068",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "Which coding system can represent characters of almost all world languages?",
+     "options": {
+      "A": "ASCII",
+      "B": "BCD",
+      "C": "EBCDIC",
+      "D": "Unicode"
+     },
+     "answer": "D",
+     "explanation": "Up to millions of characters.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-069",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "In 8-bit ASCII the letter 'A' has the decimal code",
+     "options": {
+      "A": "97",
+      "B": "41",
+      "C": "1",
+      "D": "65"
+     },
+     "answer": "D",
+     "explanation": "'a' is 97.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-070",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "EBCDIC was developed by",
+     "options": {
+      "A": "Apple",
+      "B": "Microsoft",
+      "C": "IBM",
+      "D": "Intel"
+     },
+     "answer": "C",
+     "explanation": "Extended Binary Coded Decimal Interchange Code.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-071",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "The binary number system uses the digits",
+     "options": {
+      "A": "0 to 9",
+      "B": "0 and 1",
+      "C": "0 to 7",
+      "D": "1 and 2"
+     },
+     "answer": "B",
+     "explanation": "Base 2.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-072",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 1111₂ to decimal.",
+     "options": {
+      "A": "15",
+      "B": "14",
+      "C": "4",
+      "D": "16"
+     },
+     "answer": "A",
+     "explanation": "8 + 4 + 2 + 1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-073",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 25₁₀ to binary.",
+     "options": {
+      "A": "10011₂",
+      "B": "10101₂",
+      "C": "11001₂",
+      "D": "11010₂"
+     },
+     "answer": "C",
+     "explanation": "16 + 8 + 1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-074",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "The base of the hexadecimal number system is",
+     "options": {
+      "A": "16",
+      "B": "8",
+      "C": "10",
+      "D": "2"
+     },
+     "answer": "A",
+     "explanation": "Digits 0–9 and A–F.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-075",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 1F₁₆ to decimal.",
+     "options": {
+      "A": "31",
+      "B": "16",
+      "C": "15",
+      "D": "25"
+     },
+     "answer": "A",
+     "explanation": "1 × 16 + 15.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-076",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 57₈ to decimal.",
+     "options": {
+      "A": "15",
+      "B": "57",
+      "C": "40",
+      "D": "47"
+     },
+     "answer": "D",
+     "explanation": "5 × 8 + 7.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-077",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 110110₂ to octal.",
+     "options": {
+      "A": "66₈",
+      "B": "63₈",
+      "C": "54₈",
+      "D": "36₈"
+     },
+     "answer": "A",
+     "explanation": "110 = 6, 110 = 6.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-078",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Add 1011₂ and 111₂.",
+     "options": {
+      "A": "10001₂",
+      "B": "11010₂",
+      "C": "10010₂",
+      "D": "1110₂"
+     },
+     "answer": "C",
+     "explanation": "11 + 7 = 18.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-079",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 255₁₀ to hexadecimal.",
+     "options": {
+      "A": "EE₁₆",
+      "B": "FF₁₆",
+      "C": "100₁₆",
+      "D": "F0₁₆"
+     },
+     "answer": "B",
+     "explanation": "15 × 16 + 15.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-080",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Each hexadecimal digit can be represented by",
+     "options": {
+      "A": "4 bits",
+      "B": "2 bits",
+      "C": "3 bits",
+      "D": "8 bits"
+     },
+     "answer": "A",
+     "explanation": "16 = 2⁴.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-081",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "The two's complement of 0101₂ in 4 bits is",
+     "options": {
+      "A": "0110₂",
+      "B": "1101₂",
+      "C": "1011₂",
+      "D": "1010₂"
+     },
+     "answer": "C",
+     "explanation": "Invert to 1010 and add 1.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-082",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "The set of instructions that tells a computer what to do is",
+     "options": {
+      "A": "firmware only",
+      "B": "software",
+      "C": "liveware",
+      "D": "hardware"
+     },
+     "answer": "B",
+     "explanation": "Programs.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-083",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "Microsoft Word is an example of",
+     "options": {
+      "A": "a utility program",
+      "B": "an operating system",
+      "C": "a compiler",
+      "D": "application software"
+     },
+     "answer": "D",
+     "explanation": "A word processor.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-084",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "Software designed specially for one organisation is",
+     "options": {
+      "A": "freeware",
+      "B": "packaged software",
+      "C": "custom-made (tailor-made) software",
+      "D": "shareware"
+     },
+     "answer": "C",
+     "explanation": "Bespoke software.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-085",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "A disk defragmenter is an example of",
+     "options": {
+      "A": "an operating system",
+      "B": "utility software",
+      "C": "application software",
+      "D": "a programming language"
+     },
+     "answer": "B",
+     "explanation": "It reorganises files on a disk.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-086",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "Software that can be used free of charge is",
+     "options": {
+      "A": "freeware",
+      "B": "proprietary software",
+      "C": "malware",
+      "D": "shareware"
+     },
+     "answer": "A",
+     "explanation": "Free to use.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-087",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "Software whose source code is freely available to study and modify is",
+     "options": {
+      "A": "shareware",
+      "B": "firmware",
+      "C": "proprietary software",
+      "D": "open-source software"
+     },
+     "answer": "D",
+     "explanation": "e.g. Linux.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-088",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "Software that is distributed free for a trial period, after which payment is required, is",
+     "options": {
+      "A": "open-source",
+      "B": "freeware",
+      "C": "shareware",
+      "D": "firmware"
+     },
+     "answer": "C",
+     "explanation": "Try before you buy.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-089",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "Which of these is an operating system?",
+     "options": {
+      "A": "Photoshop",
+      "B": "Google Chrome",
+      "C": "Excel",
+      "D": "Windows"
+     },
+     "answer": "D",
+     "explanation": "Microsoft Windows.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-090",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "The operating system used by most smartphones is",
+     "options": {
+      "A": "UNIX",
+      "B": "MS-DOS",
+      "C": "Android",
+      "D": "Linux Mint"
+     },
+     "answer": "C",
+     "explanation": "Developed by Google.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-091",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "An interface that uses icons, windows and menus is a",
+     "options": {
+      "A": "graphical user interface (GUI)",
+      "B": "command-line interface",
+      "C": "batch interface",
+      "D": "text interface"
+     },
+     "answer": "A",
+     "explanation": "Point and click.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-092",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "MS-DOS uses a",
+     "options": {
+      "A": "graphical user interface",
+      "B": "voice interface",
+      "C": "touch interface",
+      "D": "command-line interface"
+     },
+     "answer": "D",
+     "explanation": "Typed commands.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-093",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "The process of starting up a computer is",
+     "options": {
+      "A": "booting",
+      "B": "logging",
+      "C": "formatting",
+      "D": "scanning"
+     },
+     "answer": "A",
+     "explanation": "Cold boot or warm boot.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-094",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "Restarting a computer that is already on is",
+     "options": {
+      "A": "warm booting",
+      "B": "cold booting",
+      "C": "logging off",
+      "D": "shutting down"
+     },
+     "answer": "A",
+     "explanation": "e.g. Ctrl+Alt+Del or Restart.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-095",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "An operating system that responds to input immediately, as in aircraft control, is a",
+     "options": {
+      "A": "real-time operating system",
+      "B": "time-sharing system",
+      "C": "batch system",
+      "D": "single-user system"
+     },
+     "answer": "A",
+     "explanation": "Immediate response.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-096",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "A set of instructions written to solve a problem with a computer is a",
+     "options": {
+      "A": "file",
+      "B": "program",
+      "C": "flowchart",
+      "D": "record"
+     },
+     "answer": "B",
+     "explanation": "Written in a programming language.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-097",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "Which of these is a high-level language?",
+     "options": {
+      "A": "Python",
+      "B": "assembly language",
+      "C": "machine language",
+      "D": "binary code"
+     },
+     "answer": "A",
+     "explanation": "English-like.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-098",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "Assembly language uses short codes such as ADD and MOV called",
+     "options": {
+      "A": "macros",
+      "B": "variables",
+      "C": "mnemonics",
+      "D": "keywords"
+     },
+     "answer": "C",
+     "explanation": "Memory aids.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-099",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "The program that converts assembly language into machine code is the",
+     "options": {
+      "A": "interpreter",
+      "B": "editor",
+      "C": "assembler",
+      "D": "compiler"
+     },
+     "answer": "C",
+     "explanation": "One-to-one translation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-100",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "A compiled program generally runs",
+     "options": {
+      "A": "only once",
+      "B": "faster than an interpreted one",
+      "C": "slower than an interpreted one",
+      "D": "without translation"
+     },
+     "answer": "B",
+     "explanation": "Machine code is ready.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-101",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "COBOL was designed mainly for",
+     "options": {
+      "A": "business data processing",
+      "B": "artificial intelligence",
+      "C": "games",
+      "D": "scientific calculations"
+     },
+     "answer": "A",
+     "explanation": "COmmon Business Oriented Language.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-102",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "FORTRAN was designed mainly for",
+     "options": {
+      "A": "web pages",
+      "B": "scientific and engineering calculations",
+      "C": "business records",
+      "D": "databases"
+     },
+     "answer": "B",
+     "explanation": "FORmula TRANslation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-103",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "The process of finding and removing errors in a program is",
+     "options": {
+      "A": "documentation",
+      "B": "compiling",
+      "C": "debugging",
+      "D": "coding"
+     },
+     "answer": "C",
+     "explanation": "Bugs are errors.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-104",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "An error that occurs when a program attempts to divide by zero while running is a",
+     "options": {
+      "A": "syntax error",
+      "B": "logic error",
+      "C": "run-time error",
+      "D": "compilation error"
+     },
+     "answer": "C",
+     "explanation": "It happens during execution.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-105",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "A program that gives wrong results without any error message has a",
+     "options": {
+      "A": "hardware fault",
+      "B": "logic error",
+      "C": "run-time error",
+      "D": "syntax error"
+     },
+     "answer": "B",
+     "explanation": "The steps are wrong.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-106",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "The program written by the programmer before translation is the",
+     "options": {
+      "A": "machine code",
+      "B": "object code",
+      "C": "executable",
+      "D": "source code"
+     },
+     "answer": "D",
+     "explanation": "Object code is the translated version.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-107",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "Which language is mainly used to create web page structure?",
+     "options": {
+      "A": "COBOL",
+      "B": "HTML",
+      "C": "Assembly",
+      "D": "FORTRAN"
+     },
+     "answer": "B",
+     "explanation": "HyperText Markup Language.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-108",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "SQL is mainly used for",
+     "options": {
+      "A": "sending e-mail",
+      "B": "drawing graphics",
+      "C": "querying databases",
+      "D": "writing operating systems"
+     },
+     "answer": "C",
+     "explanation": "Structured Query Language.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-109",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "BASIC stands for",
+     "options": {
+      "A": "Binary Arithmetic Symbolic Instruction Code",
+      "B": "Beginners' All-purpose Symbolic Instruction Code",
+      "C": "Basic Algorithm System Instruction Code",
+      "D": "Beginners' Arithmetic System In Code"
+     },
+     "answer": "B",
+     "explanation": "Designed for learners.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-110",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "In BASIC, the statement used to assign a value to a variable is",
+     "options": {
+      "A": "INPUT",
+      "B": "REM",
+      "C": "LET",
+      "D": "PRINT"
+     },
+     "answer": "C",
+     "explanation": "e.g. LET X = 5.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-111",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "What is printed by: 10 LET A = 4 : 20 LET B = A ^ 2 : 30 PRINT B ?",
+     "options": {
+      "A": "16",
+      "B": "8",
+      "C": "42",
+      "D": "6"
+     },
+     "answer": "A",
+     "explanation": "^ means \"to the power of\".",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-112",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "In BASIC, the loop that repeats a fixed number of times is",
+     "options": {
+      "A": "GOTO",
+      "B": "READ…DATA",
+      "C": "FOR…NEXT",
+      "D": "IF…THEN"
+     },
+     "answer": "C",
+     "explanation": "e.g. FOR I = 1 TO 10.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-113",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "What is the output of: FOR I = 1 TO 3 : PRINT I * 2 : NEXT I ?",
+     "options": {
+      "A": "3 6 9",
+      "B": "2 2 2",
+      "C": "2 4 6",
+      "D": "1 2 3"
+     },
+     "answer": "C",
+     "explanation": "I takes 1, 2, 3.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-114",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "The final stage of the program development cycle is",
+     "options": {
+      "A": "testing",
+      "B": "maintenance",
+      "C": "design",
+      "D": "coding"
+     },
+     "answer": "B",
+     "explanation": "Keeping the program working and updated.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-115",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "Writing explanations of how a program works for users and programmers is",
+     "options": {
+      "A": "documentation",
+      "B": "debugging",
+      "C": "coding",
+      "D": "compilation"
+     },
+     "answer": "A",
+     "explanation": "User and technical manuals.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-116",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "A named storage location whose value can change during program execution is a",
+     "options": {
+      "A": "constant",
+      "B": "label",
+      "C": "variable",
+      "D": "keyword"
+     },
+     "answer": "C",
+     "explanation": "Variables hold data.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-117",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "A step-by-step procedure for solving a problem is an",
+     "options": {
+      "A": "application",
+      "B": "algorithm",
+      "C": "interpreter",
+      "D": "operating system"
+     },
+     "answer": "B",
+     "explanation": "Must be finite and clear.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-118",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "Which of these is a characteristic of a good algorithm?",
+     "options": {
+      "A": "it must end after a finite number of steps",
+      "B": "it must be vague",
+      "C": "it must be written in BASIC",
+      "D": "it must be long"
+     },
+     "answer": "A",
+     "explanation": "Finiteness.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-119",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "Writing an algorithm in structured English-like statements is",
+     "options": {
+      "A": "pseudocode",
+      "B": "assembly",
+      "C": "flowcharting",
+      "D": "machine code"
+     },
+     "answer": "A",
+     "explanation": "Between English and code.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-120",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "The control structure that chooses between alternatives is",
+     "options": {
+      "A": "sequence",
+      "B": "selection",
+      "C": "iteration",
+      "D": "recursion only"
+     },
+     "answer": "B",
+     "explanation": "IF…THEN…ELSE.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-121",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "Repeating a set of instructions is",
+     "options": {
+      "A": "selection",
+      "B": "branching only",
+      "C": "iteration (looping)",
+      "D": "sequence"
+     },
+     "answer": "C",
+     "explanation": "FOR, WHILE loops.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-122",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "Searching a list by checking each item one after another is",
+     "options": {
+      "A": "binary search",
+      "B": "linear search",
+      "C": "bubble sort",
+      "D": "hashing"
+     },
+     "answer": "B",
+     "explanation": "Sequential search.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-123",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "Binary search requires the list to be",
+     "options": {
+      "A": "sorted",
+      "B": "short",
+      "C": "numeric only",
+      "D": "unsorted"
+     },
+     "answer": "A",
+     "explanation": "It halves the search each time.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-124",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Flowcharts",
+     "q": "In a flowchart, the start and stop symbol is the",
+     "options": {
+      "A": "parallelogram",
+      "B": "diamond",
+      "C": "oval (terminal)",
+      "D": "rectangle"
+     },
+     "answer": "C",
+     "explanation": "Rounded shape.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-125",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Flowcharts",
+     "q": "The flowchart symbol for input or output is the",
+     "options": {
+      "A": "diamond",
+      "B": "rectangle",
+      "C": "parallelogram",
+      "D": "circle"
+     },
+     "answer": "C",
+     "explanation": "e.g. \"Read A\".",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-126",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Flowcharts",
+     "q": "A rectangle in a flowchart represents a",
+     "options": {
+      "A": "terminal",
+      "B": "process",
+      "C": "decision",
+      "D": "connector"
+     },
+     "answer": "B",
+     "explanation": "e.g. Sum = A + B.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-127",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Flowcharts",
+     "q": "The small circle in a flowchart is a",
+     "options": {
+      "A": "terminal",
+      "B": "process",
+      "C": "decision",
+      "D": "connector"
+     },
+     "answer": "D",
+     "explanation": "Joins parts of a chart.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-128",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "The output of a NOT gate when the input is 1 is",
+     "options": {
+      "A": "undefined",
+      "B": "0",
+      "C": "1",
+      "D": "2"
+     },
+     "answer": "B",
+     "explanation": "It inverts.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-129",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "An OR gate gives an output of 0 only when",
+     "options": {
+      "A": "all inputs are 0",
+      "B": "all inputs are 1",
+      "C": "one input is 1",
+      "D": "inputs are different"
+     },
+     "answer": "A",
+     "explanation": "Any 1 gives 1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-130",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "The output of a NAND gate with inputs 1 and 1 is",
+     "options": {
+      "A": "1",
+      "B": "0",
+      "C": "2",
+      "D": "11"
+     },
+     "answer": "B",
+     "explanation": "NOT(1 AND 1).",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-131",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "The output of a NOR gate with inputs 0 and 0 is",
+     "options": {
+      "A": "0",
+      "B": "00",
+      "C": "2",
+      "D": "1"
+     },
+     "answer": "D",
+     "explanation": "NOT(0 OR 0).",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-132",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "The Boolean expression A + B represents the",
+     "options": {
+      "A": "AND gate",
+      "B": "XOR gate",
+      "C": "OR gate",
+      "D": "NOT gate"
+     },
+     "answer": "C",
+     "explanation": "+ means OR.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-133",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "In Boolean algebra, A · A is equal to",
+     "options": {
+      "A": "A",
+      "B": "1",
+      "C": "0",
+      "D": "2A"
+     },
+     "answer": "A",
+     "explanation": "Idempotent law.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-134",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "In Boolean algebra, A + 1 equals",
+     "options": {
+      "A": "A",
+      "B": "A + 1 always",
+      "C": "1",
+      "D": "0"
+     },
+     "answer": "C",
+     "explanation": "Anything OR 1 is 1.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-135",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "The output of an XOR gate with inputs 1 and 1 is",
+     "options": {
+      "A": "1",
+      "B": "11",
+      "C": "0",
+      "D": "2"
+     },
+     "answer": "C",
+     "explanation": "Same inputs give 0.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-136",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Application packages",
+     "q": "Microsoft Excel is an example of a",
+     "options": {
+      "A": "spreadsheet package",
+      "B": "word processor",
+      "C": "graphics package",
+      "D": "database package"
+     },
+     "answer": "A",
+     "explanation": "Rows and columns.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-137",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Application packages",
+     "q": "Microsoft Access is an example of a",
+     "options": {
+      "A": "word processor",
+      "B": "database management system",
+      "C": "spreadsheet",
+      "D": "presentation package"
+     },
+     "answer": "B",
+     "explanation": "DBMS.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-138",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Application packages",
+     "q": "PowerPoint is mainly used for",
+     "options": {
+      "A": "calculations",
+      "B": "programming",
+      "C": "databases",
+      "D": "presentations"
+     },
+     "answer": "D",
+     "explanation": "Slides.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-139",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Application packages",
+     "q": "CorelDRAW is an example of a",
+     "options": {
+      "A": "DBMS",
+      "B": "operating system",
+      "C": "spreadsheet",
+      "D": "graphics package"
+     },
+     "answer": "D",
+     "explanation": "Vector graphics.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-140",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Application packages",
+     "q": "Which of these is a desktop publishing package?",
+     "options": {
+      "A": "Linux",
+      "B": "Windows",
+      "C": "Microsoft Publisher",
+      "D": "Microsoft Excel"
+     },
+     "answer": "C",
+     "explanation": "Used for flyers and newsletters.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-141",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "The keyboard shortcut for copying selected text is",
+     "options": {
+      "A": "Ctrl + Z",
+      "B": "Ctrl + C",
+      "C": "Ctrl + X",
+      "D": "Ctrl + V"
+     },
+     "answer": "B",
+     "explanation": "V pastes, X cuts.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-142",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "The keyboard shortcut for undoing an action is",
+     "options": {
+      "A": "Ctrl + Y",
+      "B": "Ctrl + Z",
+      "C": "Ctrl + A",
+      "D": "Ctrl + U"
+     },
+     "answer": "B",
+     "explanation": "Ctrl+Y redoes.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-143",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "The feature that automatically moves text to the next line when a line is full is",
+     "options": {
+      "A": "indentation",
+      "B": "word wrap",
+      "C": "mail merge",
+      "D": "justification"
+     },
+     "answer": "B",
+     "explanation": "No need to press Enter.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-144",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "Aligning text so that both the left and right margins are straight is",
+     "options": {
+      "A": "wrapping",
+      "B": "justification",
+      "C": "left alignment",
+      "D": "centring"
+     },
+     "answer": "B",
+     "explanation": "Justify.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-145",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "Text that appears at the top of every page of a document is the",
+     "options": {
+      "A": "footnote",
+      "B": "footer",
+      "C": "header",
+      "D": "margin"
+     },
+     "answer": "C",
+     "explanation": "The footer is at the bottom.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-146",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "The feature used to replace every occurrence of a word in a document is",
+     "options": {
+      "A": "find and replace",
+      "B": "mail merge",
+      "C": "thesaurus",
+      "D": "spell check"
+     },
+     "answer": "A",
+     "explanation": "Ctrl+H in Word.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-147",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "The shortcut Ctrl + B is used to make text",
+     "options": {
+      "A": "bold",
+      "B": "big",
+      "C": "bulleted",
+      "D": "blue"
+     },
+     "answer": "A",
+     "explanation": "I for italic, U for underline.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-148",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "In a spreadsheet, columns are labelled with",
+     "options": {
+      "A": "colours",
+      "B": "symbols",
+      "C": "letters",
+      "D": "numbers"
+     },
+     "answer": "C",
+     "explanation": "Rows use numbers.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-149",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "Every spreadsheet formula must begin with",
+     "options": {
+      "A": "@",
+      "B": "#",
+      "C": "=",
+      "D": "$"
+     },
+     "answer": "C",
+     "explanation": "e.g. =A1+B1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-150",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "The cell reference $B$3 is an example of",
+     "options": {
+      "A": "relative reference",
+      "B": "range",
+      "C": "absolute reference",
+      "D": "mixed reference only"
+     },
+     "answer": "C",
+     "explanation": "It does not change when copied.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-151",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "The function that counts the number of cells containing numbers is",
+     "options": {
+      "A": "COUNT",
+      "B": "AVERAGE",
+      "C": "SUM",
+      "D": "MAX"
+     },
+     "answer": "A",
+     "explanation": "COUNT ignores text.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-152",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "If A1 = 5 and A2 = 7, what is the result of =A1*A2-A1?",
+     "options": {
+      "A": "25",
+      "B": "35",
+      "C": "2",
+      "D": "30"
+     },
+     "answer": "D",
+     "explanation": "35 − 5.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-153",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "The formula =MAX(B1:B4) where B1:B4 hold 12, 45, 9, 30 returns",
+     "options": {
+      "A": "9",
+      "B": "45",
+      "C": "96",
+      "D": "4"
+     },
+     "answer": "B",
+     "explanation": "Largest value.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-154",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "A group of adjacent cells such as A1:C5 is called a",
+     "options": {
+      "A": "label",
+      "B": "workbook",
+      "C": "range",
+      "D": "worksheet"
+     },
+     "answer": "C",
+     "explanation": "It contains 15 cells.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-155",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "A collection of related data organised for easy access is a",
+     "options": {
+      "A": "database",
+      "B": "network",
+      "C": "program",
+      "D": "spreadsheet"
+     },
+     "answer": "A",
+     "explanation": "Managed by a DBMS.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-156",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "In a database table, a row is also called a",
+     "options": {
+      "A": "query",
+      "B": "record",
+      "C": "field",
+      "D": "key"
+     },
+     "answer": "B",
+     "explanation": "Columns are fields.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-157",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "A field that links one table to the primary key of another table is a",
+     "options": {
+      "A": "foreign key",
+      "B": "candidate key",
+      "C": "primary key",
+      "D": "index"
+     },
+     "answer": "A",
+     "explanation": "Creates relationships.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-158",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "A request to retrieve specific information from a database is a",
+     "options": {
+      "A": "table",
+      "B": "form",
+      "C": "query",
+      "D": "report"
+     },
+     "answer": "C",
+     "explanation": "e.g. SQL SELECT.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-159",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "The database model that stores data in tables with rows and columns is",
+     "options": {
+      "A": "hierarchical",
+      "B": "flat-file only",
+      "C": "relational",
+      "D": "network"
+     },
+     "answer": "C",
+     "explanation": "Most common model.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-160",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "The SQL keyword used to retrieve data from a table is",
+     "options": {
+      "A": "SELECT",
+      "B": "UPDATE",
+      "C": "INSERT",
+      "D": "DELETE"
+     },
+     "answer": "A",
+     "explanation": "SELECT … FROM … WHERE.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-161",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "The person responsible for managing and securing an organisation's database is the",
+     "options": {
+      "A": "database administrator",
+      "B": "systems analyst",
+      "C": "data entry clerk",
+      "D": "programmer"
+     },
+     "answer": "A",
+     "explanation": "DBA.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-162",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "File organisation",
+     "q": "A collection of related records is a",
+     "options": {
+      "A": "field",
+      "B": "character",
+      "C": "file",
+      "D": "byte"
+     },
+     "answer": "C",
+     "explanation": "e.g. a student file.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-163",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "File organisation",
+     "q": "A single item of data such as \"Surname\" is a",
+     "options": {
+      "A": "file",
+      "B": "field",
+      "C": "database",
+      "D": "record"
+     },
+     "answer": "B",
+     "explanation": "A column.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-164",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "File organisation",
+     "q": "In sequential file organisation, records are arranged",
+     "options": {
+      "A": "randomly",
+      "B": "in order of a key field",
+      "C": "by size",
+      "D": "by date of creation only"
+     },
+     "answer": "B",
+     "explanation": "Sorted.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-165",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "File organisation",
+     "q": "Which file organisation allows any record to be accessed directly using its key?",
+     "options": {
+      "A": "serial",
+      "B": "chronological",
+      "C": "random (direct)",
+      "D": "sequential"
+     },
+     "answer": "C",
+     "explanation": "Address computed from the key.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-166",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "File organisation",
+     "q": "The file that holds permanent data that is updated periodically is the",
+     "options": {
+      "A": "master file",
+      "B": "temporary file",
+      "C": "transaction file",
+      "D": "backup file"
+     },
+     "answer": "A",
+     "explanation": "e.g. employee master file.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-167",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "File organisation",
+     "q": "The file that holds day-to-day changes used to update the master file is the",
+     "options": {
+      "A": "master file",
+      "B": "archive file",
+      "C": "transaction file",
+      "D": "reference file"
+     },
+     "answer": "C",
+     "explanation": "Movements file.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-168",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "File organisation",
+     "q": "Copying files to another medium to protect against loss is",
+     "options": {
+      "A": "formatting",
+      "B": "backup",
+      "C": "compression",
+      "D": "encryption"
+     },
+     "answer": "B",
+     "explanation": "Keep backups off-site.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-169",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "Processed data that is meaningful to the user is called",
+     "options": {
+      "A": "information",
+      "B": "record",
+      "C": "data",
+      "D": "input"
+     },
+     "answer": "A",
+     "explanation": "Data + processing = information.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-170",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "The first stage of the data processing cycle is",
+     "options": {
+      "A": "storage",
+      "B": "processing",
+      "C": "output",
+      "D": "data collection"
+     },
+     "answer": "D",
+     "explanation": "Gathering raw facts.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-171",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "Processing in which transactions are grouped and processed together at a later time is",
+     "options": {
+      "A": "batch processing",
+      "B": "interactive processing",
+      "C": "real-time processing",
+      "D": "online processing"
+     },
+     "answer": "A",
+     "explanation": "e.g. payroll.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-172",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "ATM withdrawals are an example of",
+     "options": {
+      "A": "real-time processing",
+      "B": "batch processing",
+      "C": "offline processing",
+      "D": "manual processing"
+     },
+     "answer": "A",
+     "explanation": "Immediate update.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-173",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "Checking that data entered is reasonable, such as an age between 0 and 120, is",
+     "options": {
+      "A": "validation",
+      "B": "encryption",
+      "C": "verification",
+      "D": "backup"
+     },
+     "answer": "A",
+     "explanation": "Range check.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-174",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "Entering data twice and comparing the two entries is",
+     "options": {
+      "A": "validation",
+      "B": "verification (double entry)",
+      "C": "sorting",
+      "D": "merging"
+     },
+     "answer": "B",
+     "explanation": "Checks transcription errors.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-175",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "Arranging records in a particular order is",
+     "options": {
+      "A": "searching",
+      "B": "merging",
+      "C": "sorting",
+      "D": "filtering"
+     },
+     "answer": "C",
+     "explanation": "e.g. alphabetical.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-176",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data processing",
+     "q": "Combining two sorted files into one sorted file is",
+     "options": {
+      "A": "updating",
+      "B": "indexing",
+      "C": "merging",
+      "D": "sorting"
+     },
+     "answer": "C",
+     "explanation": "Merge operation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-177",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "Two or more computers connected to share resources form a",
+     "options": {
+      "A": "program",
+      "B": "file",
+      "C": "network",
+      "D": "database"
+     },
+     "answer": "C",
+     "explanation": "e.g. LAN.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-178",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "The largest network in the world is the",
+     "options": {
+      "A": "intranet",
+      "B": "Internet",
+      "C": "LAN",
+      "D": "MAN"
+     },
+     "answer": "B",
+     "explanation": "A network of networks.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-179",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "A network that covers a city is a",
+     "options": {
+      "A": "WAN",
+      "B": "PAN",
+      "C": "LAN",
+      "D": "MAN"
+     },
+     "answer": "D",
+     "explanation": "Metropolitan Area Network.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-180",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "The network topology in which all computers are connected to a single cable is",
+     "options": {
+      "A": "star",
+      "B": "ring",
+      "C": "bus",
+      "D": "mesh"
+     },
+     "answer": "C",
+     "explanation": "One backbone cable.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-181",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "In which topology is every computer connected to every other computer?",
+     "options": {
+      "A": "mesh",
+      "B": "bus",
+      "C": "ring",
+      "D": "star"
+     },
+     "answer": "A",
+     "explanation": "Very reliable but costly.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-182",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "A device that directs data packets between different networks is a",
+     "options": {
+      "A": "hub",
+      "B": "modem only",
+      "C": "repeater",
+      "D": "router"
+     },
+     "answer": "D",
+     "explanation": "It finds the best path.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-183",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "The transmission medium that carries data as pulses of light is",
+     "options": {
+      "A": "fibre-optic cable",
+      "B": "coaxial cable",
+      "C": "radio",
+      "D": "twisted pair"
+     },
+     "answer": "A",
+     "explanation": "Very fast, no interference.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-184",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "A private network that uses Internet technology within an organisation is an",
+     "options": {
+      "A": "Internet",
+      "B": "WAN",
+      "C": "intranet",
+      "D": "extranet"
+     },
+     "answer": "C",
+     "explanation": "Only for staff.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-185",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "Bluetooth is an example of",
+     "options": {
+      "A": "short-range wireless communication",
+      "B": "wired LAN",
+      "C": "fibre-optic communication",
+      "D": "satellite communication"
+     },
+     "answer": "A",
+     "explanation": "Personal area networks.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-186",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "The card that allows a computer to connect to a network is the",
+     "options": {
+      "A": "sound card",
+      "B": "network interface card (NIC)",
+      "C": "memory card",
+      "D": "graphics card"
+     },
+     "answer": "B",
+     "explanation": "Network adapter.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-187",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "The rate at which data is transmitted over a network is measured in",
+     "options": {
+      "A": "hertz only",
+      "B": "bytes per page",
+      "C": "bits per second",
+      "D": "pixels"
+     },
+     "answer": "C",
+     "explanation": "e.g. Mbps.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-188",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "A program used to view web pages is a",
+     "options": {
+      "A": "spreadsheet",
+      "B": "e-mail client",
+      "C": "web browser",
+      "D": "search engine"
+     },
+     "answer": "C",
+     "explanation": "e.g. Chrome, Firefox.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-189",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "Which of these is a search engine?",
+     "options": {
+      "A": "Linux",
+      "B": "Google",
+      "C": "Windows",
+      "D": "Excel"
+     },
+     "answer": "B",
+     "explanation": "It finds web pages.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-190",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "URL stands for",
+     "options": {
+      "A": "United Resource Language",
+      "B": "Uniform Retrieval Locator",
+      "C": "Uniform Resource Locator",
+      "D": "Universal Resource Link"
+     },
+     "answer": "C",
+     "explanation": "A web address.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-191",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "The \"s\" in HTTPS indicates that the connection is",
+     "options": {
+      "A": "static",
+      "B": "shared",
+      "C": "slow",
+      "D": "secure"
+     },
+     "answer": "D",
+     "explanation": "Encrypted.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-192",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "A company that provides Internet access to customers is a(n)",
+     "options": {
+      "A": "ISP",
+      "B": "ATM",
+      "C": "URL",
+      "D": "ICT"
+     },
+     "answer": "A",
+     "explanation": "Internet Service Provider.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-193",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "Copying a file from the Internet to your computer is",
+     "options": {
+      "A": "browsing",
+      "B": "downloading",
+      "C": "streaming only",
+      "D": "uploading"
+     },
+     "answer": "B",
+     "explanation": "Uploading sends to the Internet.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-194",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "In the e-mail address ada@school.edu.ng, \"school.edu.ng\" is the",
+     "options": {
+      "A": "username",
+      "B": "password",
+      "C": "protocol",
+      "D": "domain name"
+     },
+     "answer": "D",
+     "explanation": "The part after @.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-195",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "The country code domain for Nigeria is",
+     "options": {
+      "A": ".nga",
+      "B": ".ni",
+      "C": ".na",
+      "D": ".ng"
+     },
+     "answer": "D",
+     "explanation": "e.g. www.unilag.edu.ng.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-196",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "The unique numerical address assigned to each device on a network is the",
+     "options": {
+      "A": "domain name",
+      "B": "IP address",
+      "C": "URL",
+      "D": "MAC only"
+     },
+     "answer": "B",
+     "explanation": "Internet Protocol address.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-197",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "The protocol used for transferring files over the Internet is",
+     "options": {
+      "A": "SMTP",
+      "B": "FTP",
+      "C": "HTTP",
+      "D": "POP3"
+     },
+     "answer": "B",
+     "explanation": "File Transfer Protocol.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-198",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "The protocol used to send e-mail is",
+     "options": {
+      "A": "HTTP",
+      "B": "FTP",
+      "C": "IP",
+      "D": "SMTP"
+     },
+     "answer": "D",
+     "explanation": "Simple Mail Transfer Protocol.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-199",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "A website that allows users to edit content collaboratively, such as Wikipedia, is a",
+     "options": {
+      "A": "portal",
+      "B": "forum only",
+      "C": "blog",
+      "D": "wiki"
+     },
+     "answer": "D",
+     "explanation": "Collaborative site.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-200",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "Unwanted bulk e-mail messages are called",
+     "options": {
+      "A": "cookies",
+      "B": "malware only",
+      "C": "attachments",
+      "D": "spam"
+     },
+     "answer": "D",
+     "explanation": "Junk mail.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-201",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "Small files that websites store on a user's browser to remember information are",
+     "options": {
+      "A": "viruses",
+      "B": "plug-ins",
+      "C": "cookies",
+      "D": "caches only"
+     },
+     "answer": "C",
+     "explanation": "e.g. login sessions.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-202",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "Buying and selling of goods and services over the Internet is",
+     "options": {
+      "A": "telemedicine",
+      "B": "e-commerce",
+      "C": "e-learning",
+      "D": "e-governance"
+     },
+     "answer": "B",
+     "explanation": "e.g. online shopping.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-203",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "Sending a copy of an e-mail to another person openly is",
+     "options": {
+      "A": "forward",
+      "B": "CC (carbon copy)",
+      "C": "reply",
+      "D": "BCC"
+     },
+     "answer": "B",
+     "explanation": "BCC hides recipients.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-204",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "A program that detects and removes viruses is",
+     "options": {
+      "A": "a spreadsheet",
+      "B": "antivirus software",
+      "C": "a compiler",
+      "D": "a browser"
+     },
+     "answer": "B",
+     "explanation": "e.g. Windows Defender.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-205",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "A malicious program that spreads across networks without attaching to files is a",
+     "options": {
+      "A": "Trojan horse",
+      "B": "firewall",
+      "C": "patch",
+      "D": "worm"
+     },
+     "answer": "D",
+     "explanation": "Self-replicating.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-206",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Software or hardware that blocks unauthorised access to a network is a",
+     "options": {
+      "A": "modem",
+      "B": "router only",
+      "C": "switch",
+      "D": "firewall"
+     },
+     "answer": "D",
+     "explanation": "Filters traffic.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-207",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Malware that locks a user's files and demands payment is",
+     "options": {
+      "A": "adware",
+      "B": "spyware",
+      "C": "ransomware",
+      "D": "freeware"
+     },
+     "answer": "C",
+     "explanation": "Pay to unlock.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-208",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Gaining unauthorised access to a computer system is",
+     "options": {
+      "A": "debugging",
+      "B": "booting",
+      "C": "hacking",
+      "D": "formatting"
+     },
+     "answer": "C",
+     "explanation": "A cybercrime.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-209",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Converting data into a coded form so that only authorised people can read it is",
+     "options": {
+      "A": "encryption",
+      "B": "validation",
+      "C": "compression",
+      "D": "formatting"
+     },
+     "answer": "A",
+     "explanation": "Decryption reverses it.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-210",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Software that secretly collects information about a user is",
+     "options": {
+      "A": "spyware",
+      "B": "freeware",
+      "C": "shareware",
+      "D": "firmware"
+     },
+     "answer": "A",
+     "explanation": "Privacy threat.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-211",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "A strong password should contain",
+     "options": {
+      "A": "only your name",
+      "B": "your date of birth",
+      "C": "a mix of letters, numbers and symbols",
+      "D": "\"123456\""
+     },
+     "answer": "C",
+     "explanation": "Harder to guess.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-212",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Using fingerprints or face recognition to verify identity is",
+     "options": {
+      "A": "phishing",
+      "B": "firewall",
+      "C": "encryption",
+      "D": "biometric authentication"
+     },
+     "answer": "D",
+     "explanation": "Biometrics.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-213",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Two-factor authentication requires",
+     "options": {
+      "A": "two different types of proof of identity",
+      "B": "two passwords of the same type",
+      "C": "two users",
+      "D": "two computers"
+     },
+     "answer": "A",
+     "explanation": "e.g. password + SMS code.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-214",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer ethics",
+     "q": "Copying and selling software without the owner's permission is",
+     "options": {
+      "A": "licensing",
+      "B": "software piracy",
+      "C": "freeware",
+      "D": "open source"
+     },
+     "answer": "B",
+     "explanation": "Illegal copying.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-215",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer ethics",
+     "q": "Presenting another person's work as one's own is",
+     "options": {
+      "A": "plagiarism",
+      "B": "phishing",
+      "C": "piracy",
+      "D": "hacking"
+     },
+     "answer": "A",
+     "explanation": "Academic dishonesty.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-216",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer ethics",
+     "q": "Using the Internet to harass or intimidate a person is",
+     "options": {
+      "A": "blogging",
+      "B": "e-learning",
+      "C": "cyberbullying",
+      "D": "cyber security"
+     },
+     "answer": "C",
+     "explanation": "It harms victims.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-217",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer ethics",
+     "q": "The legal right that protects the creators of software from copying is",
+     "options": {
+      "A": "licence fee",
+      "B": "copyright",
+      "C": "trademark",
+      "D": "patent only"
+     },
+     "answer": "B",
+     "explanation": "Intellectual property.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-218",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer ethics",
+     "q": "The Nigerian law that deals with cybercrime is the",
+     "options": {
+      "A": "Land Use Act 1978",
+      "B": "Cybercrimes (Prohibition, Prevention, etc.) Act 2015",
+      "C": "Child Rights Act 2003",
+      "D": "Electoral Act 2022"
+     },
+     "answer": "B",
+     "explanation": "It punishes cyber offences.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-219",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer ethics",
+     "q": "Spreading false information online deliberately is",
+     "options": {
+      "A": "blogging",
+      "B": "spreading fake news (misinformation)",
+      "C": "e-commerce",
+      "D": "data processing"
+     },
+     "answer": "B",
+     "explanation": "It misleads the public.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-220",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Safety",
+     "q": "A device that keeps a computer running for a short time during a power failure is a",
+     "options": {
+      "A": "UPS",
+      "B": "surge protector only",
+      "C": "modem",
+      "D": "stabiliser"
+     },
+     "answer": "A",
+     "explanation": "Uninterruptible Power Supply.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-221",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Safety",
+     "q": "Computer rooms should be air-conditioned mainly to",
+     "options": {
+      "A": "save power",
+      "B": "prevent overheating of equipment",
+      "C": "reduce noise",
+      "D": "make the room smell nice"
+     },
+     "answer": "B",
+     "explanation": "Heat damages components.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-222",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Safety",
+     "q": "Sitting for long hours with poor posture at a computer may cause",
+     "options": {
+      "A": "typhoid",
+      "B": "back pain",
+      "C": "fever",
+      "D": "malaria"
+     },
+     "answer": "B",
+     "explanation": "Ergonomics matters.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-223",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Safety",
+     "q": "Staring at a screen for too long can cause",
+     "options": {
+      "A": "toothache",
+      "B": "eye strain",
+      "C": "stomach ache",
+      "D": "hair loss"
+     },
+     "answer": "B",
+     "explanation": "Take breaks.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-224",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Safety",
+     "q": "Pain in the wrists and fingers from repeated typing is",
+     "options": {
+      "A": "repetitive strain injury",
+      "B": "arthritis only",
+      "C": "eye strain",
+      "D": "migraine"
+     },
+     "answer": "A",
+     "explanation": "RSI.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-225",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Safety",
+     "q": "A voltage stabiliser is used to",
+     "options": {
+      "A": "regulate the voltage supplied to the computer",
+      "B": "store data",
+      "C": "cool the computer",
+      "D": "connect to the Internet"
+     },
+     "answer": "A",
+     "explanation": "It protects against voltage fluctuations.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-226",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Safety",
+     "q": "Which of these is a good practice in a computer laboratory?",
+     "options": {
+      "A": "leaving computers on all night always",
+      "B": "pulling cables while running",
+      "C": "touching inside the system unit",
+      "D": "not eating or drinking near computers"
+     },
+     "answer": "D",
+     "explanation": "Spills cause damage.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-227",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Graphics",
+     "q": "The smallest dot of an image on a screen is a",
+     "options": {
+      "A": "byte",
+      "B": "cell",
+      "C": "bit",
+      "D": "pixel"
+     },
+     "answer": "D",
+     "explanation": "Picture element.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-228",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Graphics",
+     "q": "Images made of mathematical lines and shapes are",
+     "options": {
+      "A": "photos",
+      "B": "raster graphics",
+      "C": "bitmaps",
+      "D": "vector graphics"
+     },
+     "answer": "D",
+     "explanation": "Scale without blurring.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-229",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Graphics",
+     "q": "Adobe Photoshop is mainly used for",
+     "options": {
+      "A": "photo editing",
+      "B": "databases",
+      "C": "spreadsheets",
+      "D": "programming"
+     },
+     "answer": "A",
+     "explanation": "Raster graphics.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-230",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Graphics",
+     "q": "The number of pixels displayed on a screen is its",
+     "options": {
+      "A": "bandwidth",
+      "B": "resolution",
+      "C": "refresh rate",
+      "D": "brightness"
+     },
+     "answer": "B",
+     "explanation": "e.g. 1920 × 1080.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-231",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Graphics",
+     "q": "The file extension .jpg is used for",
+     "options": {
+      "A": "programs",
+      "B": "images",
+      "C": "spreadsheets",
+      "D": "audio"
+     },
+     "answer": "B",
+     "explanation": "JPEG photographs.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-232",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Graphics",
+     "q": "The file extension .mp3 is used for",
+     "options": {
+      "A": "audio",
+      "B": "images",
+      "C": "video",
+      "D": "documents"
+     },
+     "answer": "A",
+     "explanation": "Compressed sound.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-233",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emerging technologies",
+     "q": "The connection of everyday devices such as fridges and cars to the Internet is",
+     "options": {
+      "A": "Internet of Things",
+      "B": "artificial intelligence",
+      "C": "blockchain",
+      "D": "cloud computing"
+     },
+     "answer": "A",
+     "explanation": "IoT.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-234",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emerging technologies",
+     "q": "Using software and storage over the Internet instead of on one's own computer is",
+     "options": {
+      "A": "cloud computing",
+      "B": "multimedia",
+      "C": "robotics",
+      "D": "virtual reality"
+     },
+     "answer": "A",
+     "explanation": "e.g. Google Drive.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-235",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emerging technologies",
+     "q": "A computer-generated environment that a person can experience with a headset is",
+     "options": {
+      "A": "augmented reality",
+      "B": "IoT",
+      "C": "virtual reality",
+      "D": "cloud computing"
+     },
+     "answer": "C",
+     "explanation": "VR.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-236",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emerging technologies",
+     "q": "Machines programmed to perform physical tasks automatically are",
+     "options": {
+      "A": "viruses",
+      "B": "servers",
+      "C": "browsers",
+      "D": "robots"
+     },
+     "answer": "D",
+     "explanation": "Robotics.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-237",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emerging technologies",
+     "q": "A shared digital ledger that records transactions securely across many computers is",
+     "options": {
+      "A": "blockchain",
+      "B": "intranet",
+      "C": "cache",
+      "D": "spreadsheet"
+     },
+     "answer": "A",
+     "explanation": "Used in cryptocurrencies.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-238",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emerging technologies",
+     "q": "Overlaying digital information on the real world through a phone camera is",
+     "options": {
+      "A": "cloud storage",
+      "B": "IoT",
+      "C": "augmented reality",
+      "D": "virtual reality"
+     },
+     "answer": "C",
+     "explanation": "AR.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-239",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "ICT applications",
+     "q": "Banking through a mobile phone application is",
+     "options": {
+      "A": "mobile banking",
+      "B": "e-learning",
+      "C": "e-voting",
+      "D": "telemedicine"
+     },
+     "answer": "A",
+     "explanation": "e.g. transfers.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "cmp-240",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "ICT applications",
+     "q": "Learning through the Internet and digital tools is",
+     "options": {
+      "A": "e-governance",
+      "B": "e-commerce",
+      "C": "e-learning",
+      "D": "e-banking"
+     },
+     "answer": "C",
+     "explanation": "Online classes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-241",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "ICT applications",
+     "q": "Delivering medical consultation over the Internet is",
+     "options": {
+      "A": "e-commerce",
+      "B": "e-learning",
+      "C": "telemedicine",
+      "D": "robotics"
+     },
+     "answer": "C",
+     "explanation": "Remote health care.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-242",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "ICT applications",
+     "q": "The use of ICT by government to deliver services to citizens is",
+     "options": {
+      "A": "e-learning",
+      "B": "e-governance",
+      "C": "telecommuting",
+      "D": "e-commerce"
+     },
+     "answer": "B",
+     "explanation": "e.g. online tax filing.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-243",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "ICT applications",
+     "q": "Working from home using computers and the Internet is",
+     "options": {
+      "A": "telemedicine",
+      "B": "telebanking",
+      "C": "telecommuting",
+      "D": "teleconferencing"
+     },
+     "answer": "C",
+     "explanation": "Remote work.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-244",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "ICT applications",
+     "q": "The gap between people who have access to ICT and those who do not is",
+     "options": {
+      "A": "the generation gap",
+      "B": "the digital divide",
+      "C": "the income gap",
+      "D": "the skills gap only"
+     },
+     "answer": "B",
+     "explanation": "Unequal access.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-245",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "ICT applications",
+     "q": "Automated teller machines (ATMs) are used mainly in",
+     "options": {
+      "A": "schools",
+      "B": "banks",
+      "C": "hospitals",
+      "D": "farms"
+     },
+     "answer": "B",
+     "explanation": "Cash withdrawal.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-246",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Careers",
+     "q": "A person who writes computer programs is a",
+     "options": {
+      "A": "network administrator",
+      "B": "systems analyst",
+      "C": "data entry clerk",
+      "D": "programmer"
+     },
+     "answer": "D",
+     "explanation": "Codes software.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-247",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Careers",
+     "q": "A person who studies an organisation's needs and designs computer systems to meet them is a",
+     "options": {
+      "A": "computer operator",
+      "B": "technician",
+      "C": "systems analyst",
+      "D": "programmer"
+     },
+     "answer": "C",
+     "explanation": "Bridges users and programmers.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-248",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Careers",
+     "q": "The professional who installs and maintains an organisation's network is a",
+     "options": {
+      "A": "data entry clerk",
+      "B": "web designer",
+      "C": "network administrator",
+      "D": "database administrator"
+     },
+     "answer": "C",
+     "explanation": "Network management.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-249",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Careers",
+     "q": "The body that regulates computing professionals in Nigeria is",
+     "options": {
+      "A": "NCC",
+      "B": "NUC",
+      "C": "NITDA only",
+      "D": "CPN (Computer Professionals Registration Council of Nigeria)"
+     },
+     "answer": "D",
+     "explanation": "CPN registers IT professionals.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-250",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Careers",
+     "q": "The agency that develops and regulates IT policy in Nigeria is",
+     "options": {
+      "A": "NAFDAC",
+      "B": "NDLEA",
+      "C": "FRSC",
+      "D": "NITDA"
+     },
+     "answer": "D",
+     "explanation": "National Information Technology Development Agency.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-251",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "The component that processes graphics and video is the",
+     "options": {
+      "A": "graphics card (GPU)",
+      "B": "network card",
+      "C": "power supply",
+      "D": "sound card"
+     },
+     "answer": "A",
+     "explanation": "Graphics Processing Unit.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-252",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "Expansion slots on the motherboard are used to",
+     "options": {
+      "A": "cool the CPU",
+      "B": "add extra cards such as graphics or network cards",
+      "C": "connect the monitor only",
+      "D": "store files"
+     },
+     "answer": "B",
+     "explanation": "For upgrades.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-253",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hardware",
+     "q": "The part of a hard disk that reads and writes data is the",
+     "options": {
+      "A": "spindle",
+      "B": "platter",
+      "C": "read/write head",
+      "D": "sector"
+     },
+     "answer": "C",
+     "explanation": "It floats above the platter.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-254",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "The circular paths on a disk surface where data is recorded are",
+     "options": {
+      "A": "sectors",
+      "B": "tracks",
+      "C": "cylinders",
+      "D": "clusters"
+     },
+     "answer": "B",
+     "explanation": "Tracks are divided into sectors.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-255",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Storage devices",
+     "q": "Rearranging fragmented files on a hard disk so they are stored together is",
+     "options": {
+      "A": "partitioning",
+      "B": "formatting",
+      "C": "backup",
+      "D": "defragmentation"
+     },
+     "answer": "D",
+     "explanation": "Improves speed.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-256",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Memory",
+     "q": "Virtual memory is",
+     "options": {
+      "A": "a register",
+      "B": "cache memory",
+      "C": "a type of ROM",
+      "D": "part of the hard disk used as extra RAM"
+     },
+     "answer": "D",
+     "explanation": "Slower than real RAM.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-257",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Input devices",
+     "q": "A device that converts sound into electrical signals for the computer is a",
+     "options": {
+      "A": "microphone",
+      "B": "headphone",
+      "C": "speaker",
+      "D": "plotter"
+     },
+     "answer": "A",
+     "explanation": "Audio input.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-258",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "Which printer prints one complete line at a time and is very fast?",
+     "options": {
+      "A": "line printer",
+      "B": "inkjet printer",
+      "C": "thermal printer",
+      "D": "daisy-wheel printer"
+     },
+     "answer": "A",
+     "explanation": "Used in data centres.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-259",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Output devices",
+     "q": "A printer that uses heat on special paper, as in POS receipts, is a",
+     "options": {
+      "A": "laser printer",
+      "B": "thermal printer",
+      "C": "plotter",
+      "D": "dot-matrix printer"
+     },
+     "answer": "B",
+     "explanation": "Common in shops.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-260",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 101.1₂ to decimal.",
+     "options": {
+      "A": "4.5",
+      "B": "5.1",
+      "C": "5.5",
+      "D": "6.5"
+     },
+     "answer": "C",
+     "explanation": "4 + 1 + 0.5.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-261",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert 64₁₀ to octal.",
+     "options": {
+      "A": "100₈",
+      "B": "80₈",
+      "C": "77₈",
+      "D": "64₈"
+     },
+     "answer": "A",
+     "explanation": "8².",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-262",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "The largest digit in the octal system is",
+     "options": {
+      "A": "7",
+      "B": "8",
+      "C": "9",
+      "D": "F"
+     },
+     "answer": "A",
+     "explanation": "Digits 0–7.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-263",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Number systems",
+     "q": "Convert A3₁₆ to binary.",
+     "options": {
+      "A": "11000011₂",
+      "B": "10100101₂",
+      "C": "10100011₂",
+      "D": "10110011₂"
+     },
+     "answer": "C",
+     "explanation": "A = 1010, 3 = 0011.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-264",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "How many different values can be represented with 8 bits?",
+     "options": {
+      "A": "128",
+      "B": "256",
+      "C": "8",
+      "D": "255"
+     },
+     "answer": "B",
+     "explanation": "2⁸.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-265",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Data representation",
+     "q": "In BCD, the decimal number 59 is written as",
+     "options": {
+      "A": "0011 1011",
+      "B": "1001 0101",
+      "C": "0101 1001",
+      "D": "0101 1000"
+     },
+     "answer": "C",
+     "explanation": "Each digit in 4 bits.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-266",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "A small program that fixes a bug or security hole in existing software is a",
+     "options": {
+      "A": "virus",
+      "B": "patch",
+      "C": "compiler",
+      "D": "driver"
+     },
+     "answer": "B",
+     "explanation": "Software update.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-267",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "Software that allows the operating system to communicate with a hardware device is a",
+     "options": {
+      "A": "compiler",
+      "B": "utility",
+      "C": "device driver",
+      "D": "browser"
+     },
+     "answer": "C",
+     "explanation": "e.g. printer driver.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-268",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Software",
+     "q": "Which of these is an example of a utility program?",
+     "options": {
+      "A": "Photoshop",
+      "B": "Python",
+      "C": "Microsoft Word",
+      "D": "file compression tool"
+     },
+     "answer": "D",
+     "explanation": "e.g. WinZip.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-269",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "A small picture on the desktop representing a program or file is an",
+     "options": {
+      "A": "cursor",
+      "B": "menu",
+      "C": "window",
+      "D": "icon"
+     },
+     "answer": "D",
+     "explanation": "Double-click to open.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-270",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "An operating system that allows several programs to run at the same time is",
+     "options": {
+      "A": "real-time only",
+      "B": "batch only",
+      "C": "multitasking",
+      "D": "single-tasking"
+     },
+     "answer": "C",
+     "explanation": "e.g. Windows.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-271",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "A folder inside another folder is a",
+     "options": {
+      "A": "subfolder (subdirectory)",
+      "B": "drive",
+      "C": "file",
+      "D": "root directory"
+     },
+     "answer": "A",
+     "explanation": "Hierarchical file system.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-272",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Operating systems",
+     "q": "The highest-level folder on a drive is the",
+     "options": {
+      "A": "desktop",
+      "B": "root directory",
+      "C": "recycle bin",
+      "D": "subfolder"
+     },
+     "answer": "B",
+     "explanation": "e.g. C:\\.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-273",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "Which of these is an object-oriented programming language?",
+     "options": {
+      "A": "COBOL",
+      "B": "assembly language",
+      "C": "Java",
+      "D": "FORTRAN"
+     },
+     "answer": "C",
+     "explanation": "Classes and objects.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-274",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "In BASIC, the statement INPUT X causes the computer to",
+     "options": {
+      "A": "wait for the user to type a value for X",
+      "B": "print X",
+      "C": "delete X",
+      "D": "add 1 to X"
+     },
+     "answer": "A",
+     "explanation": "It reads data from the keyboard.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-275",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Programming",
+     "q": "What is printed by: 10 LET X = 10 : 20 IF X > 5 THEN PRINT \"BIG\" ELSE PRINT \"SMALL\" ?",
+     "options": {
+      "A": "BIG",
+      "B": "10",
+      "C": "SMALL",
+      "D": "X"
+     },
+     "answer": "A",
+     "explanation": "10 is greater than 5.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-276",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Algorithms",
+     "q": "A flowchart that loops back on a decision without a way to exit forms an",
+     "options": {
+      "A": "conditional statement",
+      "B": "nested loop",
+      "C": "infinite loop",
+      "D": "algorithm"
+     },
+     "answer": "C",
+     "explanation": "It never ends.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-277",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "What is the output of (A AND B) OR C when A = 1, B = 0, C = 1?",
+     "options": {
+      "A": "2",
+      "B": "10",
+      "C": "1",
+      "D": "0"
+     },
+     "answer": "C",
+     "explanation": "(0) OR 1 = 1.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-278",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Logic gates",
+     "q": "The logic gate with only one input is the",
+     "options": {
+      "A": "NOT gate",
+      "B": "NAND gate",
+      "C": "OR gate",
+      "D": "AND gate"
+     },
+     "answer": "A",
+     "explanation": "Inverter.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "cmp-279",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "When the formula =A1+B1 in C1 is copied to C2, it becomes",
+     "options": {
+      "A": "=A1+B1",
+      "B": "=A2+B2",
+      "C": "=C1+C2",
+      "D": "=A1+B2"
+     },
+     "answer": "B",
+     "explanation": "Relative references adjust.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-280",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Spreadsheets",
+     "q": "The formula =AVERAGE(10, 20, 30) returns",
+     "options": {
+      "A": "30",
+      "B": "60",
+      "C": "20",
+      "D": "3"
+     },
+     "answer": "C",
+     "explanation": "60 ÷ 3.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-281",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "Moving selected text to another place in a document involves",
+     "options": {
+      "A": "undo",
+      "B": "cut and paste",
+      "C": "copy and paste",
+      "D": "delete"
+     },
+     "answer": "B",
+     "explanation": "Cut removes, paste inserts.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-282",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Word processing",
+     "q": "The space between the text and the edge of the page is the",
+     "options": {
+      "A": "margin",
+      "B": "header",
+      "C": "indent",
+      "D": "gutter only"
+     },
+     "answer": "A",
+     "explanation": "Page setup.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-283",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "A database object used to enter and view data one record at a time is a",
+     "options": {
+      "A": "report",
+      "B": "form",
+      "C": "table",
+      "D": "query"
+     },
+     "answer": "B",
+     "explanation": "User-friendly input.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-284",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Database",
+     "q": "A formatted printout of database information is a",
+     "options": {
+      "A": "report",
+      "B": "table",
+      "C": "query",
+      "D": "form"
+     },
+     "answer": "A",
+     "explanation": "Summaries for printing.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-285",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "In a ring topology, data travels",
+     "options": {
+      "A": "in one direction around a closed loop",
+      "B": "along one straight cable",
+      "C": "through a central hub",
+      "D": "randomly"
+     },
+     "answer": "A",
+     "explanation": "Token passing.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-286",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer networks",
+     "q": "A computer that provides services such as files or web pages to other computers is a",
+     "options": {
+      "A": "server",
+      "B": "client",
+      "C": "terminal",
+      "D": "node only"
+     },
+     "answer": "A",
+     "explanation": "Clients request, servers serve.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-287",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "A personal online journal that is regularly updated is a",
+     "options": {
+      "A": "search engine",
+      "B": "blog",
+      "C": "portal",
+      "D": "wiki"
+     },
+     "answer": "B",
+     "explanation": "Weblog.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-288",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Internet",
+     "q": "Watching a video online without downloading the whole file first is",
+     "options": {
+      "A": "compressing",
+      "B": "streaming",
+      "C": "uploading",
+      "D": "caching"
+     },
+     "answer": "B",
+     "explanation": "e.g. YouTube.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-289",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Computer security",
+     "q": "Keeping a copy of important files on an external drive or the cloud protects against",
+     "options": {
+      "A": "hacking attempts",
+      "B": "power surges",
+      "C": "viruses entering",
+      "D": "data loss"
+     },
+     "answer": "D",
+     "explanation": "Backups allow recovery.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-290",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Classification of computers",
+     "q": "A computer that is built into another device to control it, as in a microwave oven, is",
+     "options": {
+      "A": "a mainframe",
+      "B": "a server",
+      "C": "an embedded computer",
+      "D": "a supercomputer"
+     },
+     "answer": "C",
+     "explanation": "Embedded system.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-291",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "The transistor was invented in 1947 at",
+     "options": {
+      "A": "Bell Laboratories",
+      "B": "Apple",
+      "C": "IBM",
+      "D": "Microsoft"
+     },
+     "answer": "A",
+     "explanation": "By Bardeen, Brattain and Shockley.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-292",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "History of computers",
+     "q": "The scientist who proposed the stored-program concept used in modern computers is",
+     "options": {
+      "A": "Charles Babbage",
+      "B": "John von Neumann",
+      "C": "Herman Hollerith",
+      "D": "Blaise Pascal"
+     },
+     "answer": "B",
+     "explanation": "Von Neumann architecture.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "cmp-293",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Characteristics of computers",
+     "q": "Which of these is a limitation of computers?",
+     "options": {
+      "A": "they are fast",
+      "B": "they are accurate",
+      "C": "they cannot think on their own",
+      "D": "they store data"
+     },
+     "answer": "C",
+     "explanation": "They follow instructions.",
+     "difficulty": "medium"
+    }
+   ]
   }
  ]
 }
