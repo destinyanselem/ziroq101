@@ -33289,6 +33289,5617 @@
      "difficulty": "hard"
     }
    ]
+  },
+  {
+   "id": "civic",
+   "name": "Civic Education",
+   "questions": [
+    {
+     "id": "civ-001",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Values are best described as",
+     "options": {
+      "A": "laws made by government",
+      "B": "beliefs and standards that guide behaviour",
+      "C": "prices of goods",
+      "D": "school rules only"
+     },
+     "answer": "B",
+     "explanation": "They are ideals society holds dear.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-002",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Which of the following is a positive value?",
+     "options": {
+      "A": "greed",
+      "B": "laziness",
+      "C": "honesty",
+      "D": "deceit"
+     },
+     "answer": "C",
+     "explanation": "Honesty is telling the truth.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-003",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "The first agent through which a child learns values is the",
+     "options": {
+      "A": "mass media",
+      "B": "school",
+      "C": "family",
+      "D": "peer group"
+     },
+     "answer": "C",
+     "explanation": "The family is the primary agent of socialisation.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-004",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Self-reliance means",
+     "options": {
+      "A": "depending on government",
+      "B": "depending on friends",
+      "C": "depending on one's own abilities and resources",
+      "D": "refusing to work"
+     },
+     "answer": "C",
+     "explanation": "It reduces dependence on others.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-005",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "A student who refuses to cheat in an examination even when the invigilator is absent shows",
+     "options": {
+      "A": "integrity",
+      "B": "contentment",
+      "C": "courage only",
+      "D": "cooperation"
+     },
+     "answer": "A",
+     "explanation": "Doing right when unobserved.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-006",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Discipline is",
+     "options": {
+      "A": "self-control and obedience to rules",
+      "B": "popularity",
+      "C": "punishment only",
+      "D": "wealth"
+     },
+     "answer": "A",
+     "explanation": "It helps people behave responsibly.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-007",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Being satisfied with what one has legitimately acquired is",
+     "options": {
+      "A": "greed",
+      "B": "contentment",
+      "C": "ambition",
+      "D": "pride"
+     },
+     "answer": "B",
+     "explanation": "It discourages corruption.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-008",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "The act of working together to achieve a common goal is",
+     "options": {
+      "A": "cooperation",
+      "B": "apathy",
+      "C": "rivalry",
+      "D": "competition"
+     },
+     "answer": "A",
+     "explanation": "e.g. community self-help projects.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-009",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Courage as a value means",
+     "options": {
+      "A": "taking risks for money",
+      "B": "being violent",
+      "C": "facing danger or difficulty bravely for a good cause",
+      "D": "fighting with others"
+     },
+     "answer": "C",
+     "explanation": "Moral courage stands up for what is right.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-010",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Which of the following is a consequence of lack of good values in society?",
+     "options": {
+      "A": "national development",
+      "B": "trust",
+      "C": "peaceful coexistence",
+      "D": "corruption"
+     },
+     "answer": "D",
+     "explanation": "Poor values encourage corruption and crime.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-011",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "The value that requires a person to treat others the way he would like to be treated is",
+     "options": {
+      "A": "respect for others",
+      "B": "contentment",
+      "C": "patriotism",
+      "D": "self-reliance"
+     },
+     "answer": "A",
+     "explanation": "Mutual respect.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-012",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Which of these is NOT a core national value of Nigeria?",
+     "options": {
+      "A": "tribalism",
+      "B": "discipline",
+      "C": "honesty",
+      "D": "hard work"
+     },
+     "answer": "A",
+     "explanation": "Tribalism divides the nation.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-013",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Faith as a value helps citizens to",
+     "options": {
+      "A": "become rich quickly",
+      "B": "join secret societies",
+      "C": "avoid paying tax",
+      "D": "believe in themselves, their country and God"
+     },
+     "answer": "D",
+     "explanation": "It gives hope and commitment.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-014",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Honesty and integrity",
+     "q": "Telling the truth at all times is",
+     "options": {
+      "A": "dishonesty",
+      "B": "flattery",
+      "C": "honesty",
+      "D": "hypocrisy"
+     },
+     "answer": "C",
+     "explanation": "Honesty is truthfulness.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-015",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Honesty and integrity",
+     "q": "Which of the following is an example of dishonesty?",
+     "options": {
+      "A": "examination malpractice",
+      "B": "returning lost property",
+      "C": "paying tax",
+      "D": "reporting a crime"
+     },
+     "answer": "A",
+     "explanation": "Cheating is dishonest.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-016",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Honesty and integrity",
+     "q": "A person of integrity is",
+     "options": {
+      "A": "quiet and shy",
+      "B": "consistent, upright and trustworthy",
+      "C": "popular and rich",
+      "D": "strict and harsh"
+     },
+     "answer": "B",
+     "explanation": "Integrity is moral wholeness.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-017",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Honesty and integrity",
+     "q": "One benefit of honesty in public office is",
+     "options": {
+      "A": "higher personal income",
+      "B": "more bureaucracy",
+      "C": "fewer elections",
+      "D": "judicious use of public funds"
+     },
+     "answer": "D",
+     "explanation": "Funds are used for their purpose.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-018",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Honesty and integrity",
+     "q": "Internet fraud (\"yahoo yahoo\") is mainly a result of",
+     "options": {
+      "A": "greed and lack of integrity",
+      "B": "too much education",
+      "C": "hard work",
+      "D": "good parenting"
+     },
+     "answer": "A",
+     "explanation": "It is driven by desire for quick wealth.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-019",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A person who is a full legal member of a country is a",
+     "options": {
+      "A": "alien",
+      "B": "citizen",
+      "C": "visitor",
+      "D": "refugee"
+     },
+     "answer": "B",
+     "explanation": "Citizens enjoy full rights.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-020",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A person who lives in a country but is not its citizen is an",
+     "options": {
+      "A": "citizen",
+      "B": "indigene",
+      "C": "alien",
+      "D": "elector"
+     },
+     "answer": "C",
+     "explanation": "Aliens have limited rights.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-021",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A person born in Nigeria to Nigerian parents acquires citizenship by",
+     "options": {
+      "A": "registration",
+      "B": "naturalisation",
+      "C": "birth",
+      "D": "honour"
+     },
+     "answer": "C",
+     "explanation": "Citizenship by birth.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-022",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A foreign woman married to a Nigerian man can become a Nigerian citizen by",
+     "options": {
+      "A": "naturalisation only",
+      "B": "conquest",
+      "C": "birth",
+      "D": "registration"
+     },
+     "answer": "D",
+     "explanation": "Section 26 of the Constitution.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-023",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "Citizenship acquired by a foreigner after long residence and fulfilment of legal conditions is by",
+     "options": {
+      "A": "registration",
+      "B": "naturalisation",
+      "C": "descent",
+      "D": "birth"
+     },
+     "answer": "B",
+     "explanation": "Section 27.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-024",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "Dual citizenship in Nigeria is allowed only for citizens by",
+     "options": {
+      "A": "birth",
+      "B": "naturalisation",
+      "C": "registration",
+      "D": "honorary award"
+     },
+     "answer": "A",
+     "explanation": "Others must renounce other citizenship.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-025",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A citizen who voluntarily gives up his citizenship is said to have",
+     "options": {
+      "A": "been deprived of it",
+      "B": "been deported",
+      "C": "naturalised",
+      "D": "renounced it"
+     },
+     "answer": "D",
+     "explanation": "Renunciation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-026",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "Which of these is a quality of a good citizen?",
+     "options": {
+      "A": "apathy",
+      "B": "vandalism",
+      "C": "obedience to the law",
+      "D": "tax evasion"
+     },
+     "answer": "C",
+     "explanation": "Good citizens are law-abiding.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-027",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "Citizenship education aims mainly to",
+     "options": {
+      "A": "teach foreign languages",
+      "B": "train soldiers",
+      "C": "make people rich",
+      "D": "produce responsible and patriotic citizens"
+     },
+     "answer": "D",
+     "explanation": "It develops civic responsibility.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-028",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Duties of citizens",
+     "q": "Which of the following is a duty of a citizen?",
+     "options": {
+      "A": "right to vote",
+      "B": "right to life",
+      "C": "freedom of religion",
+      "D": "obeying the law"
+     },
+     "answer": "D",
+     "explanation": "Duties are obligations to the state.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-029",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Duties of citizens",
+     "q": "Paying taxes is important because it",
+     "options": {
+      "A": "is a human right",
+      "B": "provides revenue for government services",
+      "C": "reduces population",
+      "D": "makes citizens rich"
+     },
+     "answer": "B",
+     "explanation": "Taxes fund roads, schools and hospitals.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-030",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Duties of citizens",
+     "q": "Protecting public property is the duty of",
+     "options": {
+      "A": "government only",
+      "B": "the police only",
+      "C": "students only",
+      "D": "every citizen"
+     },
+     "answer": "D",
+     "explanation": "Public property belongs to all.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-031",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Duties of citizens",
+     "q": "A citizen who reports a crime to the police is performing",
+     "options": {
+      "A": "a social right",
+      "B": "an economic right",
+      "C": "a civic duty",
+      "D": "a political right"
+     },
+     "answer": "C",
+     "explanation": "Helping law enforcement.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-032",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "The right to express one's opinion freely is",
+     "options": {
+      "A": "right to privacy",
+      "B": "freedom of expression",
+      "C": "right to life",
+      "D": "freedom of movement"
+     },
+     "answer": "B",
+     "explanation": "Section 39.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-033",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "The right to a fair hearing means that",
+     "options": {
+      "A": "courts can punish without trial",
+      "B": "trials must be secret",
+      "C": "an accused person must be heard by an impartial court",
+      "D": "only the rich can go to court"
+     },
+     "answer": "C",
+     "explanation": "Audi alteram partem.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-034",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "Which of the following is a political right?",
+     "options": {
+      "A": "right to marry",
+      "B": "right to vote and be voted for",
+      "C": "right to education",
+      "D": "right to work"
+     },
+     "answer": "B",
+     "explanation": "Political rights relate to governance.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-035",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "Which of these is a social right?",
+     "options": {
+      "A": "right to form parties",
+      "B": "right to education",
+      "C": "right to vote",
+      "D": "right to contest elections"
+     },
+     "answer": "B",
+     "explanation": "Social rights include education and health.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-036",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "The right to personal liberty may be limited when a person is",
+     "options": {
+      "A": "a woman",
+      "B": "a farmer",
+      "C": "lawfully arrested on reasonable suspicion of a crime",
+      "D": "a student"
+     },
+     "answer": "C",
+     "explanation": "Rights have limitations.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-037",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "Freedom of association allows citizens to",
+     "options": {
+      "A": "move to any country",
+      "B": "marry more than one person",
+      "C": "own property anywhere",
+      "D": "form and join groups of their choice"
+     },
+     "answer": "D",
+     "explanation": "Section 40.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-038",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Human Rights Day is celebrated every year on",
+     "options": {
+      "A": "12 June",
+      "B": "1 October",
+      "C": "27 May",
+      "D": "10 December"
+     },
+     "answer": "D",
+     "explanation": "The UDHR was adopted on 10 December 1948.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-039",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "The body that adopted the Universal Declaration of Human Rights is the",
+     "options": {
+      "A": "United Nations General Assembly",
+      "B": "Commonwealth",
+      "C": "African Union",
+      "D": "ECOWAS"
+     },
+     "answer": "A",
+     "explanation": "UN General Assembly, 1948.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-040",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Human rights that are enforceable in court are said to be",
+     "options": {
+      "A": "universal",
+      "B": "relative",
+      "C": "justiciable",
+      "D": "inalienable"
+     },
+     "answer": "C",
+     "explanation": "Chapter IV rights are justiciable.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-041",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "The Fundamental Objectives and Directive Principles of State Policy are in Chapter",
+     "options": {
+      "A": "II",
+      "B": "IV",
+      "C": "VII",
+      "D": "I"
+     },
+     "answer": "A",
+     "explanation": "They are non-justiciable.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-042",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Which of the following is an abuse of human rights?",
+     "options": {
+      "A": "torture of suspects",
+      "B": "free education",
+      "C": "freedom of worship",
+      "D": "fair trial"
+     },
+     "answer": "A",
+     "explanation": "Torture violates the right to dignity.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-043",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "The National Human Rights Commission was established to",
+     "options": {
+      "A": "promote and protect human rights",
+      "B": "conduct elections",
+      "C": "fight drug trafficking",
+      "D": "collect taxes"
+     },
+     "answer": "A",
+     "explanation": "It investigates abuses.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-044",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "The African Charter on Human and Peoples' Rights was adopted in",
+     "options": {
+      "A": "1999",
+      "B": "1963",
+      "C": "1981",
+      "D": "1948"
+     },
+     "answer": "C",
+     "explanation": "It is also called the Banjul Charter.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-045",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Child labour is a violation of the child's right to",
+     "options": {
+      "A": "education and dignity",
+      "B": "vote",
+      "C": "own property",
+      "D": "form a party"
+     },
+     "answer": "A",
+     "explanation": "Children should be in school.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-046",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Rights described as \"third generation\" rights include",
+     "options": {
+      "A": "freedom of speech",
+      "B": "right to life",
+      "C": "the right to a clean environment and development",
+      "D": "right to vote"
+     },
+     "answer": "C",
+     "explanation": "Collective/solidarity rights.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-047",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Which of the following can help a poor person whose rights have been abused to go to court?",
+     "options": {
+      "A": "Legal Aid Council",
+      "B": "NDLEA",
+      "C": "FRSC",
+      "D": "INEC"
+     },
+     "answer": "A",
+     "explanation": "It provides free legal services.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-048",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Which of these is a limitation to the enjoyment of human rights?",
+     "options": {
+      "A": "a state of emergency",
+      "B": "press freedom",
+      "C": "free education",
+      "D": "independent judiciary"
+     },
+     "answer": "A",
+     "explanation": "Some rights may be suspended.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-049",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National consciousness",
+     "q": "National consciousness means",
+     "options": {
+      "A": "awareness of belonging to one nation",
+      "B": "regional politics",
+      "C": "loyalty to one's tribe",
+      "D": "love of foreign goods"
+     },
+     "answer": "A",
+     "explanation": "Seeing oneself as Nigerian.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-050",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National consciousness",
+     "q": "Which of these promotes national consciousness?",
+     "options": {
+      "A": "religious bigotry",
+      "B": "the NYSC scheme",
+      "C": "tribalism",
+      "D": "ethnic militia"
+     },
+     "answer": "B",
+     "explanation": "NYSC posts graduates outside their states.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-051",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National consciousness",
+     "q": "The National Youth Service Corps was established in",
+     "options": {
+      "A": "1960",
+      "B": "1973",
+      "C": "1979",
+      "D": "1999"
+     },
+     "answer": "B",
+     "explanation": "After the civil war, to promote unity.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-052",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National consciousness",
+     "q": "Patriotism is",
+     "options": {
+      "A": "love of and loyalty to one's country",
+      "B": "hatred of foreigners",
+      "C": "loyalty to one's tribe",
+      "D": "obedience to parents"
+     },
+     "answer": "A",
+     "explanation": "Patriots serve the nation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-053",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National consciousness",
+     "q": "Preferring foreign goods to locally made goods weakens",
+     "options": {
+      "A": "tourism",
+      "B": "international trade",
+      "C": "national consciousness",
+      "D": "national income growth only"
+     },
+     "answer": "C",
+     "explanation": "Patronise made-in-Nigeria goods.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-054",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The colours of the Nigerian flag are",
+     "options": {
+      "A": "green and yellow",
+      "B": "green, white and red",
+      "C": "white and blue",
+      "D": "green and white"
+     },
+     "answer": "D",
+     "explanation": "Green-white-green.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-055",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The Nigerian flag was designed by",
+     "options": {
+      "A": "Taiwo Akinkunmi",
+      "B": "Nnamdi Azikiwe",
+      "C": "Ahmadu Bello",
+      "D": "Herbert Macaulay"
+     },
+     "answer": "A",
+     "explanation": "Michael Taiwo Akinkunmi.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-056",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The white colour on the Nigerian flag stands for",
+     "options": {
+      "A": "peace and unity",
+      "B": "strength",
+      "C": "agriculture",
+      "D": "dignity"
+     },
+     "answer": "A",
+     "explanation": "Green stands for agriculture.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-057",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "On the Nigerian coat of arms, the eagle represents",
+     "options": {
+      "A": "peace",
+      "B": "agriculture",
+      "C": "strength",
+      "D": "dignity"
+     },
+     "answer": "C",
+     "explanation": "The horses represent dignity.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-058",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The two horses on the coat of arms stand for",
+     "options": {
+      "A": "strength",
+      "B": "wealth",
+      "C": "dignity",
+      "D": "rivers"
+     },
+     "answer": "C",
+     "explanation": "Two white horses.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-059",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The black shield on the coat of arms represents",
+     "options": {
+      "A": "peace",
+      "B": "the rivers",
+      "C": "strength",
+      "D": "Nigeria's fertile soil"
+     },
+     "answer": "D",
+     "explanation": "The Y is the two rivers.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-060",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The national flower of Nigeria shown on the coat of arms is",
+     "options": {
+      "A": "Costus spectabilis",
+      "B": "sunflower",
+      "C": "rose",
+      "D": "hibiscus"
+     },
+     "answer": "A",
+     "explanation": "Yellow flowers at the base.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-061",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The national anthem re-adopted by Nigeria in 2024 is",
+     "options": {
+      "A": "\"Nigeria, We Hail Thee\"",
+      "B": "\"Arise, O Compatriots\"",
+      "C": "\"Unity and Faith\"",
+      "D": "\"God Bless Nigeria\""
+     },
+     "answer": "A",
+     "explanation": "It was first used at independence in 1960.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-062",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The national pledge begins with the words",
+     "options": {
+      "A": "\"Arise, O compatriots\"",
+      "B": "\"I pledge to Nigeria, my country\"",
+      "C": "\"Nigeria, we hail thee\"",
+      "D": "\"Unity and Faith\""
+     },
+     "answer": "B",
+     "explanation": "Recited at assemblies.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-063",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "Showing respect to national symbols is a sign of",
+     "options": {
+      "A": "apathy",
+      "B": "tribalism",
+      "C": "patriotism",
+      "D": "indiscipline"
+     },
+     "answer": "C",
+     "explanation": "e.g. standing for the anthem.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-064",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National unity",
+     "q": "Unity schools in Nigeria are the",
+     "options": {
+      "A": "private schools",
+      "B": "universities",
+      "C": "Federal Government Colleges",
+      "D": "state secondary schools"
+     },
+     "answer": "C",
+     "explanation": "They admit students from all states.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-065",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National unity",
+     "q": "The principle that ensures fair representation of all states in federal appointments is",
+     "options": {
+      "A": "federal character",
+      "B": "separation of powers",
+      "C": "rule of law",
+      "D": "indirect rule"
+     },
+     "answer": "A",
+     "explanation": "Section 14(3).",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-066",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National unity",
+     "q": "A major threat to national unity in Nigeria is",
+     "options": {
+      "A": "inter-ethnic marriage",
+      "B": "NYSC",
+      "C": "ethnic and religious intolerance",
+      "D": "sports"
+     },
+     "answer": "C",
+     "explanation": "Intolerance divides people.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-067",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National unity",
+     "q": "Which of the following can promote national integration?",
+     "options": {
+      "A": "ethnic militias",
+      "B": "nepotism",
+      "C": "equitable distribution of resources",
+      "D": "rigging"
+     },
+     "answer": "C",
+     "explanation": "Fairness builds trust.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-068",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Democracy is government of the people, by the people and for the people. This definition was given by",
+     "options": {
+      "A": "Aristotle",
+      "B": "Abraham Lincoln",
+      "C": "Plato",
+      "D": "John Locke"
+     },
+     "answer": "B",
+     "explanation": "Gettysburg Address, 1863.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-069",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "A pillar of democracy is",
+     "options": {
+      "A": "military decree",
+      "B": "life presidency",
+      "C": "free and fair elections",
+      "D": "one-party rule"
+     },
+     "answer": "C",
+     "explanation": "People choose their leaders.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-070",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Nigeria returned to civil democratic rule on",
+     "options": {
+      "A": "1 October 1960",
+      "B": "1 October 1979",
+      "C": "29 May 1999",
+      "D": "12 June 1993"
+     },
+     "answer": "C",
+     "explanation": "Democracy Day was later moved to 12 June.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-071",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Democracy Day in Nigeria is celebrated on",
+     "options": {
+      "A": "12 June",
+      "B": "27 May",
+      "C": "1 October",
+      "D": "29 May"
+     },
+     "answer": "A",
+     "explanation": "Changed in 2018 to honour the 1993 election.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-072",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Which of these is a feature of representative democracy?",
+     "options": {
+      "A": "leaders are appointed by the military",
+      "B": "there are no elections",
+      "C": "all citizens make laws directly",
+      "D": "citizens elect people to make laws on their behalf"
+     },
+     "answer": "D",
+     "explanation": "Indirect democracy.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-073",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Direct democracy was practised in",
+     "options": {
+      "A": "the United States",
+      "B": "modern Nigeria",
+      "C": "ancient Greek city-states",
+      "D": "the United Kingdom"
+     },
+     "answer": "C",
+     "explanation": "e.g. Athens.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-074",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "An advantage of democracy is that it",
+     "options": {
+      "A": "is cheap to run",
+      "B": "protects the rights of citizens",
+      "C": "needs no elections",
+      "D": "concentrates power in one person"
+     },
+     "answer": "B",
+     "explanation": "Citizens' freedoms are respected.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-075",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "The rule of law means that",
+     "options": {
+      "A": "only the rich are protected",
+      "B": "the President is above the law",
+      "C": "the law is supreme and all are equal before it",
+      "D": "soldiers make laws"
+     },
+     "answer": "C",
+     "explanation": "A. V. Dicey.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-076",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "The immunity clause in the Nigerian Constitution protects",
+     "options": {
+      "A": "judges and lawyers",
+      "B": "all public officers",
+      "C": "members of the National Assembly",
+      "D": "the President, Vice-President, Governors and their Deputies while in office"
+     },
+     "answer": "D",
+     "explanation": "Section 308.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-077",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "Which of these limits the rule of law?",
+     "options": {
+      "A": "independent judiciary",
+      "B": "press freedom",
+      "C": "diplomatic immunity",
+      "D": "fair hearing"
+     },
+     "answer": "C",
+     "explanation": "Diplomats cannot be tried locally.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-078",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "The principle of rule of law was popularised by",
+     "options": {
+      "A": "Thomas Hobbes",
+      "B": "Karl Marx",
+      "C": "Montesquieu",
+      "D": "A. V. Dicey"
+     },
+     "answer": "D",
+     "explanation": "Introduction to the Study of the Law of the Constitution.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-079",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "Laws made by bodies other than the legislature with its permission are",
+     "options": {
+      "A": "judicial precedents",
+      "B": "bills",
+      "C": "delegated legislation",
+      "D": "acts of parliament"
+     },
+     "answer": "C",
+     "explanation": "e.g. bye-laws.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-080",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "The highest law of a country is the",
+     "options": {
+      "A": "decree",
+      "B": "edict",
+      "C": "constitution",
+      "D": "bye-law"
+     },
+     "answer": "C",
+     "explanation": "All other laws must agree with it.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-081",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "A constitution that is difficult to amend is",
+     "options": {
+      "A": "unitary",
+      "B": "unwritten",
+      "C": "flexible",
+      "D": "rigid"
+     },
+     "answer": "D",
+     "explanation": "It requires special procedures.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-082",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "The present Constitution of Nigeria came into force in",
+     "options": {
+      "A": "1999",
+      "B": "1989",
+      "C": "1963",
+      "D": "1979"
+     },
+     "answer": "A",
+     "explanation": "The 1999 Constitution (as amended).",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-083",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "Britain is an example of a country with",
+     "options": {
+      "A": "an unwritten constitution",
+      "B": "a codified constitution",
+      "C": "a federal constitution",
+      "D": "a rigid constitution"
+     },
+     "answer": "A",
+     "explanation": "Its rules are found in many sources.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-084",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "Constitutionalism means",
+     "options": {
+      "A": "military rule",
+      "B": "government according to the limits of the constitution",
+      "C": "the absence of laws",
+      "D": "writing a new constitution"
+     },
+     "answer": "B",
+     "explanation": "Limited government.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-085",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Popular participation",
+     "q": "Taking part in the political activities of one's country is",
+     "options": {
+      "A": "political culture",
+      "B": "political socialisation",
+      "C": "political participation",
+      "D": "political apathy"
+     },
+     "answer": "C",
+     "explanation": "e.g. voting.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-086",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Popular participation",
+     "q": "Which of these is a form of political participation?",
+     "options": {
+      "A": "paying school fees",
+      "B": "going to the market",
+      "C": "joining a political party",
+      "D": "travelling abroad"
+     },
+     "answer": "C",
+     "explanation": "Parties are channels of participation.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-087",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Popular participation",
+     "q": "A peaceful protest by citizens against a government policy is",
+     "options": {
+      "A": "a legitimate form of participation",
+      "B": "a coup d'état",
+      "C": "political apathy",
+      "D": "always a crime"
+     },
+     "answer": "A",
+     "explanation": "The right to peaceful assembly.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-088",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "The process of choosing leaders by voting is",
+     "options": {
+      "A": "election",
+      "B": "appointment",
+      "C": "selection",
+      "D": "nomination"
+     },
+     "answer": "A",
+     "explanation": "Elections give legitimacy.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-089",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "The right to vote is called",
+     "options": {
+      "A": "recall",
+      "B": "referendum",
+      "C": "lobbying",
+      "D": "franchise (suffrage)"
+     },
+     "answer": "D",
+     "explanation": "Universal adult suffrage.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-090",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Voting in secret so that others do not know a voter's choice is",
+     "options": {
+      "A": "secret ballot",
+      "B": "proxy voting",
+      "C": "recall",
+      "D": "open ballot"
+     },
+     "answer": "A",
+     "explanation": "It protects voters.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-091",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Rigging, ballot snatching and vote buying are examples of",
+     "options": {
+      "A": "electoral malpractices",
+      "B": "political socialisation",
+      "C": "electoral reforms",
+      "D": "voter education"
+     },
+     "answer": "A",
+     "explanation": "They undermine democracy.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-092",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "A vote on a specific issue by all registered voters is a",
+     "options": {
+      "A": "primary election",
+      "B": "by-election",
+      "C": "referendum",
+      "D": "recall"
+     },
+     "answer": "C",
+     "explanation": "e.g. to change a constitution.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-093",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "An election held to fill a vacancy that occurs between general elections is a",
+     "options": {
+      "A": "primary election",
+      "B": "referendum",
+      "C": "run-off",
+      "D": "by-election"
+     },
+     "answer": "D",
+     "explanation": "e.g. after a member dies.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-094",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "The card used to vote in Nigeria is the",
+     "options": {
+      "A": "driver's licence",
+      "B": "Permanent Voter's Card (PVC)",
+      "C": "passport",
+      "D": "national ID card"
+     },
+     "answer": "B",
+     "explanation": "Issued by INEC.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-095",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political apathy",
+     "q": "Political apathy means",
+     "options": {
+      "A": "campaigning",
+      "B": "active participation",
+      "C": "lack of interest in political activities",
+      "D": "voting regularly"
+     },
+     "answer": "C",
+     "explanation": "Indifference.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-096",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political apathy",
+     "q": "A major cause of political apathy in Nigeria is",
+     "options": {
+      "A": "free elections",
+      "B": "voter education",
+      "C": "electoral violence",
+      "D": "good governance"
+     },
+     "answer": "C",
+     "explanation": "Fear keeps people away.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-097",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political apathy",
+     "q": "One effect of political apathy is",
+     "options": {
+      "A": "high voter turnout",
+      "B": "better governance",
+      "C": "increased participation",
+      "D": "emergence of bad leaders"
+     },
+     "answer": "D",
+     "explanation": "Few people decide for all.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-098",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "Civil society organisations are",
+     "options": {
+      "A": "the armed forces",
+      "B": "political parties in power",
+      "C": "government ministries",
+      "D": "non-governmental groups that promote public interest"
+     },
+     "answer": "D",
+     "explanation": "e.g. NGOs and unions.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-099",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "Which of these is a civil society organisation?",
+     "options": {
+      "A": "INEC",
+      "B": "Nigerian Army",
+      "C": "Senate",
+      "D": "Nigerian Bar Association"
+     },
+     "answer": "D",
+     "explanation": "A professional body.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-100",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "One function of civil society is to",
+     "options": {
+      "A": "print money",
+      "B": "command the army",
+      "C": "monitor elections and hold government accountable",
+      "D": "make laws"
+     },
+     "answer": "C",
+     "explanation": "They act as watchdogs.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-101",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "A problem facing civil society organisations in Nigeria is",
+     "options": {
+      "A": "too much money",
+      "B": "excess membership",
+      "C": "lack of aims",
+      "D": "inadequate funding"
+     },
+     "answer": "D",
+     "explanation": "Many rely on donors.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-102",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "A group that tries to influence government policy without seeking to control government is a",
+     "options": {
+      "A": "cabinet",
+      "B": "political party",
+      "C": "legislature",
+      "D": "pressure group"
+     },
+     "answer": "D",
+     "explanation": "e.g. NLC, NUT.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-103",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "The National Association of Nigerian Students (NANS) is an example of",
+     "options": {
+      "A": "a pressure group",
+      "B": "a court",
+      "C": "a government agency",
+      "D": "a political party"
+     },
+     "answer": "A",
+     "explanation": "It protects students' interests.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-104",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "The press is often described as the",
+     "options": {
+      "A": "judiciary",
+      "B": "first arm of government",
+      "C": "civil service",
+      "D": "fourth estate of the realm"
+     },
+     "answer": "D",
+     "explanation": "It informs and checks power.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-105",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "The body of permanent officials who implement government policies is the",
+     "options": {
+      "A": "judiciary",
+      "B": "civil service",
+      "C": "legislature",
+      "D": "electorate"
+     },
+     "answer": "B",
+     "explanation": "Civil servants.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-106",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "Civil servants are expected to be politically",
+     "options": {
+      "A": "neutral",
+      "B": "partisan",
+      "C": "biased",
+      "D": "active"
+     },
+     "answer": "A",
+     "explanation": "They serve any government in power.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-107",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "The principle that civil servants should not take public credit or blame for policies is",
+     "options": {
+      "A": "hierarchy",
+      "B": "anonymity",
+      "C": "permanence",
+      "D": "neutrality"
+     },
+     "answer": "B",
+     "explanation": "Ministers take responsibility.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-108",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "Government-owned companies that render services and make some profit are",
+     "options": {
+      "A": "NGOs",
+      "B": "private firms",
+      "C": "public corporations",
+      "D": "pressure groups"
+     },
+     "answer": "C",
+     "explanation": "Also called parastatals.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-109",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "The body responsible for the appointment, promotion and discipline of federal civil servants is the",
+     "options": {
+      "A": "Federal Civil Service Commission",
+      "B": "Code of Conduct Bureau",
+      "C": "Public Complaints Commission",
+      "D": "INEC"
+     },
+     "answer": "A",
+     "explanation": "FCSC.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-110",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "The Public Complaints Commission is also known as the",
+     "options": {
+      "A": "inspector-general",
+      "B": "attorney-general",
+      "C": "ombudsman",
+      "D": "auditor-general"
+     },
+     "answer": "C",
+     "explanation": "It investigates complaints against officials.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-111",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "Excessive adherence to official rules and procedures that delays decisions is",
+     "options": {
+      "A": "anonymity",
+      "B": "merit system",
+      "C": "red tape",
+      "D": "delegation"
+     },
+     "answer": "C",
+     "explanation": "Bureaucracy.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-112",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "The agency that investigates economic and financial crimes in Nigeria is the",
+     "options": {
+      "A": "NAFDAC",
+      "B": "EFCC",
+      "C": "FRSC",
+      "D": "NDLEA"
+     },
+     "answer": "B",
+     "explanation": "Economic and Financial Crimes Commission.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-113",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "The ICPC is mainly concerned with",
+     "options": {
+      "A": "road safety",
+      "B": "corrupt practices in public service",
+      "C": "elections",
+      "D": "drug control"
+     },
+     "answer": "B",
+     "explanation": "Independent Corrupt Practices Commission.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-114",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultism",
+     "q": "A secret society whose members hide their activities and often use violence is a",
+     "options": {
+      "A": "club",
+      "B": "secret cult",
+      "C": "cooperative",
+      "D": "association"
+     },
+     "answer": "B",
+     "explanation": "Cults operate in secrecy.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-115",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultism",
+     "q": "Which of these is an effect of cultism in schools?",
+     "options": {
+      "A": "more scholarships",
+      "B": "peace on campus",
+      "C": "better results",
+      "D": "violence and loss of lives"
+     },
+     "answer": "D",
+     "explanation": "Cult clashes cause deaths.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-116",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultism",
+     "q": "Which of the following can reduce cultism in schools?",
+     "options": {
+      "A": "poor supervision",
+      "B": "drug abuse",
+      "C": "guidance and counselling",
+      "D": "peer pressure"
+     },
+     "answer": "C",
+     "explanation": "Counsellors guide students.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-117",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultism",
+     "q": "A student who joins a cult to feel protected is influenced mainly by",
+     "options": {
+      "A": "good upbringing",
+      "B": "religious values",
+      "C": "insecurity and fear",
+      "D": "hard work"
+     },
+     "answer": "C",
+     "explanation": "Cults promise protection.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-118",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultism",
+     "q": "The best response when invited to join a secret cult is to",
+     "options": {
+      "A": "keep it secret",
+      "B": "join to avoid trouble",
+      "C": "refuse firmly and report to school authorities",
+      "D": "invite other friends"
+     },
+     "answer": "C",
+     "explanation": "Reporting protects you and others.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-119",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "The use of drugs without a doctor's prescription is",
+     "options": {
+      "A": "immunisation",
+      "B": "treatment",
+      "C": "drug use",
+      "D": "drug abuse"
+     },
+     "answer": "D",
+     "explanation": "Non-medical use.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-120",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "The agency that regulates the quality of food and drugs in Nigeria is",
+     "options": {
+      "A": "NDLEA",
+      "B": "NAFDAC",
+      "C": "FRSC",
+      "D": "EFCC"
+     },
+     "answer": "B",
+     "explanation": "National Agency for Food and Drug Administration and Control.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-121",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "Cannabis is commonly known in Nigeria as",
+     "options": {
+      "A": "codeine",
+      "B": "Indian hemp",
+      "C": "caffeine",
+      "D": "tramadol"
+     },
+     "answer": "B",
+     "explanation": "Also called marijuana or \"igbo\".",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-122",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "A person who cannot do without a drug is said to be",
+     "options": {
+      "A": "vaccinated",
+      "B": "addicted",
+      "C": "immune",
+      "D": "cured"
+     },
+     "answer": "B",
+     "explanation": "Dependence.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-123",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "Which of these is a sign of drug abuse?",
+     "options": {
+      "A": "regular exercise",
+      "B": "good grades",
+      "C": "healthy appetite",
+      "D": "sudden changes in behaviour and mood"
+     },
+     "answer": "D",
+     "explanation": "Mood swings, isolation, red eyes.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-124",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "Abuse of codeine-containing cough syrup can lead to",
+     "options": {
+      "A": "addiction and mental health problems",
+      "B": "improved memory",
+      "C": "better health",
+      "D": "weight gain only"
+     },
+     "answer": "A",
+     "explanation": "Codeine is an opioid.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-125",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "Sharing needles among drug users increases the risk of",
+     "options": {
+      "A": "malaria",
+      "B": "cholera",
+      "C": "measles",
+      "D": "HIV and hepatitis infection"
+     },
+     "answer": "D",
+     "explanation": "Blood-borne infections.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-126",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "Drug trafficking is",
+     "options": {
+      "A": "manufacturing vaccines",
+      "B": "illegal trade in narcotic drugs",
+      "C": "prescribing drugs",
+      "D": "selling drugs in licensed pharmacies"
+     },
+     "answer": "B",
+     "explanation": "It is a serious crime.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-127",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "A major cause of drug abuse among youths is",
+     "options": {
+      "A": "religious teaching",
+      "B": "sports",
+      "C": "good friends",
+      "D": "peer pressure"
+     },
+     "answer": "D",
+     "explanation": "Youths copy friends.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-128",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human trafficking",
+     "q": "The illegal trade in human beings for exploitation is",
+     "options": {
+      "A": "adoption",
+      "B": "human trafficking",
+      "C": "tourism",
+      "D": "migration"
+     },
+     "answer": "B",
+     "explanation": "Forced labour, sex work, etc.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-129",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human trafficking",
+     "q": "NAPTIP was established in",
+     "options": {
+      "A": "2003",
+      "B": "2010",
+      "C": "1999",
+      "D": "1990"
+     },
+     "answer": "A",
+     "explanation": "To fight trafficking in persons.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-130",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human trafficking",
+     "q": "A major cause of human trafficking is",
+     "options": {
+      "A": "poverty",
+      "B": "strict laws",
+      "C": "good education",
+      "D": "job creation"
+     },
+     "answer": "A",
+     "explanation": "Victims seek better lives.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-131",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human trafficking",
+     "q": "Which of these is a form of human trafficking?",
+     "options": {
+      "A": "voluntary tourism",
+      "B": "forced domestic servitude",
+      "C": "legal employment abroad",
+      "D": "studying abroad on scholarship"
+     },
+     "answer": "B",
+     "explanation": "Exploitation through force or deception.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-132",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human trafficking",
+     "q": "Traffickers often control victims by",
+     "options": {
+      "A": "giving them freedom",
+      "B": "paying them well",
+      "C": "seizing their documents and keeping them in debt",
+      "D": "sending them to school"
+     },
+     "answer": "C",
+     "explanation": "Debt bondage.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-133",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human trafficking",
+     "q": "The best protection against human trafficking is",
+     "options": {
+      "A": "travelling without documents",
+      "B": "trusting strangers",
+      "C": "public awareness and verification of job offers",
+      "D": "accepting every offer abroad"
+     },
+     "answer": "C",
+     "explanation": "Check before you travel.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-134",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "AIDS is caused by",
+     "options": {
+      "A": "malaria parasite",
+      "B": "bacteria",
+      "C": "fungi",
+      "D": "HIV"
+     },
+     "answer": "D",
+     "explanation": "Human immunodeficiency virus.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-135",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "HIV can be transmitted through",
+     "options": {
+      "A": "mosquito bite",
+      "B": "unscreened blood transfusion",
+      "C": "handshake",
+      "D": "sharing cups"
+     },
+     "answer": "B",
+     "explanation": "Infected blood.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-136",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "HIV cannot be transmitted through",
+     "options": {
+      "A": "hugging",
+      "B": "infected blood",
+      "C": "sharing needles",
+      "D": "unprotected sex"
+     },
+     "answer": "A",
+     "explanation": "Casual contact is safe.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-137",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "The drugs that help people living with HIV live longer are",
+     "options": {
+      "A": "antimalarials",
+      "B": "antibiotics",
+      "C": "antiretroviral drugs",
+      "D": "painkillers"
+     },
+     "answer": "C",
+     "explanation": "ART suppresses the virus.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-138",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "Stigmatisation of people living with HIV leads to",
+     "options": {
+      "A": "prevention",
+      "B": "cure",
+      "C": "discrimination and isolation",
+      "D": "better treatment"
+     },
+     "answer": "C",
+     "explanation": "Stigma discourages testing.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-139",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "The only way to know one's HIV status is by",
+     "options": {
+      "A": "asking friends",
+      "B": "looking at one's body",
+      "C": "checking weight",
+      "D": "taking an HIV test"
+     },
+     "answer": "D",
+     "explanation": "Voluntary counselling and testing.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-140",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "The safest way for young people to avoid HIV through sex is",
+     "options": {
+      "A": "many partners",
+      "B": "abstinence",
+      "C": "using drugs",
+      "D": "blood donation"
+     },
+     "answer": "B",
+     "explanation": "Abstinence is 100% effective.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-141",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Youth empowerment",
+     "q": "Youth empowerment means",
+     "options": {
+      "A": "giving young people skills and opportunities to be self-reliant",
+      "B": "sending youths abroad",
+      "C": "giving youths money to waste",
+      "D": "keeping youths at home"
+     },
+     "answer": "A",
+     "explanation": "Building capacity.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-142",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Youth empowerment",
+     "q": "Skills acquisition helps youths to",
+     "options": {
+      "A": "join cults",
+      "B": "avoid work",
+      "C": "become self-employed",
+      "D": "depend on parents"
+     },
+     "answer": "C",
+     "explanation": "Self-reliance.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-143",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Youth empowerment",
+     "q": "Unemployment among youths can lead to",
+     "options": {
+      "A": "youth restiveness and crime",
+      "B": "higher savings",
+      "C": "more investment",
+      "D": "better security"
+     },
+     "answer": "A",
+     "explanation": "Idleness breeds vice.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-144",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Youth empowerment",
+     "q": "Which of these is a youth empowerment programme?",
+     "options": {
+      "A": "skills acquisition centre",
+      "B": "secret cult",
+      "C": "drug trade",
+      "D": "rigging"
+     },
+     "answer": "A",
+     "explanation": "It teaches vocational skills.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-145",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "The main duty of the police is to",
+     "options": {
+      "A": "collect taxes",
+      "B": "interpret laws",
+      "C": "maintain law and order",
+      "D": "make laws"
+     },
+     "answer": "C",
+     "explanation": "They prevent and detect crime.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-146",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "The agency that protects critical national infrastructure such as pipelines is the",
+     "options": {
+      "A": "NAFDAC",
+      "B": "FRSC",
+      "C": "INEC",
+      "D": "Nigeria Security and Civil Defence Corps"
+     },
+     "answer": "D",
+     "explanation": "NSCDC.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-147",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "Prisons in Nigeria are now called",
+     "options": {
+      "A": "courts",
+      "B": "correctional centres",
+      "C": "barracks",
+      "D": "police stations"
+     },
+     "answer": "B",
+     "explanation": "Nigerian Correctional Service (2019).",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-148",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "Taking the law into one's own hands, such as lynching a suspect, is",
+     "options": {
+      "A": "fair hearing",
+      "B": "community service",
+      "C": "rule of law",
+      "D": "jungle justice"
+     },
+     "answer": "D",
+     "explanation": "It violates the right to fair hearing.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-149",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "An offence against the state, such as murder or robbery, is a",
+     "options": {
+      "A": "civil wrong",
+      "B": "breach of contract",
+      "C": "criminal offence",
+      "D": "tort only"
+     },
+     "answer": "C",
+     "explanation": "Prosecuted by the state.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-150",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "The traffic light that tells a driver to stop is",
+     "options": {
+      "A": "amber",
+      "B": "green",
+      "C": "blue",
+      "D": "red"
+     },
+     "answer": "D",
+     "explanation": "Red means stop.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-151",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "Pedestrians should cross a busy road at the",
+     "options": {
+      "A": "middle of traffic",
+      "B": "bend of the road",
+      "C": "zebra crossing",
+      "D": "roundabout"
+     },
+     "answer": "C",
+     "explanation": "Designated crossing.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-152",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "A motorcyclist must wear a",
+     "options": {
+      "A": "crash helmet",
+      "B": "seat belt",
+      "C": "cap",
+      "D": "reflective jacket only"
+     },
+     "answer": "A",
+     "explanation": "To protect the head.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-153",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "A road sign in a red circle usually indicates",
+     "options": {
+      "A": "a direction",
+      "B": "a prohibition",
+      "C": "a warning",
+      "D": "information"
+     },
+     "answer": "B",
+     "explanation": "e.g. no entry.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-154",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "Before crossing a road, a pedestrian should look",
+     "options": {
+      "A": "only right",
+      "B": "straight ahead",
+      "C": "left, right and left again",
+      "D": "only left"
+     },
+     "answer": "C",
+     "explanation": "Traffic drives on the right in Nigeria.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-155",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "Drinking alcohol before driving is dangerous because it",
+     "options": {
+      "A": "slows reaction time and impairs judgement",
+      "B": "is illegal only at night",
+      "C": "keeps the driver awake",
+      "D": "improves concentration"
+     },
+     "answer": "A",
+     "explanation": "Drunk driving causes accidents.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-156",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "Using a phone while driving is dangerous because it",
+     "options": {
+      "A": "saves time",
+      "B": "helps navigation always",
+      "C": "reduces speed",
+      "D": "distracts the driver"
+     },
+     "answer": "D",
+     "explanation": "Distraction causes crashes.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-157",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "The agency that issues and checks drivers' compliance on highways is the",
+     "options": {
+      "A": "Immigration Service",
+      "B": "Nigeria Police only",
+      "C": "NSCDC",
+      "D": "Federal Road Safety Corps"
+     },
+     "answer": "D",
+     "explanation": "FRSC.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-158",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Community service",
+     "q": "Voluntary work done for the benefit of one's community is",
+     "options": {
+      "A": "community service",
+      "B": "taxation",
+      "C": "business",
+      "D": "paid employment"
+     },
+     "answer": "A",
+     "explanation": "e.g. clean-up exercises.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-159",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Community service",
+     "q": "Monthly environmental sanitation is an example of",
+     "options": {
+      "A": "taxation",
+      "B": "political participation only",
+      "C": "pressure group activity",
+      "D": "community service"
+     },
+     "answer": "D",
+     "explanation": "Cleaning the environment.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-160",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Community service",
+     "q": "One benefit of community service is",
+     "options": {
+      "A": "development of the community",
+      "B": "apathy",
+      "C": "higher taxes",
+      "D": "rivalry"
+     },
+     "answer": "A",
+     "explanation": "Self-help projects build roads and schools.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-161",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Community service",
+     "q": "NYSC members carry out community development projects as part of",
+     "options": {
+      "A": "their university degree",
+      "B": "their service year",
+      "C": "their military training",
+      "D": "an election"
+     },
+     "answer": "B",
+     "explanation": "CDS — community development service.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-162",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The arm of government that makes laws is the",
+     "options": {
+      "A": "executive",
+      "B": "judiciary",
+      "C": "civil service",
+      "D": "legislature"
+     },
+     "answer": "D",
+     "explanation": "National Assembly at the federal level.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-163",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The arm of government that implements laws is the",
+     "options": {
+      "A": "legislature",
+      "B": "press",
+      "C": "executive",
+      "D": "judiciary"
+     },
+     "answer": "C",
+     "explanation": "The President and ministers.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-164",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The Nigerian National Assembly consists of the",
+     "options": {
+      "A": "Senate and Supreme Court",
+      "B": "President and ministers",
+      "C": "Senate and House of Representatives",
+      "D": "Governors' Forum"
+     },
+     "answer": "C",
+     "explanation": "Bicameral legislature.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-165",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The number of members of the House of Representatives is",
+     "options": {
+      "A": "109",
+      "B": "774",
+      "C": "36",
+      "D": "360"
+     },
+     "answer": "D",
+     "explanation": "Based on population.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-166",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The head of the judiciary in Nigeria is the",
+     "options": {
+      "A": "Attorney-General",
+      "B": "Chief Justice of Nigeria",
+      "C": "Senate President",
+      "D": "Inspector-General of Police"
+     },
+     "answer": "B",
+     "explanation": "He heads the Supreme Court.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-167",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The President of Nigeria can serve a maximum of",
+     "options": {
+      "A": "three terms",
+      "B": "two terms of four years each",
+      "C": "one term of six years",
+      "D": "life"
+     },
+     "answer": "B",
+     "explanation": "1999 Constitution.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-168",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The process of removing an executive officer for gross misconduct by the legislature is",
+     "options": {
+      "A": "referendum",
+      "B": "impeachment",
+      "C": "recall",
+      "D": "veto"
+     },
+     "answer": "B",
+     "explanation": "Checks and balances.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-169",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The power of the President to refuse assent to a bill is",
+     "options": {
+      "A": "impeachment",
+      "B": "judicial review",
+      "C": "veto",
+      "D": "delegated legislation"
+     },
+     "answer": "C",
+     "explanation": "The legislature can override with a two-thirds majority.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-170",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The power of the courts to declare a law unconstitutional is",
+     "options": {
+      "A": "judicial review",
+      "B": "veto",
+      "C": "ratification",
+      "D": "impeachment"
+     },
+     "answer": "A",
+     "explanation": "A check on the legislature.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-171",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "A system where powers are shared between central and state governments is",
+     "options": {
+      "A": "unitary system",
+      "B": "confederation",
+      "C": "monarchy",
+      "D": "federalism"
+     },
+     "answer": "D",
+     "explanation": "Nigeria is federal.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-172",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "Nigeria has how many states?",
+     "options": {
+      "A": "36",
+      "B": "774",
+      "C": "30",
+      "D": "19"
+     },
+     "answer": "A",
+     "explanation": "Plus the FCT.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-173",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "The number of local government areas in Nigeria is",
+     "options": {
+      "A": "36",
+      "B": "774",
+      "C": "360",
+      "D": "109"
+     },
+     "answer": "B",
+     "explanation": "Listed in the Constitution.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-174",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "Matters on which both federal and state governments can make laws are on the",
+     "options": {
+      "A": "federal list",
+      "B": "exclusive list",
+      "C": "residual list",
+      "D": "concurrent list"
+     },
+     "answer": "D",
+     "explanation": "e.g. education and health.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-175",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "Residual matters in Nigeria are the responsibility of the",
+     "options": {
+      "A": "National Assembly",
+      "B": "local governments only",
+      "C": "state governments",
+      "D": "federal government"
+     },
+     "answer": "C",
+     "explanation": "Matters not on either list.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-176",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "Abuja became the Federal Capital of Nigeria officially in",
+     "options": {
+      "A": "1976",
+      "B": "1999",
+      "C": "1960",
+      "D": "1991"
+     },
+     "answer": "D",
+     "explanation": "Moved from Lagos in December 1991.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-177",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "Which of these is on the exclusive legislative list?",
+     "options": {
+      "A": "markets",
+      "B": "primary education",
+      "C": "agriculture",
+      "D": "defence"
+     },
+     "answer": "D",
+     "explanation": "Only federal.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-178",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "One function of local government in Nigeria is",
+     "options": {
+      "A": "defence of the nation",
+      "B": "printing currency",
+      "C": "foreign affairs",
+      "D": "registration of births, deaths and marriages"
+     },
+     "answer": "D",
+     "explanation": "A constitutional function.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-179",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Interpersonal relationships",
+     "q": "A relationship between two or more people is",
+     "options": {
+      "A": "intrapersonal relationship",
+      "B": "international relations",
+      "C": "trade relations",
+      "D": "interpersonal relationship"
+     },
+     "answer": "D",
+     "explanation": "Between persons.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-180",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Interpersonal relationships",
+     "q": "Which of these promotes good interpersonal relationships?",
+     "options": {
+      "A": "pride",
+      "B": "gossip",
+      "C": "jealousy",
+      "D": "respect for others"
+     },
+     "answer": "D",
+     "explanation": "Mutual respect.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-181",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Interpersonal relationships",
+     "q": "Putting oneself in another person's position to understand their feelings is",
+     "options": {
+      "A": "empathy",
+      "B": "antipathy",
+      "C": "sympathy",
+      "D": "apathy"
+     },
+     "answer": "A",
+     "explanation": "Empathy builds relationships.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-182",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Interpersonal relationships",
+     "q": "Which of these is an example of a negative behaviour in relationships?",
+     "options": {
+      "A": "cooperation",
+      "B": "bullying",
+      "C": "tolerance",
+      "D": "honesty"
+     },
+     "answer": "B",
+     "explanation": "Bullying hurts others.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-183",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Interpersonal relationships",
+     "q": "Effective communication involves",
+     "options": {
+      "A": "listening carefully and speaking clearly",
+      "B": "ignoring others",
+      "C": "shouting",
+      "D": "interrupting"
+     },
+     "answer": "A",
+     "explanation": "Two-way process.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-184",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "A disagreement between individuals or groups is a",
+     "options": {
+      "A": "conflict",
+      "B": "treaty",
+      "C": "consensus",
+      "D": "compromise"
+     },
+     "answer": "A",
+     "explanation": "Conflicts are part of life.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-185",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "Settling a dispute by discussion between the parties is",
+     "options": {
+      "A": "litigation",
+      "B": "arbitration",
+      "C": "negotiation",
+      "D": "war"
+     },
+     "answer": "C",
+     "explanation": "Direct talks.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-186",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "When a neutral third party listens to both sides and gives a binding decision, it is",
+     "options": {
+      "A": "negotiation",
+      "B": "arbitration",
+      "C": "mediation",
+      "D": "reconciliation"
+     },
+     "answer": "B",
+     "explanation": "The arbitrator decides.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-187",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "Settling a dispute in a court of law is",
+     "options": {
+      "A": "arbitration",
+      "B": "mediation",
+      "C": "negotiation",
+      "D": "litigation"
+     },
+     "answer": "D",
+     "explanation": "Legal action.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-188",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "A common cause of communal conflict in Nigeria is",
+     "options": {
+      "A": "disputes over land and boundaries",
+      "B": "inter-marriage",
+      "C": "shared festivals",
+      "D": "trade"
+     },
+     "answer": "A",
+     "explanation": "Competition for land.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-189",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "Which of these is a peaceful way to resolve conflict?",
+     "options": {
+      "A": "dialogue",
+      "B": "war",
+      "C": "violence",
+      "D": "revenge"
+     },
+     "answer": "A",
+     "explanation": "Talking it out.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-190",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "The restoration of friendly relations after a conflict is",
+     "options": {
+      "A": "escalation",
+      "B": "reconciliation",
+      "C": "litigation",
+      "D": "confrontation"
+     },
+     "answer": "B",
+     "explanation": "Healing relationships.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-191",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "The Northern and Southern Protectorates of Nigeria were amalgamated in",
+     "options": {
+      "A": "1914",
+      "B": "1960",
+      "C": "1963",
+      "D": "1900"
+     },
+     "answer": "A",
+     "explanation": "By Lord Frederick Lugard.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-192",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "Nigeria became independent on",
+     "options": {
+      "A": "12 June 1993",
+      "B": "1 October 1963",
+      "C": "1 October 1960",
+      "D": "29 May 1999"
+     },
+     "answer": "C",
+     "explanation": "From Britain.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-193",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "Nigeria became a republic in",
+     "options": {
+      "A": "1960",
+      "B": "1963",
+      "C": "1979",
+      "D": "1966"
+     },
+     "answer": "B",
+     "explanation": "The Queen ceased to be head of state.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-194",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "The name \"Nigeria\" was suggested by",
+     "options": {
+      "A": "Lord Lugard",
+      "B": "Herbert Macaulay",
+      "C": "Nnamdi Azikiwe",
+      "D": "Flora Shaw"
+     },
+     "answer": "D",
+     "explanation": "Later Lady Lugard.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-195",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "The first President of Nigeria was",
+     "options": {
+      "A": "Dr Nnamdi Azikiwe",
+      "B": "Sir Ahmadu Bello",
+      "C": "Sir Abubakar Tafawa Balewa",
+      "D": "Chief Obafemi Awolowo"
+     },
+     "answer": "A",
+     "explanation": "Ceremonial President in 1963.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-196",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "The first Prime Minister of Nigeria was",
+     "options": {
+      "A": "Sir Abubakar Tafawa Balewa",
+      "B": "Chief Obafemi Awolowo",
+      "C": "Dr Nnamdi Azikiwe",
+      "D": "Herbert Macaulay"
+     },
+     "answer": "A",
+     "explanation": "Head of government from 1960.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-197",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "The Nigerian civil war took place between",
+     "options": {
+      "A": "1967 and 1970",
+      "B": "1983 and 1985",
+      "C": "1960 and 1963",
+      "D": "1970 and 1975"
+     },
+     "answer": "A",
+     "explanation": "Nigeria–Biafra war.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-198",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Emergence of Nigeria",
+     "q": "Nigeria adopted the presidential system of government in",
+     "options": {
+      "A": "1999",
+      "B": "1963",
+      "C": "1960",
+      "D": "1979"
+     },
+     "answer": "D",
+     "explanation": "The Second Republic.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-199",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Leadership",
+     "q": "A leader is a person who",
+     "options": {
+      "A": "guides and directs others towards a goal",
+      "B": "obeys others always",
+      "C": "avoids responsibility",
+      "D": "works alone"
+     },
+     "answer": "A",
+     "explanation": "Leaders influence followers.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-200",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Leadership",
+     "q": "A leadership style in which the leader makes all decisions alone is",
+     "options": {
+      "A": "laissez-faire",
+      "B": "participatory",
+      "C": "autocratic",
+      "D": "democratic"
+     },
+     "answer": "C",
+     "explanation": "Also called authoritarian.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-201",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Leadership",
+     "q": "A leadership style that allows followers to do as they like with little control is",
+     "options": {
+      "A": "autocratic",
+      "B": "laissez-faire",
+      "C": "democratic",
+      "D": "dictatorial"
+     },
+     "answer": "B",
+     "explanation": "Hands-off.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-202",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Leadership",
+     "q": "A quality of a good leader is",
+     "options": {
+      "A": "accountability",
+      "B": "selfishness",
+      "C": "corruption",
+      "D": "arrogance"
+     },
+     "answer": "A",
+     "explanation": "Leaders must answer for their actions.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-203",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Leadership",
+     "q": "Followership means",
+     "options": {
+      "A": "supporting and cooperating with leaders to achieve goals",
+      "B": "opposing every decision",
+      "C": "blind obedience to criminals",
+      "D": "refusing to vote"
+     },
+     "answer": "A",
+     "explanation": "Good followers are active and responsible.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-204",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Leadership",
+     "q": "Which of these is a duty of a good follower?",
+     "options": {
+      "A": "rigging elections",
+      "B": "evading tax",
+      "C": "violent protest",
+      "D": "holding leaders accountable through lawful means"
+     },
+     "answer": "D",
+     "explanation": "Responsible followership.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-205",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Leadership",
+     "q": "Transparency in leadership means",
+     "options": {
+      "A": "favouritism",
+      "B": "secrecy",
+      "C": "dictatorship",
+      "D": "openness in decision making and use of resources"
+     },
+     "answer": "D",
+     "explanation": "People can see what is done.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-206",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Responsible parenthood",
+     "q": "Responsible parenthood means",
+     "options": {
+      "A": "leaving children to the street",
+      "B": "sending children to hawk",
+      "C": "caring for and properly raising one's children",
+      "D": "having as many children as possible"
+     },
+     "answer": "C",
+     "explanation": "Providing care, education and guidance.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-207",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Responsible parenthood",
+     "q": "One duty of parents to their children is to",
+     "options": {
+      "A": "make them hawk",
+      "B": "deny them food",
+      "C": "force them into early marriage",
+      "D": "provide education and moral guidance"
+     },
+     "answer": "D",
+     "explanation": "Parents shape values.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-208",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Responsible parenthood",
+     "q": "Family planning helps parents to",
+     "options": {
+      "A": "stop working",
+      "B": "avoid marriage",
+      "C": "have the number of children they can care for",
+      "D": "have more children"
+     },
+     "answer": "C",
+     "explanation": "Spacing and limiting births.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-209",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Responsible parenthood",
+     "q": "A consequence of irresponsible parenthood is",
+     "options": {
+      "A": "higher grades",
+      "B": "juvenile delinquency",
+      "C": "good behaviour",
+      "D": "stable homes"
+     },
+     "answer": "B",
+     "explanation": "Neglected children may turn to crime.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-210",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights of the child",
+     "q": "The Child Rights Act was passed in Nigeria in",
+     "options": {
+      "A": "1989",
+      "B": "2003",
+      "C": "1999",
+      "D": "2015"
+     },
+     "answer": "B",
+     "explanation": "It domesticates the UN Convention on the Rights of the Child.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-211",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights of the child",
+     "q": "Under the Child Rights Act, a child is a person below the age of",
+     "options": {
+      "A": "18 years",
+      "B": "21 years",
+      "C": "12 years",
+      "D": "16 years"
+     },
+     "answer": "A",
+     "explanation": "Childhood ends at 18.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-212",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights of the child",
+     "q": "Which of these violates the rights of the child?",
+     "options": {
+      "A": "free primary education",
+      "B": "birth registration",
+      "C": "immunisation",
+      "D": "child marriage"
+     },
+     "answer": "D",
+     "explanation": "It denies education and health.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-213",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights of the child",
+     "q": "The UN Convention on the Rights of the Child was adopted in",
+     "options": {
+      "A": "1948",
+      "B": "1960",
+      "C": "1989",
+      "D": "2003"
+     },
+     "answer": "C",
+     "explanation": "UNCRC.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-214",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gender equality",
+     "q": "Gender equality means",
+     "options": {
+      "A": "equal rights and opportunities for men and women",
+      "B": "women ruling men",
+      "C": "separation of sexes",
+      "D": "men ruling women"
+     },
+     "answer": "A",
+     "explanation": "Fairness for all.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-215",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gender equality",
+     "q": "Denying girls education because of their sex is",
+     "options": {
+      "A": "gender discrimination",
+      "B": "affirmative action",
+      "C": "empowerment",
+      "D": "gender equality"
+     },
+     "answer": "A",
+     "explanation": "It is unjust.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-216",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gender equality",
+     "q": "A policy that reserves some positions for a disadvantaged group is",
+     "options": {
+      "A": "nepotism",
+      "B": "tribalism",
+      "C": "affirmative action",
+      "D": "discrimination"
+     },
+     "answer": "C",
+     "explanation": "e.g. quotas for women.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-217",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Corruption",
+     "q": "Corruption is",
+     "options": {
+      "A": "honesty",
+      "B": "dishonest use of power for personal gain",
+      "C": "patriotism",
+      "D": "hard work"
+     },
+     "answer": "B",
+     "explanation": "e.g. bribery.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-218",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Corruption",
+     "q": "Which of these is a form of corruption?",
+     "options": {
+      "A": "voting",
+      "B": "community service",
+      "C": "bribery",
+      "D": "paying tax"
+     },
+     "answer": "C",
+     "explanation": "Giving or taking bribes.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-219",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Corruption",
+     "q": "Giving jobs to one's relatives regardless of merit is",
+     "options": {
+      "A": "nepotism",
+      "B": "integrity",
+      "C": "federal character",
+      "D": "meritocracy"
+     },
+     "answer": "A",
+     "explanation": "A corrupt practice.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-220",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Corruption",
+     "q": "Embezzlement is",
+     "options": {
+      "A": "saving money",
+      "B": "borrowing a loan",
+      "C": "stealing of public or company funds by a person entrusted with them",
+      "D": "paying a fine"
+     },
+     "answer": "C",
+     "explanation": "Misappropriation.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-221",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Corruption",
+     "q": "One effect of corruption on national development is",
+     "options": {
+      "A": "better schools",
+      "B": "foreign investment",
+      "C": "poor infrastructure",
+      "D": "high living standards"
+     },
+     "answer": "C",
+     "explanation": "Funds are diverted.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-222",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Corruption",
+     "q": "A person who reports wrongdoing in an organisation to the authorities is a",
+     "options": {
+      "A": "whistle-blower",
+      "B": "cultist",
+      "C": "rival",
+      "D": "saboteur"
+     },
+     "answer": "A",
+     "explanation": "Nigeria has a whistle-blower policy.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-223",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "An organised group of people who seek to control government through elections is a",
+     "options": {
+      "A": "trade union",
+      "B": "pressure group",
+      "C": "political party",
+      "D": "civil service"
+     },
+     "answer": "C",
+     "explanation": "Parties contest elections.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-224",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "The body that registers political parties in Nigeria is",
+     "options": {
+      "A": "the Senate",
+      "B": "INEC",
+      "C": "the Supreme Court",
+      "D": "the police"
+     },
+     "answer": "B",
+     "explanation": "Independent National Electoral Commission.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-225",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "A system where only one party is allowed is a",
+     "options": {
+      "A": "two-party system",
+      "B": "federal system",
+      "C": "multi-party system",
+      "D": "one-party system"
+     },
+     "answer": "D",
+     "explanation": "e.g. some socialist states.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-226",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "Nigeria operates a",
+     "options": {
+      "A": "two-party system only",
+      "B": "one-party system",
+      "C": "multi-party system",
+      "D": "no-party system"
+     },
+     "answer": "C",
+     "explanation": "Many parties are registered.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-227",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "The written programme of a political party stating its aims is its",
+     "options": {
+      "A": "gazette",
+      "B": "ballot",
+      "C": "manifesto",
+      "D": "constitution of the country"
+     },
+     "answer": "C",
+     "explanation": "Presented to voters.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-228",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political socialisation",
+     "q": "The process by which people learn political values and attitudes is",
+     "options": {
+      "A": "political culture",
+      "B": "political ideology",
+      "C": "political socialisation",
+      "D": "political apathy"
+     },
+     "answer": "C",
+     "explanation": "Through family, school, media.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-229",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political socialisation",
+     "q": "Which of these is an agent of political socialisation?",
+     "options": {
+      "A": "the mass media",
+      "B": "a factory machine",
+      "C": "the weather",
+      "D": "the stock exchange"
+     },
+     "answer": "A",
+     "explanation": "Media shape opinions.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-230",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democratic values",
+     "q": "Tolerance as a democratic value means",
+     "options": {
+      "A": "ignoring the law",
+      "B": "forcing others to agree",
+      "C": "fighting opponents",
+      "D": "accepting other people's opinions even when one disagrees"
+     },
+     "answer": "D",
+     "explanation": "Respect for differences.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-231",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democratic values",
+     "q": "Which of these is a democratic value?",
+     "options": {
+      "A": "intimidation",
+      "B": "respect for the opinion of others",
+      "C": "rigging",
+      "D": "thuggery"
+     },
+     "answer": "B",
+     "explanation": "Democracy needs tolerance.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-232",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democratic values",
+     "q": "Accepting the result of a free and fair election even when one loses shows",
+     "options": {
+      "A": "thuggery",
+      "B": "sportsmanship / fair play",
+      "C": "rigging",
+      "D": "apathy"
+     },
+     "answer": "B",
+     "explanation": "A democratic value.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-233",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democratic values",
+     "q": "Justice as a value means",
+     "options": {
+      "A": "punishing the poor",
+      "B": "giving everyone what is due to them fairly",
+      "C": "favouring friends",
+      "D": "ignoring the law"
+     },
+     "answer": "B",
+     "explanation": "Fairness.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-234",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Keeping our surroundings clean helps to prevent",
+     "options": {
+      "A": "diseases",
+      "B": "rain",
+      "C": "growth",
+      "D": "sunlight"
+     },
+     "answer": "A",
+     "explanation": "Dirty surroundings breed germs.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "civ-235",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Indiscriminate dumping of refuse in drains causes",
+     "options": {
+      "A": "earthquakes",
+      "B": "drought",
+      "C": "flooding",
+      "D": "erosion only in deserts"
+     },
+     "answer": "C",
+     "explanation": "Blocked drains overflow.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-236",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Cutting down trees without replanting is",
+     "options": {
+      "A": "deforestation",
+      "B": "irrigation",
+      "C": "conservation",
+      "D": "afforestation"
+     },
+     "answer": "A",
+     "explanation": "It causes erosion.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-237",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Planting trees in an area where there were none is",
+     "options": {
+      "A": "desertification",
+      "B": "deforestation",
+      "C": "erosion",
+      "D": "afforestation"
+     },
+     "answer": "D",
+     "explanation": "It improves the environment.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-238",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environment",
+     "q": "Gas flaring in the Niger Delta mainly causes",
+     "options": {
+      "A": "air pollution",
+      "B": "more rainfall",
+      "C": "clean water",
+      "D": "soil fertility"
+     },
+     "answer": "A",
+     "explanation": "It releases harmful gases.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-239",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Social issues",
+     "q": "Examination malpractice affects national development because it",
+     "options": {
+      "A": "produces unqualified graduates",
+      "B": "builds integrity",
+      "C": "improves standards",
+      "D": "saves time"
+     },
+     "answer": "A",
+     "explanation": "Certificates without skills.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-240",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Social issues",
+     "q": "Youth restiveness can be reduced by",
+     "options": {
+      "A": "drug abuse",
+      "B": "idleness",
+      "C": "cultism",
+      "D": "job creation and skills training"
+     },
+     "answer": "D",
+     "explanation": "Engaged youths are less restive.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-241",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Social issues",
+     "q": "Kidnapping for ransom is a violation of the right to",
+     "options": {
+      "A": "property",
+      "B": "personal liberty",
+      "C": "education",
+      "D": "religion"
+     },
+     "answer": "B",
+     "explanation": "Unlawful detention.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-242",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Social issues",
+     "q": "Child abuse includes",
+     "options": {
+      "A": "child labour and physical abuse",
+      "B": "sending a child to school",
+      "C": "immunising a child",
+      "D": "feeding a child"
+     },
+     "answer": "A",
+     "explanation": "Harm to a child.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-243",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Social issues",
+     "q": "Bullying in schools can best be prevented by",
+     "options": {
+      "A": "punishing victims",
+      "B": "encouraging it",
+      "C": "ignoring it",
+      "D": "clear rules and reporting systems"
+     },
+     "answer": "D",
+     "explanation": "Schools must act.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-244",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Self-esteem means",
+     "options": {
+      "A": "fear of others",
+      "B": "dislike of oneself",
+      "C": "having confidence and respect for oneself",
+      "D": "pride and arrogance"
+     },
+     "answer": "C",
+     "explanation": "Healthy self-respect.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-245",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "A person who keeps promises and can be relied upon is",
+     "options": {
+      "A": "dependable",
+      "B": "dishonest",
+      "C": "lazy",
+      "D": "greedy"
+     },
+     "answer": "A",
+     "explanation": "Reliability is a value.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-246",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Hard work as a value leads to",
+     "options": {
+      "A": "laziness",
+      "B": "corruption",
+      "C": "poverty",
+      "D": "success and self-reliance"
+     },
+     "answer": "D",
+     "explanation": "Dignity of labour.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-247",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "The dignity of labour means",
+     "options": {
+      "A": "manual work is shameful",
+      "B": "all legitimate work deserves respect",
+      "C": "work is unnecessary",
+      "D": "only office work is good"
+     },
+     "answer": "B",
+     "explanation": "Respect every honest job.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-248",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A person who has been granted refuge in another country to escape persecution is a",
+     "options": {
+      "A": "naturalised citizen",
+      "B": "citizen by birth",
+      "C": "diplomat",
+      "D": "refugee"
+     },
+     "answer": "D",
+     "explanation": "Protected under international law.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-249",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "The document that shows a person is a Nigerian citizen when travelling abroad is the",
+     "options": {
+      "A": "voter's card",
+      "B": "driver's licence",
+      "C": "international passport",
+      "D": "school ID card"
+     },
+     "answer": "C",
+     "explanation": "Issued by the Immigration Service.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-250",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "The right to own property is protected in the Constitution under",
+     "options": {
+      "A": "right to life",
+      "B": "right to fair hearing",
+      "C": "freedom of religion",
+      "D": "the right to acquire and own immovable property"
+     },
+     "answer": "D",
+     "explanation": "Section 43.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-251",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "A person detained by police must be brought before a court within a reasonable time, usually",
+     "options": {
+      "A": "one month",
+      "B": "one year",
+      "C": "three months",
+      "D": "24 to 48 hours"
+     },
+     "answer": "D",
+     "explanation": "Section 35.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-252",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human rights",
+     "q": "Freedom of thought, conscience and religion means that",
+     "options": {
+      "A": "a person can practise any religion of his choice",
+      "B": "religion is banned",
+      "C": "only leaders choose religion",
+      "D": "everyone must belong to one religion"
+     },
+     "answer": "A",
+     "explanation": "Section 38.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-253",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "A law that applies to everybody equally shows",
+     "options": {
+      "A": "discrimination",
+      "B": "immunity",
+      "C": "delegated legislation",
+      "D": "equality before the law"
+     },
+     "answer": "D",
+     "explanation": "A principle of the rule of law.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-254",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "Military rule is a negation of the rule of law because",
+     "options": {
+      "A": "elections are held",
+      "B": "decrees replace constitutional laws",
+      "C": "the military is democratic",
+      "D": "courts are strengthened"
+     },
+     "answer": "B",
+     "explanation": "Military regimes suspend the constitution.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-255",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "The process of changing parts of a constitution is",
+     "options": {
+      "A": "impeachment",
+      "B": "referendum only",
+      "C": "amendment",
+      "D": "ratification"
+     },
+     "answer": "C",
+     "explanation": "The 1999 Constitution has been amended several times.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-256",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "A constitution that is found in one document is",
+     "options": {
+      "A": "written",
+      "B": "conventional",
+      "C": "unwritten",
+      "D": "flexible"
+     },
+     "answer": "A",
+     "explanation": "e.g. Nigeria's.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-257",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "Nigeria's first constitution after independence was the",
+     "options": {
+      "A": "1960 Independence Constitution",
+      "B": "Clifford Constitution",
+      "C": "1979 Constitution",
+      "D": "1999 Constitution"
+     },
+     "answer": "A",
+     "explanation": "It came with independence.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-258",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "An election in which a candidate must win a set majority or face a second ballot is resolved by a",
+     "options": {
+      "A": "run-off election",
+      "B": "by-election",
+      "C": "referendum",
+      "D": "primary"
+     },
+     "answer": "A",
+     "explanation": "Second round between leading candidates.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-259",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "The election in which party members choose their candidates is the",
+     "options": {
+      "A": "general election",
+      "B": "referendum",
+      "C": "primary election",
+      "D": "by-election"
+     },
+     "answer": "C",
+     "explanation": "Party primaries.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-260",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Electoral offences in Nigeria are punishable under the",
+     "options": {
+      "A": "Land Use Act",
+      "B": "Electoral Act",
+      "C": "Criminal Code only",
+      "D": "Child Rights Act"
+     },
+     "answer": "B",
+     "explanation": "The Electoral Act 2022.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-261",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "An electorate is",
+     "options": {
+      "A": "all people qualified to vote",
+      "B": "the winning party",
+      "C": "the electoral body",
+      "D": "all candidates"
+     },
+     "answer": "A",
+     "explanation": "Registered voters.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-262",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Popular participation",
+     "q": "Attending town-hall meetings to discuss community issues is",
+     "options": {
+      "A": "rigging",
+      "B": "political apathy",
+      "C": "political participation",
+      "D": "tribalism"
+     },
+     "answer": "C",
+     "explanation": "Active citizenship.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-263",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Popular participation",
+     "q": "Writing petitions to the government is a",
+     "options": {
+      "A": "form of violence",
+      "B": "apathy",
+      "C": "crime",
+      "D": "lawful means of participation"
+     },
+     "answer": "D",
+     "explanation": "Citizens may petition.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-264",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "Trade unions protect workers mainly through",
+     "options": {
+      "A": "collective bargaining",
+      "B": "armed struggle",
+      "C": "rigging",
+      "D": "cultism"
+     },
+     "answer": "A",
+     "explanation": "Negotiations with employers.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-265",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil society",
+     "q": "The Nigeria Union of Teachers (NUT) is an example of",
+     "options": {
+      "A": "a pressure group / trade union",
+      "B": "a court",
+      "C": "a ministry",
+      "D": "a political party"
+     },
+     "answer": "A",
+     "explanation": "It protects teachers' interests.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-266",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "Public officers are required to declare their assets mainly to",
+     "options": {
+      "A": "get promotion",
+      "B": "pay tax",
+      "C": "prevent corruption",
+      "D": "win elections"
+     },
+     "answer": "C",
+     "explanation": "Code of Conduct.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-267",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public service",
+     "q": "Civil servants who reach retirement age receive",
+     "options": {
+      "A": "bonuses only",
+      "B": "salary for life",
+      "C": "pension",
+      "D": "loans"
+     },
+     "answer": "C",
+     "explanation": "Retirement benefits.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-268",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "The Nigerian coat of arms has the motto",
+     "options": {
+      "A": "\"Peace and Unity\"",
+      "B": "\"One Nigeria\"",
+      "C": "\"Unity and Faith, Peace and Progress\"",
+      "D": "\"God Bless Nigeria\""
+     },
+     "answer": "C",
+     "explanation": "Written on the wreath base.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-269",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National symbols",
+     "q": "Desecrating national symbols, such as burning the flag, shows",
+     "options": {
+      "A": "integrity",
+      "B": "loyalty",
+      "C": "national consciousness",
+      "D": "lack of patriotism"
+     },
+     "answer": "D",
+     "explanation": "Symbols deserve respect.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-270",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National unity",
+     "q": "Inter-ethnic marriage promotes",
+     "options": {
+      "A": "national unity",
+      "B": "religious crisis",
+      "C": "ethnicity",
+      "D": "tribalism"
+     },
+     "answer": "A",
+     "explanation": "Families across ethnic lines.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-271",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National unity",
+     "q": "Agitation for secession threatens",
+     "options": {
+      "A": "economic growth only",
+      "B": "democracy only",
+      "C": "national unity",
+      "D": "international trade"
+     },
+     "answer": "C",
+     "explanation": "Secession breaks up the nation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-272",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National consciousness",
+     "q": "Patronising made-in-Nigeria goods helps to",
+     "options": {
+      "A": "increase imports",
+      "B": "promote smuggling",
+      "C": "weaken the naira",
+      "D": "create jobs and promote national pride"
+     },
+     "answer": "D",
+     "explanation": "Buy Nigerian.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-273",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "A suspect is presumed innocent until",
+     "options": {
+      "A": "arrested",
+      "B": "accused",
+      "C": "detained",
+      "D": "proven guilty by a court"
+     },
+     "answer": "D",
+     "explanation": "Section 36(5).",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-274",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "The law enforcement agency responsible for immigration and border control is the",
+     "options": {
+      "A": "FRSC",
+      "B": "NSCDC",
+      "C": "Nigeria Customs Service",
+      "D": "Nigeria Immigration Service"
+     },
+     "answer": "D",
+     "explanation": "NIS issues passports.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-275",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Law and order",
+     "q": "The Nigeria Customs Service is mainly responsible for",
+     "options": {
+      "A": "road safety",
+      "B": "issuing passports",
+      "C": "elections",
+      "D": "collecting duties and preventing smuggling"
+     },
+     "answer": "D",
+     "explanation": "At ports and borders.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-276",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "The traffic light that means \"get ready\" or \"stop if it is safe\" is",
+     "options": {
+      "A": "red",
+      "B": "amber",
+      "C": "green",
+      "D": "white"
+     },
+     "answer": "B",
+     "explanation": "Between red and green.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-277",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "Overloading a vehicle is dangerous because it",
+     "options": {
+      "A": "saves fuel",
+      "B": "makes the vehicle hard to control",
+      "C": "reduces fares",
+      "D": "improves brakes"
+     },
+     "answer": "B",
+     "explanation": "Risk of accidents.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-278",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "Seat belts protect passengers by",
+     "options": {
+      "A": "reducing speed",
+      "B": "saving fuel",
+      "C": "making them comfortable",
+      "D": "preventing them from being thrown forward in a crash"
+     },
+     "answer": "D",
+     "explanation": "Restraint in a collision.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-279",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Traffic regulations",
+     "q": "Drivers should NOT overtake",
+     "options": {
+      "A": "on a straight clear road",
+      "B": "when the road is free",
+      "C": "at bends and on bridges",
+      "D": "after signalling on a straight road"
+     },
+     "answer": "C",
+     "explanation": "Poor visibility.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-280",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Community service",
+     "q": "Self-help projects in communities show the value of",
+     "options": {
+      "A": "apathy",
+      "B": "cooperation",
+      "C": "tribalism",
+      "D": "greed"
+     },
+     "answer": "B",
+     "explanation": "Working together.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-281",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "The NDLEA was established in",
+     "options": {
+      "A": "1999",
+      "B": "2003",
+      "C": "1960",
+      "D": "1989"
+     },
+     "answer": "D",
+     "explanation": "By Decree 48 of 1989.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-282",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "Rehabilitation of drug addicts involves",
+     "options": {
+      "A": "giving them more drugs",
+      "B": "treatment and counselling to return them to normal life",
+      "C": "sending them abroad",
+      "D": "punishment only"
+     },
+     "answer": "B",
+     "explanation": "Recovery and reintegration.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-283",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Drug abuse",
+     "q": "Smoking cigarettes can cause",
+     "options": {
+      "A": "better breathing",
+      "B": "improved fitness",
+      "C": "lung cancer",
+      "D": "stronger teeth"
+     },
+     "answer": "C",
+     "explanation": "Tobacco is harmful.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-284",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "HIV/AIDS",
+     "q": "Mother-to-child transmission of HIV can be reduced by",
+     "options": {
+      "A": "not going to hospital",
+      "B": "stopping antenatal care",
+      "C": "antiretroviral treatment during pregnancy",
+      "D": "taking antibiotics"
+     },
+     "answer": "C",
+     "explanation": "PMTCT programmes.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-285",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Human trafficking",
+     "q": "Which of these is a common destination for victims trafficked from Nigeria for labour and sexual exploitation?",
+     "options": {
+      "A": "ocean islands only",
+      "B": "Europe and the Middle East",
+      "C": "outer space",
+      "D": "only Nigeria's rural villages"
+     },
+     "answer": "B",
+     "explanation": "Many victims are taken abroad.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-286",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Youth empowerment",
+     "q": "Entrepreneurship education helps youths to",
+     "options": {
+      "A": "create their own businesses",
+      "B": "avoid work",
+      "C": "migrate illegally",
+      "D": "depend on government jobs"
+     },
+     "answer": "A",
+     "explanation": "Job creators.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-287",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Interpersonal relationships",
+     "q": "Peer pressure is",
+     "options": {
+      "A": "pressure from parents",
+      "B": "government policy",
+      "C": "influence from people of one's own age group",
+      "D": "pressure from teachers"
+     },
+     "answer": "C",
+     "explanation": "It can be positive or negative.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-288",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Interpersonal relationships",
+     "q": "The skill of saying \"no\" firmly to negative pressure is",
+     "options": {
+      "A": "aggression",
+      "B": "apathy",
+      "C": "assertiveness",
+      "D": "passivity"
+     },
+     "answer": "C",
+     "explanation": "Standing up for yourself respectfully.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-289",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Conflict resolution",
+     "q": "A peacekeeping force of ECOWAS in the 1990s was",
+     "options": {
+      "A": "NATO",
+      "B": "OPEC",
+      "C": "ECOMOG",
+      "D": "UNICEF"
+     },
+     "answer": "C",
+     "explanation": "In Liberia and Sierra Leone.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-290",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "The Senate is headed by the",
+     "options": {
+      "A": "Chief Justice",
+      "B": "Senate President",
+      "C": "Speaker",
+      "D": "Vice-President"
+     },
+     "answer": "B",
+     "explanation": "The House is headed by the Speaker.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-291",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Arms of government",
+     "q": "A proposed law before the legislature is a",
+     "options": {
+      "A": "edict",
+      "B": "decree",
+      "C": "bill",
+      "D": "act"
+     },
+     "answer": "C",
+     "explanation": "It becomes an act when passed and assented to.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-292",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "The capital of Nigeria is",
+     "options": {
+      "A": "Abuja",
+      "B": "Kaduna",
+      "C": "Ibadan",
+      "D": "Lagos"
+     },
+     "answer": "A",
+     "explanation": "Federal Capital Territory.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-293",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "An election in which voters freely choose without intimidation is described as",
+     "options": {
+      "A": "violent",
+      "B": "apathetic",
+      "C": "free and fair",
+      "D": "rigged"
+     },
+     "answer": "C",
+     "explanation": "A pillar of democracy.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "civ-294",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "The opposition party in a democracy helps by",
+     "options": {
+      "A": "supporting every policy",
+      "B": "overthrowing the government",
+      "C": "criticising government and offering alternatives",
+      "D": "refusing elections"
+     },
+     "answer": "C",
+     "explanation": "Constructive opposition.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "civ-295",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Values",
+     "q": "Respect for elders is an important value in Nigerian culture because it",
+     "options": {
+      "A": "makes youths lazy",
+      "B": "promotes order and good manners",
+      "C": "leads to conflict",
+      "D": "encourages crime"
+     },
+     "answer": "B",
+     "explanation": "Traditional values.",
+     "style": "waec",
+     "difficulty": "medium"
+    }
+   ]
   }
  ]
 }
