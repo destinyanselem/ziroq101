@@ -27512,6 +27512,3635 @@
      "explanation": "A regressive tax falls more heavily, as a share of income, on people with low incomes.",
      "style": "waec",
      "difficulty": "medium"
+    },
+    {
+     "id": "eco-109",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Economics is mainly concerned with",
+     "options": {
+      "A": "government policy only",
+      "B": "making money",
+      "C": "the allocation of scarce resources",
+      "D": "buying and selling"
+     },
+     "answer": "C",
+     "explanation": "Scarce resources must be allocated among competing wants.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-110",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Which of the following is a free good?",
+     "options": {
+      "A": "electricity",
+      "B": "textbooks",
+      "C": "sunlight",
+      "D": "bread"
+     },
+     "answer": "C",
+     "explanation": "Free goods are not scarce.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-111",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "\"Economics is the science of wealth\" is the definition associated with",
+     "options": {
+      "A": "Alfred Marshall",
+      "B": "Lionel Robbins",
+      "C": "Adam Smith",
+      "D": "J. M. Keynes"
+     },
+     "answer": "C",
+     "explanation": "Robbins defined it in terms of scarce means.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-112",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "The study of individual units such as a firm or a household is",
+     "options": {
+      "A": "development economics",
+      "B": "econometrics",
+      "C": "microeconomics",
+      "D": "macroeconomics"
+     },
+     "answer": "C",
+     "explanation": "Macro studies the whole economy.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-113",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Which of these is a macroeconomic issue?",
+     "options": {
+      "A": "inflation",
+      "B": "the price of yam",
+      "C": "a firm's output",
+      "D": "a consumer's choice"
+     },
+     "answer": "A",
+     "explanation": "Inflation concerns the whole economy.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-114",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "A statement that can be tested with facts is a",
+     "options": {
+      "A": "positive statement",
+      "B": "opinion",
+      "C": "normative statement",
+      "D": "value judgement"
+     },
+     "answer": "A",
+     "explanation": "Normative statements say what \"ought\" to be.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-115",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Wants that are necessary for survival are",
+     "options": {
+      "A": "basic needs",
+      "B": "collective wants",
+      "C": "luxuries",
+      "D": "comforts"
+     },
+     "answer": "A",
+     "explanation": "Food, clothing and shelter.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-116",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scarcity",
+     "q": "The basic economic problem arises because",
+     "options": {
+      "A": "people are lazy",
+      "B": "money is scarce",
+      "C": "prices are high",
+      "D": "resources are limited relative to wants"
+     },
+     "answer": "D",
+     "explanation": "Scarcity forces choice.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-117",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scarcity",
+     "q": "The arrangement of wants in order of their importance is called",
+     "options": {
+      "A": "demand schedule",
+      "B": "budget",
+      "C": "opportunity cost",
+      "D": "scale of preference"
+     },
+     "answer": "D",
+     "explanation": "It guides rational choice.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-118",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Opportunity cost",
+     "q": "A student chooses to buy a textbook instead of a shirt or shoes, with shoes as his second choice. His opportunity cost is the",
+     "options": {
+      "A": "shirt and shoes",
+      "B": "textbook",
+      "C": "shoes",
+      "D": "shirt"
+     },
+     "answer": "C",
+     "explanation": "The next best alternative forgone.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-119",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Opportunity cost",
+     "q": "On a production possibility curve, a movement from one point to another on the curve shows",
+     "options": {
+      "A": "unemployment",
+      "B": "economic growth",
+      "C": "opportunity cost",
+      "D": "inflation"
+     },
+     "answer": "C",
+     "explanation": "More of one good means less of the other.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-120",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Opportunity cost",
+     "q": "An outward shift of the production possibility curve indicates",
+     "options": {
+      "A": "unemployment",
+      "B": "inflation",
+      "C": "a fall in resources",
+      "D": "economic growth"
+     },
+     "answer": "D",
+     "explanation": "More can now be produced.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-121",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic systems",
+     "q": "In a capitalist economy, the means of production are owned mainly by",
+     "options": {
+      "A": "workers' unions only",
+      "B": "private individuals",
+      "C": "the government",
+      "D": "foreigners"
+     },
+     "answer": "B",
+     "explanation": "Private ownership and the price mechanism.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-122",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic systems",
+     "q": "Central planning is a feature of",
+     "options": {
+      "A": "a socialist economy",
+      "B": "a free market",
+      "C": "a capitalist economy",
+      "D": "a barter economy"
+     },
+     "answer": "A",
+     "explanation": "The state decides what to produce.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-123",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic systems",
+     "q": "Nigeria operates a",
+     "options": {
+      "A": "traditional economy",
+      "B": "pure capitalist economy",
+      "C": "mixed economy",
+      "D": "pure socialist economy"
+     },
+     "answer": "C",
+     "explanation": "Both private and public sectors.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-124",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic systems",
+     "q": "The price mechanism allocates resources through",
+     "options": {
+      "A": "tradition",
+      "B": "the forces of demand and supply",
+      "C": "government directives",
+      "D": "voting"
+     },
+     "answer": "B",
+     "explanation": "The invisible hand.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-125",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "Effective demand is the desire for a commodity backed by",
+     "options": {
+      "A": "government permission",
+      "B": "need only",
+      "C": "wish only",
+      "D": "the ability and willingness to pay"
+     },
+     "answer": "D",
+     "explanation": "Wanting alone is not demand.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-126",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "A demand curve normally slopes",
+     "options": {
+      "A": "vertically",
+      "B": "downwards from left to right",
+      "C": "upwards from left to right",
+      "D": "horizontally"
+     },
+     "answer": "B",
+     "explanation": "Inverse price–quantity relationship.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-127",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "A rise in consumers' income will cause the demand curve for a normal good to",
+     "options": {
+      "A": "shift to the right",
+      "B": "shift to the left",
+      "C": "become vertical",
+      "D": "remain unchanged"
+     },
+     "answer": "A",
+     "explanation": "Demand increases.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-128",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "If the price of petrol rises sharply, the demand for cars will most likely",
+     "options": {
+      "A": "fall",
+      "B": "become elastic",
+      "C": "rise",
+      "D": "remain constant"
+     },
+     "answer": "A",
+     "explanation": "Cars and petrol are complements.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-129",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "Tea and coffee are examples of goods in",
+     "options": {
+      "A": "competitive demand",
+      "B": "joint demand",
+      "C": "composite demand",
+      "D": "derived demand"
+     },
+     "answer": "A",
+     "explanation": "They are substitutes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-130",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "The demand for a commodity that has several uses is",
+     "options": {
+      "A": "derived demand",
+      "B": "competitive demand",
+      "C": "composite demand",
+      "D": "joint demand"
+     },
+     "answer": "C",
+     "explanation": "e.g. palm oil.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-131",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "A good whose demand falls as income rises is",
+     "options": {
+      "A": "an inferior good",
+      "B": "a Giffen good always",
+      "C": "a luxury good",
+      "D": "a normal good"
+     },
+     "answer": "A",
+     "explanation": "Consumers switch to better goods.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-132",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "Goods of ostentation are bought more at higher prices because",
+     "options": {
+      "A": "they are necessities",
+      "B": "they have many substitutes",
+      "C": "they are cheaper",
+      "D": "high prices give the buyer prestige"
+     },
+     "answer": "D",
+     "explanation": "Exceptions to the law of demand.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-133",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "An expected rise in the future price of a good will",
+     "options": {
+      "A": "reduce its supply only",
+      "B": "reduce its present demand",
+      "C": "not affect demand",
+      "D": "increase its present demand"
+     },
+     "answer": "D",
+     "explanation": "People buy now before the price rises.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-134",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "A table showing quantities demanded at various prices is a",
+     "options": {
+      "A": "supply schedule",
+      "B": "demand schedule",
+      "C": "demand curve",
+      "D": "budget"
+     },
+     "answer": "B",
+     "explanation": "Plotted, it gives the demand curve.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-135",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "A fall in the price of a commodity leads to",
+     "options": {
+      "A": "a contraction of demand",
+      "B": "an extension of demand",
+      "C": "an increase in demand",
+      "D": "a decrease in demand"
+     },
+     "answer": "B",
+     "explanation": "A movement down the curve.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-136",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "The supply curve normally slopes",
+     "options": {
+      "A": "downwards from left to right",
+      "B": "upwards from left to right",
+      "C": "vertically",
+      "D": "horizontally"
+     },
+     "answer": "B",
+     "explanation": "Higher price, higher quantity supplied.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-137",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "An improvement in technology will cause the supply curve to",
+     "options": {
+      "A": "shift to the right",
+      "B": "become vertical",
+      "C": "become horizontal",
+      "D": "shift to the left"
+     },
+     "answer": "A",
+     "explanation": "Costs fall, so more is supplied.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-138",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "A tax on a commodity will cause its supply curve to",
+     "options": {
+      "A": "shift to the right",
+      "B": "become horizontal",
+      "C": "remain unchanged",
+      "D": "shift to the left"
+     },
+     "answer": "D",
+     "explanation": "Cost of supplying rises.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-139",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "The production of beef and hides is an example of",
+     "options": {
+      "A": "excess supply",
+      "B": "competitive supply",
+      "C": "composite supply",
+      "D": "joint supply"
+     },
+     "answer": "D",
+     "explanation": "Producing one gives the other.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-140",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "Supply of agricultural produce fluctuates mainly because of",
+     "options": {
+      "A": "taste",
+      "B": "population",
+      "C": "consumers' income",
+      "D": "weather conditions"
+     },
+     "answer": "D",
+     "explanation": "Weather affects harvests.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-141",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "Competitive supply occurs when",
+     "options": {
+      "A": "two goods are produced together",
+      "B": "many firms supply one good",
+      "C": "resources used for one product cannot be used for another at the same time",
+      "D": "the government fixes prices"
+     },
+     "answer": "C",
+     "explanation": "e.g. land used for maize or yam.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-142",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Price determination",
+     "q": "If demand increases while supply remains unchanged, the equilibrium price will",
+     "options": {
+      "A": "remain the same",
+      "B": "become zero",
+      "C": "rise",
+      "D": "fall"
+     },
+     "answer": "C",
+     "explanation": "Excess demand pushes price up.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-143",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Price determination",
+     "q": "Hoarding and black-marketing are likely results of",
+     "options": {
+      "A": "excess supply",
+      "B": "a fall in demand",
+      "C": "maximum price control",
+      "D": "minimum wage"
+     },
+     "answer": "C",
+     "explanation": "Shortages encourage them.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-144",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Price determination",
+     "q": "Given Qd = 60 − 2P and Qs = 3P − 15, the equilibrium price is",
+     "options": {
+      "A": "20",
+      "B": "12",
+      "C": "15",
+      "D": "30"
+     },
+     "answer": "C",
+     "explanation": "60 − 2P = 3P − 15 → 5P = 75.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-145",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Price determination",
+     "q": "If both demand and supply increase by the same amount, the equilibrium",
+     "options": {
+      "A": "price and quantity both fall",
+      "B": "quantity rises and price is unchanged",
+      "C": "price rises and quantity is unchanged",
+      "D": "price falls and quantity is unchanged"
+     },
+     "answer": "B",
+     "explanation": "Both shifts raise quantity; price effects cancel.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-146",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Price determination",
+     "q": "The market where buyers and sellers meet to fix the price of a commodity is governed by",
+     "options": {
+      "A": "the price mechanism",
+      "B": "the government only",
+      "C": "the central bank",
+      "D": "custom"
+     },
+     "answer": "A",
+     "explanation": "Demand and supply.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-147",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Price elasticity of demand measures the responsiveness of",
+     "options": {
+      "A": "price to a change in demand",
+      "B": "income to a change in price",
+      "C": "quantity demanded to a change in price",
+      "D": "supply to a change in price"
+     },
+     "answer": "C",
+     "explanation": "%ΔQd ÷ %ΔP.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-148",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "If PED is 0.4, demand is",
+     "options": {
+      "A": "perfectly elastic",
+      "B": "unitary",
+      "C": "elastic",
+      "D": "inelastic"
+     },
+     "answer": "D",
+     "explanation": "Less than 1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-149",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Demand is perfectly inelastic when the demand curve is",
+     "options": {
+      "A": "horizontal",
+      "B": "a rectangular hyperbola",
+      "C": "downward sloping",
+      "D": "vertical"
+     },
+     "answer": "D",
+     "explanation": "Quantity does not change at any price.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-150",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Which of these is likely to have elastic demand?",
+     "options": {
+      "A": "matches",
+      "B": "salt",
+      "C": "a brand of soft drink",
+      "D": "insulin"
+     },
+     "answer": "C",
+     "explanation": "Many close substitutes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-151",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "If demand is inelastic, a rise in price will cause total revenue to",
+     "options": {
+      "A": "remain constant",
+      "B": "become zero",
+      "C": "rise",
+      "D": "fall"
+     },
+     "answer": "C",
+     "explanation": "Quantity falls less than in proportion.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-152",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "The price of a good falls from ₦40 to ₦30 and the quantity demanded rises from 100 to 150. The PED is",
+     "options": {
+      "A": "1.5",
+      "B": "0.5",
+      "C": "1",
+      "D": "2"
+     },
+     "answer": "D",
+     "explanation": "50% ÷ 25%.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-153",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Income elasticity of demand for an inferior good is",
+     "options": {
+      "A": "positive",
+      "B": "infinite",
+      "C": "negative",
+      "D": "zero"
+     },
+     "answer": "C",
+     "explanation": "Demand falls as income rises.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-154",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "The cross elasticity of demand between two substitutes is",
+     "options": {
+      "A": "positive",
+      "B": "zero",
+      "C": "negative",
+      "D": "infinite"
+     },
+     "answer": "A",
+     "explanation": "A rise in the price of one raises demand for the other.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-155",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "When the elasticity of demand is unitary, a change in price leaves total revenue",
+     "options": {
+      "A": "lower",
+      "B": "zero",
+      "C": "unchanged",
+      "D": "higher"
+     },
+     "answer": "C",
+     "explanation": "Proportional changes cancel.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-156",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Elasticity of supply of agricultural products is low in the short run because",
+     "options": {
+      "A": "demand is low",
+      "B": "farmers are lazy",
+      "C": "production takes a long time",
+      "D": "prices are fixed"
+     },
+     "answer": "C",
+     "explanation": "Crops cannot be grown instantly.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-157",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Utility",
+     "q": "The satisfaction derived from consuming a good is",
+     "options": {
+      "A": "price",
+      "B": "utility",
+      "C": "value",
+      "D": "demand"
+     },
+     "answer": "B",
+     "explanation": "Utility is subjective.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-158",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Utility",
+     "q": "Marginal utility is the",
+     "options": {
+      "A": "total satisfaction",
+      "B": "average satisfaction",
+      "C": "price of the last unit",
+      "D": "additional satisfaction from consuming one more unit"
+     },
+     "answer": "D",
+     "explanation": "ΔTU.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-159",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Utility",
+     "q": "When total utility is falling, marginal utility is",
+     "options": {
+      "A": "zero",
+      "B": "positive",
+      "C": "maximum",
+      "D": "negative"
+     },
+     "answer": "D",
+     "explanation": "Extra units reduce satisfaction.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-160",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Utility",
+     "q": "A consumer is in equilibrium when",
+     "options": {
+      "A": "MUa = MUb",
+      "B": "MUa/Pa = MUb/Pb",
+      "C": "Pa = Pb",
+      "D": "TUa = TUb"
+     },
+     "answer": "B",
+     "explanation": "The equi-marginal principle.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-161",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Utility",
+     "q": "The difference between what a consumer is willing to pay and what he actually pays is",
+     "options": {
+      "A": "rent",
+      "B": "producer surplus",
+      "C": "profit",
+      "D": "consumer surplus"
+     },
+     "answer": "D",
+     "explanation": "A gain to the consumer.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-162",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "Production is complete only when the goods",
+     "options": {
+      "A": "are packaged",
+      "B": "reach the final consumer",
+      "C": "are manufactured",
+      "D": "are stored"
+     },
+     "answer": "B",
+     "explanation": "Distribution is part of production.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-163",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "Mining and fishing are examples of",
+     "options": {
+      "A": "direct services",
+      "B": "secondary production",
+      "C": "tertiary production",
+      "D": "primary production"
+     },
+     "answer": "D",
+     "explanation": "Extraction of natural resources.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-164",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "Car assembly is an example of",
+     "options": {
+      "A": "tertiary production",
+      "B": "primary production",
+      "C": "extractive production",
+      "D": "secondary production"
+     },
+     "answer": "D",
+     "explanation": "Manufacturing.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-165",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "Division of labour is limited by",
+     "options": {
+      "A": "the size of the market",
+      "B": "the price of goods",
+      "C": "the number of machines",
+      "D": "the weather"
+     },
+     "answer": "A",
+     "explanation": "Small markets cannot absorb large output.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-166",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "One disadvantage of division of labour is",
+     "options": {
+      "A": "saving of time",
+      "B": "monotony of work",
+      "C": "development of skill",
+      "D": "increased output"
+     },
+     "answer": "B",
+     "explanation": "Repetition becomes boring.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-167",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "The law of diminishing returns operates in the",
+     "options": {
+      "A": "long run",
+      "B": "very long run",
+      "C": "market period only",
+      "D": "short run"
+     },
+     "answer": "D",
+     "explanation": "At least one factor is fixed.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-168",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "Marginal product is the",
+     "options": {
+      "A": "addition to total product from one more unit of a variable factor",
+      "B": "total product ÷ units of factor",
+      "C": "total output",
+      "D": "fixed output"
+     },
+     "answer": "A",
+     "explanation": "ΔTP/ΔL.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-169",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Production",
+     "q": "Direct production is producing goods",
+     "options": {
+      "A": "for sale",
+      "B": "for one's own consumption",
+      "C": "for export",
+      "D": "in factories"
+     },
+     "answer": "B",
+     "explanation": "e.g. subsistence farming.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-170",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "The reward for land is",
+     "options": {
+      "A": "wages",
+      "B": "rent",
+      "C": "interest",
+      "D": "profit"
+     },
+     "answer": "B",
+     "explanation": "Land earns rent.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-171",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "The factor of production that bears risk is the",
+     "options": {
+      "A": "entrepreneur",
+      "B": "land",
+      "C": "capital",
+      "D": "labour"
+     },
+     "answer": "A",
+     "explanation": "The entrepreneur earns profit.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-172",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "Capital as a factor of production refers to",
+     "options": {
+      "A": "money in the bank only",
+      "B": "man-made goods used to produce other goods",
+      "C": "land and minerals",
+      "D": "the labour force"
+     },
+     "answer": "B",
+     "explanation": "e.g. machines and tools.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-173",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "Land as a factor of production is",
+     "options": {
+      "A": "mobile geographically",
+      "B": "man-made",
+      "C": "fixed in supply",
+      "D": "unlimited"
+     },
+     "answer": "C",
+     "explanation": "Its quantity cannot be increased.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-174",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "The mobility of labour from one occupation to another is",
+     "options": {
+      "A": "geographical mobility",
+      "B": "vertical mobility only",
+      "C": "occupational mobility",
+      "D": "capital mobility"
+     },
+     "answer": "C",
+     "explanation": "Changing jobs or skills.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-175",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Factors of production",
+     "q": "The efficiency of labour depends on",
+     "options": {
+      "A": "education and training",
+      "B": "the price of land",
+      "C": "the size of the country",
+      "D": "the number of firms"
+     },
+     "answer": "A",
+     "explanation": "Skills raise productivity.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-176",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Labour",
+     "q": "The working population consists of people who are",
+     "options": {
+      "A": "within the working age and able and willing to work",
+      "B": "all citizens",
+      "C": "children and the aged",
+      "D": "civil servants only"
+     },
+     "answer": "A",
+     "explanation": "Usually 15–64.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-177",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Labour",
+     "q": "A trade union aims mainly to",
+     "options": {
+      "A": "collect taxes",
+      "B": "fix prices",
+      "C": "improve the welfare of its members",
+      "D": "maximise profit"
+     },
+     "answer": "C",
+     "explanation": "Better pay and conditions.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-178",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Labour",
+     "q": "Collective bargaining is negotiation between",
+     "options": {
+      "A": "buyers and sellers",
+      "B": "two governments",
+      "C": "government and banks",
+      "D": "employers and trade unions"
+     },
+     "answer": "D",
+     "explanation": "About wages and conditions.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-179",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "Costs that do not vary with output are",
+     "options": {
+      "A": "marginal costs",
+      "B": "variable costs",
+      "C": "average costs",
+      "D": "fixed costs"
+     },
+     "answer": "D",
+     "explanation": "e.g. rent.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-180",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "Total cost is the sum of",
+     "options": {
+      "A": "price and output",
+      "B": "fixed cost and variable cost",
+      "C": "revenue and profit",
+      "D": "average cost and marginal cost"
+     },
+     "answer": "B",
+     "explanation": "TC = TFC + TVC.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-181",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "If total cost of producing 10 units is ₦500 and of 11 units is ₦540, the marginal cost is",
+     "options": {
+      "A": "₦540",
+      "B": "₦40",
+      "C": "₦50",
+      "D": "₦49"
+     },
+     "answer": "B",
+     "explanation": "540 − 500.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-182",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "Average fixed cost",
+     "options": {
+      "A": "rises as output rises",
+      "B": "is constant",
+      "C": "falls continuously as output rises",
+      "D": "first falls then rises"
+     },
+     "answer": "C",
+     "explanation": "The same fixed cost is spread over more units.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-183",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "The marginal cost curve cuts the average cost curve at",
+     "options": {
+      "A": "the highest point of AC",
+      "B": "any point",
+      "C": "the lowest point of AC",
+      "D": "the origin"
+     },
+     "answer": "C",
+     "explanation": "When MC < AC, AC falls; when MC > AC, AC rises.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-184",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "Economies of scale lead to",
+     "options": {
+      "A": "constant cost",
+      "B": "a rise in average cost",
+      "C": "a fall in average cost as output increases",
+      "D": "higher prices"
+     },
+     "answer": "C",
+     "explanation": "Bulk buying, better machines.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-185",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "An example of an external economy of scale is",
+     "options": {
+      "A": "better management of a firm",
+      "B": "bulk buying by a firm",
+      "C": "a skilled labour pool in an industrial area",
+      "D": "specialised machines within a firm"
+     },
+     "answer": "C",
+     "explanation": "It benefits all firms in the area.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-186",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "A market with only one seller is",
+     "options": {
+      "A": "oligopoly",
+      "B": "monopoly",
+      "C": "duopoly",
+      "D": "perfect competition"
+     },
+     "answer": "B",
+     "explanation": "Mono = one.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-187",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "In perfect competition, the products of firms are",
+     "options": {
+      "A": "branded",
+      "B": "differentiated",
+      "C": "homogeneous",
+      "D": "unique"
+     },
+     "answer": "C",
+     "explanation": "Identical goods.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-188",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "A market dominated by two firms is a",
+     "options": {
+      "A": "monopoly",
+      "B": "oligopoly",
+      "C": "duopoly",
+      "D": "monopsony"
+     },
+     "answer": "C",
+     "explanation": "Duo = two.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-189",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "Under perfect competition, in the long run, firms earn",
+     "options": {
+      "A": "monopoly profit",
+      "B": "supernormal profit",
+      "C": "losses",
+      "D": "normal profit only"
+     },
+     "answer": "D",
+     "explanation": "Free entry removes extra profit.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-190",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "Price discrimination is possible when",
+     "options": {
+      "A": "buyers can resell freely",
+      "B": "markets can be separated and have different elasticities",
+      "C": "goods are identical everywhere",
+      "D": "there are many sellers"
+     },
+     "answer": "B",
+     "explanation": "Different prices for the same good.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-191",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "Monopolistic competition is characterised by",
+     "options": {
+      "A": "one seller",
+      "B": "a few large firms",
+      "C": "identical products",
+      "D": "many firms selling differentiated products"
+     },
+     "answer": "D",
+     "explanation": "Branding and advertising.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-192",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "A patent can create",
+     "options": {
+      "A": "a legal monopoly",
+      "B": "perfect competition",
+      "C": "a cartel",
+      "D": "an oligopoly"
+     },
+     "answer": "A",
+     "explanation": "Exclusive right to produce.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-193",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Revenue",
+     "q": "Total revenue is calculated as",
+     "options": {
+      "A": "cost × quantity",
+      "B": "price × quantity sold",
+      "C": "price − cost",
+      "D": "profit + cost"
+     },
+     "answer": "B",
+     "explanation": "TR = P × Q.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-194",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Revenue",
+     "q": "A firm maximises profit where",
+     "options": {
+      "A": "AC = AR",
+      "B": "MC = MR",
+      "C": "MR = 0 always",
+      "D": "TC = TR"
+     },
+     "answer": "B",
+     "explanation": "Golden rule.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-195",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "Exchange of goods for goods without money is",
+     "options": {
+      "A": "trade by cheque",
+      "B": "banking",
+      "C": "credit",
+      "D": "barter"
+     },
+     "answer": "D",
+     "explanation": "The oldest form of trade.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-196",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "Money serves as a measure of value because it",
+     "options": {
+      "A": "is durable",
+      "B": "can be saved",
+      "C": "enables prices to be expressed in a common unit",
+      "D": "is portable"
+     },
+     "answer": "C",
+     "explanation": "It values goods in naira.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-197",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "The quality of money which allows it to be broken into smaller units is",
+     "options": {
+      "A": "divisibility",
+      "B": "portability",
+      "C": "durability",
+      "D": "homogeneity"
+     },
+     "answer": "A",
+     "explanation": "Change can be given.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-198",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "Legal tender is money that",
+     "options": {
+      "A": "must be accepted in settlement of debts",
+      "B": "is backed by gold",
+      "C": "is used only by banks",
+      "D": "is printed abroad"
+     },
+     "answer": "A",
+     "explanation": "By law.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-199",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "According to Keynes, money held for unexpected expenses is the",
+     "options": {
+      "A": "investment motive",
+      "B": "precautionary motive",
+      "C": "speculative motive",
+      "D": "transactions motive"
+     },
+     "answer": "B",
+     "explanation": "Liquidity preference.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-200",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "Near money includes",
+     "options": {
+      "A": "barter goods",
+      "B": "bank notes",
+      "C": "savings deposits and treasury bills",
+      "D": "coins"
+     },
+     "answer": "C",
+     "explanation": "Easily converted into cash.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-201",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "The apex bank in Nigeria is the",
+     "options": {
+      "A": "Central Bank of Nigeria",
+      "B": "Union Bank",
+      "C": "Bank of Industry",
+      "D": "First Bank"
+     },
+     "answer": "A",
+     "explanation": "CBN.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-202",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "A current account holder can withdraw money using a",
+     "options": {
+      "A": "cheque",
+      "B": "debenture",
+      "C": "share certificate",
+      "D": "passbook only"
+     },
+     "answer": "A",
+     "explanation": "Current accounts use cheques.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-203",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "An overdraft allows a customer to",
+     "options": {
+      "A": "buy shares",
+      "B": "save money",
+      "C": "withdraw more than the balance in his current account",
+      "D": "avoid interest"
+     },
+     "answer": "C",
+     "explanation": "Short-term borrowing.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-204",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "Which of the following is NOT a function of commercial banks?",
+     "options": {
+      "A": "issuing currency",
+      "B": "accepting deposits",
+      "C": "granting loans",
+      "D": "providing safe custody"
+     },
+     "answer": "A",
+     "explanation": "Only the CBN issues currency.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-205",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "If the cash reserve ratio is 20% and a bank receives a new deposit of ₦10,000, the maximum total deposits created is",
+     "options": {
+      "A": "₦12,000",
+      "B": "₦200,000",
+      "C": "₦20,000",
+      "D": "₦50,000"
+     },
+     "answer": "D",
+     "explanation": "Multiplier 1/0.2 = 5.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-206",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "To reduce money supply, the Central Bank can",
+     "options": {
+      "A": "buy government securities",
+      "B": "lower the bank rate",
+      "C": "sell government securities",
+      "D": "lower the reserve ratio"
+     },
+     "answer": "C",
+     "explanation": "Buyers pay with bank money, reducing reserves.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-207",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "A bank that grants long-term loans for buying houses is a",
+     "options": {
+      "A": "merchant bank",
+      "B": "mortgage bank",
+      "C": "central bank",
+      "D": "commercial bank only"
+     },
+     "answer": "B",
+     "explanation": "e.g. Federal Mortgage Bank of Nigeria.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-208",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Capital market",
+     "q": "The market for long-term funds is the",
+     "options": {
+      "A": "money market",
+      "B": "foreign exchange market",
+      "C": "commodity market",
+      "D": "capital market"
+     },
+     "answer": "D",
+     "explanation": "Shares and bonds.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-209",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Capital market",
+     "q": "Treasury bills are instruments of the",
+     "options": {
+      "A": "insurance market",
+      "B": "money market",
+      "C": "capital market",
+      "D": "stock exchange only"
+     },
+     "answer": "B",
+     "explanation": "Short-term government borrowing.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-210",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Capital market",
+     "q": "The body that regulates the capital market in Nigeria is the",
+     "options": {
+      "A": "Securities and Exchange Commission",
+      "B": "Federal Inland Revenue Service",
+      "C": "NDIC",
+      "D": "Central Bank of Nigeria"
+     },
+     "answer": "A",
+     "explanation": "SEC.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-211",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Capital market",
+     "q": "Holders of ordinary shares receive",
+     "options": {
+      "A": "fixed interest",
+      "B": "wages",
+      "C": "rent",
+      "D": "dividends"
+     },
+     "answer": "D",
+     "explanation": "Dividends vary with profit.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-212",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "Inflation is a persistent rise in the",
+     "options": {
+      "A": "value of money",
+      "B": "general price level",
+      "C": "interest rate only",
+      "D": "price of one good"
+     },
+     "answer": "B",
+     "explanation": "Money loses value.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-213",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "Inflation caused by increases in the cost of production is",
+     "options": {
+      "A": "creeping inflation",
+      "B": "cost-push inflation",
+      "C": "demand-pull inflation",
+      "D": "imported inflation"
+     },
+     "answer": "B",
+     "explanation": "e.g. higher wages or fuel prices.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-214",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "Those who gain during inflation are mainly",
+     "options": {
+      "A": "pensioners",
+      "B": "debtors",
+      "C": "creditors",
+      "D": "fixed-income earners"
+     },
+     "answer": "B",
+     "explanation": "They repay with money of lower value.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-215",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "A very rapid rise in prices in which money almost loses its value is",
+     "options": {
+      "A": "stagflation",
+      "B": "deflation",
+      "C": "creeping inflation",
+      "D": "hyperinflation"
+     },
+     "answer": "D",
+     "explanation": "Prices may double monthly.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-216",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "Stagflation is a situation of",
+     "options": {
+      "A": "full employment",
+      "B": "falling prices",
+      "C": "rapid growth",
+      "D": "inflation together with unemployment and slow growth"
+     },
+     "answer": "D",
+     "explanation": "Stagnation + inflation.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-217",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Inflation",
+     "q": "A persistent fall in the general price level is",
+     "options": {
+      "A": "inflation",
+      "B": "devaluation",
+      "C": "depreciation",
+      "D": "deflation"
+     },
+     "answer": "D",
+     "explanation": "Opposite of inflation.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-218",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Unemployment",
+     "q": "Unemployment that occurs when workers are changing jobs is",
+     "options": {
+      "A": "seasonal",
+      "B": "cyclical",
+      "C": "frictional",
+      "D": "structural"
+     },
+     "answer": "C",
+     "explanation": "Temporary.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-219",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Unemployment",
+     "q": "Unemployment of farm workers in the dry season is",
+     "options": {
+      "A": "seasonal",
+      "B": "frictional",
+      "C": "structural",
+      "D": "cyclical"
+     },
+     "answer": "A",
+     "explanation": "It depends on the season.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-220",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Unemployment",
+     "q": "Unemployment caused by a general fall in demand during a recession is",
+     "options": {
+      "A": "cyclical",
+      "B": "voluntary",
+      "C": "seasonal",
+      "D": "frictional"
+     },
+     "answer": "A",
+     "explanation": "Trade-cycle unemployment.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-221",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Unemployment",
+     "q": "Disguised unemployment exists when",
+     "options": {
+      "A": "workers are on strike",
+      "B": "people refuse to work",
+      "C": "more workers are employed than are needed for a task",
+      "D": "graduates have no jobs"
+     },
+     "answer": "C",
+     "explanation": "Their marginal product is zero.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-222",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "GDP measures the value of goods and services produced",
+     "options": {
+      "A": "within a country in a year",
+      "B": "by the government only",
+      "C": "by citizens abroad only",
+      "D": "over ten years"
+     },
+     "answer": "A",
+     "explanation": "Domestic production.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-223",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "GNP is equal to GDP plus",
+     "options": {
+      "A": "subsidies",
+      "B": "net income from abroad",
+      "C": "depreciation",
+      "D": "indirect taxes"
+     },
+     "answer": "B",
+     "explanation": "Net factor income from abroad.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-224",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "The method that adds up C + I + G + (X − M) is the",
+     "options": {
+      "A": "income method",
+      "B": "expenditure method",
+      "C": "output method",
+      "D": "value added method only"
+     },
+     "answer": "B",
+     "explanation": "Total spending.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-225",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "Per capita income is obtained by dividing national income by",
+     "options": {
+      "A": "total exports",
+      "B": "the labour force",
+      "C": "the number of firms",
+      "D": "the population"
+     },
+     "answer": "D",
+     "explanation": "Income per head.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-226",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "Double counting in national income accounting is avoided by",
+     "options": {
+      "A": "including transfer payments",
+      "B": "counting only final goods or value added",
+      "C": "excluding services",
+      "D": "counting all goods"
+     },
+     "answer": "B",
+     "explanation": "Intermediate goods are already in final prices.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-227",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "Net National Product is GNP minus",
+     "options": {
+      "A": "indirect taxes",
+      "B": "depreciation",
+      "C": "transfer payments",
+      "D": "subsidies"
+     },
+     "answer": "B",
+     "explanation": "Capital consumption.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-228",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "Disposable income is personal income minus",
+     "options": {
+      "A": "savings",
+      "B": "consumption",
+      "C": "transfer payments",
+      "D": "direct taxes"
+     },
+     "answer": "D",
+     "explanation": "What a household can spend or save.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-229",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic development",
+     "q": "A sustained increase in real output of an economy over time is",
+     "options": {
+      "A": "economic development",
+      "B": "economic growth",
+      "C": "inflation",
+      "D": "recession"
+     },
+     "answer": "B",
+     "explanation": "Development also includes welfare.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-230",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic development",
+     "q": "Which of these is a feature of underdevelopment?",
+     "options": {
+      "A": "advanced technology",
+      "B": "high literacy",
+      "C": "low per capita income",
+      "D": "low population growth"
+     },
+     "answer": "C",
+     "explanation": "Poverty is widespread.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-231",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic development",
+     "q": "A development plan is",
+     "options": {
+      "A": "a document setting out economic targets and strategies for a period",
+      "B": "a company's profit statement",
+      "C": "a national budget for one month",
+      "D": "a population census"
+     },
+     "answer": "A",
+     "explanation": "e.g. National Development Plans.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-232",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "The annual estimate of government revenue and expenditure is the",
+     "options": {
+      "A": "budget",
+      "B": "census",
+      "C": "balance of payments",
+      "D": "development plan"
+     },
+     "answer": "A",
+     "explanation": "Presented to the legislature.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-233",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "A budget surplus means that",
+     "options": {
+      "A": "revenue exceeds expenditure",
+      "B": "expenditure exceeds revenue",
+      "C": "there is no tax",
+      "D": "revenue equals expenditure"
+     },
+     "answer": "A",
+     "explanation": "Government saves.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-234",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "Money borrowed by the government from its own citizens is",
+     "options": {
+      "A": "grant",
+      "B": "external debt",
+      "C": "foreign aid",
+      "D": "internal debt"
+     },
+     "answer": "D",
+     "explanation": "Domestic borrowing.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-235",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "A deficit budget is usually used to",
+     "options": {
+      "A": "pay off debts",
+      "B": "stimulate the economy during a recession",
+      "C": "reduce aggregate demand",
+      "D": "reduce inflation"
+     },
+     "answer": "B",
+     "explanation": "More spending raises demand.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-236",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "The sharing of revenue among the tiers of government in Nigeria is",
+     "options": {
+      "A": "budgeting",
+      "B": "taxation",
+      "C": "privatisation",
+      "D": "revenue allocation"
+     },
+     "answer": "D",
+     "explanation": "From the Federation Account.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-237",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Taxation",
+     "q": "A tax levied on imported goods is",
+     "options": {
+      "A": "excise duty",
+      "B": "income tax",
+      "C": "import duty",
+      "D": "poll tax"
+     },
+     "answer": "C",
+     "explanation": "A customs duty.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-238",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Taxation",
+     "q": "Excise duty is a tax on",
+     "options": {
+      "A": "goods produced locally",
+      "B": "imported goods",
+      "C": "property",
+      "D": "income"
+     },
+     "answer": "A",
+     "explanation": "e.g. on locally made drinks.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-239",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Taxation",
+     "q": "A tax that takes the same percentage of all incomes is",
+     "options": {
+      "A": "progressive",
+      "B": "indirect",
+      "C": "proportional",
+      "D": "regressive"
+     },
+     "answer": "C",
+     "explanation": "Flat rate.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-240",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Taxation",
+     "q": "The person who finally bears the burden of a tax is said to bear its",
+     "options": {
+      "A": "canon",
+      "B": "base",
+      "C": "incidence",
+      "D": "impact"
+     },
+     "answer": "C",
+     "explanation": "The final resting place of the tax.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-241",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Taxation",
+     "q": "Which canon of taxation requires that the taxpayer knows how much to pay, when and how?",
+     "options": {
+      "A": "certainty",
+      "B": "economy",
+      "C": "convenience",
+      "D": "equity"
+     },
+     "answer": "A",
+     "explanation": "Adam Smith's canon.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-242",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public enterprises",
+     "q": "The sale of government-owned enterprises to private individuals is",
+     "options": {
+      "A": "nationalisation",
+      "B": "commercialisation",
+      "C": "privatisation",
+      "D": "indigenisation"
+     },
+     "answer": "C",
+     "explanation": "Transfer of ownership.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-243",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public enterprises",
+     "q": "The takeover of private businesses by government is",
+     "options": {
+      "A": "deregulation",
+      "B": "nationalisation",
+      "C": "commercialisation",
+      "D": "privatisation"
+     },
+     "answer": "B",
+     "explanation": "The state becomes the owner.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-244",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public enterprises",
+     "q": "Public corporations are established mainly to",
+     "options": {
+      "A": "provide essential services",
+      "B": "maximise profit only",
+      "C": "collect taxes",
+      "D": "compete with banks"
+     },
+     "answer": "A",
+     "explanation": "e.g. water and power.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-245",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public goods",
+     "q": "Street lighting and national defence are examples of",
+     "options": {
+      "A": "free goods",
+      "B": "inferior goods",
+      "C": "private goods",
+      "D": "public goods"
+     },
+     "answer": "D",
+     "explanation": "Non-excludable and non-rival.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-246",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "Trade between two countries is",
+     "options": {
+      "A": "retail trade",
+      "B": "internal trade",
+      "C": "multilateral trade",
+      "D": "bilateral trade"
+     },
+     "answer": "D",
+     "explanation": "Bi = two.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-247",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "The difference between the value of visible exports and visible imports is the",
+     "options": {
+      "A": "terms of trade",
+      "B": "trade surplus always",
+      "C": "balance of payments",
+      "D": "balance of trade"
+     },
+     "answer": "D",
+     "explanation": "Goods only.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-248",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "A tax on imports is a",
+     "options": {
+      "A": "tariff",
+      "B": "embargo",
+      "C": "subsidy",
+      "D": "quota"
+     },
+     "answer": "A",
+     "explanation": "Customs duty.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-249",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "A limit on the quantity of a good that can be imported is a",
+     "options": {
+      "A": "tariff",
+      "B": "quota",
+      "C": "embargo",
+      "D": "duty"
+     },
+     "answer": "B",
+     "explanation": "Fixed amount.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-250",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "If the index of export prices is 150 and that of import prices is 120, the terms of trade is",
+     "options": {
+      "A": "270",
+      "B": "30",
+      "C": "125",
+      "D": "80"
+     },
+     "answer": "C",
+     "explanation": "150/120 × 100.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-251",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "Devaluation of a country's currency makes its exports",
+     "options": {
+      "A": "illegal",
+      "B": "dearer to foreigners",
+      "C": "cheaper to foreigners",
+      "D": "unavailable"
+     },
+     "answer": "C",
+     "explanation": "Foreign buyers get more naira for their money.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-252",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "Dumping is the sale of goods in a foreign market",
+     "options": {
+      "A": "to the government only",
+      "B": "in exchange for gold",
+      "C": "below the cost of production or the home price",
+      "D": "at very high prices"
+     },
+     "answer": "C",
+     "explanation": "Often to kill local competition.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-253",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "Payments for shipping, insurance and tourism are recorded as",
+     "options": {
+      "A": "reserves",
+      "B": "visible trade",
+      "C": "capital account items",
+      "D": "invisible items in the current account"
+     },
+     "answer": "D",
+     "explanation": "Services are invisibles.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-254",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "Nigeria's main export is",
+     "options": {
+      "A": "cocoa",
+      "B": "crude oil",
+      "C": "groundnuts",
+      "D": "palm kernel"
+     },
+     "answer": "B",
+     "explanation": "Oil earns most foreign exchange.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-255",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic integration",
+     "q": "ECOWAS was established in",
+     "options": {
+      "A": "1999",
+      "B": "1960",
+      "C": "1963",
+      "D": "1975"
+     },
+     "answer": "D",
+     "explanation": "Treaty of Lagos.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-256",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic integration",
+     "q": "A customs union differs from a free trade area because it has",
+     "options": {
+      "A": "no tariffs at all",
+      "B": "a common external tariff",
+      "C": "free trade among members",
+      "D": "a common currency"
+     },
+     "answer": "B",
+     "explanation": "Members charge the same tariff on outsiders.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-257",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic integration",
+     "q": "The headquarters of the ECOWAS Commission is in",
+     "options": {
+      "A": "Accra",
+      "B": "Lagos",
+      "C": "Dakar",
+      "D": "Abuja"
+     },
+     "answer": "D",
+     "explanation": "Nigeria's capital.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-258",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International organisations",
+     "q": "The World Bank is also known as the",
+     "options": {
+      "A": "International Bank for Reconstruction and Development",
+      "B": "World Trade Organisation",
+      "C": "African Development Bank",
+      "D": "International Monetary Fund"
+     },
+     "answer": "A",
+     "explanation": "IBRD.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-259",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International organisations",
+     "q": "Nigeria is a member of OPEC because she is a major",
+     "options": {
+      "A": "exporter of petroleum",
+      "B": "importer of oil",
+      "C": "producer of gold",
+      "D": "exporter of cocoa"
+     },
+     "answer": "A",
+     "explanation": "Organisation of the Petroleum Exporting Countries.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-260",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International organisations",
+     "q": "The African Development Bank has its headquarters in",
+     "options": {
+      "A": "Addis Ababa",
+      "B": "Abidjan",
+      "C": "Nairobi",
+      "D": "Lagos"
+     },
+     "answer": "B",
+     "explanation": "Côte d'Ivoire.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-261",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "A census is the",
+     "options": {
+      "A": "migration of people",
+      "B": "official counting of the population",
+      "C": "death rate",
+      "D": "birth rate"
+     },
+     "answer": "B",
+     "explanation": "Done periodically.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-262",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "The population size that gives the maximum output per head is",
+     "options": {
+      "A": "dependent population",
+      "B": "under-population",
+      "C": "optimum population",
+      "D": "over-population"
+     },
+     "answer": "C",
+     "explanation": "Best balance with resources.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-263",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "A high birth rate leads to a population with",
+     "options": {
+      "A": "a small labour force only",
+      "B": "many young dependants",
+      "C": "low dependency",
+      "D": "many old people"
+     },
+     "answer": "B",
+     "explanation": "Large proportion under 15.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-264",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "The ratio of dependants to the working population is the",
+     "options": {
+      "A": "sex ratio",
+      "B": "dependency ratio",
+      "C": "fertility rate",
+      "D": "birth rate"
+     },
+     "answer": "B",
+     "explanation": "(0–14 + 65+) ÷ 15–64.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-265",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "According to Malthus, population increases in",
+     "options": {
+      "A": "a straight line",
+      "B": "geometric progression",
+      "C": "arithmetic progression",
+      "D": "a fixed amount"
+     },
+     "answer": "B",
+     "explanation": "Food grows arithmetically.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-266",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "Movement of people from rural to urban areas is",
+     "options": {
+      "A": "immigration",
+      "B": "urban–rural migration",
+      "C": "emigration",
+      "D": "rural–urban migration"
+     },
+     "answer": "D",
+     "explanation": "Common in Nigeria.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-267",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "A business owned and managed by one person is a",
+     "options": {
+      "A": "sole proprietorship",
+      "B": "cooperative",
+      "C": "limited company",
+      "D": "partnership"
+     },
+     "answer": "A",
+     "explanation": "One-man business.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-268",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "The document that contains the internal rules of a company is the",
+     "options": {
+      "A": "certificate of incorporation",
+      "B": "articles of association",
+      "C": "prospectus",
+      "D": "memorandum of association"
+     },
+     "answer": "B",
+     "explanation": "The memorandum deals with external relations.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-269",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "A partner who contributes capital but takes no part in management is a",
+     "options": {
+      "A": "managing partner",
+      "B": "active partner",
+      "C": "sleeping partner",
+      "D": "general partner"
+     },
+     "answer": "C",
+     "explanation": "Also called a dormant partner.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-270",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "Members of a cooperative society share profits according to",
+     "options": {
+      "A": "their patronage (purchases) or contribution",
+      "B": "the number of shares only",
+      "C": "age",
+      "D": "position"
+     },
+     "answer": "A",
+     "explanation": "e.g. consumer cooperatives.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-271",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "Debenture holders are",
+     "options": {
+      "A": "employees",
+      "B": "directors",
+      "C": "creditors to the company",
+      "D": "owners of the company"
+     },
+     "answer": "C",
+     "explanation": "They lend money at fixed interest.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-272",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "The main advantage of limited liability is that",
+     "options": {
+      "A": "the firm cannot fail",
+      "B": "owners keep all profit",
+      "C": "no tax is paid",
+      "D": "owners' private property cannot be taken to pay the firm's debts"
+     },
+     "answer": "D",
+     "explanation": "Loss is limited to the investment.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-273",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "The document a public company issues to invite the public to buy its shares is the",
+     "options": {
+      "A": "prospectus",
+      "B": "memorandum",
+      "C": "articles",
+      "D": "debenture"
+     },
+     "answer": "A",
+     "explanation": "It describes the company and the offer.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-274",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agriculture",
+     "q": "Agriculture contributes to the economy by providing",
+     "options": {
+      "A": "food and raw materials",
+      "B": "only machinery",
+      "C": "electricity",
+      "D": "only foreign loans"
+     },
+     "answer": "A",
+     "explanation": "Also jobs and foreign exchange.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-275",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agriculture",
+     "q": "A major problem of agriculture in Nigeria is",
+     "options": {
+      "A": "inadequate credit facilities",
+      "B": "too much irrigation",
+      "C": "excess storage",
+      "D": "too many tractors"
+     },
+     "answer": "A",
+     "explanation": "Farmers lack capital.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-276",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agriculture",
+     "q": "Commodity boards were set up in Nigeria to",
+     "options": {
+      "A": "import food",
+      "B": "market export crops and stabilise farmers' prices",
+      "C": "produce manufactured goods",
+      "D": "collect taxes"
+     },
+     "answer": "B",
+     "explanation": "e.g. the former Cocoa Board.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-277",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agriculture",
+     "q": "The system of land ownership in Nigeria that makes large-scale farming difficult is",
+     "options": {
+      "A": "mechanisation",
+      "B": "the land tenure system",
+      "C": "crop rotation",
+      "D": "irrigation"
+     },
+     "answer": "B",
+     "explanation": "Land is fragmented among families.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-278",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Distribution",
+     "q": "A middleman who buys goods in large quantities from manufacturers and sells to retailers is a",
+     "options": {
+      "A": "hawker",
+      "B": "retailer",
+      "C": "wholesaler",
+      "D": "consumer"
+     },
+     "answer": "C",
+     "explanation": "He breaks bulk.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "eco-279",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Distribution",
+     "q": "Breaking bulk is a function of the",
+     "options": {
+      "A": "manufacturer",
+      "B": "wholesaler",
+      "C": "consumer",
+      "D": "government"
+     },
+     "answer": "B",
+     "explanation": "Buying in bulk and selling in smaller quantities.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-280",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Distribution",
+     "q": "One argument for eliminating middlemen is that they",
+     "options": {
+      "A": "give credit",
+      "B": "provide information",
+      "C": "store goods",
+      "D": "raise prices"
+     },
+     "answer": "D",
+     "explanation": "Each adds a margin.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-281",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Demand",
+     "q": "If the price of a substitute for good X falls, the demand for X will",
+     "options": {
+      "A": "become perfectly elastic",
+      "B": "remain unchanged",
+      "C": "decrease",
+      "D": "increase"
+     },
+     "answer": "C",
+     "explanation": "Buyers switch to the cheaper substitute.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-282",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Supply",
+     "q": "A subsidy given to producers will",
+     "options": {
+      "A": "raise the price",
+      "B": "shift the supply curve to the right",
+      "C": "reduce output",
+      "D": "shift the supply curve to the left"
+     },
+     "answer": "B",
+     "explanation": "It lowers the cost of production.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-283",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Government is likely to collect the most revenue by taxing goods whose demand is",
+     "options": {
+      "A": "unitary",
+      "B": "elastic",
+      "C": "perfectly elastic",
+      "D": "inelastic"
+     },
+     "answer": "D",
+     "explanation": "Quantity bought hardly falls.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-284",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Costs",
+     "q": "If AC of producing 20 units is ₦50, the total cost is",
+     "options": {
+      "A": "₦1,000",
+      "B": "₦2.50",
+      "C": "₦70",
+      "D": "₦500"
+     },
+     "answer": "A",
+     "explanation": "TC = AC × Q.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-285",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Money",
+     "q": "The value of money is",
+     "options": {
+      "A": "inversely related to the general price level",
+      "B": "equal to its face value always",
+      "C": "fixed by law",
+      "D": "directly related to the price level"
+     },
+     "answer": "A",
+     "explanation": "When prices rise, money buys less.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-286",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "The Nigeria Deposit Insurance Corporation (NDIC) mainly",
+     "options": {
+      "A": "collects taxes",
+      "B": "protects depositors when a bank fails",
+      "C": "issues currency",
+      "D": "regulates the stock exchange"
+     },
+     "answer": "B",
+     "explanation": "It insures deposits.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-287",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Banking",
+     "q": "The interest rate at which the Central Bank lends to commercial banks is the",
+     "options": {
+      "A": "savings rate",
+      "B": "prime lending rate",
+      "C": "treasury rate",
+      "D": "monetary policy rate (bank rate)"
+     },
+     "answer": "D",
+     "explanation": "The MPR signals the direction of policy.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-288",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "National income",
+     "q": "If GDP is ₦500bn and net income from abroad is −₦20bn, GNP is",
+     "options": {
+      "A": "₦20bn",
+      "B": "₦520bn",
+      "C": "₦500bn",
+      "D": "₦480bn"
+     },
+     "answer": "D",
+     "explanation": "GNP = GDP + net income from abroad.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-289",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public finance",
+     "q": "Government spending on pensions and scholarships is called",
+     "options": {
+      "A": "capital expenditure",
+      "B": "transfer payments",
+      "C": "subsidies on goods",
+      "D": "recurrent revenue"
+     },
+     "answer": "B",
+     "explanation": "Nothing is produced in return.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-290",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "A country has a balance of payments deficit when",
+     "options": {
+      "A": "total payments to other countries exceed total receipts",
+      "B": "it receives foreign aid",
+      "C": "its currency appreciates",
+      "D": "exports exceed imports"
+     },
+     "answer": "A",
+     "explanation": "More money flows out than in.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-291",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International trade",
+     "q": "A favourable balance of trade means that",
+     "options": {
+      "A": "invisible exports are high",
+      "B": "the currency is weak",
+      "C": "visible exports exceed visible imports",
+      "D": "imports exceed exports"
+     },
+     "answer": "C",
+     "explanation": "Trade surplus in goods.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-292",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Population",
+     "q": "Which of these is likely to reduce the death rate?",
+     "options": {
+      "A": "war",
+      "B": "famine",
+      "C": "epidemics",
+      "D": "improved medical care"
+     },
+     "answer": "D",
+     "explanation": "Better health care saves lives.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-293",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "The maximum number of partners in an ordinary partnership in Nigeria is",
+     "options": {
+      "A": "20",
+      "B": "50",
+      "C": "7",
+      "D": "2"
+     },
+     "answer": "A",
+     "explanation": "Under company law, larger groups must register as companies.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-294",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Business organisations",
+     "q": "Preference shareholders receive",
+     "options": {
+      "A": "interest whether or not there is profit",
+      "B": "no dividend",
+      "C": "a fixed rate of dividend before ordinary shareholders",
+      "D": "voting control of the company"
+     },
+     "answer": "C",
+     "explanation": "They rank before ordinary shares.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-295",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Market structures",
+     "q": "An association of firms that agree to fix prices and share markets is a",
+     "options": {
+      "A": "monopoly",
+      "B": "cartel",
+      "C": "cooperative",
+      "D": "trade union"
+     },
+     "answer": "B",
+     "explanation": "e.g. OPEC behaves as a cartel.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-296",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agriculture",
+     "q": "The farm settlement scheme and Operation Feed the Nation were aimed at",
+     "options": {
+      "A": "urban development",
+      "B": "reducing exports",
+      "C": "increasing food production",
+      "D": "promoting oil"
+     },
+     "answer": "C",
+     "explanation": "Agricultural policies in Nigeria.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-297",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Economic development",
+     "q": "Which of the following measures development better than per capita income alone?",
+     "options": {
+      "A": "money supply",
+      "B": "Human Development Index",
+      "C": "balance of trade",
+      "D": "GDP"
+     },
+     "answer": "B",
+     "explanation": "HDI combines income, health and education.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "eco-298",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Distribution",
+     "q": "A retailer is a trader who",
+     "options": {
+      "A": "sells only to wholesalers",
+      "B": "imports goods only",
+      "C": "manufactures goods",
+      "D": "sells goods in small quantities to final consumers"
+     },
+     "answer": "D",
+     "explanation": "The last link in the chain.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "eco-299",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Labour",
+     "q": "The wage rate fixed by law below which no worker should be paid is",
+     "options": {
+      "A": "the minimum wage",
+      "B": "the living wage",
+      "C": "time rate",
+      "D": "piece rate"
+     },
+     "answer": "A",
+     "explanation": "e.g. the national minimum wage.",
+     "difficulty": "hard"
     }
    ]
   },
