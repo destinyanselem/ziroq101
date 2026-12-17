@@ -1,0 +1,242 @@
+@ chem-01 | Matter and the kinetic theory | Properties of substances; Kinetic theory; Mixtures | SS1
+= Everything is made of tiny moving particles. How fast they move and how tightly they hold on decides solid, liquid or gas.
+KEY: Matter is anything that has mass and occupies space. It is made of particles (atoms, molecules or ions) that are always moving. Heat makes them move faster.
+PIC: Think of students in an assembly. Standing still in tight rows = solid. Walking around the hall but still close = liquid. Running freely across the whole field = gas.
+TEXT: Solids have a fixed shape and volume: particles are packed closely and only vibrate in fixed positions. Liquids have a fixed volume but take the shape of their container: particles are close but slide past one another. Gases have no fixed shape or volume: particles are far apart and move fast in all directions.
+TEXT: Changes of state happen when energy is added or removed. Melting (solid → liquid), boiling or evaporation (liquid → gas), condensation (gas → liquid), freezing (liquid → solid) and sublimation (solid → gas directly, e.g. iodine, ammonium chloride, naphthalene).
+TEXT: Diffusion is the spreading of particles from a region of higher concentration to lower concentration. It is fastest in gases. Brownian motion (the random zig-zag movement of pollen grains or smoke specks) is evidence that particles move.
+LIST: Element: one kind of atom only (e.g. oxygen, iron) ; Compound: two or more elements chemically combined in fixed proportions (e.g. water, H₂O) ; Mixture: substances together but not chemically combined; can be separated by physical means (e.g. air, sea water)
+TEXT: A physical change creates no new substance and is easily reversed (melting ice, dissolving sugar). A chemical change creates a new substance, is not easily reversed and usually involves an energy change (rusting, burning).
+TIP: "Mixture = Mix it, take it back" — physical methods can separate it. "Compound = Combined, can't simply pull apart."
+TRAP: Dissolving salt in water is a PHYSICAL change, not chemical: evaporate the water and you get the salt back.
+CHECK: Which change is a sublimation? || iodine crystals turning to violet vapour on heating || ice melting to water | water boiling to steam | steam condensing on a cold window || Sublimation is solid straight to gas without passing through the liquid state.
+CHECK: Which of these is a compound? || sodium chloride || air | brass | sea water || Sodium chloride is two elements chemically combined in a fixed ratio; the others are mixtures.
+CHECK: Diffusion is fastest in: || gases || solids | liquids | metals || Gas particles are far apart and move fastest.
+
+@ chem-02 | Separation techniques | Separation techniques; Mixtures | SS1
+= Pick the method by asking one question: what property is different between the two things I want to separate?
+KEY: Separation methods use a DIFFERENCE in a physical property: particle size, solubility, boiling point, density, magnetism or how strongly a substance sticks to paper.
+PIC: Imagine sorting a bag of rice, stones and iron nails. You'd use a magnet for the nails and pick or sieve for the stones. Chemists do the same thing, just with smarter tools.
+LIST: Filtration: insoluble solid from liquid (sand from water). The solid left is the residue; the liquid that passes through is the filtrate ; Evaporation: soluble solid from its solution when you only want the solid (salt from salt water) ; Crystallisation: get pure crystals by heating to concentrate, then cooling (copper(II) sulphate crystals) ; Simple distillation: a liquid from a solution, collecting the liquid (pure water from sea water) ; Fractional distillation: liquids that mix but have different boiling points (ethanol and water; crude oil) ; Separating funnel: liquids that do NOT mix (oil and water) ; Chromatography: dyes or pigments that dissolve and travel at different speeds (dyes in ink) ; Sublimation: one solid that sublimes from one that does not (ammonium chloride from sodium chloride) ; Magnetic separation: iron filings from sulphur ; Decantation: pouring off a liquid from a heavy settled solid
+TEXT: In fractional distillation a fractionating column gives a temperature gradient: the liquid with the lower boiling point reaches the top first and distils over first.
+TEXT: In paper chromatography, the more soluble a dye is in the solvent (and the less it sticks to the paper), the further it travels. A pure substance gives one spot. Rf = distance moved by the spot ÷ distance moved by the solvent front.
+EX: Worked example: Rf value || A dye spot moves 3.0 cm while the solvent front moves 7.5 cm.\nRf = 3.0 ÷ 7.5 = 0.40.\nRf has no units and is always less than 1.
+TIP: Ask "Do I want the solid or the liquid?" Salt from sea water → evaporation. WATER from sea water → distillation.
+TRAP: Filtration cannot separate salt from water: the salt is dissolved and passes through the filter paper.
+CHECK: Which method separates ethanol (b.p. 78 °C) from water (b.p. 100 °C)? || fractional distillation || filtration | separating funnel | sublimation || The liquids mix but have different boiling points.
+CHECK: Ammonium chloride can be separated from common salt by: || sublimation || filtration | chromatography | distillation || Ammonium chloride sublimes on heating; sodium chloride does not.
+CHECK: A spot travels 2 cm and the solvent front 8 cm. The Rf value is: || 0.25 || 4 | 0.4 | 2.5 || Rf = 2 ÷ 8 = 0.25.
+
+@ chem-03 | Atomic structure and electron configuration | Atomic structure | SS1
+= An atom is a tiny nucleus (protons + neutrons) with electrons arranged in shells around it. The outer electrons decide how it reacts.
+KEY: Atomic number (Z) = number of protons. Mass number (A) = protons + neutrons. Neutrons = A − Z. In a neutral atom, electrons = protons.
+PIC: Picture a football stadium. The nucleus is a pea on the centre spot, holding almost all the mass. The electrons are like flies buzzing around the stands — most of the atom is empty space.
+LIST: Proton: charge +1, relative mass 1, in the nucleus ; Neutron: charge 0, relative mass 1, in the nucleus ; Electron: charge −1, relative mass about 1/1840, in shells
+TEXT: Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons, e.g. chlorine-35 and chlorine-37. They have the same chemical properties because they have the same electron arrangement.
+TEXT: Electrons fill shells from the inside out: the first shell holds 2, the second 8, and (for the first 20 elements) the third holds 8 before the fourth starts. Sodium (Z = 11) is 2, 8, 1. Chlorine (Z = 17) is 2, 8, 7. Calcium (Z = 20) is 2, 8, 8, 2.
+TEXT: In more detail, shells are split into s, p, d and f orbitals. s holds 2 electrons, p holds 6, d holds 10. Order of filling: 1s 2s 2p 3s 3p 4s 3d. So potassium (Z = 19) is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹.
+EX: Worked example: relative atomic mass from isotopes || Chlorine is 75% chlorine-35 and 25% chlorine-37.\nRelative atomic mass = (75 × 35 + 25 × 37) ÷ 100 = (2625 + 925) ÷ 100 = 35.5.
+EX: Worked example: particles in an ion || ²⁷Al³⁺ (Z = 13): protons 13, neutrons 27 − 13 = 14, electrons 13 − 3 = 10. Losing electrons makes a positive ion; protons never change.
+TIP: Mass number A = "All the heavy particles" (protons + neutrons). Atomic number Z = the protons only, the "ID card" of the element.
+TRAP: Forming an ion changes the number of ELECTRONS only. Na⁺ still has 11 protons.
+CHECK: An atom has mass number 39 and atomic number 19. How many neutrons does it have? || 20 || 19 | 39 | 58 || Neutrons = 39 − 19 = 20.
+CHECK: The electron arrangement of magnesium (Z = 12) is: || 2, 8, 2 || 2, 10 | 2, 8, 1, 1 | 8, 2, 2 || Fill 2, then 8, then the remaining 2.
+CHECK: Isotopes of an element have the same: || number of protons || number of neutrons | mass number | physical properties in every case || Isotopes differ only in their neutrons.
+
+@ chem-04 | The periodic table and periodicity | Periodic table | SS1
+= The periodic table arranges elements by atomic number. Elements in the same group behave alike because they have the same number of outer electrons.
+KEY: Group number = number of outer-shell electrons (for groups I–VII). Period number = number of occupied shells. Sodium (2, 8, 1) is Group I, Period 3.
+PIC: Think of the table as a school register. The column (group) is the "family" — members share habits. The row (period) is the "floor of the building" — how many shells deep the atom goes.
+LIST: Group I (alkali metals: Li, Na, K): soft, very reactive with water, reactivity increases DOWN the group ; Group II (alkaline earth metals: Mg, Ca) ; Group VII (halogens: F, Cl, Br, I): reactivity DECREASES down the group ; Group 0 / VIII (noble gases: He, Ne, Ar): full outer shell, very unreactive ; Transition metals (between Groups II and III): coloured compounds, variable oxidation states, good catalysts
+TEXT: Trends across a period (left to right): atomic radius decreases (more protons pull the electrons closer), ionisation energy and electronegativity generally increase, and elements change from metals to non-metals.
+TEXT: Trends down a group: atomic radius increases (more shells), ionisation energy decreases. Metals get MORE reactive down a group because the outer electron is lost more easily. Non-metals (halogens) get LESS reactive down a group because gaining an electron gets harder.
+TEXT: A more reactive halogen displaces a less reactive one from its salt: chlorine + potassium bromide → potassium chloride + bromine (the solution turns orange).
+TIP: Metals: "Down = Daring" (more reactive). Halogens: "Down = Dull" (less reactive).
+TRAP: Atomic radius DECREASES across a period even though the atoms gain electrons — the extra protons pull harder.
+CHECK: Element X has electron arrangement 2, 8, 7. It is in: || Group VII, Period 3 || Group III, Period 7 | Group VII, Period 2 | Group I, Period 3 || 7 outer electrons and 3 shells.
+CHECK: Which is the most reactive alkali metal of these? || potassium || lithium | sodium | magnesium || Reactivity of Group I increases down the group.
+CHECK: Across a period from left to right, atomic radius generally: || decreases || increases | stays the same | doubles || The nuclear charge increases while the electrons stay in the same shell.
+
+@ chem-05 | Chemical bonding | Chemical bonding | SS1
+= Atoms bond to get a stable (usually full) outer shell — by giving, taking or sharing electrons.
+KEY: Ionic bonds form when a metal GIVES electrons to a non-metal (transfer). Covalent bonds form when non-metals SHARE pairs of electrons. Metallic bonds are positive metal ions in a "sea" of free electrons.
+PIC: Ionic bonding is like a rich student (sodium) handing a book to a friend (chlorine): one becomes + and one becomes −, and they stick together by attraction. Covalent bonding is two friends sharing one book between them.
+TEXT: Ionic (electrovalent) compounds such as NaCl have high melting points, dissolve in water, and conduct electricity when molten or dissolved (ions are free to move) but NOT as solids.
+TEXT: Simple covalent molecules such as H₂O, CO₂ and CH₄ have low melting and boiling points (weak forces between molecules) and do not conduct. Giant covalent structures such as diamond and silica (SiO₂) are very hard with very high melting points.
+TEXT: A dative (co-ordinate) bond is a covalent bond in which BOTH shared electrons come from one atom, e.g. in the ammonium ion NH₄⁺ (from NH₃ to H⁺) and in H₃O⁺.
+TEXT: Intermolecular forces: van der Waals forces (weak) and hydrogen bonds (stronger; when H is bonded to N, O or F). Hydrogen bonding is why water has an unusually high boiling point.
+TEXT: Graphite conducts electricity because each carbon uses only three of its four electrons in bonding, leaving delocalised electrons that move between layers. The layers slide, so graphite is used as a lubricant and in pencils.
+TIP: Metal + non-metal → Ionic. Non-metal + non-metal → Covalent. Metal alone → Metallic.
+TRAP: Solid sodium chloride does NOT conduct: its ions are locked in the lattice. It conducts only when molten or in solution.
+CHECK: The bond in methane (CH₄) is: || covalent || ionic | metallic | dative || Carbon and hydrogen are non-metals that share electrons.
+CHECK: Why does molten sodium chloride conduct electricity? || its ions are free to move || it contains free electrons | its molecules are polar | it has covalent bonds || Ions carry the current when they are mobile.
+CHECK: A dative bond is found in the: || ammonium ion, NH₄⁺ || chlorine molecule, Cl₂ | sodium chloride crystal | methane molecule || The nitrogen supplies both electrons to H⁺.
+
+@ chem-06 | Symbols, formulae, valency and equations | Symbols; Formulae; Equations | SS1
+= Valency tells how many bonds an atom forms. Cross the valencies to get a formula, then balance the equation so atoms are conserved.
+KEY: A chemical equation must have the same number of each kind of atom on both sides (law of conservation of mass). Balance by changing the numbers IN FRONT, never the small numbers inside formulae.
+PIC: Balancing is like a cooking recipe: you can make 2 or 3 portions, but you can't change what a single plate (formula) contains.
+LIST: Valency 1: H, Na, K, Cl, OH⁻, NO₃⁻, HCO₃⁻, NH₄⁺ ; Valency 2: O, Mg, Ca, Zn, Cu (in copper(II)), SO₄²⁻, CO₃²⁻ ; Valency 3: Al, Fe (in iron(III)), PO₄³⁻, N (in NH₃)
+EX: Worked example: writing a formula by "criss-cross" || Aluminium (valency 3) and oxygen (valency 2).\nSwap the valencies: Al₂O₃.\nCalcium (2) and hydroxide (1): Ca(OH)₂ — keep brackets round a group.
+EX: Worked example: balancing || Mg + O₂ → MgO\nThere are 2 O on the left and 1 on the right, so put 2 in front of MgO: Mg + O₂ → 2MgO.\nNow 2 Mg are needed: 2Mg + O₂ → 2MgO. Check: Mg 2 = 2, O 2 = 2. Balanced.
+TEXT: State symbols: (s) solid, (l) liquid, (g) gas, (aq) dissolved in water. Ionic equations show only the particles that change, e.g. H⁺(aq) + OH⁻(aq) → H₂O(l) for every neutralisation of a strong acid by a strong alkali.
+TEXT: IUPAC names use oxidation numbers in Roman numerals: FeSO₄ is iron(II) tetraoxosulphate(VI) (iron(II) sulphate); CO₂ is carbon(IV) oxide.
+TIP: Balance the element that appears in only one substance on each side first; leave H and O (and lone elements like O₂) till last.
+TRAP: Never change H₂O to H₂O₂ to "balance" — that creates a different substance (hydrogen peroxide).
+CHECK: The formula of calcium nitrate is: || Ca(NO₃)₂ || CaNO₃ | Ca₂NO₃ | Ca(NO₃)₃ || Ca has valency 2 and nitrate valency 1.
+CHECK: In the balanced equation N₂ + xH₂ → 2NH₃, x is: || 3 || 2 | 6 | 1 || 2NH₃ contains 6 hydrogen atoms = 3H₂.
+CHECK: The ionic equation for neutralisation of HCl by NaOH is: || H⁺ + OH⁻ → H₂O || Na⁺ + Cl⁻ → NaCl | H⁺ + Cl⁻ → HCl | Na + H₂O → NaOH || Na⁺ and Cl⁻ are spectator ions.
+
+@ chem-07 | The mole concept and stoichiometry | Mole concept; Stoichiometry | SS1
+= A mole is just a chemist's "dozen": a fixed number of particles (6.02 × 10²³). Convert everything to moles, use the equation ratio, then convert back.
+KEY: Moles = mass ÷ molar mass. For gases at s.t.p., moles = volume (dm³) ÷ 22.4. For solutions, moles = concentration (mol/dm³) × volume (dm³). Number of particles = moles × 6.02 × 10²³.
+PIC: Eggs are counted in crates of 30. A mole is a "crate" of 6.02 × 10²³ particles. 1 crate of tiny hydrogen atoms weighs 1 g; 1 crate of heavier carbon atoms weighs 12 g.
+TEXT: Molar mass = relative formula mass in g/mol. H₂SO₄ = 2(1) + 32 + 4(16) = 98 g/mol.
+EX: Worked example: mass to moles || How many moles are in 8.0 g of NaOH? (Na = 23, O = 16, H = 1)\nMolar mass = 23 + 16 + 1 = 40 g/mol.\nMoles = 8.0 ÷ 40 = 0.20 mol.
+EX: Worked example: reacting masses || What mass of CO₂ forms when 10 g of CaCO₃ is heated? (Ca = 40, C = 12, O = 16)\nCaCO₃ → CaO + CO₂ (1 : 1).\nMoles CaCO₃ = 10 ÷ 100 = 0.10 mol, so CO₂ = 0.10 mol.\nMass = 0.10 × 44 = 4.4 g.
+EX: Worked example: empirical formula || A compound is 40% C, 6.7% H, 53.3% O.\nDivide by Ar: C 40/12 = 3.33; H 6.7/1 = 6.7; O 53.3/16 = 3.33.\nDivide by the smallest (3.33): C 1, H 2, O 1 → CH₂O.
+TEXT: Percentage by mass of an element = (total mass of that element in the formula ÷ molar mass) × 100. Water: O = 16/18 × 100 = 88.9%.
+TIP: The "mole bridge": GIVEN → moles → (multiply by the equation ratio) → moles of WANTED → answer. Always cross the bridge.
+TRAP: Volumes in cm³ must be divided by 1000 before using 22.4 dm³ or mol/dm³.
+CHECK: How many moles are in 11 g of CO₂? (C = 12, O = 16) || 0.25 mol || 0.5 mol | 4 mol | 2.5 mol || 11 ÷ 44 = 0.25 mol.
+CHECK: What volume does 0.5 mol of a gas occupy at s.t.p.? || 11.2 dm³ || 22.4 dm³ | 44.8 dm³ | 5.6 dm³ || 0.5 × 22.4 = 11.2 dm³.
+CHECK: How many moles of NaOH are in 250 cm³ of a 0.2 mol/dm³ solution? || 0.05 mol || 0.5 mol | 50 mol | 0.8 mol || 0.2 × 0.250 = 0.05 mol.
+
+@ chem-08 | The gas laws | Gas laws; Gases | SS2
+= Gas particles push on the walls. Squeeze them (less volume) and they hit more often (more pressure); heat them and they hit harder.
+KEY: Boyle: P₁V₁ = P₂V₂ (constant T). Charles: V₁/T₁ = V₂/T₂ (constant P). General gas law: P₁V₁/T₁ = P₂V₂/T₂. ALWAYS use temperature in kelvin: K = °C + 273.
+PIC: A crowded bus: fewer seats (smaller volume) means more people bumping into the walls (higher pressure). Hot afternoon = everyone more restless (higher pressure or the bus must "expand").
+TEXT: Graham's law of diffusion: rate of diffusion ∝ 1/√(molar mass). Lighter gases diffuse faster. Hydrogen (M = 2) diffuses 4 times faster than oxygen (M = 32) because √(32/2) = 4.
+TEXT: Avogadro's law: equal volumes of all gases at the same temperature and pressure contain the same number of molecules. Gay-Lussac's law: gases react in volumes that are in simple whole-number ratios (when measured at the same T and P).
+TEXT: Dalton's law of partial pressures: total pressure = sum of the partial pressures. When gas is collected over water, P(gas) = P(total) − vapour pressure of water.
+EX: Worked example: Charles's law || A gas occupies 300 cm³ at 27 °C. Find its volume at 127 °C at constant pressure.\nT₁ = 300 K, T₂ = 400 K.\nV₂ = 300 × 400 ÷ 300 = 400 cm³.
+EX: Worked example: general gas law || 200 cm³ of gas at 2 atm and 300 K is changed to 1 atm and 450 K.\nV₂ = P₁V₁T₂ ÷ (T₁P₂) = 2 × 200 × 450 ÷ (300 × 1) = 600 cm³.
+TIP: "Boyle's Bus Pushes Very" — P × V stays the same. "Charles = Cold shrinks" — V goes with T.
+TRAP: Forgetting to change °C to K is the most common lost mark. Doubling °C (e.g. 20 °C → 40 °C) does NOT double the volume.
+CHECK: At constant temperature, a gas at 1 atm occupies 600 cm³. At 3 atm its volume is: || 200 cm³ || 1800 cm³ | 300 cm³ | 600 cm³ || P₁V₁ = P₂V₂: 600 ÷ 3 = 200 cm³.
+CHECK: 27 °C in kelvin is: || 300 K || 246 K | 273 K | 327 K || 27 + 273 = 300 K.
+CHECK: Which gas diffuses fastest under the same conditions? || helium (M = 4) || oxygen (M = 32) | carbon(IV) oxide (M = 44) | chlorine (M = 71) || The lightest gas diffuses fastest.
+
+@ chem-09 | Acids, bases, salts and pH | Acids and bases; Salts; Solubility | SS1
+= Acids give H⁺ ions in water; alkalis give OH⁻ ions. When they meet they cancel out to make water and a salt.
+KEY: Acid + base → salt + water. Acid + metal → salt + hydrogen. Acid + carbonate → salt + water + carbon(IV) oxide. pH below 7 is acidic, 7 is neutral, above 7 is alkaline.
+PIC: H⁺ and OH⁻ are like two magnets of opposite poles: put them together and they snap into water, leaving the "spectator" ions behind to form the salt.
+LIST: Litmus: red in acid, blue in alkali ; Phenolphthalein: colourless in acid, pink in alkali ; Methyl orange: red in acid, yellow in alkali (orange at the end point) ; Universal indicator: red/orange (strong acid) → green (neutral) → blue/purple (strong alkali)
+TEXT: A strong acid (HCl, H₂SO₄, HNO₃) ionises completely in water; a weak acid (ethanoic acid, carbonic acid) ionises only partly. Strength is NOT the same as concentration.
+TEXT: pH = −log[H⁺]. For 0.01 mol/dm³ HCl, [H⁺] = 10⁻² so pH = 2. Each pH unit is a 10-times change in [H⁺].
+TEXT: Basicity of an acid is the number of replaceable H⁺ per molecule: HCl is monobasic, H₂SO₄ dibasic, H₃PO₄ tribasic. Normal salts have all H replaced (Na₂SO₄); acid salts still have some (NaHSO₄); basic salts contain OH⁻ (e.g. Zn(OH)Cl).
+LIST: Solubility rules: all Na⁺, K⁺, NH₄⁺ and nitrate salts are soluble ; Chlorides are soluble except AgCl and PbCl₂ (PbCl₂ dissolves in hot water) ; Sulphates are soluble except BaSO₄, PbSO₄ (CaSO₄ only slightly) ; Carbonates are insoluble except those of Na⁺, K⁺, NH₄⁺
+TEXT: Make a SOLUBLE salt by reacting an acid with an excess of an insoluble base, metal or carbonate, filtering, then crystallising; or by titration (acid + alkali). Make an INSOLUBLE salt by precipitation: mix two solutions, filter, wash and dry.
+TIP: "MASH": Metal + Acid → Salt + Hydrogen. "CASCO": Carbonate + Acid → Salt + CO₂ + water ("CO" twice).
+TRAP: A concentrated weak acid can have a lower pH than a dilute strong acid — don't confuse strong with concentrated.
+CHECK: What is the pH of 0.001 mol/dm³ HCl? || 3 || 1 | 11 | 0.001 || [H⁺] = 10⁻³, so pH = 3.
+CHECK: Which salt is insoluble in water? || barium sulphate || sodium chloride | potassium nitrate | ammonium sulphate || BaSO₄ is one of the few insoluble sulphates.
+CHECK: Phenolphthalein in an alkaline solution is: || pink || colourless | red | yellow || It is colourless in acid and pink in alkali.
+LAB: chem-bench | Try acids, alkalis and indicators in the lab
+
+@ chem-10 | Volumetric analysis (titration) | Volumetric analysis; Acids and bases | SS2
+= A titration measures exactly how much acid neutralises a known volume of alkali. From that volume you can calculate an unknown concentration.
+KEY: Use CₐVₐ / (C_bV_b) = nₐ / n_b, where nₐ and n_b are the numbers of moles of acid and base in the balanced equation. Concentration in g/dm³ = mol/dm³ × molar mass.
+PIC: It's like filling a bucket drop by drop until it is exactly full — the indicator is the alarm that rings at the very drop that neutralises the alkali.
+LIST: Burette: delivers the acid; read to 2 decimal places (e.g. 23.45 cm³) at the bottom of the meniscus ; Pipette: transfers exactly 25.0 cm³ of the base into the conical flask ; Indicator: 2–3 drops; methyl orange or phenolphthalein for strong acid/strong base ; Titre = final reading − initial reading ; Average titre: use concordant titres (within 0.10 cm³ of each other); ignore the rough titration
+TEXT: Rinse the burette with the acid it will hold and the pipette with the base it will measure, so water does not dilute them. Rinse the conical flask with distilled water only.
+TEXT: Choose the indicator by the acid–base pair: strong acid + strong base: methyl orange or phenolphthalein; strong acid + weak base: methyl orange; weak acid + strong base: phenolphthalein.
+EX: Worked example: concentration of an alkali || 25.0 cm³ of NaOH needs 20.00 cm³ of 0.100 mol/dm³ HCl. HCl + NaOH → NaCl + H₂O (1 : 1).\nMoles HCl = 0.100 × 20.00/1000 = 0.00200 mol = moles NaOH.\nC(NaOH) = 0.00200 ÷ 0.0250 = 0.0800 mol/dm³.\nIn g/dm³: 0.0800 × 40 = 3.20 g/dm³.
+EX: Worked example: a 2 : 1 ratio || H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. 25.0 cm³ of 0.20 mol/dm³ NaOH needs 12.50 cm³ of H₂SO₄.\nCₐ × 12.50 / (0.20 × 25.0) = 1/2, so Cₐ = 0.20 × 25.0 ÷ (2 × 12.50) = 0.20 mol/dm³.
+TIP: Write the "titration formula" first, plug in numbers second, and keep the mole ratio the right way round (acid on top, base below).
+TRAP: Never average the rough titre with the accurate ones, and always give burette readings to 2 decimal places.
+CHECK: Which piece of apparatus delivers a fixed 25.0 cm³ of the base? || pipette || burette | measuring cylinder | beaker || A pipette transfers a fixed, accurate volume.
+CHECK: The initial burette reading is 0.50 cm³ and the final is 24.30 cm³. The titre is: || 23.80 cm³ || 24.80 cm³ | 24.30 cm³ | 23.30 cm³ || 24.30 − 0.50 = 23.80 cm³.
+CHECK: Which indicator suits ethanoic acid (weak) against sodium hydroxide (strong)? || phenolphthalein || methyl orange | litmus | starch || Weak acid + strong base: phenolphthalein.
+LAB: titration | Do a titration in the virtual lab
+
+@ chem-11 | Oxidation, reduction and oxidation numbers | Redox | SS2
+= In every redox reaction one substance loses electrons (oxidation) while another gains them (reduction). They always happen together.
+KEY: OIL RIG — Oxidation Is Loss of electrons, Reduction Is Gain. Oxidation = increase in oxidation number; reduction = decrease. The oxidising agent is itself reduced; the reducing agent is itself oxidised.
+PIC: Electrons are like money passed in a market. The buyer who gives money away (loses electrons) is oxidised; the seller who receives it (gains electrons) is reduced. No sale happens with only one person.
+LIST: Oxidation-number rules: elements = 0 ; simple ions = their charge (Na⁺ = +1) ; O is usually −2 (−1 in peroxides) ; H is usually +1 (−1 in metal hydrides) ; the numbers in a neutral compound add up to 0; in an ion they add up to the charge
+EX: Worked example: oxidation number || Find Mn in KMnO₄.\nK = +1, O = 4 × (−2) = −8. +1 + Mn − 8 = 0, so Mn = +7.
+EX: Worked example: spotting redox || Zn + CuSO₄ → ZnSO₄ + Cu.\nZn: 0 → +2 (oxidised, the reducing agent). Cu: +2 → 0 (reduced). Cu²⁺ is the oxidising agent.
+TEXT: Common oxidising agents: O₂, Cl₂, acidified KMnO₄ (purple → colourless), acidified K₂Cr₂O₇ (orange → green), H₂O₂, concentrated HNO₃. Common reducing agents: H₂, C, CO, H₂S, SO₂, reactive metals.
+TEXT: Tests: an oxidising agent turns acidified potassium iodide solution brown (iodine is formed). A reducing agent decolourises acidified potassium permanganate.
+TIP: "LEO the lion says GER": Lose Electrons = Oxidation; Gain Electrons = Reduction.
+TRAP: The OXIDISING agent is the one that gets REDUCED. Students often swap these.
+CHECK: The oxidation number of sulphur in H₂SO₄ is: || +6 || +4 | −2 | +2 || 2(+1) + S + 4(−2) = 0, so S = +6.
+CHECK: In Fe²⁺ → Fe³⁺ + e⁻, iron is: || oxidised || reduced | neither oxidised nor reduced | an oxidising agent || It loses an electron.
+CHECK: Acidified KMnO₄ solution changes from: || purple to colourless || orange to green | colourless to pink | blue to white || Mn(VII) is reduced to Mn²⁺, which is nearly colourless.
+
+@ chem-12 | Electrolysis | Electrolysis | SS2
+= Electricity drives a chemical change: positive ions go to the cathode (−) and gain electrons; negative ions go to the anode (+) and lose electrons.
+KEY: Cations → cathode (reduction). Anions → anode (oxidation). Faraday's first law: mass deposited ∝ quantity of charge Q = It. 1 faraday (F) = 96 500 C = charge on 1 mole of electrons.
+PIC: The cathode is a "free electron shop" — positive ions queue there to pick up electrons. The anode is a "collection point" — negative ions drop electrons off.
+TEXT: Electrolytes conduct because they have mobile ions (molten ionic compounds, or acids, alkalis and salts in water). Metals and graphite conduct by electrons and are not decomposed.
+LIST: Which ion is discharged? Order of preference at the cathode: Cu²⁺ and Ag⁺ before H⁺, which is before Na⁺, K⁺, Ca²⁺ ; At the anode: OH⁻ before SO₄²⁻ and NO₃⁻ (which are almost never discharged) ; Concentration matters: concentrated chloride gives Cl₂ at the anode instead of O₂
+LIST: Examples: dilute H₂SO₄ (acidified water): H₂ at cathode, O₂ at anode, volume ratio 2 : 1 ; concentrated NaCl (brine): H₂ at cathode, Cl₂ at anode, NaOH left in solution ; CuSO₄ with carbon electrodes: copper deposited at cathode, O₂ at anode, blue colour fades ; CuSO₄ with copper electrodes: copper anode dissolves, copper deposited at cathode, colour stays (used to purify copper and in electroplating)
+EX: Worked example: Faraday's laws || What mass of copper is deposited by 2.0 A for 965 s? (Cu = 64, F = 96 500 C)\nQ = It = 2.0 × 965 = 1930 C.\nCu²⁺ + 2e⁻ → Cu: 2 F (193 000 C) deposit 64 g.\nMass = 64 × 1930 ÷ 193 000 = 0.64 g.
+TEXT: Uses: extraction of reactive metals (Na, Al), purification of copper, electroplating (object to be plated is the cathode), manufacture of NaOH and Cl₂.
+TIP: "PANIC" — Positive is Anode, Negative Is Cathode. "An Ox, Red Cat": Anode Oxidation, Reduction at the Cathode.
+TRAP: In electroplating, the object to be plated must be the CATHODE, and the plating metal is the anode.
+CHECK: During electrolysis, cations move to the: || cathode || anode | salt bridge | positive electrode || Cations are positive, so they go to the negative electrode.
+CHECK: How many faradays deposit 1 mole of aluminium from Al³⁺? || 3 || 1 | 2 | 6 || Al³⁺ + 3e⁻ → Al.
+CHECK: Electrolysis of acidified water gives hydrogen and oxygen in the volume ratio: || 2 : 1 || 1 : 2 | 1 : 1 | 3 : 1 || 2H₂O → 2H₂ + O₂.
+
+@ chem-13 | Rates, energy changes and equilibrium | Rates of reaction; Chemical equilibrium; Energy changes | SS2
+= Reactions go faster when particles collide more often and with more energy. Reversible reactions settle at a balance point that shifts to oppose any change.
+KEY: Rate increases with: higher concentration (or pressure for gases), higher temperature, larger surface area (powder vs lumps), a catalyst, and light (for some reactions). Le Chatelier: an equilibrium shifts to OPPOSE any change made to it.
+PIC: Think of a crowded dance floor: more dancers (concentration) and faster music (temperature) mean more bumps. A catalyst is like a shortcut path that lets dancers reach each other with less effort (lower activation energy).
+TEXT: Collision theory: particles must collide with at least the activation energy and with the right orientation. A catalyst lowers the activation energy without being used up. It does NOT change the position of equilibrium or ΔH.
+TEXT: Exothermic reactions give out heat (ΔH negative; temperature rises), e.g. combustion, neutralisation. Endothermic reactions take in heat (ΔH positive; temperature falls), e.g. dissolving ammonium chloride, thermal decomposition.
+LIST: Le Chatelier in practice for N₂ + 3H₂ ⇌ 2NH₃ (ΔH negative) ; Increase pressure → shifts right (4 gas molecules → 2), more NH₃ ; Increase temperature → shifts left (the endothermic direction), less NH₃ ; Remove NH₃ → shifts right ; Catalyst (iron) → equilibrium is reached faster, no change in yield
+TEXT: The Haber process uses about 200 atm, 450 °C and an iron catalyst: a compromise between a good yield and a fast rate. The Contact process (making H₂SO₄) uses vanadium(V) oxide as catalyst.
+TIP: "Le Chatelier is a stubborn person": whatever you do, the system does the opposite.
+TRAP: A catalyst speeds up BOTH forward and backward reactions equally — it gives no extra product at equilibrium.
+CHECK: Which change does NOT increase the rate of reaction between marble and dilute HCl? || using larger marble lumps || warming the acid | using powdered marble | using more concentrated acid || Larger lumps have less surface area.
+CHECK: Dissolving ammonium chloride makes the water colder. The process is: || endothermic || exothermic | a redox reaction | neutralisation || Heat is taken in from the surroundings.
+CHECK: For 2SO₂ + O₂ ⇌ 2SO₃, increasing the pressure: || increases the yield of SO₃ || decreases the yield of SO₃ | has no effect | changes the catalyst || 3 gas molecules → 2: the side with fewer molecules is favoured.
+
+@ chem-14 | Organic chemistry | Organic chemistry; Hydrocarbons; Polymers; Petroleum; Carbon | SS3
+= Organic chemistry is the chemistry of carbon compounds. Learn each family's general formula and its "special group" (functional group) and you can predict its reactions.
+KEY: A homologous series has the same general formula, the same functional group, similar chemical properties and a gradual change in physical properties; each member differs from the next by CH₂.
+PIC: Families of houses on a street: same design (functional group), each one just has an extra room (CH₂) added.
+LIST: Alkanes CₙH₂ₙ₊₂ (single C–C bonds, saturated): methane, ethane, propane; react by SUBSTITUTION with Cl₂ in light ; Alkenes CₙH₂ₙ (C=C, unsaturated): ethene; react by ADDITION; decolourise bromine water ; Alkynes CₙH₂ₙ₋₂ (C≡C): ethyne (made from calcium carbide + water) ; Alkanols CₙH₂ₙ₊₁OH: ethanol; made by fermentation of glucose or hydration of ethene ; Alkanoic acids CₙH₂ₙ₊₁COOH: ethanoic acid (vinegar) ; Esters: alkanol + alkanoic acid (conc. H₂SO₄) → ester + water; fruity smell
+TEXT: Naming: count the longest carbon chain (meth 1, eth 2, prop 3, but 4, pent 5, hex 6), add the family ending (-ane, -ene, -ol, -oic acid) and number the position of the functional group: CH₃CH₂CH₂OH is propan-1-ol.
+TEXT: Isomers have the same molecular formula but different structures, e.g. butane and 2-methylpropane (both C₄H₁₀).
+TEXT: Polymers are long chains of repeated units. Addition polymers come from alkenes (ethene → polythene, chloroethene → PVC). Condensation polymers lose a small molecule such as water at each link (nylon, terylene, proteins, starch).
+TEXT: Crude oil (petroleum) is separated by fractional distillation into fractions: refinery gas, petrol, kerosene, diesel, lubricating oil and bitumen. Cracking breaks large molecules into smaller, more useful ones such as petrol and ethene. Octane rating measures the quality of petrol.
+TIP: Bromine water test: "Alkene Absorbs" — orange/brown bromine water goes colourless with alkenes, stays orange with alkanes.
+TRAP: Saponification (making soap) is the hydrolysis of fats or oils by an alkali (NaOH), not by an acid.
+CHECK: Which compound decolourises bromine water? || ethene || ethane | methane | ethanol || The C=C double bond adds bromine.
+CHECK: The general formula of the alkanes is: || CₙH₂ₙ₊₂ || CₙH₂ₙ | CₙH₂ₙ₋₂ | CₙH₂ₙ₊₁OH || Alkanes are saturated hydrocarbons.
+CHECK: Ethanol + ethanoic acid (with conc. H₂SO₄) gives: || ethyl ethanoate and water || ethene and water | ethanal | soap and glycerol || This is esterification.
+
+@ chem-15 | Qualitative analysis: tests for ions and gases | Qualitative analysis; Tests for gases | SS3
+= In the practical exam you add reagents to an unknown salt, write what you SEE (observation) and what it MEANS (inference). Learn the colour table and you can identify almost any common salt.
+KEY: Observation = what you see, hear or smell (e.g. "blue precipitate"). Inference = what it shows (e.g. "Cu²⁺ present"). Always test the gas when bubbles appear.
+PIC: You are a detective. Each reagent is a question you ask the salt, and the colour or gas is the salt's answer.
+LIST: NaOH(aq), a few drops then in excess: Cu²⁺ blue ppt, insoluble ; Fe²⁺ green ppt, insoluble ; Fe³⁺ reddish-brown ppt, insoluble ; Zn²⁺ white ppt, soluble in excess ; Al³⁺ white ppt, soluble in excess ; Pb²⁺ white ppt, soluble in excess ; Ca²⁺ white ppt, insoluble ; NH₄⁺ no ppt; on warming, NH₃ gas turns damp red litmus blue
+LIST: NH₃(aq), a few drops then in excess: Cu²⁺ blue ppt, dissolves to a deep blue solution ; Zn²⁺ white ppt, dissolves ; Al³⁺ and Pb²⁺ white ppt, insoluble ; Ca²⁺ no ppt ; Fe²⁺ green, Fe³⁺ brown ppt, insoluble
+LIST: Anions: Cl⁻ + dilute HNO₃ then AgNO₃ → white ppt, soluble in NH₃(aq) ; I⁻ + AgNO₃ → yellow ppt, insoluble in NH₃(aq) ; SO₄²⁻ + dilute HCl then BaCl₂ → white ppt, insoluble in acid ; CO₃²⁻ + dilute acid → effervescence; gas turns limewater milky
+LIST: Gases: H₂ burns with a 'pop' ; O₂ relights a glowing splint ; CO₂ turns limewater milky ; NH₃ turns damp red litmus blue; dense white fumes with HCl ; Cl₂ is greenish-yellow and bleaches damp litmus ; SO₂ turns acidified K₂Cr₂O₇ from orange to green ; water vapour turns white anhydrous CuSO₄ blue
+TEXT: Flame tests: sodium — golden yellow; potassium — lilac; calcium — brick red; copper — blue-green; barium — pale (apple) green.
+TIP: "Zinc, Aluminium and Lead are Amphoteric — they Disappear in excess NaOH" (ZAP: Zn, Al, Pb). Only zinc (and copper, deep blue) dissolve in excess AMMONIA.
+TRAP: Write observations and inferences in separate columns, and never write "salt dissolved" as an inference — say what the test proves.
+CHECK: A salt solution gives a white precipitate with NaOH that dissolves in excess, and a white precipitate with NH₃(aq) that also dissolves in excess. The cation is: || Zn²⁺ || Al³⁺ | Pb²⁺ | Ca²⁺ || Only Zn²⁺ redissolves in excess ammonia (of these white precipitates).
+CHECK: A gas relights a glowing splint. It is: || oxygen || hydrogen | carbon(IV) oxide | ammonia || Oxygen supports combustion.
+CHECK: A salt gives a yellow precipitate with acidified silver nitrate. The anion is: || iodide || chloride | sulphate | carbonate || Silver iodide is yellow.
+LAB: chem-qa | Identify an unknown salt in the lab
+
+@ chem-16 | Metals, water and the environment | Metals; Water; Industrial chemistry; Environmental chemistry; Oxides | SS3
+= The more reactive a metal, the harder it is to extract. Reactive metals are extracted by electrolysis; less reactive ones by reduction with carbon.
+KEY: Reactivity series (most → least): K, Na, Ca, Mg, Al, (C), Zn, Fe, Pb, (H), Cu, Ag, Au. A metal displaces any metal BELOW it from a solution of its salt.
+PIC: The reactivity series is a "bully ladder": a metal higher up can push one lower down out of its compound.
+TEXT: Extraction: Na and Al by electrolysis of molten compounds (Al from bauxite dissolved in molten cryolite); Fe in the blast furnace (iron ore + coke + limestone; CO reduces Fe₂O₃; limestone removes silica as slag); Zn and Pb by roasting and reduction with carbon.
+TEXT: Rusting of iron needs BOTH water and oxygen. It is prevented by painting, oiling, galvanising (zinc coating, which also protects sacrificially), tin-plating, and by sacrificial blocks of magnesium or zinc.
+TEXT: Alloys: brass (Cu + Zn), bronze (Cu + Sn), steel (Fe + C), duralumin (Al + Cu + Mg + Mn), solder (Pb + Sn). Alloys are usually harder and more useful than the pure metals.
+TEXT: Water: temporary hardness (calcium/magnesium hydrogencarbonates) is removed by boiling; permanent hardness (sulphates/chlorides) by adding washing soda (Na₂CO₃) or by ion exchange. Hard water wastes soap (scum) but is good for teeth and bones. Water treatment: screening, coagulation with alum, sedimentation, filtration and chlorination.
+TEXT: Oxides: acidic (non-metals: CO₂, SO₂), basic (metals: Na₂O, CaO), amphoteric (ZnO, Al₂O₃, PbO — react with both acids and bases), neutral (CO, N₂O, H₂O).
+TEXT: Pollution: SO₂ and nitrogen oxides cause acid rain; CO (from incomplete combustion) is poisonous; CO₂ and methane add to global warming; CFCs damage the ozone layer; crude-oil spills harm the Niger Delta's water and farmland.
+TIP: Reactivity order: "Please Send Cats, Monkeys And Zebras In Large Hungry Cages Securely Guarded" — K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au.
+TRAP: Aluminium is high in the series yet resists corrosion — a thin, tough layer of Al₂O₃ protects it.
+CHECK: Which metal is extracted by electrolysis rather than by reduction with carbon? || aluminium || iron | zinc | lead || Aluminium is above carbon in the reactivity series.
+CHECK: Temporary hardness of water can be removed by: || boiling || chlorination | filtration | adding alum || Boiling decomposes the hydrogencarbonates.
+CHECK: Which oxide is amphoteric? || zinc oxide || sodium oxide | sulphur(IV) oxide | carbon(II) oxide || ZnO reacts with both acids and alkalis.

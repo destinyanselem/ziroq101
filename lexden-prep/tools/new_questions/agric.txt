@@ -1,0 +1,293 @@
+# topic | level | exams (ALL or WN) | question || correct || wrong | wrong | wrong || explanation
+Introduction to agriculture | easy | ALL | Agriculture is best defined as || the cultivation of crops and rearing of animals for man's use || the buying and selling of food | the processing of crude oil | the study of animals only || It includes crops, livestock, fisheries and forestry.
+Introduction to agriculture | easy | ALL | The rearing of fish is known as || fishery (aquaculture) || apiculture | sericulture | horticulture || Fish farming.
+Introduction to agriculture | easy | ALL | The keeping of bees for honey is || apiculture || sericulture | aquaculture | pomology || Apis = bee.
+Introduction to agriculture | medium | ALL | The rearing of silkworms is || sericulture || apiculture | olericulture | pisciculture || For silk production.
+Introduction to agriculture | medium | ALL | Which of these is NOT a branch of agriculture? || geology || forestry | fisheries | soil science || Geology studies rocks.
+Introduction to agriculture | medium | ALL | Agriculture supplies raw materials to industries. An example is || cotton for textiles || crude oil for refineries | iron ore for steel | limestone for cement || Agro-allied industries.
+Introduction to agriculture | medium | ALL | Farming that produces mainly for sale is || commercial agriculture || subsistence agriculture | shifting cultivation | nomadic herding || Profit-oriented.
+Introduction to agriculture | hard | ALL | Which of these was NOT an agricultural programme of the Nigerian government? || Universal Basic Education || Operation Feed the Nation | Green Revolution | River Basin Development Authorities || UBE is an education programme.
+Introduction to agriculture | hard | ALL | Operation Feed the Nation was launched in || 1976 || 1960 | 1980 | 1999 || Under General Obasanjo.
+Introduction to agriculture | medium | WN | The Green Revolution programme was launched in || 1980 || 1976 | 1970 | 1990 || Under President Shagari.
+Agricultural development | medium | ALL | One major cause of low agricultural productivity in Nigeria is || use of crude tools || high mechanisation | too much credit | good roads || Hoes and cutlasses limit output.
+Agricultural development | medium | ALL | The movement of young people from villages to cities reduces agricultural production because it || reduces farm labour || increases demand | improves technology | increases land || Rural–urban migration.
+Agricultural development | hard | WN | Agricultural Development Projects (ADPs) in Nigeria were mainly funded with the help of the || World Bank || OPEC | ECOWAS | UNESCO || Integrated rural development.
+Land | easy | ALL | Land as a factor of production in agriculture is || fixed in supply || unlimited | man-made | mobile || It cannot be increased.
+Land | medium | ALL | Which of these affects the availability of land for agriculture? || population growth || rainfall only | crop variety | fertiliser type || More people, more demand for land.
+Land tenure | easy | ALL | The system of owning and using land is || land tenure || land reform | land survey | land use only || Includes rights of use and transfer.
+Land tenure | medium | ALL | Under the communal land tenure system, land belongs to || the community or family || the individual farmer | the federal government | foreign companies || Members have user rights.
+Land tenure | medium | ALL | Under the Land Use Act, the document that gives a person right of occupancy is the || certificate of occupancy || deed of gift | lease agreement | power of attorney || C of O.
+Land tenure | hard | ALL | A major disadvantage of the inheritance system of land tenure is || fragmentation of land || security of tenure | large farms | easy mechanisation || Land is divided among children.
+Land tenure | hard | ALL | Under the pledge system, land is || given to a creditor as security for a loan until it is repaid || sold outright | rented for cash | given as a gift || The owner can redeem it.
+Land tenure | medium | WN | The Land Use Act was promulgated in || 1978 || 1960 | 1999 | 1984 || Land Use Decree No. 6.
+Soil formation | easy | ALL | The breaking down of rocks to form soil is || weathering || erosion | leaching | deposition || Physical, chemical or biological.
+Soil formation | medium | ALL | Breaking of rocks by alternate heating and cooling is || physical weathering || chemical weathering | biological weathering | leaching || Expansion and contraction.
+Soil formation | medium | ALL | The reaction of rock minerals with water is || hydrolysis || oxidation | carbonation | hydration || A chemical weathering process.
+Soil formation | medium | ALL | The original rock from which soil is formed is the || parent material || bedrock only | humus | subsoil || It affects soil properties.
+Soil formation | hard | ALL | Carbonation is the reaction of rocks with || carbonic acid (CO₂ in water) || oxygen | nitrogen | organic acids only || Limestone dissolves.
+Soil formation | hard | WN | Which is an example of biological weathering? || plant roots splitting rocks || frost action | hydrolysis | oxidation || Roots widen cracks.
+Soil properties | easy | ALL | The relative proportion of sand, silt and clay in a soil is its || texture || structure | colour | pH || Feel test.
+Soil properties | medium | ALL | Soil with the highest water-holding capacity is || clay || sand | gravel | loamy sand || Fine particles, small pores.
+Soil properties | medium | ALL | Soil with the best drainage is || sandy soil || clay soil | silty clay | loam || Large pores.
+Soil properties | medium | ALL | The arrangement of soil particles into aggregates is soil || structure || texture | profile | pH || e.g. crumb structure.
+Soil properties | medium | ALL | The dark colour of topsoil is mainly due to || humus || clay | sand | iron oxide || Decomposed organic matter.
+Soil properties | hard | ALL | The upward movement of water through tiny pores in the soil is || capillarity || percolation | infiltration | leaching || Highest in clay.
+Soil properties | hard | ALL | The downward washing of nutrients beyond the root zone is || leaching || capillarity | evaporation | erosion || Common in sandy soils with heavy rain.
+Soil properties | hard | ALL | A soil with pH 5.0 is || acidic || alkaline | neutral | saline || Below 7.
+Soil properties | medium | WN | The vertical section of soil showing its layers is the || soil profile || soil texture | soil structure | soil sample || Horizons A, B, C.
+Soil properties | hard | WN | A soil sample shaken in water settles into layers. The bottom layer is mainly || gravel and sand || clay | humus | silt || Heavier particles settle first.
+Soil fertility | easy | ALL | A fertile soil is one that || contains adequate nutrients for crop growth || has no water | is always sandy | has no organisms || It supports good yields.
+Soil fertility | medium | ALL | Which of these is a macronutrient? || potassium || zinc | copper | boron || Needed in large quantities.
+Soil fertility | medium | ALL | Which of these is a micronutrient? || iron || nitrogen | phosphorus | potassium || Needed in small amounts.
+Soil fertility | medium | ALL | Phosphorus in plants mainly promotes || root development and seed formation || leafy growth | stem colour | wilting || P for roots.
+Soil fertility | medium | ALL | Potassium helps plants mainly by || increasing resistance to diseases || making leaves yellow | reducing fruit size | causing wilting || Also improves fruit quality.
+Soil fertility | hard | ALL | Leguminous plants increase soil nitrogen through || nitrogen fixation by Rhizobium in root nodules || leaching | absorbing nitrates only | photosynthesis || Symbiotic fixation.
+Soil fertility | hard | ALL | Bush fallowing restores soil fertility by || allowing natural vegetation to grow and add organic matter || adding fertilisers | irrigation | ploughing || Resting the land.
+Soil fertility | medium | WN | The conversion of ammonium compounds to nitrates by bacteria is || nitrification || denitrification | nitrogen fixation | ammonification || Nitrosomonas and Nitrobacter.
+Soil fertility | hard | WN | The loss of nitrogen as gas from waterlogged soils by bacteria is || denitrification || nitrification | fixation | mineralisation || Pseudomonas.
+Fertilisers | easy | ALL | NPK fertiliser supplies || nitrogen, phosphorus and potassium || nitrogen, potassium and calcium | sodium, phosphorus and potassium | nickel, phosphorus and potassium || N-P-K.
+Fertilisers | medium | ALL | Urea is a source of || nitrogen || phosphorus | potassium | calcium || 46% N.
+Fertilisers | medium | ALL | Single superphosphate supplies mainly || phosphorus || nitrogen | potassium | magnesium || P fertiliser.
+Fertilisers | medium | ALL | Muriate of potash supplies || potassium || phosphorus | nitrogen | sulphur || KCl.
+Fertilisers | medium | ALL | A fertiliser containing more than one nutrient is a || compound fertiliser || straight fertiliser | organic manure | lime || e.g. NPK 15-15-15.
+Fertilisers | hard | ALL | Spraying fertiliser solution on the leaves of plants is || foliar application || broadcasting | band placement | side dressing || Absorbed through leaves.
+Fertilisers | hard | ALL | How much nitrogen is in a 50 kg bag of NPK 20-10-10? || 10 kg || 20 kg | 5 kg | 2 kg || 20% of 50.
+Fertilisers | hard | ALL | Applying fertiliser in a circle around a single plant is || ring placement || broadcasting | foliar application | top dressing only || For tree crops.
+Fertilisers | medium | WN | Excessive fertiliser washed into rivers causes || eutrophication || soil erosion | leaching of clay | liming || Algal blooms.
+Manures | easy | ALL | Animal dung mixed with bedding materials forms || farmyard manure || compost | green manure | fertiliser || FYM.
+Manures | medium | ALL | Decomposed plant and animal wastes in a heap or pit form || compost || green manure | lime | NPK || Composting.
+Manures | medium | ALL | An advantage of organic manure over inorganic fertiliser is that it || improves soil structure || acts very quickly | is easy to measure | is less bulky || Adds humus.
+Manures | hard | ALL | A disadvantage of organic manure is that it is || bulky and releases nutrients slowly || too concentrated | very acidic | expensive to import || Large quantities needed.
+Manures | hard | WN | Which of these is commonly used as green manure? || Mucuna || maize | cassava | Imperata || A legume cover crop.
+Farm tools | easy | ALL | The tool used for clearing bush is the || cutlass || rake | watering can | dibber || Machete.
+Farm tools | easy | ALL | The tool used for carrying farm materials over a short distance is the || wheelbarrow || shovel | hoe | sickle || One-wheeled cart.
+Farm tools | medium | ALL | Secateurs are used for || pruning || digging | weeding | levelling || Cutting small branches.
+Farm tools | medium | ALL | The tool for making holes for planting seeds is the || dibber || rake | sickle | hand fork || Also called a dibble.
+Farm tools | medium | ALL | A sickle is used for || harvesting grasses and cereals || felling trees | digging | spraying || Curved blade.
+Farm tools | medium | ALL | Which tool is used for felling trees? || axe || rake | trowel | spade || Heavy cutting.
+Farm tools | medium | WN | A garden rake is used mainly for || levelling soil and gathering debris || cutting trees | applying pesticides | harvesting || Fine soil surface.
+Farm tools | medium | WN | The tool used for transplanting seedlings is the || hand trowel || pickaxe | axe | sickle || Small scoop.
+Farm machinery | easy | ALL | The main source of power on a mechanised farm is the || tractor || hoe | cutlass | bull || Pulls implements.
+Farm machinery | medium | ALL | Primary tillage is done with a || plough || harrow | ridger | planter || It turns the soil.
+Farm machinery | medium | ALL | A disc harrow is used to || break clods and level soil || plant seeds | harvest crops | spray chemicals || Secondary tillage.
+Farm machinery | medium | ALL | The implement used to remove weeds between crop rows is a || cultivator || plough | ridger | trailer || Inter-row weeding.
+Farm machinery | hard | ALL | The part of a mouldboard plough that cuts the soil horizontally is the || share || mouldboard | landside | frog || The mouldboard turns the furrow slice.
+Farm machinery | hard | ALL | A machine that separates grains from the stalks is a || thresher || planter | mower | baler || Threshing.
+Farm machinery | hard | WN | Grass is cut and pressed into bales using a || baler || cultivator | ridger | harrow || For hay.
+Mechanisation | medium | ALL | One advantage of farm mechanisation is || timeliness of operations || higher labour cost | small farms | soil compaction || Work done on time.
+Mechanisation | hard | ALL | A problem associated with the use of heavy machinery on farms is || soil compaction || high yield | fast work | reduced drudgery || Damages soil structure.
+Mechanisation | hard | WN | Small and scattered farm holdings make mechanisation || difficult and uneconomical || easier | cheaper | unnecessary always || Machines need large areas.
+Crop production | easy | ALL | Which of these is a cereal crop? || rice || cowpea | yam | cassava || Cereals are grasses.
+Crop production | easy | ALL | Which of these is a legume? || groundnut || maize | sorghum | millet || Legumes have pods and root nodules.
+Crop production | easy | ALL | Yam is classified as a || tuber crop || cereal | legume | fibre crop || Stem tuber.
+Crop production | medium | ALL | Which of these is a beverage crop? || cocoa || cotton | rubber | yam || Beverages include cocoa, coffee, tea.
+Crop production | medium | ALL | Kenaf and jute are grown for || fibre || oil | latex | food || Fibre crops.
+Crop production | medium | ALL | The botanical name of maize is || Zea mays || Oryza sativa | Sorghum bicolor | Manihot esculenta || Oryza is rice.
+Crop production | medium | ALL | The botanical name of cassava is || Manihot esculenta || Zea mays | Dioscorea rotundata | Vigna unguiculata || Dioscorea is yam.
+Crop production | medium | ALL | The botanical name of cowpea is || Vigna unguiculata || Arachis hypogaea | Glycine max | Zea mays || Arachis is groundnut.
+Crop production | hard | ALL | The botanical name of white yam is || Dioscorea rotundata || Dioscorea alata | Colocasia esculenta | Ipomoea batatas || D. alata is water yam.
+Crop production | hard | ALL | Glycine max is the botanical name of || soybean || groundnut | cowpea | pigeon pea || A legume rich in protein and oil.
+Crop production | medium | WN | Which of these crops is grown mainly in the northern part of Nigeria? || millet || cocoa | rubber | oil palm || Drought-tolerant cereal.
+Crop production | medium | WN | Crops that complete their life cycle in one growing season are || annuals || perennials | biennials | evergreens || e.g. maize.
+Propagation | easy | ALL | Propagating plants from seeds is || sexual propagation || vegetative propagation | grafting | budding || Seeds come from fertilisation.
+Propagation | easy | ALL | Cassava is usually propagated by || stem cuttings || seeds | suckers | budding || Stem cuttings.
+Propagation | medium | ALL | Plantain and banana are propagated mainly by || suckers || seeds | stem cuttings | grafting || Shoots from the base.
+Propagation | medium | ALL | Yam is propagated using || setts or minisetts || seeds | stem cuttings | layering || Tuber pieces.
+Propagation | medium | ALL | Pineapple can be propagated using || crowns and slips || seeds only | grafting | runners || Vegetative parts.
+Propagation | medium | ALL | In grafting, the part that provides the root system is the || rootstock (stock) || scion | bud | cambium || The scion is the shoot.
+Propagation | hard | ALL | The success of grafting and budding depends on the contact of the || cambium of stock and scion || xylem only | bark only | leaves || Cambium layers must unite.
+Propagation | hard | ALL | Bending a branch to the soil and covering it so it roots before separation is || layering || budding | grafting | marcotting by seed || Simple layering.
+Propagation | hard | ALL | Marcotting is also called || air layering || tip layering | budding | grafting || Rooting a branch in the air.
+Propagation | medium | ALL | An advantage of vegetative propagation is that || offspring are identical to the parent || it promotes variation | seeds are produced | it prevents disease spread || Clones keep desired qualities.
+Propagation | hard | WN | A disadvantage of vegetative propagation is that || diseases are easily transferred to new plants || offspring vary | it is slow to mature | it needs pollination || Infected planting material.
+Propagation | medium | WN | The percentage of seeds that germinate in a test is the || germination percentage (viability) || seed rate | plant population | dormancy || Germinated ÷ total × 100.
+Propagation | hard | WN | 80 of 100 seeds germinated in a test. The germination percentage is || 80% || 20% | 8% | 100% || 80/100 × 100.
+Seeds | medium | ALL | Seed dormancy can be broken by || scarification || waterlogging | deep burial | storage in heat || Scratching the seed coat.
+Seeds | medium | ALL | A good seed for planting should be || viable and free from disease || old and wrinkled | broken | immature || Quality seed.
+Seeds | hard | ALL | Treating seeds with chemicals before planting is called || seed dressing || seed rate | seed dormancy | scarification || Protects against pests and diseases.
+Cultural practices | easy | ALL | Removing excess seedlings to give the right spacing is || thinning || mulching | pruning | staking || Reduces competition.
+Cultural practices | easy | ALL | Covering the soil surface with dry grass or leaves is || mulching || staking | thinning | ridging || Conserves moisture.
+Cultural practices | medium | ALL | Supporting climbing plants like yam with sticks is || staking || pruning | thinning | earthing up || Gives the vine more sunlight.
+Cultural practices | medium | ALL | Heaping soil around the base of plants is || earthing up || thinning | mulching | supplying || e.g. for groundnut and cassava.
+Cultural practices | medium | ALL | Replacing seeds that failed to germinate is || supplying || thinning | weeding | pruning || Filling gaps.
+Cultural practices | medium | ALL | Moving seedlings from the nursery to the field is || transplanting || pricking out | thinning | hardening off || e.g. tomato and pepper.
+Cultural practices | hard | ALL | Gradually exposing nursery seedlings to field conditions before transplanting is || hardening off || pricking out | supplying | thinning || Reduces transplanting shock.
+Cultural practices | hard | ALL | The number of plants per hectare at 1 m × 1 m spacing is || 10,000 || 1,000 | 100,000 | 100 || 10,000 m² ÷ 1 m².
+Cultural practices | hard | ALL | A maize farm uses 75 cm × 25 cm spacing with one plant per stand. The plant population per hectare is about || 53,333 || 40,000 | 75,000 | 25,000 || 10,000 ÷ (0.75 × 0.25).
+Cultural practices | medium | WN | A major advantage of mulching is that it || reduces evaporation of soil water || increases erosion | encourages weeds | raises soil temperature always || Also suppresses weeds.
+Cultural practices | hard | WN | Removing the flower buds of tobacco to improve leaf quality is || topping || pruning | thinning | staking || Directs food to the leaves.
+Cropping systems | easy | ALL | Growing two or more crops on the same land at the same time is || mixed cropping || monocropping | crop rotation | shifting cultivation || Common in traditional farming.
+Cropping systems | medium | ALL | Growing one crop on a piece of land year after year is || monocropping || mixed cropping | crop rotation | intercropping || Monoculture.
+Cropping systems | medium | ALL | Growing different crops in a planned order on the same land in successive seasons is || crop rotation || mixed cropping | bush fallowing | monocropping || Maintains fertility.
+Cropping systems | medium | ALL | In crop rotation, a legume is included mainly to || add nitrogen to the soil || increase pests | use up all nutrients | shade weeds only || N fixation.
+Cropping systems | hard | ALL | In crop rotation, deep-rooted crops follow shallow-rooted crops to || use nutrients from different soil depths || encourage pests | reduce yield | increase erosion || Better nutrient use.
+Cropping systems | hard | ALL | Growing crops in rows between rows of trees or shrubs that are pruned is || alley cropping || relay cropping | strip cropping | monocropping || Agroforestry practice.
+Cropping systems | medium | WN | A major disadvantage of shifting cultivation is that it || requires a large area of land || builds soil fertility | needs much capital | uses heavy machines || Not suited to high population.
+Cropping systems | hard | WN | Planting a second crop into a standing crop before it is harvested is || relay cropping || sequential cropping | monocropping | alley cropping || Overlap in time.
+Field crops | medium | ALL | The best soil for growing yam is || deep, loamy, well-drained soil || waterlogged clay | rocky soil | saline soil || Tubers need room to expand.
+Field crops | medium | ALL | Rice grown in flooded fields is || swamp (lowland) rice || upland rice | dry rice | hill rice || Paddy.
+Field crops | medium | ALL | Groundnut pods develop || underground from pegs || on top of the plant | from roots | from leaves || Geocarpy.
+Field crops | medium | ALL | The cotton fibre is obtained from the || seed hairs (lint) || stem | leaves | roots || Lint on seeds.
+Field crops | medium | ALL | Sorghum is also called || guinea corn || maize | millet | rice || A cereal grown in the north.
+Field crops | hard | ALL | The poisonous substance in some cassava varieties is || hydrocyanic acid (cyanide) || solanine | nicotine | aflatoxin || Removed by processing.
+Field crops | hard | ALL | Gari is processed from || cassava || yam | maize | cocoyam || Peeling, grating, fermenting, frying.
+Field crops | hard | WN | Maize is ready for harvest as dry grain when the || husks turn brown and dry || tassels appear | silk is fresh | leaves are green || Physiological maturity.
+Tree crops | easy | ALL | Cocoa is grown mainly in || south-western Nigeria || the Sahel | the far north | Lake Chad area || Ondo, Osun, Ogun.
+Tree crops | medium | ALL | The rubber tree yields latex through || tapping || pruning | budding | harvesting fruits || Cutting the bark.
+Tree crops | medium | ALL | Oil palm produces palm oil from the || mesocarp || kernel | shell | leaves || Kernel gives palm kernel oil.
+Tree crops | medium | ALL | Palm kernel oil is obtained from the || kernel || mesocarp | fronds | trunk || The seed inside the shell.
+Tree crops | hard | ALL | Fermentation of cocoa beans is done mainly to || develop flavour and colour || increase weight | kill all seeds for planting | add moisture || Before drying.
+Tree crops | hard | ALL | The botanical name of cocoa is || Theobroma cacao || Elaeis guineensis | Hevea brasiliensis | Cola nitida || Elaeis is oil palm.
+Tree crops | hard | ALL | The botanical name of the rubber tree is || Hevea brasiliensis || Theobroma cacao | Elaeis guineensis | Anacardium occidentale || Anacardium is cashew.
+Tree crops | medium | WN | Cocoa seedlings in the nursery need || shade || full sunlight | waterlogging | no watering || Young cocoa is shade-loving.
+Tree crops | hard | WN | The Tenera oil palm is a cross between || Dura and Pisifera || Dura and Dura | Pisifera and Pisifera | wild palms only || Higher oil yield.
+Vegetables | easy | ALL | Which of these is a leafy vegetable? || Amaranthus || tomato | okra | pepper || Grown for leaves.
+Vegetables | medium | ALL | Tomato is a || fruit vegetable || leafy vegetable | root vegetable | bulb vegetable || Fruit is eaten.
+Vegetables | medium | ALL | Onion is grown for its || bulb || leaf only | root | seed || Modified leaves.
+Vegetables | medium | ALL | The cultivation of vegetables, fruits and flowers is || horticulture || agronomy | silviculture | pomology only || Garden crops.
+Vegetables | hard | ALL | The botanical name of tomato is || Lycopersicon esculentum (Solanum lycopersicum) || Capsicum annuum | Abelmoschus esculentus | Allium cepa || Capsicum is pepper.
+Vegetables | hard | WN | The botanical name of okra is || Abelmoschus esculentus || Allium cepa | Telfairia occidentalis | Celosia argentea || Telfairia is fluted pumpkin.
+Crop protection | easy | ALL | An organism that damages crops is a || pest || weed | fungus only | fertiliser || Insects, rodents, birds.
+Crop protection | medium | ALL | Insects with biting and chewing mouthparts include || grasshoppers || aphids | mealybugs | cotton stainers || They eat leaves.
+Crop protection | medium | ALL | Aphids damage crops by || sucking sap || chewing roots | boring stems | eating seeds || Piercing-sucking mouthparts.
+Crop protection | medium | ALL | The stem borer attacks mainly || maize and sorghum || yam tubers | cocoa pods | cassava roots || Larvae tunnel in stems.
+Crop protection | medium | ALL | The pest that attacks stored grains is the || weevil || stem borer | grasshopper | army worm || Store pest.
+Crop protection | hard | ALL | The capsid (mirid) is a major pest of || cocoa || maize | rice | yam || Sucks sap from pods and shoots.
+Crop protection | hard | ALL | Using natural enemies to control pests is || biological control || chemical control | cultural control | mechanical control || e.g. ladybirds eat aphids.
+Crop protection | hard | ALL | A chemical that kills insects is an || insecticide || herbicide | fungicide | nematicide || Insect killer.
+Crop protection | medium | ALL | A chemical that kills fungi is a || fungicide || herbicide | rodenticide | insecticide || Fungus killer.
+Crop protection | hard | WN | Insecticides absorbed into the plant sap that kill sucking insects are || systemic insecticides || contact insecticides | fumigants | stomach poisons only || They move in the plant.
+Crop protection | hard | WN | Combining several methods to control pests with little harm to the environment is || integrated pest management || chemical control only | monocropping | bush burning || IPM.
+Crop diseases | medium | ALL | Cassava mosaic disease is caused by a || virus || fungus | bacterium | nematode || Spread by whiteflies.
+Crop diseases | medium | ALL | The vector of cassava mosaic disease is the || whitefly || aphid | weevil | grasshopper || Bemisia tabaci.
+Crop diseases | hard | ALL | Black pod disease of cocoa is caused by a || fungus || virus | bacterium | insect || Phytophthora.
+Crop diseases | hard | ALL | Rosette disease of groundnut is transmitted by || aphids || whiteflies | weevils | beetles || A viral disease.
+Crop diseases | hard | ALL | Leaf blight of cassava is caused by a || bacterium || virus | fungus | nematode || Cassava bacterial blight.
+Crop diseases | medium | WN | A typical symptom of a viral disease of plants is || mottling and curling of leaves || white powder on leaves | rotting of pods | wilting only || Mosaic pattern.
+Crop diseases | hard | WN | Smut of maize and sorghum is caused by a || fungus || virus | bacterium | aphid || Black spores.
+Weeds | easy | ALL | A weed is || a plant growing where it is not wanted || any wild animal | a crop pest insect | a fungus || Competes with crops.
+Weeds | medium | ALL | Weeds reduce crop yield mainly by || competing for nutrients, water and light || adding nutrients | fixing nitrogen | improving soil structure || Competition.
+Weeds | medium | ALL | Spear grass is botanically called || Imperata cylindrica || Striga hermonthica | Tridax procumbens | Euphorbia hirta || A troublesome perennial weed.
+Weeds | hard | ALL | Striga is a parasitic weed of || cereals such as maize and sorghum || cocoa | oil palm | yam || Witchweed.
+Weeds | hard | ALL | A herbicide that kills only certain weeds without harming the crop is || selective || non-selective | systemic only | contact only || e.g. 2,4-D on broadleaf weeds.
+Weeds | medium | WN | Weeding with hand hoes is an example of || mechanical (physical) weed control || chemical control | biological control | cultural control only || Manual removal.
+Weeds | hard | WN | Weeds may be beneficial because they || reduce soil erosion by covering the soil || harbour pests | reduce yields | compete for light || Cover and organic matter.
+Harvesting and storage | medium | ALL | Drying grains before storage mainly || reduces moisture to prevent mould and pests || increases weight | improves germination always | adds nutrients || Safe moisture content.
+Harvesting and storage | medium | ALL | Yams are traditionally stored in a || yam barn || silo | rhombus | cold room only || Tied on racks.
+Harvesting and storage | hard | ALL | A large tower used for storing grains is a || silo || barn | crib | rhombus || Bulk storage.
+Harvesting and storage | hard | ALL | Aflatoxin in stored groundnuts is produced by || Aspergillus flavus (a fungus) || weevils | bacteria | rodents || Toxic mould.
+Harvesting and storage | medium | WN | The use of cribs for storing maize allows || air circulation to keep cobs dry || water to enter | pests to multiply | sunlight to germinate seeds || Ventilated store.
+Animal production | easy | ALL | Animals with four-chambered stomachs that chew the cud are || ruminants || monogastrics | poultry | rodents || e.g. cattle, sheep, goats.
+Animal production | easy | ALL | Which of these is a monogastric animal? || pig || cow | sheep | goat || Single stomach.
+Animal production | medium | ALL | The largest compartment of the ruminant stomach is the || rumen || reticulum | omasum | abomasum || Microbial fermentation.
+Animal production | medium | ALL | The "true stomach" of a ruminant is the || abomasum || rumen | reticulum | omasum || Secretes gastric juice.
+Animal production | medium | ALL | A breed of cattle found in northern Nigeria is || White Fulani || Jersey | Friesian | Large White || Indigenous zebu.
+Animal production | medium | ALL | N'Dama cattle are valued because they are || tolerant of trypanosomiasis || very large | high milk producers | hornless || Trypanotolerant.
+Animal production | medium | ALL | The West African Dwarf is a breed of || goat (and sheep) || cattle | pig | poultry || Small ruminant of the south.
+Animal production | medium | ALL | Large White and Landrace are breeds of || pigs || cattle | goats | rabbits || Exotic pig breeds.
+Animal production | hard | ALL | A castrated male cattle is a || steer (bullock) || heifer | bull | calf || Castration improves temperament.
+Animal production | hard | ALL | A young female pig that has not farrowed is a || gilt || sow | boar | barrow || Sow has farrowed.
+Animal production | hard | ALL | The act of giving birth in pigs is || farrowing || kidding | lambing | calving || Goats kid; sheep lamb.
+Animal production | hard | ALL | The gestation period of a cow is about || 9 months (283 days) || 3 months | 5 months | 12 months || Similar to humans.
+Animal production | hard | ALL | The gestation period of a sow is about || 114 days || 21 days | 150 days | 283 days || 3 months, 3 weeks, 3 days.
+Animal production | medium | ALL | Broilers are poultry kept for || meat || eggs | breeding only | feathers || Grow fast.
+Animal production | medium | ALL | Layers are poultry kept mainly for || eggs || meat | manure | feathers || Egg production.
+Animal production | medium | ALL | The system in which poultry are kept in cages is || battery cage system || free range | semi-intensive | deep litter || Intensive system.
+Animal production | hard | ALL | In the deep litter system, the floor is covered with || wood shavings or sawdust || concrete only | wire mesh | sand only || Absorbs droppings.
+Animal production | medium | ALL | Incubation of chicken eggs takes || 21 days || 28 days | 14 days | 35 days || Duck eggs take 28.
+Animal production | hard | ALL | Debeaking in poultry is done to || prevent cannibalism and feather pecking || increase egg size | improve feed taste | prevent diseases || Trimming the beak.
+Animal nutrition | medium | ALL | Feed nutrients needed for growth and repair are || proteins || carbohydrates | fats | water only || Body building.
+Animal nutrition | medium | ALL | Feed that is high in fibre and low in energy is || roughage || concentrate | supplement | premix || e.g. hay, grass.
+Animal nutrition | medium | ALL | Feeds that are high in energy or protein and low in fibre are || concentrates || roughages | silage | pasture || e.g. maize, soybean meal.
+Animal nutrition | hard | ALL | Green forage preserved by fermentation in an airtight pit is || silage || hay | straw | concentrate || Anaerobic fermentation.
+Animal nutrition | hard | ALL | Grass cut and dried for later feeding is || hay || silage | haylage | browse || Conserved forage.
+Animal nutrition | hard | ALL | A deficiency of iron in piglets causes || anaemia || rickets | milk fever | goitre || Iron injections given.
+Animal nutrition | hard | WN | A ration that supplies all nutrients in the right proportions is a || balanced ration || maintenance ration only | roughage | supplement || Meets the animal's needs.
+Animal health | medium | ALL | Newcastle disease affects || poultry || cattle | pigs | goats || Viral disease of birds.
+Animal health | medium | ALL | Trypanosomiasis in cattle is transmitted by || tsetse fly || mosquito | tick | housefly || Sleeping sickness.
+Animal health | hard | ALL | Coccidiosis in poultry is caused by a || protozoan || virus | bacterium | fungus || Eimeria; bloody droppings.
+Animal health | hard | ALL | Rinderpest was a viral disease of || cattle || poultry | rabbits | fish || Now eradicated.
+Animal health | hard | ALL | Ticks are || external parasites || internal parasites | viruses | bacteria || Ectoparasites.
+Animal health | medium | ALL | Tapeworms and liver flukes are || internal parasites (endoparasites) || ectoparasites | viruses | fungi || Live inside the host.
+Animal health | hard | ALL | Drugs used to kill worms in animals are || anthelmintics || antibiotics | vaccines | acaricides || Dewormers.
+Animal health | hard | WN | Chemicals used to control ticks are || acaricides || anthelmintics | herbicides | vaccines || Applied by dipping or spraying.
+Animal health | hard | WN | Isolating newly bought animals before mixing them with the herd is || quarantine || vaccination | culling | dipping || Prevents disease introduction.
+Pasture | medium | ALL | Which of these is a pasture grass? || Panicum maximum (guinea grass) || Centrosema pubescens | Stylosanthes | Imperata || Centrosema and Stylo are legumes.
+Pasture | hard | ALL | Including legumes in pasture improves || the protein content of the forage || fibre only | weed growth | soil erosion || Legumes are rich in protein.
+Pasture | hard | ALL | Allowing too many animals on a pasture leads to || overgrazing || rotational grazing | zero grazing | paddocking || Destroys pasture.
+Pasture | hard | WN | Dividing pasture into paddocks grazed in turns is || rotational grazing || continuous grazing | zero grazing | overgrazing || Allows regrowth.
+Forestry | easy | ALL | The management of forests for timber and other products is || forestry || horticulture | agronomy | fishery || Silviculture.
+Forestry | medium | ALL | Planting trees on land that has never been forested is || afforestation || reforestation | deforestation | regeneration || New forest.
+Forestry | medium | ALL | Replanting trees in an area where forest was removed is || reforestation || afforestation | deforestation | lumbering || Restoring forest.
+Forestry | medium | ALL | An area of forest protected by law is a || forest reserve || game park only | plantation | farmland || Protected forest.
+Forestry | medium | ALL | Iroko and mahogany are || timber trees || fruit trees | oil crops | fibre crops || Hardwoods.
+Forestry | hard | ALL | Growing trees and crops together on the same land is || agroforestry || monocropping | shifting cultivation | afforestation only || e.g. alley cropping, taungya.
+Forestry | hard | ALL | The taungya system involves || farmers growing food crops between young forest trees || burning forests | grazing in reserves | fishing in forests || Agroforestry.
+Forestry | hard | WN | One effect of deforestation is || increased soil erosion || increased rainfall always | more wildlife | better soil structure || Loss of cover.
+Fisheries | easy | ALL | Tilapia and catfish are || fish || crustaceans | molluscs | amphibians || Common farmed fish.
+Fisheries | medium | ALL | The breathing organ of fish is the || gills || lungs | skin only | fins || Extract dissolved oxygen.
+Fisheries | medium | ALL | Fishing in rivers and lakes is || inland fishery || marine fishery | offshore fishery | deep-sea fishery || Freshwater.
+Fisheries | medium | ALL | A fishing gear made of netting that is dragged along the bottom is a || trawl net || cast net | hook and line | fish trap || Used by trawlers.
+Fisheries | hard | ALL | The scientific name of the African catfish is || Clarias gariepinus || Tilapia zillii | Heterotis niloticus | Gymnarchus niloticus || Widely farmed.
+Fisheries | hard | ALL | Fish are preserved by smoking mainly to || remove moisture and add flavour || increase water content | add fat | attract insects || Reduces spoilage.
+Fisheries | hard | WN | Liming of a fish pond is done to || correct acidity of the pond water and soil || kill all fish | increase turbidity | reduce oxygen || Raises pH.
+Fisheries | hard | WN | Applying manure to a fish pond increases the growth of || plankton (fish food) || weeds only | predators | parasites || Natural food.
+Wildlife | medium | ALL | An area where wild animals are protected and can be viewed by tourists is a || game reserve or national park || forest reserve only | ranch | farm settlement || e.g. Yankari.
+Wildlife | medium | ALL | Yankari Game Reserve is in || Bauchi State || Kwara State | Ogun State | Cross River State || North-east Nigeria.
+Wildlife | hard | WN | Domesticating grasscutters for meat is an example of || mini-livestock farming || fish farming | apiculture | sericulture || Micro-livestock.
+Agricultural economics | easy | ALL | The four factors of production are land, labour, capital and || entrepreneur (management) || money | profit | market || Combined to produce.
+Agricultural economics | medium | ALL | The reward for land as a factor of production is || rent || wages | interest | profit || Wages for labour, interest for capital.
+Agricultural economics | medium | ALL | The law that says output per extra unit of input eventually falls is the law of || diminishing returns || demand | supply | comparative cost || Variable proportions.
+Agricultural economics | medium | ALL | Costs that do not change with the level of output are || fixed costs || variable costs | marginal costs | total revenue || e.g. land rent.
+Agricultural economics | medium | ALL | The cost of seeds and fertilisers that rises with output is a || variable cost || fixed cost | sunk cost | overhead only || Varies with production.
+Agricultural economics | hard | ALL | A farmer sold produce for ₦150,000. Total cost was ₦110,000. The profit is || ₦40,000 || ₦260,000 | ₦110,000 | ₦150,000 || Revenue − cost.
+Agricultural economics | hard | ALL | A tractor costing ₦2,000,000 with a scrap value of ₦200,000 lasts 6 years. The annual straight-line depreciation is || ₦300,000 || ₦333,333 | ₦366,667 | ₦200,000 || (2,000,000 − 200,000) ÷ 6.
+Agricultural economics | hard | ALL | A record of all assets and liabilities of a farm at a particular date is a || balance sheet || cash book | inventory only | profit and loss account || Shows net worth.
+Agricultural economics | medium | ALL | A list of all items on a farm and their values is the || farm inventory || farm diary | balance sheet | budget || Stock-taking.
+Agricultural economics | hard | WN | Farm records help the farmer to || know whether the farm is making a profit || avoid paying taxes illegally | increase rainfall | reduce soil pH || Planning and control.
+Agricultural economics | hard | WN | The demand for agricultural products is usually || price inelastic || perfectly elastic | infinitely elastic | always elastic || Food is a necessity.
+Agricultural finance | medium | ALL | Money borrowed by a farmer for production is || agricultural credit || subsidy | tax | grant only || Loan.
+Agricultural finance | medium | ALL | A bank set up to give loans to farmers in Nigeria is the || Bank of Agriculture || Central Bank only | World Bank | First Bank || Formerly NACB.
+Agricultural finance | hard | ALL | Something of value pledged to secure a loan is || collateral || interest | principal | subsidy || Security.
+Agricultural finance | hard | ALL | A thrift and credit cooperative helps farmers by || pooling savings to give members loans || selling land | setting prices nationally | printing money || Mutual help.
+Agricultural finance | hard | WN | An informal source of farm credit is || esusu (rotating savings) || commercial bank | Bank of Agriculture | Central Bank || Traditional savings club.
+Agricultural finance | hard | WN | Agricultural insurance protects farmers against || losses from hazards like floods and pests || high profits | low taxes | good harvests || Risk management.
+Marketing | easy | ALL | Agricultural marketing involves || all activities in moving produce from farm to consumer || only planting | only harvesting | only processing || Includes storage and transport.
+Marketing | medium | ALL | A person who buys from producers and sells to retailers is a || wholesaler || consumer | farmer | extension agent || Middleman.
+Marketing | medium | ALL | The difference between the price the consumer pays and the price the farmer receives is the || marketing margin || profit only | rent | subsidy || Cost of marketing services.
+Marketing | hard | ALL | Marketing boards in Nigeria were established mainly to || stabilise prices of export crops || produce crops | train farmers | give loans only || Abolished in 1986.
+Marketing | hard | WN | Grading of agricultural produce means || sorting produce into classes of quality || weighing only | packaging only | transporting || Uniform quality.
+Marketing | medium | WN | Processing tomatoes into paste adds || form utility || place utility | time utility | possession utility || Changes the form.
+Extension | easy | ALL | Agricultural extension means || teaching farmers new and better farming methods || selling farm produce | buying land | building roads || Education outreach.
+Extension | medium | ALL | An extension worker shows farmers how to do a practice by a || method demonstration || lecture only | radio only | newspaper || Learning by seeing.
+Extension | medium | ALL | A result demonstration shows farmers || the outcome of a new practice compared with the old || how to sharpen a hoe | the history of farming | weather forecasts || Seeing results.
+Extension | hard | ALL | The first set of farmers to adopt a new practice are || innovators || laggards | late majority | early majority || Adoption categories.
+Extension | hard | ALL | Farmers who are the last to adopt new practices are || laggards || innovators | early adopters | early majority || Slowest group.
+Extension | hard | WN | A major problem of agricultural extension in Nigeria is || too few extension workers for many farmers || too many workers | free transport | high literacy || Poor ratio.
+Rural sociology | medium | WN | An association of farmers who work together for common benefit is a || cooperative society || limited company | public corporation | sole proprietorship || Members share benefits.
+Irrigation | easy | ALL | The artificial supply of water to crops is || irrigation || drainage | leaching | mulching || Supplements rainfall.
+Irrigation | medium | ALL | The removal of excess water from the soil is || drainage || irrigation | mulching | capillarity || Prevents waterlogging.
+Irrigation | medium | ALL | Irrigation in which water is sprayed into the air to fall like rain is || sprinkler irrigation || drip irrigation | furrow irrigation | basin irrigation || Overhead.
+Irrigation | hard | ALL | The irrigation method that supplies water slowly to the base of each plant is || drip (trickle) irrigation || flood irrigation | sprinkler irrigation | furrow irrigation || Most water-efficient.
+Irrigation | hard | ALL | Poorly managed irrigation in dry areas can cause || salinisation || leaching only | acidity | erosion control || Salt build-up.
+Irrigation | hard | WN | Water flowing in channels between ridges is || furrow irrigation || sprinkler irrigation | drip irrigation | overhead irrigation || Surface irrigation.
+Soil erosion | easy | ALL | The removal of topsoil by water or wind is || soil erosion || leaching | weathering | deposition || Loss of fertile soil.
+Soil erosion | medium | ALL | The type of erosion that forms deep channels is || gully erosion || sheet erosion | rill erosion | splash erosion || Most severe.
+Soil erosion | medium | ALL | Erosion that removes a thin uniform layer of soil is || sheet erosion || gully erosion | rill erosion | wind erosion only || Hardly noticed.
+Soil erosion | hard | ALL | Ploughing across the slope of a hill to reduce erosion is || contour ploughing || up-and-down ploughing | strip grazing | bush burning || Ridges slow water.
+Soil erosion | hard | ALL | Building step-like platforms on steep slopes is || terracing || ridging | mulching | contouring only || Reduces runoff.
+Soil erosion | hard | ALL | Rows of trees planted to reduce wind speed are || windbreaks (shelterbelts) || terraces | contour ridges | cover crops || Reduce wind erosion.
+Soil erosion | medium | WN | Gully erosion is a serious problem in || south-eastern Nigeria || the Sahel only | Lagos Island | Lake Chad || e.g. Anambra and Imo.
+Ecology | medium | ALL | Bush burning is harmful because it || destroys organic matter and soil organisms || adds humus | increases soil moisture | builds soil structure || Exposes soil.
+Ecology | medium | ALL | The vegetation zone most suitable for cattle rearing in Nigeria is the || Guinea and Sudan savanna || mangrove swamp | rainforest | freshwater swamp || Tsetse-free grassland.
+Ecology | hard | ALL | Cocoa and oil palm grow best in the || rainforest zone || Sahel savanna | Sudan savanna | montane grassland || High rainfall.
+Ecology | hard | WN | The interaction between legumes and Rhizobium bacteria is an example of || mutualism (symbiosis) || parasitism | competition | predation || Both benefit.
+Agricultural biotechnology | medium | ALL | The cross-breeding of two different varieties to combine good qualities is || hybridisation || cloning | mutation | selection only || Hybrid vigour.
+Agricultural biotechnology | hard | ALL | The superior performance of a hybrid over both parents is || hybrid vigour (heterosis) || inbreeding depression | mutation | dormancy || Heterosis.
+Agricultural biotechnology | hard | ALL | Mating closely related animals is || inbreeding || crossbreeding | outbreeding | upgrading || Can cause inbreeding depression.
+Agricultural biotechnology | hard | ALL | Introducing semen into a female's reproductive tract without mating is || artificial insemination || natural mating | embryo transfer | cloning || AI.
+Agricultural biotechnology | hard | WN | Plants whose genes have been changed by genetic engineering are || genetically modified (GM) crops || hybrids only | mutants from radiation only | wild types || e.g. Bt cotton.
+Agricultural biotechnology | hard | WN | Repeatedly mating local females with a superior exotic breed is || upgrading (grading up) || inbreeding | line breeding | cloning || Improves local stock.
+Processing | medium | ALL | Converting raw farm produce into more useful forms is || processing || marketing | harvesting | storage only || e.g. cassava to gari.
+Processing | hard | ALL | Parboiling of rice involves || soaking and steaming paddy before milling || drying only | frying | fermentation || Improves milling and nutrition.
+Processing | hard | WN | Retting is a processing step used for || fibre crops like kenaf and jute || cocoa | oil palm | rice || Rotting to free fibres.

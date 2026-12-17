@@ -1,0 +1,223 @@
+# Mathematics lessons (WAEC/NECO/JAMB syllabus). Format: see tools/build_lessons.py
+
+@ math-01 | Number bases | Number bases | SS1
+= Base ten uses ten digits because we have ten fingers. Any base works the same way: each place is worth the base times the place to its right.
+KEY: To convert TO base ten: multiply each digit by the base raised to its place value and add. To convert FROM base ten: divide repeatedly by the new base and read the remainders from the bottom up.
+PIC: Base two is a row of light switches: 1 = on, 0 = off. The switches are worth 1, 2, 4, 8, 16 … from the right.
+EX: Worked example: base 2 to base 10 || 1011₂ = 1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11₁₀.
+EX: Worked example: base 10 to base 5 || Convert 87 to base 5.\n87 ÷ 5 = 17 r 2\n17 ÷ 5 = 3 r 2\n3 ÷ 5 = 0 r 3\nRead upwards: 87 = 322₅.
+EX: Worked example: find the base || If 23ₓ = 13₁₀, find x.\n2x + 3 = 13 → 2x = 10 → x = 5.
+TEXT: To add or subtract in another base, work column by column; when a column reaches the base, carry 1 (or borrow one "base" instead of ten). A digit can never be equal to or bigger than its base, so 5 cannot appear in base 5.
+TIP: To convert between two non-ten bases, go through base ten.
+TRAP: Read remainders from the LAST to the FIRST, not from top to bottom.
+CHECK: Convert 1101₂ to base ten. || 13 || 11 | 14 | 9 || 8 + 4 + 0 + 1 = 13.
+CHECK: Express 20 in base 3. || 202₃ || 220₃ | 211₃ | 112₃ || 20 = 2×9 + 0×3 + 2.
+CHECK: If 31ₓ = 16₁₀, x is: || 5 || 4 | 6 | 7 || 3x + 1 = 16 → x = 5.
+
+@ math-02 | Indices, logarithms and surds | Indices; Logarithms; Surds | SS1
+= Indices are a short way of writing repeated multiplication. Logarithms are indices turned around: they ask "what power?"
+KEY: Laws of indices: aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) = ⁿ√a; a^(m/n) = (ⁿ√a)ᵐ. Logarithm: if aˣ = N then logₐN = x.
+PIC: log₁₀1000 asks "how many 10s do I multiply to get 1000?" Answer: 3.
+LIST: log(xy) = log x + log y ; log(x/y) = log x − log y ; log xⁿ = n log x ; logₐa = 1 ; logₐ1 = 0 ; change of base: logₐb = log b ÷ log a
+EX: Worked example: indices || Evaluate 27^(2/3).\n27^(1/3) = 3, then 3² = 9.
+EX: Worked example: index equation || Solve 2^(x+1) = 32.\n32 = 2⁵, so x + 1 = 5 → x = 4.
+EX: Worked example: logs || Simplify log₂8 + log₂4 − log₂2.\n= 3 + 2 − 1 = 4.
+TEXT: Surds are roots that cannot be simplified to whole numbers, like √2. Simplify by taking out square factors: √50 = √25 × √2 = 5√2. Rationalise a denominator by multiplying top and bottom by the conjugate: 1/(√3 − 1) × (√3 + 1)/(√3 + 1) = (√3 + 1)/2.
+TIP: Make the bases the same first — almost every index equation becomes easy then.
+TRAP: log(x + y) is NOT log x + log y; and (a + b)² is not a² + b².
+CHECK: Evaluate 16^(−1/2). || 1/4 || 4 | −4 | −8 || 16^(1/2) = 4, so the answer is 1/4.
+CHECK: Simplify log₃27. || 3 || 9 | 1/3 | 27 || 3³ = 27.
+CHECK: Simplify √12 + √27. || 5√3 || √39 | 6√3 | 13√3 || 2√3 + 3√3 = 5√3.
+
+@ math-03 | Fractions, percentages, ratio and commercial arithmetic | Fractions; Percentages; Ratio and proportion; Simple interest; Compound interest; Profit and loss; Depreciation | SS1
+= Most money questions are percentages in disguise: find "one percent" or "one part", then scale it up.
+KEY: Simple interest I = PRT/100. Compound interest amount A = P(1 + R/100)ⁿ. Profit % = (profit ÷ cost price) × 100. Depreciation: value after n years = P(1 − R/100)ⁿ.
+PIC: Compound interest is a snowball rolling downhill: each year's interest also earns interest next year.
+EX: Worked example: simple interest || Find the interest on ₦20,000 at 5% per annum for 3 years.\nI = 20000 × 5 × 3 ÷ 100 = ₦3,000.
+EX: Worked example: compound interest || ₦10,000 at 10% compound interest for 2 years.\nA = 10000 × 1.1² = ₦12,100. Interest = ₦2,100.
+EX: Worked example: sharing in a ratio || Share ₦4,500 between Ada and Bola in the ratio 2 : 3.\nTotal parts = 5; one part = ₦900. Ada = ₦1,800, Bola = ₦2,700.
+EX: Worked example: profit || A trader buys a phone for ₦40,000 and sells it for ₦46,000.\nProfit = ₦6,000. Profit % = 6000/40000 × 100 = 15%.
+TEXT: Percentage change = (change ÷ original) × 100. To increase by 20%, multiply by 1.2; to decrease by 20%, multiply by 0.8. Commission and discount are percentages of the selling price.
+TIP: "Percentage of WHAT?" — profit and loss percent are always on the COST price unless told otherwise.
+TRAP: A 20% rise followed by a 20% fall does not return you to the start: 100 × 1.2 × 0.8 = 96.
+CHECK: The simple interest on ₦5,000 at 4% per annum for 2 years is: || ₦400 || ₦200 | ₦40 | ₦4,000 || 5000 × 4 × 2 ÷ 100.
+CHECK: An article bought for ₦800 was sold for ₦600. The loss percent is: || 25% || 20% | 33⅓% | 75% || 200/800 × 100.
+CHECK: Divide 60 in the ratio 1 : 2 : 3. The largest part is: || 30 || 20 | 10 | 36 || 6 parts; one part = 10.
+
+@ math-04 | Algebraic expressions and linear equations | Algebra; Linear equations; Simultaneous equations; Equations | SS1
+= Algebra uses letters for unknown numbers. An equation is a balance: whatever you do to one side, do to the other.
+KEY: Expand brackets, collect like terms, then isolate the unknown. Simultaneous equations: elimination (make one coefficient equal, then add or subtract) or substitution (make one letter the subject and put it into the other equation).
+PIC: An equation is a market scale: take 3 kg off one side, you must take 3 kg off the other to keep it level.
+EX: Worked example: linear equation || Solve (x − 2)/3 = (x + 1)/4.\nCross-multiply: 4(x − 2) = 3(x + 1) → 4x − 8 = 3x + 3 → x = 11.
+EX: Worked example: simultaneous equations || Solve 2x + y = 7 and x − y = 2.\nAdd: 3x = 9 → x = 3. Then y = 7 − 6 = 1.
+EX: Worked example: change of subject || Make r the subject of V = πr²h.\nr² = V/(πh) → r = √(V/(πh)).
+TEXT: Factorise by taking out common factors (6x + 9 = 3(2x + 3)), by grouping (ax + ay + bx + by = (a + b)(x + y)) or by the difference of two squares: a² − b² = (a − b)(a + b).
+TIP: Check your answer by putting it back into BOTH original equations.
+TRAP: When multiplying or dividing an inequality by a negative number, reverse the sign.
+CHECK: Solve 3x − 5 = 10. || 5 || 3 | 15 | 5/3 || 3x = 15.
+CHECK: If x + y = 10 and x − y = 4, find y. || 3 || 7 | 4 | 6 || 2y = 6.
+CHECK: Factorise x² − 49. || (x − 7)(x + 7) || (x − 7)² | (x + 7)² | x(x − 49) || Difference of two squares.
+
+@ math-05 | Quadratic equations | Quadratic equations; Polynomials | SS2
+= A quadratic has an x² term and usually two answers. Factorise if you can; if not, the formula always works.
+KEY: ax² + bx + c = 0. Formula: x = [−b ± √(b² − 4ac)] / 2a. Sum of roots = −b/a; product of roots = c/a. Discriminant b² − 4ac: > 0 two real roots; = 0 equal roots; < 0 no real roots.
+PIC: Factorising is finding two numbers that "multiply to c and add to b" — like finding two friends whose product and sum you know.
+EX: Worked example: factorising || Solve x² − 5x + 6 = 0.\nNumbers that multiply to 6 and add to −5: −2 and −3.\n(x − 2)(x − 3) = 0 → x = 2 or x = 3.
+EX: Worked example: formula || Solve 2x² + 3x − 2 = 0.\nb² − 4ac = 9 + 16 = 25.\nx = (−3 ± 5)/4 → x = 1/2 or x = −2.
+EX: Worked example: forming the equation || Find the quadratic whose roots are 3 and −4.\nx² − (sum)x + product = x² − (−1)x + (−12) = x² + x − 12 = 0.
+TEXT: Completing the square: x² + 6x = 7 → x² + 6x + 9 = 16 → (x + 3)² = 16 → x + 3 = ±4 → x = 1 or −7. Remainder theorem: when f(x) is divided by (x − a), the remainder is f(a); if f(a) = 0, (x − a) is a factor.
+TIP: Always rearrange to "= 0" before factorising.
+TRAP: From x² = 9, x = 3 OR x = −3 — do not lose the negative root.
+CHECK: The roots of x² − 9x + 20 = 0 are: || 4 and 5 || −4 and −5 | 2 and 10 | 1 and 20 || (x − 4)(x − 5) = 0.
+CHECK: The sum of the roots of 2x² − 8x + 3 = 0 is: || 4 || −4 | 3/2 | 8 || −b/a = 8/2.
+CHECK: For what value of k does x² + 6x + k = 0 have equal roots? || 9 || 6 | 36 | 3 || b² = 4ac → 36 = 4k.
+
+@ math-06 | Variation, sets and logic | Variation; Sets; Inequalities | SS1
+= Variation tells how one quantity changes with another. Sets sort things into groups; a Venn diagram shows the overlaps.
+KEY: Direct: y = kx. Inverse: y = k/x. Joint: y = kxz. Partial: y = a + bx. Find k from the given values first, then use it. Sets: n(A ∪ B) = n(A) + n(B) − n(A ∩ B).
+PIC: Direct variation: more workers' pay, more total money. Inverse variation: more workers, fewer days to finish a job.
+EX: Worked example: inverse variation || y varies inversely as x². When x = 2, y = 9. Find y when x = 3.\ny = k/x² → 9 = k/4 → k = 36. y = 36/9 = 4.
+EX: Worked example: Venn diagram || In a class of 40, 25 study Physics and 20 study Chemistry; 8 study both. How many study neither?\nn(P ∪ C) = 25 + 20 − 8 = 37. Neither = 40 − 37 = 3.
+TEXT: A set with n elements has 2ⁿ subsets. Complement A′ = everything in the universal set that is not in A. Linear inequalities are solved like equations but the sign flips when you multiply or divide by a negative number; graph them by shading the region that satisfies them.
+TIP: In Venn questions, fill in the middle (intersection) FIRST, then work outwards.
+TRAP: "y varies as the square of x" means y = kx², not y = (kx)².
+CHECK: If y varies directly as x and y = 12 when x = 4, find y when x = 7. || 21 || 28 | 3 | 16 || k = 3.
+CHECK: How many subsets has {a, b, c}? || 8 || 6 | 3 | 9 || 2³.
+CHECK: Solve 5 − 2x > 1. || x < 2 || x > 2 | x < −2 | x > −2 || −2x > −4 → x < 2.
+
+@ math-07 | Sequences and series | Sequences | SS2
+= An arithmetic progression adds the same number each time; a geometric progression multiplies by the same number.
+KEY: AP: Tₙ = a + (n − 1)d; Sₙ = n/2[2a + (n − 1)d]. GP: Tₙ = arⁿ⁻¹; Sₙ = a(rⁿ − 1)/(r − 1); sum to infinity (|r| < 1) = a/(1 − r).
+PIC: AP is climbing stairs of equal height; GP is a rumour that doubles every hour.
+EX: Worked example: AP term || Find the 20th term of 3, 7, 11, …\na = 3, d = 4: T₂₀ = 3 + 19 × 4 = 79.
+EX: Worked example: GP sum || Sum of the first 5 terms of 2, 6, 18, …\nS₅ = 2(3⁵ − 1)/(3 − 1) = 2 × 242 / 2 = 242.
+EX: Worked example: sum to infinity || 8 + 4 + 2 + … = 8/(1 − ½) = 16.
+TEXT: Arithmetic mean of a and b = (a + b)/2; geometric mean = √(ab). To find which term equals a value, set Tₙ equal to it and solve for n (n must be a positive whole number).
+TIP: d = second term − first term; r = second term ÷ first term.
+TRAP: The sum to infinity exists only when −1 < r < 1.
+CHECK: The 10th term of 5, 8, 11, … is: || 32 || 35 | 30 | 29 || 5 + 9 × 3.
+CHECK: The common ratio of 81, 27, 9, … is: || 1/3 || 3 | −3 | 1/9 || 27/81.
+CHECK: Find the sum to infinity of 6 + 3 + 1.5 + … || 12 || 9 | 18 | 10.5 || 6/(1 − ½).
+
+@ math-08 | Matrices, determinants and binary operations | Matrices; Binary operations; Modular arithmetic | SS2
+= A matrix is a table of numbers. You multiply rows by columns. The determinant tells whether a 2 × 2 matrix has an inverse.
+KEY: For M = (a b; c d): det M = ad − bc; inverse M⁻¹ = 1/(ad − bc) × (d −b; −c a). A matrix with determinant 0 is singular (no inverse).
+PIC: Matrix multiplication is like totalling a shopping list: (quantities row) × (prices column) = total cost.
+EX: Worked example: determinant || |3 2; 4 5| = 3×5 − 2×4 = 15 − 8 = 7.
+EX: Worked example: multiplication || (1 2; 3 4)(5; 6) = (1×5 + 2×6; 3×5 + 4×6) = (17; 39).
+TEXT: Binary operations: a rule * that combines two numbers, e.g. a * b = a + b + ab. Identity e: a * e = a. Inverse a⁻¹: a * a⁻¹ = e. Check closure, commutativity (a * b = b * a) and associativity. Modular arithmetic: 17 (mod 5) = 2 because 17 = 3 × 5 + 2.
+EX: Worked example: binary operation || a * b = a + b − 3. Find the identity.\na + e − 3 = a → e = 3.
+TIP: For a product AB to exist, the columns of A must equal the rows of B.
+TRAP: Matrix multiplication is not commutative: AB is usually not equal to BA.
+CHECK: Find the determinant of (2 3; 1 4). || 5 || 11 | 8 | −5 || 8 − 3 = 5.
+CHECK: Evaluate 23 (mod 6). || 5 || 3 | 4 | 1 || 23 = 3 × 6 + 5.
+CHECK: If a * b = 2a + b, find 3 * 4. || 10 || 11 | 14 | 7 || 6 + 4.
+
+@ math-09 | Plane geometry: angles, triangles, polygons and circles | Geometry | SS1
+= Geometry is mostly a handful of angle facts used again and again. Learn them as pictures and the proofs follow.
+KEY: Angles on a straight line = 180°; at a point = 360°; vertically opposite angles are equal. Parallel lines: alternate angles equal, corresponding angles equal, co-interior angles add to 180°. Angles in a triangle = 180°; an exterior angle = the sum of the two interior opposite angles.
+PIC: Alternate angles make a "Z"; corresponding angles make an "F"; co-interior angles make a "C" (or "U").
+LIST: Sum of interior angles of an n-sided polygon = (n − 2) × 180° ; Each exterior angle of a regular polygon = 360°/n ; Angle at the centre = twice the angle at the circumference ; Angles in the same segment are equal ; Angle in a semicircle = 90° ; Opposite angles of a cyclic quadrilateral add up to 180° ; A tangent is perpendicular to the radius at the point of contact ; Angle between a tangent and a chord = angle in the alternate segment
+EX: Worked example: polygon || Each interior angle of a regular polygon is 150°. How many sides?\nExterior angle = 180 − 150 = 30°. n = 360/30 = 12 sides.
+EX: Worked example: circle || The angle at the centre of a circle subtended by an arc is 110°. The angle at the circumference on the same arc = 55°.
+TEXT: Congruent triangles: SSS, SAS, ASA, RHS. Similar triangles have equal angles and sides in the same ratio; their areas are in the ratio of the squares of the sides.
+TIP: For polygon questions, use the EXTERIOR angle — it is easier: n = 360 ÷ exterior angle.
+TRAP: Opposite angles of a cyclic quadrilateral are supplementary (180°), not equal.
+CHECK: The sum of the interior angles of a hexagon is: || 720° || 540° | 1080° | 360° || (6 − 2) × 180.
+CHECK: The angle in a semicircle is: || 90° || 180° | 45° | 60° || Thales' theorem.
+CHECK: Each exterior angle of a regular pentagon is: || 72° || 108° | 60° | 36° || 360/5.
+
+@ math-10 | Mensuration: lengths, areas and volumes | Mensuration | SS1
+= Mensuration means measuring. Most questions need one formula, the right units and careful arithmetic.
+KEY: Circle: circumference 2πr, area πr². Arc length = (θ/360) × 2πr; sector area = (θ/360) × πr². Trapezium area = ½(a + b)h. Cylinder: volume πr²h, curved surface 2πrh. Cone: volume ⅓πr²h, curved surface πrl. Sphere: volume ⁴⁄₃πr³, surface 4πr².
+PIC: A cone is one-third of the cylinder that would fit round it; a sphere is two-thirds of the cylinder that would fit round it.
+EX: Worked example: sector || Find the area of a sector of radius 7 cm and angle 72° (π = 22/7).\nArea = 72/360 × 22/7 × 49 = ⅕ × 154 = 30.8 cm².
+EX: Worked example: cylinder || A tank of radius 1.4 m and height 2 m. Volume = 22/7 × 1.96 × 2 = 12.32 m³ = 12,320 litres.
+EX: Worked example: cone from a sector || A sector of angle 216° and radius 10 cm is folded into a cone.\nArc = 216/360 × 2π × 10 = 12π = 2πr → r = 6 cm. Height = √(10² − 6²) = 8 cm.
+TEXT: Total surface area of a closed cylinder = 2πr² + 2πrh. Slant height of a cone l = √(r² + h²). 1 m³ = 1000 litres; 1 litre = 1000 cm³. Area scale factor = (length scale factor)²; volume scale factor = (length scale factor)³.
+TIP: Use π = 22/7 when the radius is a multiple of 7; otherwise use 3.142.
+TRAP: Check units: 1 m² = 10,000 cm², not 100 cm².
+CHECK: The area of a circle of radius 7 cm is (π = 22/7): || 154 cm² || 44 cm² | 22 cm² | 308 cm² || 22/7 × 49.
+CHECK: The volume of a cube of side 3 cm is: || 27 cm³ || 9 cm³ | 18 cm³ | 54 cm³ || 3³.
+CHECK: The volume of a cone of radius 3 cm and height 7 cm is (π = 22/7): || 66 cm³ || 198 cm³ | 22 cm³ | 132 cm³ || ⅓ × 22/7 × 9 × 7.
+
+@ math-11 | Coordinate geometry | Coordinate geometry; Functions | SS2
+= Coordinate geometry turns shapes into algebra. With two points you can find the distance, the midpoint, the gradient and the equation of the line.
+KEY: Gradient m = (y₂ − y₁)/(x₂ − x₁). Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]. Midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2). Line: y = mx + c, or y − y₁ = m(x − x₁). Parallel lines have equal gradients; perpendicular lines have m₁m₂ = −1.
+PIC: Gradient is "rise over run" — how steep a road is: up 3 m for every 4 m forward is a gradient of 3/4.
+EX: Worked example: equation of a line || Through (1, 2) and (3, 8).\nm = (8 − 2)/(3 − 1) = 3. y − 2 = 3(x − 1) → y = 3x − 1.
+EX: Worked example: distance || From (−1, 2) to (2, 6): √(3² + 4²) = 5.
+TEXT: The x-intercept is where y = 0; the y-intercept is c, where x = 0. For a curve such as y = x² − 4, the roots of x² − 4 = 0 are where the graph cuts the x-axis.
+TIP: Perpendicular gradient: flip the fraction and change the sign (2/3 → −3/2).
+TRAP: Keep the order the same on top and bottom: (y₂ − y₁) over (x₂ − x₁).
+CHECK: The gradient of the line joining (2, 3) and (4, 9) is: || 3 || 2 | 6 | 1/3 || 6/2.
+CHECK: The midpoint of (−2, 4) and (6, 0) is: || (2, 2) || (4, 4) | (2, 4) | (8, −4) || ((−2 + 6)/2, (4 + 0)/2).
+CHECK: A line perpendicular to y = 2x + 1 has gradient: || −1/2 || 2 | −2 | 1/2 || m₁m₂ = −1.
+
+@ math-12 | Trigonometry, bearings and heights | Trigonometry; Bearings | SS2
+= In a right-angled triangle the ratios of the sides depend only on the angle. SOH CAH TOA finds any missing side or angle.
+KEY: sin θ = opposite/hypotenuse; cos θ = adjacent/hypotenuse; tan θ = opposite/adjacent. Pythagoras: a² + b² = c². Sine rule: a/sin A = b/sin B; cosine rule: a² = b² + c² − 2bc cos A. Area = ½ab sin C.
+PIC: Angles of elevation are looking UP from the ground to the top of a tree; angles of depression are looking DOWN from a cliff to a boat. Both are measured from the horizontal.
+LIST: sin 30° = ½, cos 30° = √3/2, tan 30° = 1/√3 ; sin 45° = cos 45° = 1/√2, tan 45° = 1 ; sin 60° = √3/2, cos 60° = ½, tan 60° = √3 ; sin²θ + cos²θ = 1
+EX: Worked example: height of a tree || From 20 m away, the angle of elevation of the top of a tree is 30°.\nHeight = 20 tan 30° = 20 × 0.5774 = 11.5 m.
+TEXT: Bearings are measured clockwise from north, written with three digits: 045°, 270°. The back bearing differs by 180°: if B is on a bearing of 060° from A, then A is on a bearing of 240° from B.
+TIP: SOH CAH TOA — "Some Old Horses Can Always Hear Their Owners Approach."
+TRAP: A bearing is ALWAYS three figures and clockwise from north: east is 090°, not 90° or E.
+CHECK: If sin θ = 3/5 and θ is acute, cos θ = || 4/5 || 3/4 | 5/3 | 5/4 || 3-4-5 triangle.
+CHECK: The bearing of due south-west is: || 225° || 135° | 315° | 045° || 180° + 45°.
+CHECK: tan 45° = || 1 || 0 | √3 | 1/√2 || Opposite = adjacent.
+
+@ math-13 | Statistics | Statistics | SS2
+= Statistics summarises a pile of numbers into a few useful ones: an average for the centre and a spread for how scattered they are.
+KEY: Mean = Σfx ÷ Σf. Median = middle value when arranged in order (for n values, the ((n + 1)/2)th). Mode = most frequent. Range = largest − smallest. Variance = Σf(x − x̄)² ÷ Σf; standard deviation = √variance.
+PIC: The mean is sharing the total equally; the median is the person standing in the middle of the line; the mode is the most popular choice.
+EX: Worked example: mean of a frequency table || Scores 1, 2, 3 with frequencies 2, 5, 3.\nΣfx = 2 + 10 + 9 = 21; Σf = 10 → mean = 2.1.
+EX: Worked example: median || 7, 3, 9, 4, 6, 8 → arrange: 3, 4, 6, 7, 8, 9. Median = (6 + 7)/2 = 6.5.
+TEXT: Pie chart: angle of a sector = (frequency ÷ total) × 360°. Histograms have bars with no gaps; for grouped data use class mid-points for the mean. A cumulative frequency curve (ogive) gives the median at the n/2 position and the quartiles at n/4 and 3n/4; interquartile range = Q₃ − Q₁.
+TIP: Always ARRANGE in order before finding the median.
+TRAP: In a pie chart question, do not forget that all the angles must add up to 360°.
+CHECK: Find the mean of 4, 6, 8, 10, 12. || 8 || 6 | 10 | 40 || 40/5.
+CHECK: The mode of 2, 3, 3, 5, 7, 7, 7, 9 is: || 7 || 3 | 5 | 9 || 7 appears three times.
+CHECK: In a pie chart, 15 out of 60 students are shown. The angle is: || 90° || 60° | 45° | 15° || 15/60 × 360.
+
+@ math-14 | Probability, permutations and combinations | Probability; Permutation and combination | SS2
+= Probability measures how likely something is, from 0 (impossible) to 1 (certain). Count the outcomes you want and divide by all the possible outcomes.
+KEY: P(event) = favourable outcomes ÷ total outcomes. P(not A) = 1 − P(A). Mutually exclusive: P(A or B) = P(A) + P(B). Independent: P(A and B) = P(A) × P(B). Permutation (order matters) ⁿPᵣ = n!/(n − r)!; combination (order does not matter) ⁿCᵣ = n!/[r!(n − r)!].
+PIC: "AND means multiply, OR means add."
+EX: Worked example: two dice || P(total of 7) with two dice: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 out of 36 = 1/6.
+EX: Worked example: without replacement || A bag has 3 red and 2 blue balls. Two are picked without replacement. P(both red) = 3/5 × 2/4 = 3/10.
+EX: Worked example: combination || A committee of 3 from 7 people: ⁷C₃ = 7!/(3!4!) = 35 ways.
+TEXT: Number of arrangements of n different objects = n!. With repeated letters divide by the factorials of the repeats: arrangements of "LAGOS" = 5! = 120, but of "ABUJA" = 5!/2! = 60.
+TIP: Ask: "Does the order matter?" Yes → permutation; no → combination.
+TRAP: Without replacement, the total goes down by one for the second pick.
+CHECK: A fair die is thrown. The probability of a number greater than 4 is: || 1/3 || 1/2 | 2/3 | 1/6 || 5 or 6: 2 out of 6.
+CHECK: ⁵C₂ = || 10 || 20 | 5 | 60 || 5!/(2!3!).
+CHECK: Two coins are tossed. P(two heads) = || 1/4 || 1/2 | 3/4 | 1/3 || ½ × ½.
+
+@ math-15 | Calculus: differentiation and integration | Calculus | SS3
+= Differentiation finds the rate of change (the gradient of a curve); integration reverses it and finds areas.
+KEY: If y = axⁿ then dy/dx = naxⁿ⁻¹. ∫axⁿ dx = axⁿ⁺¹/(n + 1) + C (n ≠ −1). At a turning point dy/dx = 0; if d²y/dx² > 0 it is a minimum, if < 0 a maximum.
+PIC: Differentiation is the speedometer (how fast now); integration is the trip meter (how far altogether).
+EX: Worked example: differentiation || y = 3x⁴ − 5x² + 7 → dy/dx = 12x³ − 10x.
+EX: Worked example: turning point || y = x² − 6x + 5. dy/dx = 2x − 6 = 0 → x = 3, y = −4. d²y/dx² = 2 > 0, so (3, −4) is a minimum.
+EX: Worked example: definite integral || ∫₁³ 2x dx = [x²]₁³ = 9 − 1 = 8.
+LIST: d/dx(sin x) = cos x ; d/dx(cos x) = −sin x ; Product rule: d(uv) = u dv + v du ; Chain rule: dy/dx = dy/du × du/dx ; Velocity = ds/dt; acceleration = dv/dt
+TIP: "Multiply by the power, then reduce the power by one."
+TRAP: Never forget + C in an indefinite integral.
+CHECK: Differentiate y = 5x³. || 15x² || 15x³ | 5x² | 3x² || 3 × 5x².
+CHECK: ∫ 6x² dx = || 2x³ + C || 12x + C | 6x³ + C | 3x² + C || 6x³/3.
+CHECK: Find dy/dx of y = 4x − 7. || 4 || −7 | 4x | 0 || The constant disappears.
+
+@ math-16 | Approximation, standard form and number theory | Approximation; Standard form; Number theory; Percentage error; Arithmetic | SS1
+= Big and small numbers are written in standard form; long numbers are rounded to decimal places or significant figures.
+KEY: Standard form: A × 10ⁿ with 1 ≤ A < 10. Significant figures count from the first non-zero digit. Percentage error = (error ÷ actual value) × 100. LCM: smallest common multiple; HCF: largest common factor.
+PIC: Standard form is a number "with its zeros folded up": 4,500,000 = 4.5 × 10⁶.
+EX: Worked example: significant figures || 0.004786 to 2 significant figures = 0.0048.
+EX: Worked example: percentage error || A length of 25 cm is measured as 24 cm. Error = 1 cm; percentage error = 1/25 × 100 = 4%.
+EX: Worked example: HCF and LCM || 12 = 2² × 3; 18 = 2 × 3². HCF = 2 × 3 = 6; LCM = 2² × 3² = 36.
+TEXT: Prime numbers have exactly two factors (2, 3, 5, 7, 11, …); 1 is not prime. Rational numbers can be written as p/q; √2 and π are irrational. Recurring decimal 0.333… = 1/3.
+TIP: The product of two numbers = their HCF × their LCM.
+TRAP: Zeros at the START of a decimal (0.00…) are never significant; zeros between digits always are.
+CHECK: Express 0.00056 in standard form. || 5.6 × 10⁻⁴ || 5.6 × 10⁴ | 56 × 10⁻⁵ | 0.56 × 10⁻³ || Move the point 4 places right.
+CHECK: Round 3.14159 to 3 decimal places. || 3.142 || 3.141 | 3.14 | 3.1416 || The fourth decimal (5) rounds up.
+CHECK: The LCM of 4, 6 and 8 is: || 24 || 48 | 12 | 2 || 2³ × 3.

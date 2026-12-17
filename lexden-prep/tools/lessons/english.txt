@@ -1,0 +1,156 @@
+# English Language lessons (WAEC/NECO/JAMB Use of English). Format: see tools/build_lessons.py
+
+@ eng-01 | Parts of speech and word classes | Parts of speech; Pronouns; Adjective order | SS1
+= Every word in a sentence has a job. Know the job, and you know how the word must behave.
+KEY: Eight parts of speech: noun (name), pronoun (replaces a noun), verb (action or state), adjective (describes a noun), adverb (describes a verb, adjective or adverb), preposition (shows relationship: in, on, at), conjunction (joins: and, but, because), interjection (emotion: Oh! Alas!).
+PIC: A sentence is a football team: the noun is the striker everyone talks about, the verb is the action on the pitch, adjectives and adverbs are the commentators describing it, and conjunctions are the passes that link the players.
+TEXT: The same word can change class with its job: "The RUN was long" (noun); "I RUN daily" (verb). "He came LATE" (adverb); "the LATE king" (adjective). Always ask what the word is doing in THIS sentence.
+LIST: Adjective order (OSASCOMP): Opinion, Size, Age, Shape, Colour, Origin, Material, Purpose — "a beautiful small old round red Nigerian wooden dining table" ; Subject pronouns: I, he, she, we, they ; Object pronouns: me, him, her, us, them ; After a preposition use the OBJECT form: "between you and ME"
+EX: Worked example: pronoun case || "It was ___ who called." Formal English uses the subject form after "be": "It was HE who called."\n"The money was shared between John and ___." After the preposition "between" use the object form: "me".
+TIP: To test a pronoun in a pair, remove the other person: "The teacher praised (Ade and) me" — you would say "praised me", not "praised I".
+TRAP: "Each", "every", "either", "neither", "everyone" are singular: "Everyone has (not have) HIS or HER book."
+CHECK: In "She sings beautifully", "beautifully" is a(n): || adverb || adjective | noun | preposition || It describes how she sings.
+CHECK: Choose the correct option: The prize was shared between Tunde and ___. || me || I | myself | mine || Object form after a preposition.
+CHECK: Choose the correct order: a ___ table. || lovely big old wooden || wooden lovely old big | big lovely wooden old | old wooden big lovely || Opinion, size, age, material.
+
+@ eng-02 | Concord (subject–verb agreement) | Concord; Structure | SS1
+= A singular subject takes a singular verb; a plural subject takes a plural verb. Most exam questions hide the real subject.
+KEY: Find the TRUE subject first, then match the verb. "The box of pencils IS on the table" — the subject is "box", not "pencils".
+PIC: Concord is like matching shoes: one left shoe needs one right shoe. A singular subject wears a singular verb.
+LIST: Either…or / neither…nor: the verb agrees with the NEARER subject ("Neither the teacher nor the students ARE here") ; "As well as", "together with", "along with" do not change the subject ("The man, as well as his sons, IS coming") ; "The number of" is singular; "A number of" is plural ; Collective nouns (team, family, committee) take singular verbs when acting as one unit ; Uncountable nouns are singular: furniture, information, equipment, luggage, advice, news ; "One of the + plural noun + who/that" takes a plural verb: "one of the girls who ARE…" ; Amounts as one unit are singular: "Ten thousand naira IS a lot"
+EX: Worked example || "The quality of the oranges ___ poor." Subject = quality (singular) → "is".\n"Bread and butter ___ my breakfast." One dish → "is".
+TIP: Cross out every phrase that begins with "of", "with", "as well as" and "together with", then read the subject and verb together.
+TRAP: "News" looks plural but is singular: "The news IS good."
+CHECK: Neither the boys nor their father ___ at home. || is || are | were | have been || The verb agrees with "father", the nearer subject.
+CHECK: The number of students in the hall ___ small. || is || are | were | have been || "The number" is singular.
+CHECK: The furniture in these rooms ___ expensive. || is || are | were | have been || "Furniture" is uncountable.
+
+@ eng-03 | Tenses, voice and reported speech | Tenses; Voice; Reported speech; Verbs | SS1
+= Tense tells WHEN; voice tells WHO acts; reported speech moves someone's words one step back in time.
+KEY: Simple present (habit/fact), present continuous (now), present perfect (past action with present result: "I have eaten"), simple past (finished, time stated: "I ate yesterday"), past perfect (the earlier of two past actions: "The train had left before we arrived").
+PIC: Reported speech is a photograph of what was said: once the moment has passed, the tenses move one step into the past.
+LIST: Active → passive: object becomes subject + be + past participle ("The boy broke the glass" → "The glass was broken by the boy") ; Reported speech shifts: is → was, will → would, can → could, have → had, came → had come ; Time words shift: now → then, today → that day, tomorrow → the next day, here → there, this → that ; Conditionals: If + present, will ("If it rains, we will stay"); If + past, would ("If I were rich, I would…"); If + past perfect, would have ("If I had known, I would have come")
+EX: Worked example: reported speech || Direct: Ada said, "I am going to Lagos tomorrow."\nReported: Ada said that she was going to Lagos the next day.
+EX: Worked example: present perfect vs past || "I ___ him yesterday." → "saw" (a past time is stated).\n"I ___ him since Monday." → "have not seen" (since/for link the past to now).
+TIP: "Yesterday, last week, in 2019, ago" → simple past. "Since, for, already, yet, just, ever" → present perfect.
+TRAP: "If I WERE you…" — use "were" for all persons in an imagined condition.
+CHECK: By the time we got to the station, the train ___. || had left || has left | left | was leaving || Past perfect: the earlier of two past actions.
+CHECK: The passive form of "The cat killed the rat" is: || The rat was killed by the cat. || The rat killed the cat. | The cat was killed by the rat. | The rat has killed the cat. || Object becomes subject.
+CHECK: He said, "I will come." Reported: He said that he ___ come. || would || will | shall | can || "Will" shifts to "would".
+
+@ eng-04 | Prepositions, question tags and common structures | Prepositions; Question tags; Clauses; Structure | SS1
+= Many structure questions test fixed patterns. Learn them as chunks, like vocabulary.
+KEY: Question tags: a positive statement takes a negative tag, a negative statement a positive tag, using the same helping verb: "You are coming, AREN'T you?" "She didn't go, DID she?" "I am right, AREN'T I?" "Let's go, SHALL we?" "Nobody came, DID THEY?"
+PIC: A question tag is a mirror: positive in front, negative in the mirror; negative in front, positive in the mirror.
+LIST: Fixed pairs: "No sooner … THAN" ; "Hardly / Scarcely … WHEN" ; "Not only … BUT ALSO" ; "Both … AND", "Either … OR", "Neither … NOR" ; "Prefer something TO something" ; "Look forward TO + -ing" ; "Used to + verb" (past habit) but "be used to + -ing" (accustomed) ; "It's high time + past tense" ("It's high time we LEFT") ; "Would rather + past tense" for another person
+LIST: Prepositions after words: congratulate ON, accuse OF, charge WITH, die OF (illness), interested IN, good AT, different FROM, abide BY, comply WITH, insist ON, independent OF, dependent ON, angry WITH (a person), angry ABOUT (a thing), between (two), among (more than two)
+EX: Worked example || "He has been absent ___ Monday." → since (a point in time).\n"He has been absent ___ three days." → for (a length of time).
+TIP: Say the whole sentence aloud — fixed expressions "sound right" once you have read many of them.
+TRAP: "Discuss", "emphasise", "request" and "resemble" take NO preposition: "We discussed the matter" (not "discussed about").
+CHECK: Everybody came, ___? || didn't they || didn't he | did they | don't they || Positive statement, negative tag; "everybody" takes "they".
+CHECK: She was accused ___ stealing the money. || of || for | with | about || "Accuse of" but "charge with".
+CHECK: It's high time you ___ to bed. || went || go | going | have gone || Past tense after "it's high time".
+
+@ eng-05 | Lexis: synonyms, antonyms and word meaning in context | Vocabulary; Lexis: synonyms; Lexis: antonyms; Spelling | SS1
+= JAMB and WAEC test words in sentences. Read the whole sentence: the context usually gives the meaning away.
+KEY: Synonym = nearest in meaning; antonym = opposite in meaning. The answer must fit the SENTENCE, not just the dictionary.
+PIC: Context is like a crime scene: even if you do not know the word, the clues around it point to the answer.
+LIST: Prefixes: un-, in-, im-, dis-, mis- (not/wrong); pre- (before); post- (after); sub- (under); inter- (between); trans- (across); bene- (good); mal- (bad) ; Suffixes: -less (without), -ful (full of), -ology (study of), -cide (killing), -phobia (fear) ; Roots: "chron" = time (chronic, chronology); "graph" = write; "philo" = love; "vor" = eat (carnivore)
+EX: Worked example: context || "The minister's speech was so VERBOSE that people slept."\nPeople sleeping suggests it was too long → verbose = wordy.
+EX: Worked example: antonym || "Our host was very PARSIMONIOUS." Parsimonious = mean with money. Opposite: generous.
+LIST: Often misspelt: accommodation, embarrass, occurrence, separate, necessary, committee, privilege, definitely, conscience, millennium, recommend, receive, believe, guarantee, rhythm
+TIP: Replace the capitalised word with each option and read the sentence again — the right word keeps the meaning.
+TRAP: Antonym questions often include a SYNONYM among the options to catch hurried readers.
+CHECK: Choose the word nearest in meaning to PROFICIENT: Ada is a proficient typist. || skilful || slow | careless | new || Proficient = highly skilled.
+CHECK: Choose the word opposite in meaning to TIMID: The timid girl hid behind her mother. || bold || shy | quiet | small || Timid = shy; opposite = bold.
+CHECK: Which word is correctly spelt? || accommodation || acommodation | accomodation | acomodation || Double c, double m.
+
+@ eng-06 | Idioms, figures of speech and registers | Idioms; Figures of speech | SS2
+= Idioms mean something different from their words. Figures of speech make language vivid. Registers are the special vocabulary of a field.
+KEY: Idioms must be learned as wholes: "to bury the hatchet" = to make peace; "a white elephant" = a costly but useless project; "to let the cat out of the bag" = to reveal a secret; "to burn the midnight oil" = to study late.
+PIC: An idiom is a coded message: the words are the envelope; the meaning is inside.
+LIST: Simile: comparison with "like" or "as" ("as brave as a lion") ; Metaphor: direct comparison ("He is a lion in battle") ; Personification: human qualities to things ("The wind whispered") ; Hyperbole: deliberate exaggeration ("I have told you a million times") ; Oxymoron: opposites together ("bitter sweet", "open secret") ; Euphemism: a mild word for something unpleasant ("passed on" for died) ; Irony: saying the opposite of what is meant ; Alliteration: repeated first consonant ("Peter Piper picked") ; Onomatopoeia: words that sound like their meaning ("buzz", "bang") ; Apostrophe: addressing an absent person or thing ("O Death, where is thy sting?")
+TEXT: Registers: medicine (diagnosis, prescription, ward, theatre, surgeon); law (plaintiff, defendant, verdict, adjourn, bail, affidavit); banking (overdraft, collateral, interest, teller, cheque); journalism (editor, headline, columnist, scoop); agriculture (harvest, fallow, fertiliser, tractor); sports (referee, penalty, offside, tournament).
+EX: Worked example || "The new stadium has become a white elephant." It cost a lot but is not useful.
+TIP: For idiom questions, picture the literal meaning, then ask what that picture would mean in real life.
+TRAP: A simile MUST use "like" or "as"; without them it is a metaphor.
+CHECK: "The classroom was a zoo" is an example of: || metaphor || simile | personification | hyperbole || A direct comparison without "like" or "as".
+CHECK: To "take something with a pinch of salt" means to: || not fully believe it || add salt to food | accept it completely | forget it || Treat it with doubt.
+CHECK: Which of these words belongs to the register of law? || plaintiff || ward | overdraft | offside || The plaintiff brings a case to court.
+
+@ eng-07 | Oral English: vowels and consonants | Oral English; Oral English: vowels; Oral English: consonants; Oral English: rhymes | SS1
+= English spelling does not show sounds clearly, so we use sound symbols. The exams test whether you can hear the sound, not see the letter.
+KEY: English has 12 pure vowels (monophthongs), 8 diphthongs (gliding vowels) and 24 consonant sounds. Letters and sounds are different: "c" in "cat" is /k/ but in "city" is /s/.
+LIST: Short vowels: /ɪ/ sit, /e/ bed, /æ/ cat, /ʌ/ cup, /ɒ/ pot, /ʊ/ book, /ə/ about ; Long vowels: /iː/ seat, /ɑː/ car, /ɔː/ door, /uː/ food, /ɜː/ bird ; Diphthongs: /eɪ/ day, /aɪ/ my, /ɔɪ/ boy, /əʊ/ go, /aʊ/ now, /ɪə/ here, /eə/ hair, /ʊə/ poor
+LIST: Tricky consonants: /θ/ thin, thank (voiceless) ; /ð/ this, mother (voiced) ; /ʃ/ ship, machine, nation ; /ʒ/ measure, pleasure, vision ; /tʃ/ church, nature ; /dʒ/ judge, giant ; /ŋ/ sing, think ; Silent letters: k in knife, b in debt and climb, w in write, h in honour, p in psalm, t in listen, l in calm
+PIC: Do the "hand test": put your fingers on your throat. /ð/ in "this" buzzes (voiced); /θ/ in "thin" does not (voiceless).
+EX: Worked example || Which word has the same vowel as "cup"? Options: put, blood, cool, cot.\n"blood" is /ʌ/ — the same as "cup". "put" is /ʊ/.
+TEXT: The -ed ending has three sounds: /t/ after voiceless sounds (walked, kissed), /d/ after voiced sounds (played, begged), /ɪd/ after t or d (wanted, needed). The -s ending: /s/ (cats), /z/ (dogs), /ɪz/ (horses).
+TIP: Ignore the spelling — say each word aloud slowly and listen.
+TRAP: "ough" has many sounds: through /uː/, though /əʊ/, tough /ʌ/, cough /ɒ/, bough /aʊ/.
+CHECK: Which word has the same vowel sound as "food"? || shoe || good | foot | flood || /uː/ in both.
+CHECK: The "-ed" in "wanted" is pronounced: || /ɪd/ || /t/ | /d/ | /ed/ || After t or d.
+CHECK: In which word is the letter "h" silent? || honest || house | hotel | behind || "Honest" starts with a vowel sound.
+
+@ eng-08 | Oral English: stress and intonation | Oral English: stress; Oral English: emphatic stress | SS2
+= In each English word one syllable is louder and longer — that is stress. In a sentence, the word you stress changes the meaning.
+KEY: Word stress: most two-syllable NOUNS and ADJECTIVES are stressed on the first syllable (TAble, HAPpy); most two-syllable VERBS on the second (beGIN, reLAX). Words ending in -tion, -sion, -ic, -ical, -ity are stressed on the syllable just before the ending (eduCAtion, ecoNOmic, abiLIty).
+PIC: Stress is like the drum beat in a song: one beat in each word is louder than the rest.
+LIST: Same word, different stress: REcord (noun) / reCORD (verb) ; PREsent / preSENT ; OBject / obJECT ; CONduct / conDUCT ; Emphatic stress: the stressed word answers the hidden question ; "MY brother bought the car" → Did YOUR brother buy it? ; "My brother BOUGHT the car" → Did he STEAL it? ; "My brother bought the CAR" → Did he buy a BIKE?
+TEXT: Intonation: a falling tune for statements, commands and wh-questions ("Where are you going?"); a rising tune for yes/no questions ("Are you coming?") and for uncertainty.
+EX: Worked example: emphatic stress || "The PRINCIPAL punished the boys." Which question does it answer?\nWho punished the boys? / Did the TEACHER punish the boys? — the stressed word corrects WHO did it.
+TIP: For emphatic stress, the stressed word is the one being CORRECTED in the question.
+TRAP: Compound nouns are usually stressed on the first part (BLACKboard = the board in class), but adjective + noun is stressed on the noun (a black BOARD = any board that is black).
+CHECK: Which word is stressed on the second syllable? || decide || colour | window | happy || Verbs of two syllables are usually stressed on the second.
+CHECK: "Ada came by BUS." The question answered is: || Did Ada come by car? || Who came by bus? | Did Ada walk to the bus? | When did Ada come? || The stressed word "bus" corrects the means of travel.
+CHECK: In "photography", the stressed syllable is: || -tog- || pho- | -ra- | -phy || phoTOgraphy.
+
+@ eng-09 | Comprehension skills | Comprehension | SS2
+= Comprehension questions test whether you understood the passage, not your general knowledge. The answer is always in the passage.
+KEY: Read the questions first, then the passage. Mark where each answer lies. Answer in your own words unless asked to quote, and keep tenses consistent with the question.
+PIC: Comprehension is a treasure hunt where the map (questions) comes before the journey (passage).
+LIST: Literal questions: the answer is stated — find the line ; Inferential questions ("What can you infer…?", "suggests that") — read between the lines ; Vocabulary in context: replace the word with one that fits the SAME grammar (noun for noun, verb for verb, same tense) ; Grammatical name and function: e.g. "that he was late" — noun clause, object of the verb "knew" ; Figure of speech in the passage — name it and explain it
+TEXT: Grammatical function examples: "Whatever you do" — noun clause, subject; "who came late" — adjective clause qualifying "the boy"; "because it rained" — adverbial clause of reason, modifying "stayed"; "to win" — infinitive phrase, object of "wants".
+EX: Worked example: replacing a word || "The villagers were APPREHENSIVE about the flood." A word that fits: worried (adjective for adjective).
+TIP: Do not lift whole sentences unless asked. Examiners reward short, precise answers.
+TRAP: When asked for ONE word, give ONE word. Extra words can cost the mark.
+CHECK: A word that replaces another in a comprehension must be: || the same part of speech and tense || a longer word | a synonym from the dictionary only | a figure of speech || It must fit the sentence exactly.
+CHECK: The clause "who sold the car" in "The man who sold the car has left" is a(n): || adjectival clause || noun clause | adverbial clause | main clause || It describes "the man".
+CHECK: The best first step in a comprehension test is to: || read the questions, then the passage || answer from memory | write a summary | copy the passage || You then read with a purpose.
+
+@ eng-10 | Summary writing | Comprehension; Summary | SS2
+= A summary keeps only the main points, written as short, complete sentences in your own words, numbered as the question asks.
+KEY: WAEC summary: read the question to see exactly what is wanted ("In SIX sentences, one for each point, summarise the effects of…"), find one main point per paragraph or idea, write each point as ONE complete sentence, and do not add examples, illustrations or your own opinions.
+PIC: Summarising is like boiling soup down to a cube: the flavour stays, the water goes.
+LIST: Steps: read the passage twice ; underline the points that answer the question only ; ignore examples, figures, repetitions and illustrations ; turn each point into one short sentence with a subject and a verb ; check the number of sentences asked for ; do not copy long chunks of the passage
+EX: Worked example || Passage sentence: "Because many young people now spend most of their nights glued to social media, scrolling endlessly until the early hours, their performance in class has fallen sharply."\nSummary point: Excessive use of social media makes students perform poorly in school.
+TIP: Each point should answer the question on its own — read it with "One effect is that…" in front.
+TRAP: A summary point written as a phrase ("Poor performance in school") is NOT a sentence and can lose marks.
+CHECK: A good summary sentence should: || state one main point in your own words || include examples from the passage | give your own opinion | be a phrase without a verb || Keep only the main idea.
+CHECK: Which of these should be left out of a summary? || illustrations and examples || main points | key ideas | the answer to the question || They are details, not points.
+CHECK: If you are asked for "four sentences, one for each point", you should write: || four complete sentences || one long sentence | four phrases | a paragraph of any length || Follow the instruction exactly.
+
+@ eng-11 | Letter writing: formal and informal | Essay writing | SS2
+= Letters are the most common WAEC essay. Half the battle is the correct format; the rest is clear, relevant content.
+KEY: Informal letter (to a friend or relation): your address and date at the top right; salutation "Dear Tola,"; friendly opening; body; "Yours sincerely," or "Your friend," + first name only; no title.
+LIST: Formal letter (to an official): writer's address and date (top right) ; recipient's title and address (left, below) ; salutation "Dear Sir," or "Dear Madam," ; a TITLE in capitals or underlined, e.g. "APPEAL FOR A NEW BOREHOLE IN OUR COMMUNITY" ; body in clear paragraphs: purpose, details, request ; "Yours faithfully," + signature + full name ; Semi-formal (to a known person in authority, e.g. your principal by name): "Dear Mrs Okafor," and "Yours sincerely," + full name
+PIC: The format is the uniform of the letter: even a brilliant student is sent back if the uniform is wrong.
+TEXT: WAEC marks essays on Content (10), Organisation (10), Expression (20) and Mechanical Accuracy (10). Content: relevant and well-developed points. Organisation: correct format, paragraphs, introduction and conclusion. Expression: varied vocabulary and sentences, suitable tone. Mechanical accuracy: grammar, spelling and punctuation (marks are deducted for each error).
+EX: Worked example: opening a formal letter || "Dear Sir,\nREQUEST FOR THE REPAIR OF THE ROAD TO OUR SCHOOL\nI write on behalf of the students of Unity Secondary School to draw your attention to the poor state of …"
+TIP: Plan for five minutes: list four or five points, one per paragraph, before you start writing.
+TRAP: Never write "Yours faithfully" with "Dear Tola", and never start a formal letter with "How are you?"
+CHECK: The correct subscription for a letter to a commissioner is: || Yours faithfully, || Yours sincerely, | Your friend, | Yours lovingly, || Formal letters to unnamed officials end with "Yours faithfully".
+CHECK: Which letter needs a title (heading)? || formal letter || informal letter | letter to a cousin | none || Formal letters carry a heading stating their purpose.
+CHECK: In WAEC essay marking, the largest share of marks is for: || expression || content | organisation | mechanical accuracy || Expression carries 20 of the 50 marks.
+
+@ eng-12 | Essays, articles and speeches | Essay writing | SS3
+= Different essay types need different shapes: tell a story, describe, argue, or speak to an audience.
+KEY: Narrative: tell events in order, with a clear beginning, climax and end. Descriptive: paint a picture with the five senses. Argumentative/debate: take a side and give reasons. Expository: explain how or why. Article: a headline and the writer's name, written for readers of a newspaper or magazine. Speech: address the audience ("The Principal, teachers and fellow students…"), and end with "Thank you for listening."
+PIC: Each essay type is a different vehicle: a narrative is a bus ride from stop to stop, a descriptive essay is a camera, an argument is a lawyer in court.
+LIST: Debate opening: "Mr Chairman, panel of judges, … I am here to support the motion that…" ; Article heading: title, then "By Chidi Okeke" ; Paragraph plan: introduction, 3–4 body paragraphs (one point each), conclusion ; Linking words: firstly, furthermore, moreover, however, on the other hand, consequently, in conclusion
+EX: Worked example: argumentative paragraph || Point: Social media helps students learn.\nExplanation: Study groups share notes and past questions instantly.\nExample: My class WhatsApp group solved a hard physics question within minutes.\nLink: Clearly, social media can be a powerful learning tool.
+TIP: PEEL each paragraph: Point, Explain, Example, Link.
+TRAP: Write within the word limit (usually 450 words for WAEC) and stay on the topic asked, not one you prepared.
+CHECK: A speech should begin with: || recognition of the audience || a title and the writer's name | "Dear Sir" | the date || e.g. "The Chairman, distinguished guests…".
+CHECK: An article for a newspaper should have: || a headline and the writer's name || a salutation | "Yours faithfully" | an address || Articles are not letters.
+CHECK: An essay that takes a side and gives reasons is: || argumentative || narrative | descriptive | expository only || It tries to persuade.

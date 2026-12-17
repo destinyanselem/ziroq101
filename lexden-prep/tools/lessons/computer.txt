@@ -1,0 +1,159 @@
+# Computer Studies lessons (WAEC/NECO/JAMB syllabus, with data processing topics). Format: see tools/build_lessons.py
+
+@ cmp-01 | History and classification of computers | History of computers; Classification of computers | SS1
+= Computers grew from counting tools to the smartphone in your pocket. They are classified by size, purpose and the kind of data they handle.
+KEY: A computer is an electronic device that accepts data (input), processes it under the control of instructions (a program), stores it, and gives out information (output). Data = raw facts; information = processed, meaningful data.
+PIC: A computer is like a kitchen: raw ingredients (data) go in, the cook follows a recipe (program), and a meal (information) comes out.
+LIST: Early devices: abacus (counting beads) ; Napier's bones (John Napier, multiplication) ; slide rule (William Oughtred) ; Pascaline (Blaise Pascal, adding machine) ; Leibniz's stepped reckoner ; Jacquard loom (punched cards) ; Charles Babbage — analytical engine ("father of the computer") ; Ada Lovelace — first programmer ; Herman Hollerith — punched-card tabulator (later IBM)
+LIST: Generations: 1st (1940s–50s) vacuum tubes, e.g. ENIAC, UNIVAC ; 2nd (late 1950s–60s) transistors ; 3rd (1960s–70s) integrated circuits (ICs) ; 4th (1970s–now) microprocessors (very large scale integration) ; 5th (now and future) artificial intelligence, parallel processing
+TEXT: Classification by size: supercomputer (fastest — weather forecasting), mainframe (large organisations — banks), minicomputer, microcomputer (personal computers: desktops, laptops, tablets, smartphones). By type of data: analog (continuous quantities, e.g. thermometer, speedometer), digital (discrete values, 0 and 1), hybrid (both — e.g. hospital ICU monitors). By purpose: general-purpose and special-purpose.
+TIP: Generations in one line: "Tubes, Transistors, ICs, Microprocessors, AI".
+TRAP: Charles Babbage designed the analytical engine; he did NOT build the first electronic computer (ENIAC, 1946).
+CHECK: The father of the computer is: || Charles Babbage || Blaise Pascal | John Napier | Herman Hollerith || He designed the analytical engine.
+CHECK: Second-generation computers used: || transistors || vacuum tubes | integrated circuits | microprocessors || Transistors replaced valves.
+CHECK: A computer that works on continuous quantities is: || analog || digital | hybrid | micro || e.g. a speedometer.
+
+@ cmp-02 | Computer hardware: input, output and the system unit | Input devices; Output devices; Hardware | SS1
+= Hardware is every part of a computer you can touch. It is organised into input, processing, storage and output.
+KEY: Input devices put data in: keyboard, mouse, scanner, microphone, webcam, joystick, light pen, barcode reader, OMR (optical mark reader — for JAMB/WAEC answer sheets), OCR, MICR (magnetic ink character reader — bank cheques), touch screen. Output devices give results: monitor (VDU), printer, speaker, plotter, projector.
+PIC: The system unit is the body, the CPU is the brain, input devices are the eyes and ears, output devices are the mouth and hands.
+LIST: Printers: impact (dot-matrix, line, daisy wheel — strike the paper, noisy) ; non-impact (laser, inkjet, thermal — quiet, better quality) ; Plotter: large drawings (maps, building plans) ; Monitors: CRT (old), LCD, LED ; Softcopy = output on screen; hardcopy = printed output
+TEXT: Inside the system unit: motherboard (main circuit board), CPU (processor), RAM, power supply unit, hard disk, expansion slots, ports (USB, HDMI, VGA, audio). A touch screen is both an input and output device.
+TIP: "OMR = Marks (shaded answer sheets); OCR = Characters (printed text); MICR = Magnetic ink (cheques)."
+TRAP: A modem and a touch screen are BOTH input and output devices.
+CHECK: The device used to mark shaded answer sheets in examinations is the: || optical mark reader || optical character reader | MICR | barcode reader || OMR.
+CHECK: Which of these is an output device? || plotter || scanner | keyboard | joystick || It draws on paper.
+CHECK: The main circuit board of a computer is the: || motherboard || hard disk | RAM | power supply || All parts connect to it.
+
+@ cmp-03 | The CPU and memory | Central processing unit; Memory; Storage devices | SS1
+= The CPU does the thinking; memory holds what it is working on; storage keeps things for later.
+KEY: The CPU has three parts: the Control Unit (CU — directs and coordinates operations), the Arithmetic and Logic Unit (ALU — calculations and comparisons), and registers (very fast, small stores). CPU speed is measured in hertz (GHz).
+PIC: The CPU is a chef: the control unit is the head chef giving orders, the ALU is the knife and stove doing the work, registers are the chef's hands holding what is being used right now.
+LIST: Primary memory: RAM — read/write, volatile (loses data when power goes off) ; ROM — read-only, non-volatile, holds start-up instructions (BIOS) ; Types of ROM: PROM, EPROM (erased with ultraviolet light), EEPROM (erased electrically) ; Cache memory: very fast memory between CPU and RAM
+LIST: Secondary storage (non-volatile): hard disk drive (magnetic) ; solid-state drive (flash) ; flash drive ; optical discs (CD, DVD, Blu-ray) ; magnetic tape (sequential access, for backup) ; memory card ; cloud storage
+TEXT: Units: bit (0 or 1) → nibble (4 bits) → byte (8 bits) → kilobyte (1024 bytes) → megabyte (1024 KB) → gigabyte → terabyte. A character usually takes one byte.
+EX: Worked example: storage units || How many bits are in 2 KB?\n2 × 1024 bytes × 8 bits = 16,384 bits.
+TIP: RAM = "Random And Removable when power goes" (volatile).
+TRAP: Magnetic tape uses SEQUENTIAL access; disks use DIRECT (random) access.
+CHECK: The part of the CPU that performs calculations is the: || ALU || control unit | register | RAM || Arithmetic and Logic Unit.
+CHECK: Which memory loses its content when power is switched off? || RAM || ROM | hard disk | flash drive || RAM is volatile.
+CHECK: One byte is equal to: || 8 bits || 4 bits | 16 bits | 1024 bits || A nibble is 4 bits.
+
+@ cmp-04 | Number systems and data representation | Number systems; Data representation | SS1
+= Computers store everything as 0s and 1s. Binary, octal and hexadecimal are shorter ways of writing those patterns.
+KEY: Binary (base 2: 0, 1), octal (base 8: 0–7), decimal (base 10), hexadecimal (base 16: 0–9, A=10, B=11, C=12, D=13, E=14, F=15). Each octal digit = 3 bits; each hex digit = 4 bits.
+PIC: Hexadecimal is shorthand: instead of writing 1111 1010, write FA — like writing "Lagos" instead of a full address.
+EX: Worked example: binary to decimal || 110101₂ = 32 + 16 + 4 + 1 = 53.
+EX: Worked example: binary to hexadecimal || 1011 0110₂ → 1011 = B, 0110 = 6 → B6₁₆.
+EX: Worked example: binary addition || 1011 + 0110 = 10001 (11 + 6 = 17).
+TEXT: Character codes: ASCII (7 or 8 bits, e.g. 'A' = 65), EBCDIC (IBM), Unicode (all world languages). Negative numbers use sign bit, one's complement or two's complement. BCD (binary-coded decimal) stores each decimal digit in 4 bits.
+TIP: For binary place values, remember the doubling row: 128, 64, 32, 16, 8, 4, 2, 1.
+TRAP: In hexadecimal, F means 15, not 16; "10₁₆" means 16.
+CHECK: Convert 1010₂ to decimal. || 10 || 12 | 8 | 5 || 8 + 2.
+CHECK: The hexadecimal digit for 12 is: || C || B | D | 12 || A = 10, B = 11, C = 12.
+CHECK: The code that represents 'A' as 65 is: || ASCII || BCD | EBCDIC only | Morse || American Standard Code for Information Interchange.
+
+@ cmp-05 | Software and operating systems | Software; Operating systems | SS1
+= Software is the set of instructions that tells hardware what to do. The operating system is the manager that runs everything else.
+KEY: System software runs the computer: operating systems, utility programs (antivirus, disk defragmenter, file compression), and language translators. Application software does users' tasks: word processors, spreadsheets, databases, graphics, games — packaged (off-the-shelf) or custom-made.
+PIC: The operating system is the hotel manager: it gives each guest (program) a room (memory), controls the lifts (devices), and keeps records (files).
+LIST: Functions of an OS: manages memory ; manages the processor and tasks ; manages files and folders ; controls input/output devices ; provides a user interface (GUI or command line) ; security (passwords) ; Examples: Windows, macOS, Linux, Android, iOS, MS-DOS (command line) ; Types: single-user, multi-user, multitasking, real-time, batch, time-sharing
+TEXT: Language translators: compiler (translates the whole program at once into machine code, then runs — fast), interpreter (translates and runs one line at a time — easy to debug), assembler (translates assembly language to machine code).
+TEXT: Levels of language: machine language (0s and 1s — 1st generation), assembly language (mnemonics such as ADD, MOV — 2nd), high-level languages (English-like: BASIC, Pascal, C, Java, Python, COBOL, FORTRAN — 3rd), 4GL (SQL), 5GL (AI — Prolog).
+TIP: Compiler = translate a whole book then publish; interpreter = a live translator, sentence by sentence.
+TRAP: An antivirus is SYSTEM (utility) software, not application software.
+CHECK: Which of these is an operating system? || Linux || Microsoft Word | Excel | CorelDRAW || Word, Excel and CorelDRAW are applications.
+CHECK: A program that translates a high-level program line by line is a(n): || interpreter || compiler | assembler | loader || It runs each line after translating it.
+CHECK: The language that uses only 0s and 1s is: || machine language || assembly language | BASIC | Python || The CPU understands it directly.
+
+@ cmp-06 | Algorithms, flowcharts and programming | Algorithms; Flowcharts; Programming | SS2
+= Programming is writing exact step-by-step instructions. Plan with an algorithm or flowchart first, then code.
+KEY: An algorithm is a finite, ordered set of clear steps that solves a problem. A flowchart draws the algorithm with standard symbols. Pseudocode writes it in structured English-like statements.
+PIC: An algorithm is a recipe: exact quantities, exact order, and it must end.
+LIST: Flowchart symbols: oval (terminal) — start/stop ; parallelogram — input/output ; rectangle — process ; diamond — decision ; arrow — flow line ; small circle — connector ; Program structures: sequence ; selection (IF…THEN…ELSE) ; iteration/loops (FOR, WHILE, REPEAT…UNTIL)
+EX: Worked example: algorithm || Find the average of three numbers:\n1. Start\n2. Input A, B, C\n3. Sum = A + B + C\n4. Average = Sum / 3\n5. Print Average\n6. Stop
+EX: Worked example: BASIC || 10 INPUT A, B\n20 LET S = A + B\n30 PRINT S\n40 END\nThis reads two numbers and prints their sum.
+TEXT: Program development cycle: problem definition → analysis → design (algorithm/flowchart) → coding → testing and debugging → documentation → maintenance. Errors: syntax errors (breaking language rules — caught by the translator), logic errors (wrong result), run-time errors (e.g. division by zero).
+TEXT: BASIC (Beginners' All-purpose Symbolic Instruction Code) keywords: REM (remark/comment), LET (assignment), INPUT, PRINT, IF…THEN, GOTO, FOR…NEXT, READ…DATA, END. Arithmetic operators: ^ (power), * /, + −.
+TIP: A decision (diamond) always has TWO exits: Yes and No.
+TRAP: A program can compile with no syntax errors and still give a wrong answer — that is a LOGIC error.
+CHECK: The flowchart symbol for a decision is a: || diamond || rectangle | oval | parallelogram || It has Yes/No exits.
+CHECK: An error caused by breaking the rules of a programming language is a: || syntax error || logic error | run-time error | hardware error || e.g. misspelt keyword.
+CHECK: In BASIC, the statement used for comments is: || REM || LET | PRINT | GOTO || REMark.
+
+@ cmp-07 | Logic gates and Boolean algebra | Logic gates | SS2
+= Inside the CPU, tiny switches called logic gates make decisions with 0s and 1s.
+KEY: AND: output 1 only if ALL inputs are 1. OR: output 1 if ANY input is 1. NOT: reverses the input. NAND = NOT AND; NOR = NOT OR; XOR: output 1 if the inputs are DIFFERENT.
+PIC: AND is a door with two locks — both keys needed. OR is a room with two doors — either one lets you in.
+LIST: AND truth table: 0 0 → 0 ; 0 1 → 0 ; 1 0 → 0 ; 1 1 → 1 ; OR: 0 0 → 0 ; 0 1 → 1 ; 1 0 → 1 ; 1 1 → 1 ; NOT: 0 → 1 ; 1 → 0 ; XOR: 0 0 → 0 ; 0 1 → 1 ; 1 0 → 1 ; 1 1 → 0
+TEXT: Boolean notation: A·B (AND), A + B (OR), Ā (NOT A). NAND and NOR are called universal gates because any other gate can be built from them. A truth table for n inputs has 2ⁿ rows.
+EX: Worked example || Find the output of NOT(A AND B) when A = 1, B = 1.\nA AND B = 1 → NOT 1 = 0.
+TIP: NAND output is 0 only when all inputs are 1.
+TRAP: In Boolean algebra, 1 + 1 = 1 (OR), not 2.
+CHECK: The output of an AND gate with inputs 1 and 0 is: || 0 || 1 | 2 | 10 || Both inputs must be 1.
+CHECK: Which gate gives an output of 1 only when the inputs are different? || XOR || AND | NOR | NAND || Exclusive OR.
+CHECK: How many rows are in a truth table for 3 inputs? || 8 || 6 | 3 | 9 || 2³.
+
+@ cmp-08 | Word processing, spreadsheets and presentations | Application packages; Word processing; Spreadsheets | SS2
+= Application packages turn a computer into a typewriter, calculator, filing cabinet or slide projector.
+KEY: Word processors (Microsoft Word, LibreOffice Writer, Google Docs) create and format documents. Spreadsheets (Excel, Calc) arrange data in rows and columns and calculate with formulas. Presentation packages (PowerPoint) make slides.
+PIC: A spreadsheet is a giant exercise book of boxes where each box can do its own arithmetic.
+LIST: Word processing terms: font, bold/italic/underline, alignment (left, centre, right, justify), margins, header and footer, cut/copy/paste, find and replace, spell check, mail merge (one letter, many addresses), word wrap ; Shortcuts: Ctrl+C copy, Ctrl+V paste, Ctrl+X cut, Ctrl+Z undo, Ctrl+S save, Ctrl+P print, Ctrl+B bold
+LIST: Spreadsheet terms: cell (e.g. B3 — column B, row 3) ; range (A1:A10) ; formula always starts with = ; functions: =SUM(A1:A5), =AVERAGE(), =MAX(), =MIN(), =COUNT(), =IF() ; relative reference (A1) changes when copied; absolute reference ($A$1) does not ; charts: bar, pie, line
+EX: Worked example: formula || Cells B2:B6 hold five scores. Average: =AVERAGE(B2:B6). Total: =SUM(B2:B6).
+TIP: Spreadsheet formulas MUST begin with "=" or the cell shows text.
+TRAP: A cell address is column LETTER then row NUMBER: "C5", never "5C".
+CHECK: In a spreadsheet, the intersection of a row and a column is a: || cell || range | sheet | workbook || e.g. B4.
+CHECK: The feature used to send the same letter to many people with different addresses is: || mail merge || word wrap | spell check | find and replace || It merges a letter with a data list.
+CHECK: Which formula adds the values in A1 to A10? || =SUM(A1:A10) || =ADD(A1:A10) | SUM(A1-A10) | =TOTAL A1:A10 || SUM over a range.
+
+@ cmp-09 | Databases and file organisation | Database; File organisation; Data processing | SS2
+= Organisations keep huge amounts of data. Organising it well in files and databases makes it fast to find and safe to keep.
+KEY: Data hierarchy: bit → byte/character → field → record → file → database. A field is one item of data (e.g. Surname); a record is all the fields about one entity (one student); a file is a collection of related records.
+PIC: A database is a well-organised filing cabinet: drawers are tables, folders are records, and each line on a form is a field.
+LIST: File organisation: serial (records in order of arrival) ; sequential (records sorted by a key field) ; indexed sequential (sorted, with an index for quick direct access) ; random/direct (address calculated from the key — fastest access) ; Access methods: sequential and direct (random)
+TEXT: Database Management System (DBMS): software to create, store, retrieve and manage data — Microsoft Access, MySQL, Oracle, dBase. In a relational database, data is in tables; a primary key uniquely identifies each record; a foreign key links tables. Queries retrieve selected data (SQL: SELECT … FROM … WHERE …).
+TEXT: Data processing cycle: collection → preparation → input → processing → output → storage. Methods: manual, mechanical, electronic. Modes: batch processing (jobs collected and processed together — payroll), real-time processing (immediate — ATM, flight booking), online processing, time-sharing.
+TIP: Primary key: like a student's admission number — no two students share it.
+TRAP: Sequential files are good for processing ALL records (payroll), poor for finding ONE record quickly.
+CHECK: A collection of related fields is a: || record || file | database | byte || One student's details form a record.
+CHECK: The field that uniquely identifies each record is the: || primary key || foreign key | index | query || e.g. matriculation number.
+CHECK: Processing a payroll for all workers at the end of the month is best done by: || batch processing || real-time processing | online processing | time-sharing || Jobs are grouped.
+
+@ cmp-10 | Networks, the Internet and communication | Computer networks; Internet | SS2
+= A network connects computers so they can share data, devices and the Internet.
+KEY: Types by size: PAN (personal), LAN (local — a school), MAN (metropolitan — a city), WAN (wide — countries; the Internet is the largest WAN). Topologies: bus, star, ring, mesh, tree, hybrid.
+PIC: A star network is like a taxi rank: every taxi (computer) connects to the central rank (hub/switch); if one taxi breaks down, the others still work, but if the rank closes, all stop.
+LIST: Network devices: modem (modulator–demodulator: converts digital ↔ analog), router (directs data between networks), switch/hub (connects devices in a LAN), network interface card (NIC), repeater (boosts signals), access point (Wi-Fi) ; Media: twisted pair, coaxial, fibre optic (fastest, uses light), wireless (radio, microwave, satellite, Bluetooth, Wi-Fi)
+TEXT: Internet services: World Wide Web (web pages via browsers — Chrome, Firefox), e-mail, file transfer (FTP), instant messaging, video conferencing, e-commerce, e-learning, social media. Terms: URL (web address), HTTP/HTTPS (web protocol; S = secure), ISP (Internet Service Provider), search engine (Google), IP address, domain name (.ng = Nigeria), download/upload, bandwidth.
+TEXT: E-mail address format: username@domain, e.g. ada@example.com. Benefits of networks: sharing resources (printers, files), communication, centralised data. Disadvantages: viruses spread, security risks, cost.
+TIP: Bus = one cable; Star = central hub; Ring = closed loop; Mesh = everyone to everyone.
+TRAP: The Internet and the World Wide Web are NOT the same: the web is one service that runs on the Internet.
+CHECK: A network that covers a school compound is a: || LAN || WAN | MAN | PAN || Local Area Network.
+CHECK: The device that converts digital signals to analog for transmission over telephone lines is a: || modem || router | switch | repeater || Modulator–demodulator.
+CHECK: In a star topology, all computers connect to a: || central hub or switch || single cable | ring | satellite || Failure of the hub stops the network.
+
+@ cmp-11 | Computer security, ethics and maintenance | Computer security; Computer ethics; Safety | SS3
+= Computers and data must be protected from viruses, thieves and misuse — and used responsibly.
+KEY: A computer virus is a malicious program that copies itself and damages files or systems. Malware includes viruses, worms (spread over networks by themselves), Trojans (disguised as useful programs), spyware, ransomware (locks files and demands payment).
+PIC: Antivirus software is a security guard at the gate: it checks everyone entering against a list of known criminals (virus definitions), so its list must be updated regularly.
+LIST: Protection: install and update antivirus ; use strong passwords ; firewalls ; back up data ; avoid unknown e-mail attachments and links ; encryption ; Computer ethics: do not hack, pirate software, plagiarise, spread fake news or cyberbully ; respect privacy and copyright ; Cybercrime examples: hacking, phishing (fake messages stealing passwords/card details), identity theft, internet fraud
+TEXT: Safety and maintenance: keep the computer room cool, dust-free and well-lit; use a UPS or stabiliser against power surges; sit with good posture; do not eat or drink near computers; shut down properly; regular servicing. Health risks: eye strain, back pain, repetitive strain injury.
+TEXT: Nigerian law: the Cybercrimes (Prohibition, Prevention, etc.) Act 2015 punishes cyber offences. Careers in computing: programmer, systems analyst, network administrator, database administrator, web developer, data scientist, computer engineer, cyber-security analyst.
+TIP: Phishing = fishing for your password with a fake bait message.
+TRAP: A UPS supplies power for a short time during an outage so you can save your work; a stabiliser only regulates voltage.
+CHECK: A program that disguises itself as useful software but harms the computer is a: || Trojan horse || worm | firewall | utility || Named after the Greek story.
+CHECK: The device that provides backup power for a short time during an outage is a: || UPS || stabiliser | modem | router || Uninterruptible Power Supply.
+CHECK: A fake message designed to trick people into giving their password is: || phishing || hacking | spamming | debugging || A social engineering attack.
+
+@ cmp-12 | Graphics, multimedia and emerging technologies | Graphics; Emerging technologies | SS3
+= Computers now create images, sound and video, and new technologies like AI and the cloud are changing every job.
+KEY: Graphics packages: CorelDRAW (vector), Adobe Photoshop (raster/photo editing), Paint. Vector images are made of lines and shapes (scale without losing quality); raster/bitmap images are made of pixels (blur when enlarged).
+PIC: A vector image is a recipe that can bake a cake of any size; a raster image is a photograph of a cake — blow it up and you see the crumbs (pixels).
+LIST: Multimedia: text, images, audio, video and animation combined ; File types: .docx (Word), .xlsx (Excel), .pptx (PowerPoint), .pdf, .jpg/.png (images), .mp3 (audio), .mp4 (video) ; Emerging technologies: artificial intelligence (machines that learn and reason) ; cloud computing (using storage and software over the Internet) ; Internet of Things (everyday devices connected online) ; robotics ; blockchain ; virtual and augmented reality
+TEXT: Benefits of ICT: faster communication, e-learning, e-banking and mobile money, e-government, telemedicine. Problems: job losses through automation, cybercrime, addiction, privacy loss, digital divide (gap between people with and without access).
+TIP: Resolution = number of pixels; more pixels = sharper raster image.
+TRAP: Cloud storage still uses physical servers — they are just somewhere else, reached over the Internet.
+CHECK: A picture made of pixels is a: || raster (bitmap) image || vector image | font | spreadsheet || It blurs when enlarged.
+CHECK: Storing files on remote servers accessed through the Internet is: || cloud computing || networking only | multimedia | robotics || e.g. Google Drive.
+CHECK: The ability of machines to learn and make decisions is: || artificial intelligence || virtual reality | multimedia | data entry || AI.

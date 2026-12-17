@@ -1,0 +1,154 @@
+# Civic Education lessons (WAEC/NECO syllabus). Format: see tools/build_lessons.py
+
+@ civ-01 | Values and their importance | Values; Honesty and integrity | SS1
+= Values are the beliefs and standards that guide how we behave. A society with good values is safe, fair and prosperous.
+KEY: Values are ideals a society considers worthy and desirable. Core national values in Nigeria include honesty, integrity, discipline, courage, cooperation, contentment, self-reliance, respect for others, justice, hard work and patriotism.
+PIC: Values are the compass in your pocket: when pressure, money or friends pull you in many directions, they point you back to what is right.
+LIST: Honesty: telling the truth and being sincere in all dealings ; Integrity: being consistent in doing right even when no one is watching ; Discipline: self-control and obedience to rules ; Contentment: being satisfied with what you have legitimately earned ; Courage: facing danger or difficulty bravely for a just cause ; Cooperation: working together for a common goal ; Self-reliance: depending on your own abilities and resources ; Patriotism: love and loyalty to one's country
+TEXT: Sources of values: family, school, religious bodies, peer groups, the community and the media. Importance: they promote peace and order, build trust, reduce corruption, encourage hard work and strengthen national unity.
+TEXT: Consequences of poor values: corruption, examination malpractice, fraud (e.g. internet fraud), violence, distrust and poor national image.
+EX: Worked example: integrity in action || A cashier finds ₦50,000 extra in the till, with no camera watching, and reports it.\nThis shows integrity and honesty: doing right even when no one would know.
+TIP: Honesty is about telling the truth; integrity is about BEING the same person in private and in public.
+TRAP: Contentment does NOT mean laziness — it means not being greedy, while still working hard to improve.
+CHECK: The ability to do what is right even when no one is watching is: || integrity || courage | cooperation | contentment || Consistency in private and public.
+CHECK: Which is a source of values? || the family || a market | a bank | a factory only || The family is the first agent.
+CHECK: Being satisfied with what one has legitimately earned is: || contentment || greed | self-reliance | discipline || It reduces corruption.
+
+@ civ-02 | Citizenship: rights, duties and obligations | Citizenship; Rights; Duties of citizens | SS1
+= A citizen is a full legal member of a state. Citizens enjoy rights from the state and owe duties and obligations to it.
+KEY: Ways of becoming a Nigerian citizen (1999 Constitution): by birth, by registration (e.g. a foreign woman married to a Nigerian man), and by naturalisation (a foreigner who has lived in Nigeria for at least 15 years and meets other conditions). Citizenship can be lost by renunciation or deprivation.
+PIC: Citizenship is like membership of a club: you enjoy the facilities (rights) but you must pay your dues and obey the rules (duties).
+LIST: Duties/obligations of citizens: obey the laws ; pay taxes ; vote during elections ; respect the national symbols ; defend the nation ; report crimes ; protect public property ; respect the rights of others ; Rights of citizens: right to life, dignity, personal liberty, fair hearing, privacy, freedom of thought/religion, expression, peaceful assembly and association, movement, freedom from discrimination, own property
+TEXT: Rights can be limited in the interest of defence, public safety, public order, public morality or public health, and during a state of emergency. A good citizen is law-abiding, patriotic, honest, tolerant, and takes part in public affairs.
+EX: Worked example: right or duty? || "Paying tax" — duty. "Voting" — both a right (the state allows it) and a civic duty (you should do it).\n"Freedom of movement" — right.
+TIP: Rights = what the state gives YOU; duties = what YOU give the state.
+TRAP: Dual citizenship is allowed for Nigerians by BIRTH, not for those who became citizens by registration or naturalisation (they must give up other citizenship).
+CHECK: A foreigner who has lived in Nigeria for many years and applies to become a citizen does so by: || naturalisation || birth | registration by marriage | conquest || Naturalisation requires long residence.
+CHECK: Which of these is a duty of a citizen? || paying taxes || right to life | freedom of speech | right to vote only || Duties are owed to the state.
+CHECK: Rights can be limited in the interest of: || public safety || personal wealth | political party interest | religious leaders || Constitutional limitations.
+
+@ civ-03 | National consciousness, unity and symbols | National consciousness; National symbols; National unity | SS1
+= Nigeria is many peoples in one country. National consciousness is seeing yourself as Nigerian first, and national symbols remind us of what unites us.
+KEY: National symbols: the flag, the coat of arms, the national anthem, the national pledge, the national motto, the currency and the national flower. The national motto is "Unity and Faith, Peace and Progress".
+PIC: National symbols are like a family name and photograph on the wall: they remind everyone in the house that they belong together.
+LIST: Flag (designed by Taiwo Akinkunmi, adopted 1960): green — agriculture/natural wealth; white — peace and unity ; Coat of arms: black shield — fertile soil; white "Y" — the Niger and Benue rivers; two white horses — dignity; red eagle — strength; green and white wreath; yellow costus spectabilis flowers at the base — the national flower ; National anthem: in 2024 Nigeria re-adopted "Nigeria, We Hail Thee" (first used at independence in 1960) ; National pledge: "I pledge to Nigeria, my country…"
+TEXT: Factors that promote unity: national symbols, the NYSC scheme, unity schools (Federal Government Colleges), inter-ethnic marriage, sports, a common language (English), national festivals, the federal character principle. Threats: tribalism, religious intolerance, corruption, ethnic militias, unequal development.
+TIP: "Y = 2 rivers meet at Lokoja" — the Niger and Benue confluence.
+TRAP: The two horses on the coat of arms stand for DIGNITY, the eagle for STRENGTH.
+CHECK: The national motto of Nigeria is: || Unity and Faith, Peace and Progress || One Nigeria | Peace and Unity | Faith and Labour || Printed on the coat of arms.
+CHECK: On the Nigerian flag, the colour green stands for: || agriculture || peace | unity | strength || White stands for peace and unity.
+CHECK: The white "Y" on the coat of arms represents: || the rivers Niger and Benue || the North and South | unity in diversity | the eagle's wings || They meet at Lokoja.
+
+@ civ-04 | Human rights | Human rights | SS1
+= Human rights are the basic freedoms every person is entitled to simply because they are human. They are written into international charters and into our Constitution.
+KEY: The Universal Declaration of Human Rights (UDHR) was adopted by the UN General Assembly on 10 December 1948 (Human Rights Day). In Nigeria, fundamental human rights are in Chapter IV of the 1999 Constitution (sections 33–46) and can be enforced in court.
+PIC: Human rights are an umbrella the law holds over every person — rich or poor, young or old — to keep out abuse.
+LIST: Characteristics: universal ; inalienable (cannot be taken away arbitrarily) ; indivisible and interdependent ; limited by the rights of others and the law ; justiciable (enforceable in court when in the Constitution) ; Categories: civil and political rights (life, vote, fair hearing) ; economic, social and cultural rights (education, health, work) ; collective or "third generation" rights (environment, development)
+TEXT: Institutions that protect human rights: the courts, the National Human Rights Commission, the Legal Aid Council, the press, civil society organisations (e.g. Amnesty International), the African Commission on Human and Peoples' Rights (African Charter 1981).
+TEXT: Abuses of human rights: extra-judicial killing, torture, child labour, human trafficking, unlawful detention, denial of fair hearing, discrimination. Remedies: go to court, report to the NHRC, legal aid, the press.
+TIP: Chapter IV = rights you can take to court; Chapter II = government goals you cannot sue for.
+TRAP: Chapter II of the Constitution (Fundamental Objectives and Directive Principles of State Policy) is NON-justiciable.
+CHECK: The Universal Declaration of Human Rights was adopted in: || 1948 || 1945 | 1960 | 1981 || On 10 December.
+CHECK: Fundamental human rights are contained in which chapter of the 1999 Constitution? || Chapter IV || Chapter II | Chapter I | Chapter VI || Sections 33–46.
+CHECK: Rights that cannot be taken away arbitrarily are described as: || inalienable || justiciable | absolute | relative || They belong to every person.
+
+@ civ-05 | Constitutional democracy and the rule of law | Democracy; Rule of law; Constitution | SS2
+= Democracy is government of the people, by the people and for the people. The rule of law means the law is supreme and everyone is equal before it.
+KEY: Pillars of democracy: free and fair elections, rule of law, separation of powers, independent judiciary, fundamental human rights, press freedom, multi-party system, popular participation. Rule of law (A. V. Dicey): supremacy of the law, equality before the law, and protection of individual rights.
+PIC: Rule of law is a football match where even the team captain gets a red card for a foul — the referee (law) is above every player.
+LIST: Features of a constitution: supreme law of the land ; establishes the organs of government ; defines powers and limits ; protects rights ; provides for amendment ; Types: written/unwritten ; rigid/flexible ; federal/unitary ; Nigeria's present constitution: the 1999 Constitution (as amended)
+TEXT: Limitations to the rule of law: immunity clause (President, Vice-President, Governors and Deputies while in office — section 308), diplomatic immunity, state of emergency, delegated legislation, ignorance of the law, poverty (cannot afford a lawyer), corruption, military rule.
+TEXT: Constitutionalism is government that respects the limits set by the constitution. Separation of powers (Montesquieu): legislature makes laws, executive implements them, judiciary interprets them. Checks and balances: each arm limits the others (e.g. veto, impeachment, judicial review).
+TIP: Dicey's rule of law = "Supremacy, Equality, Rights".
+TRAP: The immunity clause protects office holders from civil and criminal proceedings only WHILE they are in office.
+CHECK: The principle that all persons are equal before the law is: || rule of law || separation of powers | federalism | delegated legislation || A. V. Dicey.
+CHECK: The arm of government that interprets laws is the: || judiciary || legislature | executive | civil service || Courts.
+CHECK: The theory of separation of powers is associated with: || Montesquieu || A. V. Dicey | Karl Marx | John Locke || The Spirit of the Laws.
+
+@ civ-06 | Popular participation, elections and political apathy | Popular participation; Elections; Political apathy | SS2
+= Democracy works only when citizens take part. Voting is the main way, but not the only one.
+KEY: Popular participation: involvement of citizens in the political process — voting, contesting elections, joining parties or pressure groups, attending meetings, peaceful protests, writing petitions, and public debate.
+PIC: Democracy is a football match where the citizens are both spectators and players: if they all stay home, others will play the game for them.
+LIST: Political apathy: lack of interest in politics and elections ; Causes: rigging, violence, corruption, unfulfilled promises, poverty, ignorance, fear ; Effects: bad leaders elected, legitimacy weakened, low turnout ; Remedies: credible elections, voter education, good governance, security during elections, punishment of electoral offences
+TEXT: The electoral body in Nigeria is INEC (Independent National Electoral Commission). It registers voters and parties, conducts elections, and announces results. Universal adult suffrage: every citizen aged 18 and above can vote. Secret ballot protects voters' choice.
+TEXT: Electoral malpractices: vote buying, rigging, ballot snatching, under-age voting, multiple voting, violence and intimidation. They undermine democracy and lead to apathy.
+TIP: Participation is more than voting: petitions, town-hall meetings and peaceful protest count too.
+TRAP: Voting age in Nigeria is 18, not 21.
+CHECK: The body that conducts federal elections in Nigeria is: || INEC || NDLEA | EFCC | NHRC || Independent National Electoral Commission.
+CHECK: Lack of interest in political activities is: || political apathy || political socialisation | franchise | lobbying || Apathy = indifference.
+CHECK: The minimum voting age in Nigeria is: || 18 years || 16 years | 21 years | 25 years || Universal adult suffrage.
+
+@ civ-07 | Civil society, pressure groups and the public service | Civil society; Public service | SS2
+= Between the government and the individual are organisations of citizens that speak up, help and hold leaders accountable.
+KEY: Civil society organisations (CSOs) are voluntary, non-governmental, non-profit groups that promote public interest: trade unions (NLC), professional bodies (NBA, NMA), religious bodies, students' unions (NANS), the press, and NGOs.
+PIC: Civil society is the referee's assistant: it does not play the match (govern), but it waves the flag when there is foul play.
+LIST: Functions of CSOs: educate citizens ; protect human rights ; monitor elections ; check abuse of power ; mobilise people for development ; provide services (health, relief) ; Problems: poor funding, government interference, internal leadership crises, lack of public support
+TEXT: The public service consists of government ministries, departments, agencies and parastatals. The civil service is the core of it: permanent, neutral, anonymous, and appointed on merit. Problems: corruption, red tape (bureaucratic delay), poor pay, political interference, nepotism. Solutions: training, better pay, merit appointment, use of technology (e-governance).
+TEXT: Code of Conduct Bureau and Tribunal: public officers must declare their assets. EFCC and ICPC fight corruption.
+TIP: Civil SOCIETY is non-governmental; the civil SERVICE is part of government.
+TRAP: Pressure groups seek to INFLUENCE government policy; they do not seek to FORM the government (that is what parties do).
+CHECK: An example of a civil society organisation is the: || Nigeria Labour Congress || Federal Executive Council | National Assembly | Supreme Court || A trade union.
+CHECK: Delay caused by too many official procedures is called: || red tape || anonymity | neutrality | merit || Bureaucratic delay.
+CHECK: Public officers declare their assets to the: || Code of Conduct Bureau || INEC | NDLEA | NAFDAC || To curb corruption.
+
+@ civ-08 | Cultism, drug abuse and harmful substances | Cultism; Drug abuse | SS1
+= Secret cults and drug abuse destroy young people's futures. Knowing the causes and the warning signs helps you avoid them.
+KEY: Drug abuse is the use of a drug without a doctor's prescription, in the wrong dose, or for a purpose other than medical. Commonly abused: cannabis (Indian hemp), codeine cough syrup, tramadol, cocaine, heroin, methamphetamine ("mkpuru mmiri"), alcohol, glue/solvent sniffing.
+PIC: Drugs are like borrowing money at 1000% interest: the "high" comes now; the debt (addiction, damaged health) comes later and never stops growing.
+LIST: Causes of drug abuse: peer pressure ; curiosity ; frustration and depression ; broken homes ; easy availability ; desire to perform better (wrongly) ; Effects: addiction, mental illness, crime, school dropout, accidents, HIV from shared needles, death ; Agencies: NDLEA (National Drug Law Enforcement Agency) — drugs ; NAFDAC — food and drugs quality
+TEXT: Cultism: secret societies with hidden membership, oaths and violent activities, often in schools. Causes: peer pressure, quest for power and protection, poor parenting, drugs, weak school supervision. Effects: violence, deaths, fear, expulsion, imprisonment, disruption of academic calendars. Solutions: guidance and counselling, strict laws and sanctions, parental supervision, positive clubs and sports, religious and moral education.
+TIP: Say NO firmly, change friends who pressure you, and talk to a trusted adult or counsellor.
+TRAP: Prescription drugs (codeine, tramadol) are also abused — "it is from a pharmacy" does not make it safe.
+CHECK: The agency responsible for fighting illicit drug trafficking in Nigeria is: || NDLEA || NAFDAC | EFCC | FRSC || National Drug Law Enforcement Agency.
+CHECK: A major cause of cultism in schools is: || peer pressure || good parenting | sports | counselling || Students follow friends.
+CHECK: Taking a drug without a doctor's prescription is: || drug abuse || drug therapy | immunisation | first aid || Misuse.
+
+@ civ-09 | Human trafficking, HIV/AIDS and youth empowerment | Human trafficking; HIV/AIDS; Youth empowerment | SS2
+= Some dangers hide behind promises of a better life. Knowing the signs protects you and others.
+KEY: Human trafficking is the recruitment, transport or harbouring of people by force, fraud or deception for exploitation — forced labour, sexual exploitation, domestic servitude, organ removal. The Nigerian agency is NAPTIP (National Agency for the Prohibition of Trafficking in Persons, 2003).
+PIC: A trafficker is a fisherman: the bait is a "good job abroad" or "free schooling in the city"; the hook is debt, fear and seized documents.
+LIST: Causes: poverty ; unemployment ; ignorance ; greed and desire for quick wealth ; broken homes ; weak border control ; Effects: abuse, disease, death, psychological trauma, loss of human dignity ; Prevention: awareness campaigns, strict laws, job creation, border security, reporting suspicious offers
+TEXT: HIV (human immunodeficiency virus) causes AIDS (acquired immune deficiency syndrome). Transmission: unprotected sex, infected blood, sharing sharp objects, mother to child. NOT spread by handshakes, hugging, sharing toilets or mosquitoes. Prevention: abstinence, faithfulness, condoms, screened blood, not sharing sharp objects. Antiretroviral therapy (ART) helps people live long, healthy lives. Stigmatisation is wrong.
+TEXT: Youth empowerment: equipping young people with skills, education, finance and opportunities to be self-reliant. Programmes: skills acquisition centres, N-Power (past), entrepreneurship training, youth loans. Benefits: less crime, more employment, national development.
+TIP: HIV spread: remember "Blood, Sex, Sharp objects, Mother to child".
+TRAP: You cannot tell whether a person has HIV by looking — only a test can tell.
+CHECK: The agency that fights human trafficking in Nigeria is: || NAPTIP || NDLEA | NAFDAC | INEC || Established in 2003.
+CHECK: HIV can be transmitted through: || sharing unsterilised sharp objects || shaking hands | mosquito bites | sharing a classroom || Blood contact.
+CHECK: Equipping young people with skills to become self-reliant is: || youth empowerment || youth restiveness | apathy | trafficking || Empowerment builds capacity.
+
+@ civ-10 | Law and order, traffic rules and community service | Law and order; Traffic regulations; Community service | SS1
+= Laws keep society orderly. Traffic rules save lives on our roads, and community service builds the place we live in.
+KEY: Law: a body of rules made by a recognised authority and enforced by the state. Order: a peaceful state where people obey the law. Law enforcement agencies: Police, Civil Defence (NSCDC), FRSC, courts, prisons (Nigerian Correctional Service).
+PIC: Traffic rules are like the lines on a football field: without them every driver would run in every direction and nobody would arrive safely.
+LIST: Road signs: red circle — prohibition/regulatory ("No entry") ; triangle with red border — warning ("Pedestrian crossing ahead") ; blue circle — mandatory instruction ("Keep left") ; Traffic lights: red stop, amber get ready/stop if safe, green go ; Road users: pedestrians, cyclists, motorcyclists, drivers, passengers ; Agency: FRSC (Federal Road Safety Corps)
+TEXT: Rules for pedestrians: use zebra crossings and footbridges; look left, right, left; walk facing oncoming traffic where there is no walkway. Drivers: obey speed limits, use seat belts, never drink and drive, do not use phones while driving. Motorcyclists: wear helmets.
+TEXT: Community service: voluntary work for the good of the community — environmental sanitation, building roads and schools, helping the elderly, NYSC community development projects. Benefits: development, unity, a sense of belonging, skills.
+TIP: Road safety: "Look left, look right, look left again" before crossing.
+TRAP: Amber (yellow) does not mean "speed up to beat the red light".
+CHECK: The agency responsible for road safety in Nigeria is: || FRSC || NSCDC | NAFDAC | NDLEA || Federal Road Safety Corps.
+CHECK: A road sign in a red-bordered triangle usually gives: || a warning || a command | information only | a parking direction || e.g. "Children crossing".
+CHECK: The safest place for a pedestrian to cross a busy road is: || at a zebra crossing or footbridge || between parked cars | at a bend | anywhere quickly || Designated crossings.
+
+@ civ-11 | Government, democracy and the arms of government | Arms of government; Federalism | SS3
+= Government is the machinery through which a state makes and carries out decisions. Nigeria is a federal republic with three tiers and three arms.
+KEY: Three tiers: federal, state (36 states and the FCT) and local governments (774 LGAs). Three arms: legislature (National Assembly: Senate — 109 senators; House of Representatives — 360 members), executive (President, Vice-President, ministers), judiciary (courts, headed by the Supreme Court and the Chief Justice of Nigeria).
+PIC: The three arms are three legs of a stool: if one is too long or too short, the stool (democracy) wobbles.
+LIST: Federalism: powers shared between central and component governments by the constitution ; Exclusive list: only federal (defence, currency, foreign affairs, police) ; Concurrent list: federal and states (education, agriculture, health) ; Residual matters: states (chieftaincy, local markets) ; Federal character principle: fair spread of appointments across states
+TEXT: The President is elected for a 4-year term, renewable once. Senators: 3 per state and 1 for the FCT (109). Local governments provide primary health care, markets, motor parks, birth registration and rural roads.
+TIP: Senate 109 = 36 × 3 + 1.
+TRAP: Residual powers belong to the STATES in Nigeria, not the federal government.
+CHECK: The number of senators in Nigeria's Senate is: || 109 || 360 | 774 | 36 || 3 per state + 1 for the FCT.
+CHECK: Matters on which only the federal government can legislate are on the: || exclusive list || concurrent list | residual list | state list || e.g. defence and currency.
+CHECK: The highest court in Nigeria is the: || Supreme Court || Court of Appeal | Federal High Court | Customary Court || Headed by the Chief Justice of Nigeria.
+
+@ civ-12 | Interpersonal relationships, conflict and peace | Interpersonal relationships; Conflict resolution | SS2
+= People live and work together. Good relationships need respect and communication; when conflicts come, they should be settled peacefully.
+KEY: Interpersonal relationships are connections between two or more people — family, friends, classmates, colleagues. Skills: effective communication, respect, empathy, tolerance, honesty, trust and cooperation.
+PIC: A good relationship is like a two-way road: traffic (respect, help, understanding) must flow in both directions.
+LIST: Causes of conflict: misunderstanding ; competition for scarce resources ; religious and ethnic differences ; injustice ; poor communication ; Ways of resolving conflict: dialogue/negotiation ; mediation (a neutral third party helps) ; arbitration (a third party decides) ; reconciliation ; court (litigation) ; Peace-building: tolerance, justice, education, fair distribution of resources
+TEXT: Inter-communal conflicts (e.g. over land or grazing) can be prevented by early warning, dialogue between leaders, fair laws and the presence of security agencies. Unresolved conflict leads to loss of lives and property, displacement and underdevelopment.
+TIP: Mediation = the third party HELPS you agree; arbitration = the third party DECIDES.
+TRAP: Avoiding a conflict is not the same as resolving it.
+CHECK: When a neutral third party helps two sides to agree, this is: || mediation || arbitration | litigation | confrontation || The mediator does not impose.
+CHECK: Which of these promotes good interpersonal relationships? || effective communication || gossip | selfishness | pride || Clear, respectful communication.
+CHECK: A major cause of conflict is: || competition for scarce resources || tolerance | dialogue | cooperation || e.g. land disputes.

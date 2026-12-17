@@ -1,0 +1,165 @@
+# Animal Husbandry (livestock farming) lessons — WAEC/NECO trade subject. Format: see tools/build_lessons.py
+
+@ ah-01 | Introduction to animal husbandry | Introduction to animal husbandry; Classification of farm animals | SS1
+= Animal husbandry is the science and business of breeding, feeding, housing and caring for farm animals for food, income and other uses.
+KEY: Farm animals are classified by stomach type (ruminants: cattle, sheep, goats; monogastrics: pigs, poultry, rabbits), by use (meat, milk, eggs, wool, work, manure), and by size (large: cattle; small ruminants: sheep, goats; micro-livestock: rabbits, grasscutters, snails).
+PIC: A farm animal is a living factory: feed goes in, and meat, milk, eggs, hides and manure come out.
+LIST: Importance of livestock: protein food (meat, milk, eggs) ; income and employment ; raw materials (hides, skins, wool, bones) ; manure for crops ; draught power (work bulls, donkeys) ; foreign exchange ; social and cultural uses (ceremonies, dowry) ; research
+LIST: Problems of livestock production in Nigeria: high cost of feed ; diseases and parasites ; poor breeds with low productivity ; inadequate capital and credit ; poor veterinary services ; farmer–herder conflicts and insecurity ; poor processing and storage ; tsetse flies in the humid south
+TEXT: Systems of management: extensive (free range, nomadic — low cost, low output), semi-intensive (housed at night, grazes by day), intensive (fully housed and fed — battery cages, feedlots; high output, high cost).
+TIP: Ruminants "chew the cud" — they bring food back to the mouth to chew again.
+TRAP: Pigs and poultry are MONOGASTRIC; they cannot digest much fibre like ruminants.
+CHECK: Which of these is a ruminant? || goat || pig | rabbit | chicken || Four-compartment stomach.
+CHECK: Keeping animals fully housed and fed is the: || intensive system || extensive system | nomadic system | free range system || High input, high output.
+CHECK: A major problem of livestock production in Nigeria is: || high cost of feed || too many veterinarians | excess pasture all year | low demand for meat || Feed is up to 70% of costs.
+
+@ ah-02 | Breeds of farm animals | Breeds of cattle; Breeds of sheep and goats; Breeds of pigs; Breeds of poultry | SS1
+= A breed is a group of animals with similar appearance and qualities passed on to their young. Local breeds are hardy; exotic breeds are productive.
+KEY: Cattle: White Fulani (Bunaji — milk and meat), Red Bororo, Sokoto Gudali, N'Dama and Muturu (trypanotolerant, humid south), Keteku; exotic — Friesian/Holstein (milk), Jersey (rich milk), Hereford, Aberdeen Angus (beef).
+PIC: Local breeds are tough village runners used to the heat; exotic breeds are fast city athletes that need good food and care.
+LIST: Sheep: Yankasa ; Uda ; Balami ; West African Dwarf (WAD) ; Goats: Red Sokoto (Maradi — famous for skins) ; Sahel ; West African Dwarf ; Pigs: Large White ; Landrace ; Duroc ; Hampshire ; local pigs ; Poultry: Harco, Isa Brown (layers) ; Arbor Acres, Ross, Cobb (broilers) ; Rhode Island Red, Plymouth Rock (dual-purpose) ; local chickens
+TEXT: Characteristics of local breeds: hardy, tolerant of heat, diseases and poor feed, but slow growth and low yield. Exotic breeds: high yield and fast growth but need good feed, housing and health care.
+TIP: Red Sokoto goat skins are the prized "Morocco leather".
+TRAP: N'Dama and Muturu are trypanotolerant — they resist trypanosomiasis spread by tsetse flies.
+CHECK: A breed of cattle tolerant of trypanosomiasis is: || N'Dama || White Fulani | Friesian | Red Bororo || Humid zone breed.
+CHECK: The Friesian is mainly a: || dairy breed || beef breed only | breed of goat | breed of pig || High milk yield.
+CHECK: Large White and Landrace are breeds of: || pigs || cattle | sheep | poultry || Exotic pigs.
+
+@ ah-03 | Anatomy and physiology: digestion | Digestive system; Ruminant digestion; Poultry digestion | SS1
+= How an animal digests food decides what it can eat. Ruminants ferment grass with microbes; pigs and poultry need concentrated feeds.
+KEY: The ruminant stomach has four parts: rumen (largest; microbial fermentation of cellulose, producing volatile fatty acids), reticulum ("honeycomb"; traps heavy objects), omasum ("many plies"; absorbs water), abomasum ("true stomach"; secretes gastric juice).
+PIC: The rumen is a big fermenting tank full of tiny workers (bacteria and protozoa) who turn grass into energy and protein for the cow.
+LIST: Poultry digestive tract: beak ; oesophagus ; crop (stores and softens food) ; proventriculus (glandular stomach, secretes enzymes) ; gizzard (muscular, grinds food with grit) ; small intestine ; caeca (two blind pouches) ; large intestine ; cloaca (common exit for faeces, urine and eggs) ; vent
+TEXT: Rumination: food is swallowed quickly, fermented in the rumen, brought back up as cud, chewed again and swallowed. Microbes in the rumen also make B vitamins and protein from non-protein nitrogen (e.g. urea). Young calves have an oesophageal groove that sends milk straight to the abomasum.
+TIP: "Rumen — Reticulum — Omasum — Abomasum" (Remember: Real Rumens Only Absorb).
+TRAP: Birds have NO teeth; the gizzard does the grinding, helped by grit.
+CHECK: The true stomach of a ruminant is the: || abomasum || rumen | reticulum | omasum || Secretes enzymes.
+CHECK: In poultry, food is ground in the: || gizzard || crop | proventriculus | cloaca || Muscular stomach.
+CHECK: Cellulose in ruminants is digested mainly by: || microorganisms in the rumen || enzymes in the mouth | the gizzard | bile || Fermentation.
+
+@ ah-04 | Reproduction in farm animals | Reproductive system; Oestrous cycle; Gestation; Parturition | SS2
+= Profitable livestock farming depends on animals that breed regularly. The farmer must recognise heat, mate at the right time and care for the newborn.
+KEY: Oestrous cycle: the regular cycle of heat in females. Heat (oestrus) is the short period when the female accepts the male. Signs of heat: restlessness, mounting others, bellowing, swollen red vulva, mucus discharge, reduced appetite, frequent urination.
+PIC: Heat is the female's "open door" window — miss it and you must wait for the next cycle.
+LIST: Oestrous cycle length: cow 21 days ; sow 21 days ; ewe 17 days ; doe (goat) 21 days ; doe (rabbit) — induced ovulator, no regular cycle ; Gestation periods: cow 283 days (about 9 months) ; sow 114 days (3 months 3 weeks 3 days) ; ewe and goat about 150 days (5 months) ; rabbit 31 days
+LIST: Parturition names: cattle — calving ; sheep — lambing ; goat — kidding ; pig — farrowing ; rabbit — kindling ; Young: calf ; lamb ; kid ; piglet ; kit (bunny)
+TEXT: Male reproductive organs: testes (produce sperm and testosterone), scrotum, epididymis, vas deferens, accessory glands, penis. Female: ovaries (ova, oestrogen, progesterone), oviduct (fertilisation), uterus, cervix, vagina, vulva. Signs of approaching parturition: enlarged udder, slack pelvic ligaments, restlessness, nest-building (sow, rabbit doe), discharge from the vulva.
+EX: Worked example: expected farrowing date || A sow was served on 1 March. Gestation is 114 days.\nDays left in March: 30. April: 30 (total 60). May: 31 (total 91).\n114 − 91 = 23 more days → she should farrow on about 23 June.
+TIP: Sow gestation: "3 months, 3 weeks, 3 days".
+TRAP: The rabbit has no regular oestrous cycle — mating itself triggers ovulation (induced ovulation).
+CHECK: The gestation period of a cow is about: || 283 days || 114 days | 150 days | 31 days || About 9 months.
+CHECK: Giving birth in goats is called: || kidding || lambing | farrowing | kindling || Young is a kid.
+CHECK: The length of the oestrous cycle in a cow is: || 21 days || 17 days | 28 days | 7 days || Watch for heat every 3 weeks.
+
+@ ah-05 | Animal nutrition and feeds | Animal nutrition; Feeds and feeding; Feed formulation | SS2
+= Feed is the biggest cost in livestock farming. Good feeding means giving each animal the right nutrients in the right amounts.
+KEY: Feed nutrients: carbohydrates and fats (energy), proteins (growth and repair), minerals (bones, eggshells, blood), vitamins (health), water. Classes of feed: roughages (high fibre — grass, hay, silage, straw) and concentrates (high energy or protein, low fibre — maize, groundnut cake, soybean meal, fish meal, blood meal).
+PIC: A ration is a recipe: maize is the rice (energy), soybean meal is the meat (protein), bone meal and premix are the spices (minerals and vitamins).
+LIST: Types of ration: maintenance ration (keeps the animal alive without loss or gain) ; production ration (growth, milk, eggs, pregnancy) ; balanced ration (all nutrients in the right proportion) ; Feed additives: antibiotics ; coccidiostats ; enzymes ; vitamin–mineral premix
+LIST: Deficiency diseases: rickets (calcium, phosphorus, vitamin D) ; anaemia in piglets (iron) ; milk fever (calcium) ; grass tetany (magnesium) ; goitre (iodine) ; curled toe paralysis in chicks (vitamin B₂) ; soft-shelled eggs (calcium)
+TEXT: Pearson's square is used to mix two feeds to a target crude protein (CP). Draw a square: put the target CP in the middle, the two feeds' CP at the left corners, subtract diagonally (ignore signs) and read the parts on the right.
+EX: Worked example: Pearson's square || Mix maize (9% CP) and soybean meal (45% CP) to make a 20% CP feed.\nMaize: 45 − 20 = 25 parts. Soybean meal: 20 − 9 = 11 parts. Total 36 parts.\nMaize = 25/36 × 100 = 69.4%; soybean meal = 11/36 × 100 = 30.6%.
+TIP: Roughage feeds ruminants; concentrates feed monogastrics and high producers.
+TRAP: In Pearson's square, subtract DIAGONALLY, and the target must lie between the two feeds' values.
+CHECK: Which of these is a protein concentrate? || soybean meal || hay | maize | straw || About 45% CP.
+CHECK: Anaemia in piglets is caused by a deficiency of: || iron || calcium | iodine | vitamin A || Sow's milk is low in iron.
+CHECK: A ration that keeps an animal alive without gain or loss in weight is a: || maintenance ration || production ration | creep ration | finishing ration || Basic needs only.
+
+@ ah-06 | Pasture, forage and forage conservation | Pasture; Forage crops; Hay and silage; Grazing | SS2
+= Pasture is the cheapest feed for ruminants. Good farmers grow, manage and store forage for the dry season.
+KEY: Pasture grasses: Panicum maximum (guinea grass), Pennisetum purpureum (elephant grass), Cynodon (star grass), Andropogon gayanus (gamba grass), Brachiaria. Pasture legumes: Centrosema pubescens, Stylosanthes (stylo), Pueraria, Calopogonium, Leucaena and Gliricidia (browse trees).
+PIC: A grass–legume pasture is a balanced plate: grass gives the energy, legumes give the protein and feed the soil with nitrogen.
+LIST: Pasture management: rotational grazing ; controlled stocking rate ; weed control ; fertiliser application ; reseeding ; irrigation ; avoiding overgrazing and bush burning ; fencing into paddocks
+TEXT: Forage conservation: hay (grass cut at early flowering, sun-dried to about 15% moisture and baled), silage (green forage chopped and fermented anaerobically in a silo; molasses may be added), standing hay (left on the field). Grazing systems: continuous, rotational, strip, deferred, zero grazing (cut-and-carry).
+TIP: Hay is DRIED; silage is FERMENTED airtight.
+TRAP: Overgrazing reduces pasture yield and exposes soil to erosion — more animals do not mean more profit.
+CHECK: A pasture legume is: || Centrosema pubescens || Panicum maximum | Pennisetum purpureum | Andropogon gayanus || Adds nitrogen and protein.
+CHECK: Green forage fermented in an airtight container is: || silage || hay | straw | browse || Anaerobic fermentation.
+CHECK: Dividing pasture into paddocks grazed in turn is: || rotational grazing || continuous grazing | zero grazing | overgrazing || Allows regrowth.
+
+@ ah-07 | Animal housing and equipment | Housing; Farm structures; Livestock equipment | SS2
+= Good housing protects animals from weather, thieves and predators, and makes feeding, cleaning and disease control easier.
+KEY: A good animal house should be well ventilated, well lit, easy to clean, well drained, protected from rain and sun, secure, spacious, and sited on well-drained land away from residences, with an east–west orientation in the tropics.
+PIC: A poultry house in the tropics is like a classroom with big windows on both sides: the long walls face north and south so the hot sun doesn't shine straight in.
+LIST: Poultry housing: deep litter (floor with wood shavings) ; battery cages ; free range ; Poultry equipment: feeders ; drinkers ; brooders (heat for chicks) ; incubators ; egg trays ; nest boxes ; perches ; Other equipment: milking stool and bucket ; burdizzo (castration) ; hoof trimmer ; ear tag applicator ; drenching gun ; dehorning iron
+TEXT: Pig housing: farrowing pens with guard rails (protect piglets from being crushed), creep area (warm corner for piglets). Cattle: kraal, feedlot, milking parlour, crush (for restraining animals during treatment). Rabbit hutches: raised off the ground, wire-mesh floor.
+TIP: Guard rails in a farrowing pen stop the sow lying on her piglets.
+TRAP: Too many birds in a house (overcrowding) causes cannibalism, disease and poor growth.
+CHECK: The equipment that supplies heat to day-old chicks is a: || brooder || incubator | feeder | drinker || Warmth for first weeks.
+CHECK: A structure used to restrain cattle for treatment is a: || crush || kraal | hutch | creep || Narrow pen.
+CHECK: Guard rails in a farrowing pen prevent: || crushing of piglets by the sow || cannibalism in poultry | escape of cattle | rabbit fighting || Piglet protection.
+
+@ ah-08 | Animal breeding and improvement | Animal breeding; Genetics; Selection; Artificial insemination | SS2
+= Breeding aims to produce animals that grow faster, give more milk or eggs and resist disease, by choosing which animals mate.
+KEY: Methods: inbreeding (mating close relatives — fixes traits but may cause inbreeding depression), line breeding (mild inbreeding to a famous ancestor), outbreeding/outcrossing (unrelated animals of the same breed), crossbreeding (different breeds — hybrid vigour), upgrading (repeatedly mating local females with exotic males).
+PIC: Crossbreeding is like mixing the toughness of a local runner with the speed of a foreign champion: the children may beat both parents.
+LIST: Selection methods: mass selection ; progeny testing (judging a sire by his offspring) ; pedigree selection (records of ancestors) ; performance testing ; Criteria: growth rate ; feed conversion ; milk or egg yield ; fertility ; disease resistance ; conformation
+TEXT: Artificial insemination (AI): semen collected from a superior male is processed, stored frozen in liquid nitrogen (−196 °C) and introduced into the female's reproductive tract. Advantages: one bull can serve thousands of cows, reduces disease spread, no need to keep a bull, cheaper than importing animals. Disadvantages: needs skilled staff and equipment, heat detection must be accurate.
+TIP: Hybrid vigour (heterosis) appears most in the first cross (F1).
+TRAP: Inbreeding can bring out harmful recessive traits — it lowers fertility and vigour.
+CHECK: The superior performance of crossbred offspring is: || hybrid vigour (heterosis) || inbreeding depression | mutation | upgrading || F1 effect.
+CHECK: Semen for AI is stored in: || liquid nitrogen || hot water | a refrigerator at 4 °C only | formalin || −196 °C.
+CHECK: Judging a bull by the performance of his offspring is: || progeny testing || mass selection | pedigree selection | culling || Proves breeding value.
+
+@ ah-09 | Animal health: diseases | Animal diseases; Viral diseases; Bacterial diseases; Disease control | SS2
+= A sick animal eats less, grows slowly and may die and infect others. Prevention is cheaper than cure.
+KEY: Signs of ill health: dullness, loss of appetite, rough coat or ruffled feathers, discharge from eyes or nose, abnormal temperature, diarrhoea, coughing, isolation from the flock, drop in milk or egg production.
+PIC: The farmer is the herd's doctor on patrol: every morning, look at eyes, droppings, appetite and movement before anything else.
+LIST: Viral diseases: Newcastle disease (poultry — twisted neck, greenish diarrhoea) ; Gumboro (infectious bursal disease) ; fowl pox ; African swine fever (pigs — no cure, no vaccine) ; foot-and-mouth disease ; rinderpest (eradicated) ; peste des petits ruminants (PPR — goats and sheep) ; rabies ; Bacterial diseases: anthrax ; tuberculosis ; brucellosis (abortion) ; mastitis (udder) ; fowl typhoid ; contagious bovine pleuropneumonia (CBPP)
+LIST: Protozoan diseases: coccidiosis (bloody diarrhoea in poultry and rabbits) ; trypanosomiasis (tsetse fly) ; redwater/babesiosis (ticks) ; Fungal: ringworm ; aspergillosis ; Nutritional: milk fever ; bloat (gas in the rumen)
+TEXT: Disease control: vaccination, quarantine of new animals, isolation of sick animals, good sanitation and footbaths, proper feeding, control of vectors, culling and proper disposal of carcasses (burning or deep burial), and regular visits by a veterinarian.
+TIP: Viral diseases have no drug cure — VACCINATE to prevent them.
+TRAP: Anthrax carcasses must NOT be opened; spores spread disease. Burn or bury deeply with lime.
+CHECK: Newcastle disease is caused by a: || virus || bacterium | protozoan | fungus || Vaccinate chicks.
+CHECK: Inflammation of the udder is: || mastitis || bloat | milk fever | brucellosis || Bacterial infection.
+CHECK: Coccidiosis is caused by a: || protozoan || virus | bacterium | worm || Eimeria species.
+
+@ ah-10 | Parasites of farm animals | Parasites; Ectoparasites; Endoparasites | SS2
+= Parasites live on or in an animal and feed on it, causing weakness, poor growth and disease spread.
+KEY: Ectoparasites (outside): ticks, lice, mites (mange), fleas, tsetse flies, biting flies. Endoparasites (inside): roundworms (Ascaris), tapeworms (Taenia), liver flukes (Fasciola), lungworms, hookworms.
+PIC: Parasites are uninvited lodgers: they eat your food, damage the house and sometimes bring dangerous friends (diseases).
+LIST: Effects of parasites: anaemia (blood sucking) ; poor growth and weight loss ; damage to hides and skins ; transmission of diseases (ticks spread redwater) ; irritation and restlessness ; blockage of intestines ; death in heavy infestation
+TEXT: Control: ectoparasites — dipping or spraying with acaricides, hand-picking, clean housing, rotational grazing. Endoparasites — regular deworming (drenching with anthelmintics), rotational grazing, draining swampy pastures and controlling snails (intermediate host of the liver fluke), clean feed and water.
+TIP: Acaricides kill ticks and mites; anthelmintics kill worms.
+TRAP: The liver fluke needs a WATER SNAIL as its intermediate host — controlling snails breaks its life cycle.
+CHECK: An example of an ectoparasite is the: || tick || tapeworm | liver fluke | roundworm || Lives on the skin.
+CHECK: The intermediate host of the liver fluke is the: || water snail || mosquito | tsetse fly | housefly || Lymnaea.
+CHECK: Giving liquid dewormer through the mouth is called: || drenching || dipping | spraying | vaccination || With a drenching gun.
+
+@ ah-11 | Poultry production | Poultry production; Brooding; Incubation; Layers and broilers | SS3
+= Poultry is the fastest way to turn feed into meat and eggs. Success depends on good chicks, brooding, feeding, vaccination and records.
+KEY: Incubation of chicken eggs takes 21 days (duck and turkey 28 days) at about 37.5 °C and 55–60% humidity (higher in the last 3 days); eggs are turned at least 3 times daily until day 18. Candling (shining light through eggs) detects infertile eggs and dead embryos.
+PIC: Brooding is babysitting: chicks need warmth, water, food and protection 24 hours a day for the first few weeks.
+LIST: Brooding signs: chicks crowd under the heat — too cold ; chicks move far from the heat and pant — too hot ; chicks evenly spread — just right ; Vaccination schedule (example): day 1 Marek's ; day 7 Newcastle (intraocular) ; day 14 Gumboro ; day 21 Newcastle (Lasota) ; week 6 fowl pox ; week 8 Newcastle (Komarov) for layers
+TEXT: Broilers reach market weight (about 2–2.5 kg) in 6–8 weeks; fed starter then finisher. Layers start laying at about 18–20 weeks; fed chick mash, grower's mash, then layer's mash (high calcium); peak lay around 26–30 weeks. Management practices: debeaking (prevents cannibalism), culling poor layers, keeping records, lighting (about 16 hours for layers).
+EX: Worked example: hen-day production || A flock of 500 layers laid 400 eggs today.\nHen-day production = 400 ÷ 500 × 100 = 80%.
+TIP: A good layer has a bright red comb, moist vent, and wide spacing between the pubic bones.
+TRAP: Chicken eggs hatch in 21 days; DUCK eggs take 28 days.
+CHECK: Chicks crowding under the brooder show that it is: || too cold || too hot | just right | too bright || Raise the heat.
+CHECK: Shining light through an egg to check fertility is: || candling || brooding | debeaking | culling || Done during incubation.
+CHECK: Broilers usually reach market weight at: || 6–8 weeks || 18–20 weeks | 1 year | 2 weeks || Fast growth.
+
+@ ah-12 | Ruminant, pig and rabbit production | Cattle production; Sheep and goat production; Pig production; Rabbit production; Management practices | SS3
+= Each species has its own management calendar, but the basic jobs are the same: breed, feed, house, protect and identify.
+KEY: Routine management practices: identification (ear tagging, ear notching in pigs, tattooing, branding), castration (burdizzo, elastrator rubber ring, surgical — calms males, improves meat), dehorning/disbudding (safety), hoof trimming, docking (cutting lambs' tails), needle teeth clipping and iron injection in piglets, weaning, culling.
+PIC: A management calendar is a school timetable for the farm: each animal has a time for vaccination, weaning, castration and breeding.
+LIST: Pig production: sows farrow 8–12 piglets ; clip needle teeth and give iron injection in the first week ; creep feed from 2 weeks ; wean at 6–8 weeks ; Sheep and goats: wean kids/lambs at 3–4 months ; drench regularly ; Rabbit production: doe kindles 6–8 kits after 31 days ; wean at 6–8 weeks ; take the doe to the buck's hutch for mating
+TEXT: Dairy management: milk twice daily at the same times, wash and dry the udder, strip the first jets (check for mastitis), use a teat dip after milking; dry off the cow about 2 months before calving. Colostrum (first milk) gives the newborn antibodies and must be fed within the first hours of life.
+TIP: Always take the DOE to the BUCK's hutch — she may attack a buck put in her territory.
+TRAP: Colostrum must be given within the first 6–12 hours — later, the newborn's gut absorbs antibodies poorly.
+CHECK: The first milk produced after birth is: || colostrum || skimmed milk | butter milk | whey || Rich in antibodies.
+CHECK: Cutting the tails of lambs is called: || docking || dehorning | castration | culling || Keeps the rear clean.
+CHECK: Iron injection is given to piglets to prevent: || anaemia || rickets | mastitis | bloat || Low iron in sow's milk.
+
+@ ah-13 | Fisheries, apiculture, micro-livestock and livestock economics | Fish farming; Apiculture; Snail farming; Livestock economics; Processing of animal products | SS3
+= Not all livestock walk on four legs. Fish, bees, snails and grasscutters are profitable too, and good records show whether any enterprise pays.
+KEY: Fish farming: site with clay soil and good water supply; pond construction (earthen or concrete), liming, fertilising (to grow plankton), stocking with fingerlings (Clarias catfish, tilapia, Heterotis), feeding, water-quality checks (oxygen, pH 6.5–8.5), harvesting by draining or seining.
+PIC: Farm records are the farm's mirror: without them the farmer cannot see if the business is healthy or sick.
+LIST: Apiculture: hive types — Kenya top-bar hive ; Langstroth hive ; traditional pot or log hives ; Bee castes: queen (lays eggs) ; drones (males, mate with the queen) ; workers (sterile females — collect nectar, build comb, guard) ; Products: honey ; beeswax ; propolis ; royal jelly ; Snail farming (heliciculture): giant African land snail (Archachatina marginata) ; needs a cool, humid, shaded pen ; feeds on leaves, fruits and calcium sources
+TEXT: Farm records: inventory, production records (eggs, milk, weight gain), feed records, health/vaccination records, breeding records, sales and expenditure. Profit = total revenue − total cost. Feed conversion ratio (FCR) = feed eaten ÷ weight gained; the lower the FCR, the more efficient the animal. Processing: meat (slaughtering, dressing, chilling, curing, smoking), milk (pasteurisation, cheese, yoghurt), hides and skins (flaying, salting, tanning), eggs (grading, storage).
+EX: Worked example: feed conversion ratio || A broiler ate 4.2 kg of feed and gained 2.0 kg.\nFCR = 4.2 ÷ 2.0 = 2.1. It needed 2.1 kg of feed per kg of weight gain.
+TIP: Pasteurisation of milk: 63 °C for 30 minutes or 72 °C for 15 seconds, then rapid cooling.
+TRAP: A LOWER feed conversion ratio is BETTER.
+CHECK: The only egg-laying female in a honeybee colony is the: || queen || worker | drone | larva || Workers are sterile.
+CHECK: Liming a fish pond is done to: || correct acidity || kill all fish | increase turbidity | reduce plankton || Raises pH.
+CHECK: An animal that ate 6 kg of feed and gained 2 kg has an FCR of: || 3 || 12 | 4 | 0.33 || 6 ÷ 2.

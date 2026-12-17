@@ -1,0 +1,199 @@
+# topic | level | exams (ALL or WN) | question || correct || wrong | wrong | wrong || explanation
+Basic concepts | easy | ALL | Economics is mainly concerned with || the allocation of scarce resources || making money | buying and selling | government policy only || Scarce resources must be allocated among competing wants.
+Basic concepts | easy | ALL | Which of the following is a free good? || sunlight || bread | electricity | textbooks || Free goods are not scarce.
+Basic concepts | medium | ALL | "Economics is the science of wealth" is the definition associated with || Adam Smith || Lionel Robbins | Alfred Marshall | J. M. Keynes || Robbins defined it in terms of scarce means.
+Basic concepts | medium | ALL | The study of individual units such as a firm or a household is || microeconomics || macroeconomics | econometrics | development economics || Macro studies the whole economy.
+Basic concepts | medium | ALL | Which of these is a macroeconomic issue? || inflation || the price of yam | a firm's output | a consumer's choice || Inflation concerns the whole economy.
+Basic concepts | medium | ALL | A statement that can be tested with facts is a || positive statement || normative statement | value judgement | opinion || Normative statements say what "ought" to be.
+Basic concepts | hard | ALL | Which of these is a normative statement? || The government ought to reduce fuel prices || Inflation rose by 5% last year | Higher prices reduce quantity demanded | Nigeria exports crude oil || It expresses a value judgement.
+Basic concepts | medium | WN | Wants that are necessary for survival are || basic needs || luxuries | comforts | collective wants || Food, clothing and shelter.
+Scarcity | easy | ALL | The basic economic problem arises because || resources are limited relative to wants || money is scarce | prices are high | people are lazy || Scarcity forces choice.
+Scarcity | medium | ALL | The arrangement of wants in order of their importance is called || scale of preference || opportunity cost | budget | demand schedule || It guides rational choice.
+Opportunity cost | medium | ALL | A student chooses to buy a textbook instead of a shirt or shoes, with shoes as his second choice. His opportunity cost is the || shoes || shirt | textbook | shirt and shoes || The next best alternative forgone.
+Opportunity cost | hard | ALL | On a production possibility curve, a movement from one point to another on the curve shows || opportunity cost || economic growth | unemployment | inflation || More of one good means less of the other.
+Opportunity cost | hard | ALL | An outward shift of the production possibility curve indicates || economic growth || unemployment | inflation | a fall in resources || More can now be produced.
+Economic systems | easy | ALL | In a capitalist economy, the means of production are owned mainly by || private individuals || the government | foreigners | workers' unions only || Private ownership and the price mechanism.
+Economic systems | medium | ALL | Central planning is a feature of || a socialist economy || a capitalist economy | a free market | a barter economy || The state decides what to produce.
+Economic systems | medium | ALL | Nigeria operates a || mixed economy || pure capitalist economy | pure socialist economy | traditional economy || Both private and public sectors.
+Economic systems | medium | WN | The price mechanism allocates resources through || the forces of demand and supply || government directives | tradition | voting || The invisible hand.
+Demand | easy | ALL | Effective demand is the desire for a commodity backed by || the ability and willingness to pay || need only | wish only | government permission || Wanting alone is not demand.
+Demand | easy | ALL | A demand curve normally slopes || downwards from left to right || upwards from left to right | vertically | horizontally || Inverse price–quantity relationship.
+Demand | medium | ALL | A rise in consumers' income will cause the demand curve for a normal good to || shift to the right || shift to the left | remain unchanged | become vertical || Demand increases.
+Demand | medium | ALL | If the price of petrol rises sharply, the demand for cars will most likely || fall || rise | remain constant | become elastic || Cars and petrol are complements.
+Demand | medium | ALL | Tea and coffee are examples of goods in || competitive demand || joint demand | derived demand | composite demand || They are substitutes.
+Demand | medium | ALL | The demand for a commodity that has several uses is || composite demand || joint demand | derived demand | competitive demand || e.g. palm oil.
+Demand | hard | ALL | A good whose demand falls as income rises is || an inferior good || a normal good | a Giffen good always | a luxury good || Consumers switch to better goods.
+Demand | hard | ALL | Goods of ostentation are bought more at higher prices because || high prices give the buyer prestige || they are cheaper | they are necessities | they have many substitutes || Exceptions to the law of demand.
+Demand | hard | ALL | An expected rise in the future price of a good will || increase its present demand || reduce its present demand | not affect demand | reduce its supply only || People buy now before the price rises.
+Demand | medium | WN | A table showing quantities demanded at various prices is a || demand schedule || demand curve | supply schedule | budget || Plotted, it gives the demand curve.
+Demand | hard | WN | A fall in the price of a commodity leads to || an extension of demand || an increase in demand | a decrease in demand | a contraction of demand || A movement down the curve.
+Supply | easy | ALL | The supply curve normally slopes || upwards from left to right || downwards from left to right | vertically | horizontally || Higher price, higher quantity supplied.
+Supply | medium | ALL | An improvement in technology will cause the supply curve to || shift to the right || shift to the left | become vertical | become horizontal || Costs fall, so more is supplied.
+Supply | medium | ALL | A tax on a commodity will cause its supply curve to || shift to the left || shift to the right | remain unchanged | become horizontal || Cost of supplying rises.
+Supply | medium | ALL | The production of beef and hides is an example of || joint supply || competitive supply | composite supply | excess supply || Producing one gives the other.
+Supply | hard | ALL | Supply of agricultural produce fluctuates mainly because of || weather conditions || consumers' income | population | taste || Weather affects harvests.
+Supply | hard | WN | Competitive supply occurs when || resources used for one product cannot be used for another at the same time || two goods are produced together | the government fixes prices | many firms supply one good || e.g. land used for maize or yam.
+Price determination | easy | ALL | Equilibrium price is the price at which || quantity demanded equals quantity supplied || demand is highest | supply is highest | government fixes the price || The market clears.
+Price determination | medium | ALL | If demand increases while supply remains unchanged, the equilibrium price will || rise || fall | remain the same | become zero || Excess demand pushes price up.
+Price determination | medium | ALL | A minimum price fixed above the equilibrium price leads to || a surplus || a shortage | a black market | rationing || Supply exceeds demand.
+Price determination | medium | ALL | Hoarding and black-marketing are likely results of || maximum price control || minimum wage | a fall in demand | excess supply || Shortages encourage them.
+Price determination | hard | ALL | Given Qd = 60 − 2P and Qs = 3P − 15, the equilibrium price is || 15 || 12 | 20 | 30 || 60 − 2P = 3P − 15 → 5P = 75.
+Price determination | hard | ALL | If both demand and supply increase by the same amount, the equilibrium || quantity rises and price is unchanged || price rises and quantity is unchanged | price and quantity both fall | price falls and quantity is unchanged || Both shifts raise quantity; price effects cancel.
+Price determination | medium | WN | The market where buyers and sellers meet to fix the price of a commodity is governed by || the price mechanism || the government only | the central bank | custom || Demand and supply.
+Elasticity | easy | ALL | Price elasticity of demand measures the responsiveness of || quantity demanded to a change in price || price to a change in demand | supply to a change in price | income to a change in price || %ΔQd ÷ %ΔP.
+Elasticity | medium | ALL | If PED is 0.4, demand is || inelastic || elastic | unitary | perfectly elastic || Less than 1.
+Elasticity | medium | ALL | Demand is perfectly inelastic when the demand curve is || vertical || horizontal | downward sloping | a rectangular hyperbola || Quantity does not change at any price.
+Elasticity | medium | ALL | Which of these is likely to have elastic demand? || a brand of soft drink || salt | insulin | matches || Many close substitutes.
+Elasticity | medium | ALL | If demand is inelastic, a rise in price will cause total revenue to || rise || fall | remain constant | become zero || Quantity falls less than in proportion.
+Elasticity | hard | ALL | The price of a good falls from ₦40 to ₦30 and the quantity demanded rises from 100 to 150. The PED is || 2 || 0.5 | 1 | 1.5 || 50% ÷ 25%.
+Elasticity | hard | ALL | Income elasticity of demand for an inferior good is || negative || positive | zero | infinite || Demand falls as income rises.
+Elasticity | hard | ALL | The cross elasticity of demand between two substitutes is || positive || negative | zero | infinite || A rise in the price of one raises demand for the other.
+Elasticity | hard | ALL | When the elasticity of demand is unitary, a change in price leaves total revenue || unchanged || higher | lower | zero || Proportional changes cancel.
+Elasticity | medium | WN | Elasticity of supply of agricultural products is low in the short run because || production takes a long time || farmers are lazy | prices are fixed | demand is low || Crops cannot be grown instantly.
+Utility | easy | ALL | The satisfaction derived from consuming a good is || utility || demand | value | price || Utility is subjective.
+Utility | medium | ALL | Marginal utility is the || additional satisfaction from consuming one more unit || total satisfaction | average satisfaction | price of the last unit || ΔTU.
+Utility | medium | ALL | When total utility is falling, marginal utility is || negative || zero | positive | maximum || Extra units reduce satisfaction.
+Utility | hard | ALL | A consumer is in equilibrium when || MUa/Pa = MUb/Pb || MUa = MUb | Pa = Pb | TUa = TUb || The equi-marginal principle.
+Utility | hard | WN | The difference between what a consumer is willing to pay and what he actually pays is || consumer surplus || producer surplus | profit | rent || A gain to the consumer.
+Production | easy | ALL | Production is complete only when the goods || reach the final consumer || are manufactured | are packaged | are stored || Distribution is part of production.
+Production | easy | ALL | Mining and fishing are examples of || primary production || secondary production | tertiary production | direct services || Extraction of natural resources.
+Production | medium | ALL | Car assembly is an example of || secondary production || primary production | tertiary production | extractive production || Manufacturing.
+Production | medium | ALL | Division of labour is limited by || the size of the market || the number of machines | the price of goods | the weather || Small markets cannot absorb large output.
+Production | medium | ALL | One disadvantage of division of labour is || monotony of work || increased output | saving of time | development of skill || Repetition becomes boring.
+Production | hard | ALL | The law of diminishing returns operates in the || short run || long run | very long run | market period only || At least one factor is fixed.
+Production | hard | ALL | Marginal product is the || addition to total product from one more unit of a variable factor || total product ÷ units of factor | total output | fixed output || ΔTP/ΔL.
+Production | medium | WN | Direct production is producing goods || for one's own consumption || for sale | for export | in factories || e.g. subsistence farming.
+Factors of production | easy | ALL | The reward for land is || rent || interest | wages | profit || Land earns rent.
+Factors of production | easy | ALL | The factor of production that bears risk is the || entrepreneur || labour | capital | land || The entrepreneur earns profit.
+Factors of production | medium | ALL | Capital as a factor of production refers to || man-made goods used to produce other goods || money in the bank only | land and minerals | the labour force || e.g. machines and tools.
+Factors of production | medium | ALL | Land as a factor of production is || fixed in supply || mobile geographically | man-made | unlimited || Its quantity cannot be increased.
+Factors of production | hard | ALL | The mobility of labour from one occupation to another is || occupational mobility || geographical mobility | vertical mobility only | capital mobility || Changing jobs or skills.
+Factors of production | medium | WN | The efficiency of labour depends on || education and training || the size of the country | the price of land | the number of firms || Skills raise productivity.
+Labour | medium | ALL | The working population consists of people who are || within the working age and able and willing to work || all citizens | children and the aged | civil servants only || Usually 15–64.
+Labour | medium | ALL | A trade union aims mainly to || improve the welfare of its members || maximise profit | fix prices | collect taxes || Better pay and conditions.
+Labour | hard | WN | Collective bargaining is negotiation between || employers and trade unions || government and banks | buyers and sellers | two governments || About wages and conditions.
+Costs | easy | ALL | Costs that do not vary with output are || fixed costs || variable costs | marginal costs | average costs || e.g. rent.
+Costs | medium | ALL | Total cost is the sum of || fixed cost and variable cost || average cost and marginal cost | revenue and profit | price and output || TC = TFC + TVC.
+Costs | medium | ALL | If total cost of producing 10 units is ₦500 and of 11 units is ₦540, the marginal cost is || ₦40 || ₦540 | ₦49 | ₦50 || 540 − 500.
+Costs | medium | ALL | Average fixed cost || falls continuously as output rises || rises as output rises | is constant | first falls then rises || The same fixed cost is spread over more units.
+Costs | hard | ALL | The marginal cost curve cuts the average cost curve at || the lowest point of AC || the highest point of AC | the origin | any point || When MC < AC, AC falls; when MC > AC, AC rises.
+Costs | hard | ALL | Economies of scale lead to || a fall in average cost as output increases || a rise in average cost | constant cost | higher prices || Bulk buying, better machines.
+Costs | hard | WN | An example of an external economy of scale is || a skilled labour pool in an industrial area || bulk buying by a firm | specialised machines within a firm | better management of a firm || It benefits all firms in the area.
+Market structures | easy | ALL | A market with only one seller is || monopoly || duopoly | oligopoly | perfect competition || Mono = one.
+Market structures | medium | ALL | In perfect competition, the products of firms are || homogeneous || differentiated | branded | unique || Identical goods.
+Market structures | medium | ALL | A market dominated by two firms is a || duopoly || monopoly | oligopoly | monopsony || Duo = two.
+Market structures | medium | ALL | A market with only one buyer is || monopsony || monopoly | oligopoly | duopoly || e.g. a single employer of nurses in a town.
+Market structures | hard | ALL | Under perfect competition, in the long run, firms earn || normal profit only || supernormal profit | losses | monopoly profit || Free entry removes extra profit.
+Market structures | hard | ALL | Price discrimination is possible when || markets can be separated and have different elasticities || there are many sellers | goods are identical everywhere | buyers can resell freely || Different prices for the same good.
+Market structures | hard | ALL | Monopolistic competition is characterised by || many firms selling differentiated products || one seller | identical products | a few large firms || Branding and advertising.
+Market structures | medium | WN | A patent can create || a legal monopoly || perfect competition | an oligopoly | a cartel || Exclusive right to produce.
+Revenue | medium | ALL | Total revenue is calculated as || price × quantity sold || cost × quantity | price − cost | profit + cost || TR = P × Q.
+Revenue | hard | ALL | A firm maximises profit where || MC = MR || AC = AR | TC = TR | MR = 0 always || Golden rule.
+Money | easy | ALL | Exchange of goods for goods without money is || barter || credit | trade by cheque | banking || The oldest form of trade.
+Money | easy | ALL | Money serves as a measure of value because it || enables prices to be expressed in a common unit || is portable | is durable | can be saved || It values goods in naira.
+Money | medium | ALL | The quality of money which allows it to be broken into smaller units is || divisibility || portability | durability | homogeneity || Change can be given.
+Money | medium | ALL | The quantity theory of money is expressed as || MV = PT || PV = MT | MT = PV | M = PVT || Fisher's equation.
+Money | medium | ALL | Legal tender is money that || must be accepted in settlement of debts || is printed abroad | is used only by banks | is backed by gold || By law.
+Money | hard | ALL | According to Keynes, money held for unexpected expenses is the || precautionary motive || transactions motive | speculative motive | investment motive || Liquidity preference.
+Money | hard | WN | Near money includes || savings deposits and treasury bills || coins | bank notes | barter goods || Easily converted into cash.
+Banking | easy | ALL | The apex bank in Nigeria is the || Central Bank of Nigeria || First Bank | Bank of Industry | Union Bank || CBN.
+Banking | medium | ALL | A current account holder can withdraw money using a || cheque || passbook only | debenture | share certificate || Current accounts use cheques.
+Banking | medium | ALL | An overdraft allows a customer to || withdraw more than the balance in his current account || save money | buy shares | avoid interest || Short-term borrowing.
+Banking | medium | ALL | Which of the following is NOT a function of commercial banks? || issuing currency || accepting deposits | granting loans | providing safe custody || Only the CBN issues currency.
+Banking | hard | ALL | If the cash reserve ratio is 20% and a bank receives a new deposit of ₦10,000, the maximum total deposits created is || ₦50,000 || ₦20,000 | ₦12,000 | ₦200,000 || Multiplier 1/0.2 = 5.
+Banking | hard | ALL | To reduce money supply, the Central Bank can || sell government securities || buy government securities | lower the bank rate | lower the reserve ratio || Buyers pay with bank money, reducing reserves.
+Banking | medium | WN | A bank that grants long-term loans for buying houses is a || mortgage bank || merchant bank | central bank | commercial bank only || e.g. Federal Mortgage Bank of Nigeria.
+Capital market | medium | ALL | The market for long-term funds is the || capital market || money market | foreign exchange market | commodity market || Shares and bonds.
+Capital market | medium | ALL | Treasury bills are instruments of the || money market || capital market | stock exchange only | insurance market || Short-term government borrowing.
+Capital market | hard | ALL | The body that regulates the capital market in Nigeria is the || Securities and Exchange Commission || Central Bank of Nigeria | NDIC | Federal Inland Revenue Service || SEC.
+Capital market | medium | WN | Holders of ordinary shares receive || dividends || fixed interest | rent | wages || Dividends vary with profit.
+Inflation | easy | ALL | Inflation is a persistent rise in the || general price level || price of one good | value of money | interest rate only || Money loses value.
+Inflation | medium | ALL | Inflation caused by increases in the cost of production is || cost-push inflation || demand-pull inflation | imported inflation | creeping inflation || e.g. higher wages or fuel prices.
+Inflation | medium | ALL | Those who gain during inflation are mainly || debtors || creditors | pensioners | fixed-income earners || They repay with money of lower value.
+Inflation | hard | ALL | A very rapid rise in prices in which money almost loses its value is || hyperinflation || creeping inflation | deflation | stagflation || Prices may double monthly.
+Inflation | hard | ALL | Stagflation is a situation of || inflation together with unemployment and slow growth || falling prices | rapid growth | full employment || Stagnation + inflation.
+Inflation | medium | WN | A persistent fall in the general price level is || deflation || inflation | devaluation | depreciation || Opposite of inflation.
+Unemployment | medium | ALL | Unemployment that occurs when workers are changing jobs is || frictional || structural | cyclical | seasonal || Temporary.
+Unemployment | medium | ALL | Unemployment of farm workers in the dry season is || seasonal || frictional | structural | cyclical || It depends on the season.
+Unemployment | hard | ALL | Unemployment caused by a general fall in demand during a recession is || cyclical || frictional | seasonal | voluntary || Trade-cycle unemployment.
+Unemployment | hard | WN | Disguised unemployment exists when || more workers are employed than are needed for a task || people refuse to work | workers are on strike | graduates have no jobs || Their marginal product is zero.
+National income | easy | ALL | GDP measures the value of goods and services produced || within a country in a year || by citizens abroad only | by the government only | over ten years || Domestic production.
+National income | medium | ALL | GNP is equal to GDP plus || net income from abroad || depreciation | indirect taxes | subsidies || Net factor income from abroad.
+National income | medium | ALL | The method that adds up C + I + G + (X − M) is the || expenditure method || income method | output method | value added method only || Total spending.
+National income | medium | ALL | Per capita income is obtained by dividing national income by || the population || the labour force | the number of firms | total exports || Income per head.
+National income | hard | ALL | Double counting in national income accounting is avoided by || counting only final goods or value added || counting all goods | excluding services | including transfer payments || Intermediate goods are already in final prices.
+National income | hard | ALL | Net National Product is GNP minus || depreciation || indirect taxes | subsidies | transfer payments || Capital consumption.
+National income | hard | WN | Disposable income is personal income minus || direct taxes || savings | consumption | transfer payments || What a household can spend or save.
+Economic development | medium | ALL | A sustained increase in real output of an economy over time is || economic growth || economic development | inflation | recession || Development also includes welfare.
+Economic development | hard | ALL | Which of these is a feature of underdevelopment? || low per capita income || high literacy | advanced technology | low population growth || Poverty is widespread.
+Economic development | hard | WN | A development plan is || a document setting out economic targets and strategies for a period || a national budget for one month | a company's profit statement | a population census || e.g. National Development Plans.
+Public finance | easy | ALL | The annual estimate of government revenue and expenditure is the || budget || census | balance of payments | development plan || Presented to the legislature.
+Public finance | medium | ALL | A budget surplus means that || revenue exceeds expenditure || expenditure exceeds revenue | revenue equals expenditure | there is no tax || Government saves.
+Public finance | medium | ALL | Money borrowed by the government from its own citizens is || internal debt || external debt | foreign aid | grant || Domestic borrowing.
+Public finance | hard | ALL | A deficit budget is usually used to || stimulate the economy during a recession || reduce inflation | reduce aggregate demand | pay off debts || More spending raises demand.
+Public finance | medium | WN | The sharing of revenue among the tiers of government in Nigeria is || revenue allocation || budgeting | taxation | privatisation || From the Federation Account.
+Taxation | easy | ALL | A tax levied on imported goods is || import duty || excise duty | income tax | poll tax || A customs duty.
+Taxation | medium | ALL | Excise duty is a tax on || goods produced locally || imported goods | income | property || e.g. on locally made drinks.
+Taxation | medium | ALL | A tax that takes the same percentage of all incomes is || proportional || progressive | regressive | indirect || Flat rate.
+Taxation | hard | ALL | The person who finally bears the burden of a tax is said to bear its || incidence || impact | canon | base || The final resting place of the tax.
+Taxation | hard | ALL | Which canon of taxation requires that the taxpayer knows how much to pay, when and how? || certainty || equity | economy | convenience || Adam Smith's canon.
+Taxation | hard | WN | A tax that takes a higher proportion of the income of the poor than of the rich is || regressive || progressive | proportional | direct || e.g. a flat tax on basic goods.
+Public enterprises | medium | ALL | The sale of government-owned enterprises to private individuals is || privatisation || commercialisation | nationalisation | indigenisation || Transfer of ownership.
+Public enterprises | hard | ALL | The takeover of private businesses by government is || nationalisation || privatisation | commercialisation | deregulation || The state becomes the owner.
+Public enterprises | hard | WN | Public corporations are established mainly to || provide essential services || maximise profit only | compete with banks | collect taxes || e.g. water and power.
+Public goods | medium | ALL | Street lighting and national defence are examples of || public goods || private goods | free goods | inferior goods || Non-excludable and non-rival.
+International trade | easy | ALL | Trade between two countries is || bilateral trade || multilateral trade | internal trade | retail trade || Bi = two.
+International trade | medium | ALL | The difference between the value of visible exports and visible imports is the || balance of trade || balance of payments | terms of trade | trade surplus always || Goods only.
+International trade | medium | ALL | A tax on imports is a || tariff || quota | embargo | subsidy || Customs duty.
+International trade | medium | ALL | A limit on the quantity of a good that can be imported is a || quota || tariff | embargo | duty || Fixed amount.
+International trade | hard | ALL | If the index of export prices is 150 and that of import prices is 120, the terms of trade is || 125 || 80 | 30 | 270 || 150/120 × 100.
+International trade | hard | ALL | Devaluation of a country's currency makes its exports || cheaper to foreigners || dearer to foreigners | unavailable | illegal || Foreign buyers get more naira for their money.
+International trade | hard | ALL | Dumping is the sale of goods in a foreign market || below the cost of production or the home price || at very high prices | to the government only | in exchange for gold || Often to kill local competition.
+International trade | hard | ALL | Payments for shipping, insurance and tourism are recorded as || invisible items in the current account || visible trade | capital account items | reserves || Services are invisibles.
+International trade | medium | WN | Nigeria's main export is || crude oil || cocoa | groundnuts | palm kernel || Oil earns most foreign exchange.
+Economic integration | medium | ALL | ECOWAS was established in || 1975 || 1963 | 1960 | 1999 || Treaty of Lagos.
+Economic integration | hard | ALL | A customs union differs from a free trade area because it has || a common external tariff || free trade among members | a common currency | no tariffs at all || Members charge the same tariff on outsiders.
+Economic integration | hard | WN | The headquarters of the ECOWAS Commission is in || Abuja || Lagos | Accra | Dakar || Nigeria's capital.
+International organisations | medium | ALL | The World Bank is also known as the || International Bank for Reconstruction and Development || International Monetary Fund | African Development Bank | World Trade Organisation || IBRD.
+International organisations | medium | ALL | Nigeria is a member of OPEC because she is a major || exporter of petroleum || exporter of cocoa | importer of oil | producer of gold || Organisation of the Petroleum Exporting Countries.
+International organisations | hard | WN | The African Development Bank has its headquarters in || Abidjan || Lagos | Addis Ababa | Nairobi || Côte d'Ivoire.
+Population | easy | ALL | A census is the || official counting of the population || birth rate | death rate | migration of people || Done periodically.
+Population | medium | ALL | The population size that gives the maximum output per head is || optimum population || over-population | under-population | dependent population || Best balance with resources.
+Population | medium | ALL | A high birth rate leads to a population with || many young dependants || many old people | a small labour force only | low dependency || Large proportion under 15.
+Population | hard | ALL | The ratio of dependants to the working population is the || dependency ratio || birth rate | sex ratio | fertility rate || (0–14 + 65+) ÷ 15–64.
+Population | hard | ALL | According to Malthus, population increases in || geometric progression || arithmetic progression | a straight line | a fixed amount || Food grows arithmetically.
+Population | medium | WN | Movement of people from rural to urban areas is || rural–urban migration || emigration | immigration | urban–rural migration || Common in Nigeria.
+Business organisations | easy | ALL | A business owned and managed by one person is a || sole proprietorship || partnership | limited company | cooperative || One-man business.
+Business organisations | medium | ALL | The document that contains the internal rules of a company is the || articles of association || memorandum of association | prospectus | certificate of incorporation || The memorandum deals with external relations.
+Business organisations | medium | ALL | A partner who contributes capital but takes no part in management is a || sleeping partner || active partner | general partner | managing partner || Also called a dormant partner.
+Business organisations | medium | ALL | Members of a cooperative society share profits according to || their patronage (purchases) or contribution || the number of shares only | age | position || e.g. consumer cooperatives.
+Business organisations | hard | ALL | Debenture holders are || creditors to the company || owners of the company | directors | employees || They lend money at fixed interest.
+Business organisations | hard | ALL | The main advantage of limited liability is that || owners' private property cannot be taken to pay the firm's debts || owners keep all profit | no tax is paid | the firm cannot fail || Loss is limited to the investment.
+Business organisations | hard | WN | The document a public company issues to invite the public to buy its shares is the || prospectus || memorandum | articles | debenture || It describes the company and the offer.
+Agriculture | easy | ALL | Agriculture contributes to the economy by providing || food and raw materials || only machinery | only foreign loans | electricity || Also jobs and foreign exchange.
+Agriculture | medium | ALL | A major problem of agriculture in Nigeria is || inadequate credit facilities || too many tractors | excess storage | too much irrigation || Farmers lack capital.
+Agriculture | hard | ALL | Commodity boards were set up in Nigeria to || market export crops and stabilise farmers' prices || produce manufactured goods | import food | collect taxes || e.g. the former Cocoa Board.
+Agriculture | medium | WN | The system of land ownership in Nigeria that makes large-scale farming difficult is || the land tenure system || irrigation | mechanisation | crop rotation || Land is fragmented among families.
+Distribution | easy | ALL | A middleman who buys goods in large quantities from manufacturers and sells to retailers is a || wholesaler || retailer | consumer | hawker || He breaks bulk.
+Distribution | medium | ALL | Breaking bulk is a function of the || wholesaler || manufacturer | consumer | government || Buying in bulk and selling in smaller quantities.
+Distribution | hard | WN | One argument for eliminating middlemen is that they || raise prices || store goods | give credit | provide information || Each adds a margin.
+Demand | medium | ALL | If the price of a substitute for good X falls, the demand for X will || decrease || increase | remain unchanged | become perfectly elastic || Buyers switch to the cheaper substitute.
+Supply | medium | ALL | A subsidy given to producers will || shift the supply curve to the right || shift the supply curve to the left | raise the price | reduce output || It lowers the cost of production.
+Elasticity | hard | ALL | Government is likely to collect the most revenue by taxing goods whose demand is || inelastic || elastic | perfectly elastic | unitary || Quantity bought hardly falls.
+Costs | hard | ALL | If AC of producing 20 units is ₦50, the total cost is || ₦1,000 || ₦70 | ₦2.50 | ₦500 || TC = AC × Q.
+Production | hard | ALL | Total product is at its maximum when marginal product is || zero || maximum | equal to average product | negative || Extra workers add nothing.
+Money | medium | ALL | The value of money is || inversely related to the general price level || directly related to the price level | fixed by law | equal to its face value always || When prices rise, money buys less.
+Banking | medium | ALL | The Nigeria Deposit Insurance Corporation (NDIC) mainly || protects depositors when a bank fails || issues currency | collects taxes | regulates the stock exchange || It insures deposits.
+Banking | hard | WN | The interest rate at which the Central Bank lends to commercial banks is the || monetary policy rate (bank rate) || prime lending rate | savings rate | treasury rate || The MPR signals the direction of policy.
+National income | hard | ALL | If GDP is ₦500bn and net income from abroad is −₦20bn, GNP is || ₦480bn || ₦520bn | ₦500bn | ₦20bn || GNP = GDP + net income from abroad.
+Public finance | hard | ALL | Government spending on pensions and scholarships is called || transfer payments || capital expenditure | recurrent revenue | subsidies on goods || Nothing is produced in return.
+International trade | hard | ALL | A country has a balance of payments deficit when || total payments to other countries exceed total receipts || exports exceed imports | its currency appreciates | it receives foreign aid || More money flows out than in.
+International trade | hard | WN | A favourable balance of trade means that || visible exports exceed visible imports || imports exceed exports | invisible exports are high | the currency is weak || Trade surplus in goods.
+Population | hard | ALL | Which of these is likely to reduce the death rate? || improved medical care || war | famine | epidemics || Better health care saves lives.
+Business organisations | medium | ALL | The maximum number of partners in an ordinary partnership in Nigeria is || 20 || 2 | 50 | 7 || Under company law, larger groups must register as companies.
+Business organisations | hard | ALL | Preference shareholders receive || a fixed rate of dividend before ordinary shareholders || no dividend | interest whether or not there is profit | voting control of the company || They rank before ordinary shares.
+Market structures | hard | ALL | An association of firms that agree to fix prices and share markets is a || cartel || monopoly | cooperative | trade union || e.g. OPEC behaves as a cartel.
+Agriculture | hard | ALL | The farm settlement scheme and Operation Feed the Nation were aimed at || increasing food production || reducing exports | promoting oil | urban development || Agricultural policies in Nigeria.
+Economic development | hard | ALL | Which of the following measures development better than per capita income alone? || Human Development Index || GDP | balance of trade | money supply || HDI combines income, health and education.
+Distribution | medium | ALL | A retailer is a trader who || sells goods in small quantities to final consumers || sells only to wholesalers | manufactures goods | imports goods only || The last link in the chain.
+Labour | hard | ALL | The wage rate fixed by law below which no worker should be paid is || the minimum wage || the living wage | piece rate | time rate || e.g. the national minimum wage.

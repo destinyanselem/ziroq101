@@ -1,0 +1,164 @@
+# Economics lessons (WAEC/NECO/JAMB syllabus). Format: see tools/build_lessons.py
+
+@ eco-01 | Basic concepts: scarcity, choice and opportunity cost | Basic concepts; Scarcity; Opportunity cost | SS1
+= Our wants are unlimited but the resources to satisfy them are limited. So we must choose, and every choice costs us the next best thing we gave up.
+KEY: Economics studies how people use scarce resources to satisfy unlimited wants. Scarcity forces choice; choice needs a scale of preference (a list of wants in order of importance); the next best alternative forgone is the opportunity cost.
+PIC: You have ₦1,000. You want a novel (₦1,000) and a pizza slice (₦1,000). If you buy the novel, the pizza you did not buy is your opportunity cost.
+TEXT: Real cost = opportunity cost (what you gave up), while money cost = the price paid. Free goods (air, sunlight) have no opportunity cost; economic goods are scarce and have a price.
+TEXT: The production possibility curve (PPC) shows the maximum combinations of two goods a country can produce with its resources. Points on the curve = full use of resources; inside = unemployment of resources; outside = unattainable now. Moving along the curve shows opportunity cost; an outward shift shows economic growth.
+LIST: Basic economic problems of every society: what to produce ; how to produce ; for whom to produce ; how efficiently resources are used ; Economic systems: capitalism (private ownership, price mechanism), socialism (state ownership, central planning), mixed economy (both — e.g. Nigeria)
+TIP: Opportunity cost is ONE item — the next best alternative — not everything you gave up.
+TRAP: Opportunity cost is not measured in money; it is measured in the alternative forgone.
+CHECK: The opportunity cost of a choice is: || the next best alternative forgone || the money paid | all the alternatives forgone | the satisfaction gained || Real cost.
+CHECK: A point inside the production possibility curve shows: || unemployment of resources || full employment | economic growth | an unattainable output || Resources are not fully used.
+CHECK: A scale of preference is: || a list of wants in order of importance || a measuring scale | a price list | a budget only || It guides choice.
+
+@ eco-02 | Demand | Demand | SS1
+= Demand is not just wanting something: it is wanting it AND being able and willing to pay a price for it at a given time.
+KEY: Law of demand: the higher the price, the lower the quantity demanded, and vice versa, other things being equal (ceteris paribus). The demand curve slopes downward from left to right.
+PIC: When suya is ₦200 a stick you buy five; at ₦500 you buy two. Same person, same hunger — only the price changed.
+LIST: Determinants of demand (shift the whole curve): income ; prices of related goods (substitutes and complements) ; tastes and fashion ; population ; expectations of future prices ; season and weather ; government policy (taxes, subsidies)
+TEXT: A change in PRICE causes a movement ALONG the curve (extension or contraction of demand). A change in any OTHER factor shifts the whole curve: right = increase in demand; left = decrease.
+LIST: Types of demand: joint/complementary (car and fuel) ; competitive (substitutes: tea and coffee) ; derived (demand for labour derived from demand for the product) ; composite (one good, many uses: palm oil for cooking, soap and pomade)
+TEXT: Exceptions to the law of demand: Giffen goods (very poor households buy more of a staple when its price rises), goods of ostentation/prestige (Veblen goods), expected further price rise, and ignorance.
+TIP: "Price change → movement; anything else → shift."
+TRAP: If the price of a SUBSTITUTE rises, demand for this good INCREASES (shifts right).
+CHECK: A rise in the price of a good leads to: || a contraction of demand || an increase in demand | a shift to the right | a decrease in supply || A movement up the curve.
+CHECK: Bread and butter are examples of goods in: || joint demand || competitive demand | composite demand | derived demand || They are used together.
+CHECK: Demand for labour is an example of: || derived demand || joint demand | composite demand | competitive demand || It depends on demand for what labour produces.
+
+@ eco-03 | Supply and price determination | Supply; Price determination | SS1
+= Sellers offer more at higher prices. The market price settles where buyers and sellers agree — where demand equals supply.
+KEY: Law of supply: the higher the price, the greater the quantity supplied, ceteris paribus; the supply curve slopes upward. Equilibrium price: where quantity demanded = quantity supplied.
+PIC: The market is a tug of war: buyers pull the price down, sellers pull it up; it rests where both pulls balance.
+LIST: Determinants of supply: cost of production ; technology ; prices of other goods ; weather (farm produce) ; number of producers ; government policy (taxes reduce supply, subsidies increase it) ; expectations
+TEXT: If demand increases (shifts right) with supply unchanged, price and quantity both rise. If supply increases, price falls and quantity rises. Excess demand (shortage) at a price below equilibrium pushes the price up; excess supply (surplus) above equilibrium pushes it down.
+TEXT: Price control: a maximum price (ceiling) set BELOW equilibrium causes shortages, queues, black markets and hoarding. A minimum price (floor) set ABOVE equilibrium — e.g. a minimum wage or a guaranteed farm price — causes surpluses.
+EX: Worked example: equilibrium || Qd = 100 − 2P and Qs = 20 + 2P.\nAt equilibrium 100 − 2P = 20 + 2P → 4P = 80 → P = 20; Q = 60.
+TIP: Draw the two curves every time — a quick sketch answers most shift questions.
+TRAP: A maximum price only matters if it is below the equilibrium price.
+CHECK: An increase in the supply of rice, with demand unchanged, will: || lower the price || raise the price | leave price unchanged | reduce quantity sold || More is offered at each price.
+CHECK: If Qd = 50 − P and Qs = 2P − 10, the equilibrium price is: || 20 || 30 | 40 | 10 || 50 − P = 2P − 10 → 3P = 60.
+CHECK: Price control below the equilibrium price leads to: || shortages and black markets || surpluses | lower demand | higher supply || Demand exceeds supply.
+
+@ eco-04 | Elasticity | Elasticity | SS2
+= Elasticity measures how strongly quantity responds to a change in price or income.
+KEY: Price elasticity of demand (PED) = % change in quantity demanded ÷ % change in price. |PED| > 1 elastic; < 1 inelastic; = 1 unitary; 0 perfectly inelastic; ∞ perfectly elastic.
+PIC: Elastic demand is a rubber band — a small pull (price change) stretches quantity a lot. Inelastic demand is a rope — pull hard and it barely moves (salt, medicine).
+EX: Worked example || Price rises from ₦100 to ₦120 and quantity falls from 50 to 40.\n%ΔQ = −10/50 × 100 = −20%; %ΔP = 20/100 × 100 = 20%. PED = −20/20 = −1 → unitary.
+LIST: Determinants of PED: availability of close substitutes ; whether the good is a necessity or a luxury ; proportion of income spent on it ; number of uses ; habit (cigarettes) ; time period
+TEXT: Elasticity and revenue: if demand is elastic, a price CUT raises total revenue; if inelastic, a price RISE raises total revenue. Governments tax goods with inelastic demand (fuel, cigarettes) to raise revenue.
+TEXT: Income elasticity: normal goods positive; inferior goods negative (people buy less as income rises, e.g. cheap substitutes). Cross elasticity: substitutes positive; complements negative.
+TIP: Ignore the minus sign when judging "elastic" or "inelastic".
+TRAP: A vertical demand curve is perfectly INELASTIC (quantity never changes), not perfectly elastic.
+CHECK: Demand for salt is likely to be: || inelastic || elastic | perfectly elastic | unitary || It is a cheap necessity with few substitutes.
+CHECK: If PED = 2.5, demand is: || elastic || inelastic | unitary | perfectly inelastic || |PED| > 1.
+CHECK: The cross elasticity of demand between complementary goods is: || negative || positive | zero | infinite || A rise in the price of one reduces demand for the other.
+
+@ eco-05 | Utility and consumer behaviour | Utility | SS2
+= Utility is the satisfaction from consuming a good. Each extra unit gives less extra satisfaction than the one before.
+KEY: Total utility (TU) = total satisfaction; marginal utility (MU) = extra satisfaction from one more unit. Law of diminishing marginal utility: as more units are consumed, MU falls. When MU = 0, TU is at its maximum.
+PIC: The first cold drink on a hot afternoon is wonderful; the fourth one is almost unwelcome.
+EX: Worked example || TU from 1, 2, 3, 4 oranges: 10, 18, 24, 26.\nMU: 10, 8, 6, 2. TU still rises but MU falls.
+TEXT: Consumer equilibrium: a consumer gets the most satisfaction from his income when MUa/Pa = MUb/Pb for all goods bought (the equi-marginal principle). The paradox of value (water vs diamonds): water has high total utility but low marginal utility because it is plentiful.
+TEXT: Consumer surplus = what the consumer was willing to pay minus what he actually paid.
+TIP: Marginal = "extra one".
+TRAP: When MU becomes negative, TU starts to fall.
+CHECK: Total utility is at its maximum when marginal utility is: || zero || maximum | negative | equal to price || Extra units add nothing.
+CHECK: If TU for 3 units is 30 and for 4 units is 36, MU of the 4th unit is: || 6 || 36 | 9 | 66 || 36 − 30.
+CHECK: The law of diminishing marginal utility states that: || extra units give less additional satisfaction || total utility always falls | price falls as more is bought | utility can be measured exactly || MU falls.
+
+@ eco-06 | Production, factors and costs | Production; Factors of production; Costs; Labour | SS1
+= Production is creating goods and services to satisfy wants. It needs four factors, each earning its own reward.
+KEY: Factors of production and rewards: Land → rent; Labour → wages; Capital → interest; Entrepreneur → profit. Types of production: primary (extraction: farming, mining), secondary (manufacturing, construction), tertiary (services: trade, banking, transport).
+PIC: A bakery: the plot is land, the bakers are labour, the oven is capital, and the owner who risks money and organises everything is the entrepreneur.
+TEXT: Division of labour and specialisation raise output and skill but cause monotony, loss of craftsmanship and interdependence. Its extent is limited by the size of the market.
+LIST: Costs: fixed costs (do not change with output: rent, salaries of permanent staff) ; variable costs (change with output: raw materials, fuel) ; total cost TC = TFC + TVC ; average cost AC = TC/Q ; marginal cost MC = change in TC when one more unit is produced ; short run: at least one fixed factor; long run: all factors variable
+TEXT: Law of diminishing returns: as more units of a variable factor are added to a fixed factor, output eventually rises by smaller and smaller amounts. Economies of scale (bulk buying, better machines, easier borrowing) reduce average cost as a firm grows; diseconomies (poor coordination) raise it.
+EX: Worked example || TFC = ₦5,000; TVC for 100 units = ₦15,000.\nTC = ₦20,000; AC = ₦200 per unit; AFC = ₦50.
+TIP: Average fixed cost always falls as output rises (the same fixed cost is spread over more units).
+TRAP: Labour efficiency is affected by education, health, wages, tools and working conditions — not by the size of the population.
+CHECK: The reward for the entrepreneur is: || profit || interest | rent | wages || The entrepreneur bears risk.
+CHECK: Banking and transport are examples of: || tertiary production || primary production | secondary production | extractive production || They are services.
+CHECK: Which of these is a fixed cost? || rent on the factory || raw materials | fuel for machines | wages of casual workers || It does not change with output.
+
+@ eco-07 | Market structures | Market structures; Market structure; Revenue | SS2
+= Markets differ by the number of sellers and how much control each has over price — from perfect competition to monopoly.
+KEY: Perfect competition: many buyers and sellers, identical products, free entry and exit, perfect knowledge — each firm is a price taker. Monopoly: one seller, no close substitutes, barriers to entry — a price maker.
+PIC: Perfect competition is a tomato market with a hundred sellers of identical tomatoes; monopoly is the only electricity company in town.
+TEXT: Profit is maximised where marginal cost = marginal revenue (MC = MR). In perfect competition, price = AR = MR and firms earn only normal profit in the long run. A monopolist can earn supernormal (abnormal) profit in the long run because barriers keep rivals out.
+LIST: Sources of monopoly: legal (patents, licences, government statute) ; control of raw materials ; huge cost of setting up (natural monopoly) ; mergers ; Imperfect markets: monopolistic competition (many firms with slightly different products — branding, e.g. hair salons) ; oligopoly (few large firms — e.g. telecom networks) ; duopoly (two firms)
+TEXT: Price discrimination: a monopolist charges different prices to different buyers for the same product (e.g. lower fares for students) — possible when markets can be separated and have different elasticities.
+TIP: MC = MR is the golden rule for profit maximisation in every market structure.
+TRAP: A perfectly competitive firm's demand curve is horizontal (perfectly elastic), not downward-sloping.
+CHECK: A firm that is a price taker operates under: || perfect competition || monopoly | oligopoly | duopoly || It cannot influence price.
+CHECK: A firm maximises profit where: || marginal cost equals marginal revenue || total cost is lowest | average cost equals price | total revenue is highest || MC = MR.
+CHECK: An industry with a few large firms is: || an oligopoly || a monopoly | perfect competition | monopolistic competition || Oligo = few.
+
+@ eco-08 | Money, banking and the capital market | Money; Banking; Capital market; Inflation | SS2
+= Money is anything generally accepted in exchange. Banks keep it, lend it and create more of it; the Central Bank controls the whole system.
+KEY: Functions of money: medium of exchange, measure (unit) of value, store of value, standard of deferred payment. Qualities: acceptability, portability, durability, divisibility, homogeneity, scarcity, stability.
+PIC: Barter is like trying to swap your goat for shoes — you must find a shoemaker who wants a goat (double coincidence of wants). Money removes that problem.
+LIST: Functions of the Central Bank of Nigeria (CBN): issues currency ; banker to the government ; banker to commercial banks ; lender of last resort ; controls money supply and credit ; manages foreign reserves ; Tools of monetary policy: open market operations ; bank rate (monetary policy rate) ; cash reserve ratio ; liquidity ratio ; special deposits ; moral suasion
+TEXT: Commercial banks accept deposits (current, savings, fixed), give loans and overdrafts, and create credit. With a cash reserve ratio r, the credit multiplier is 1/r: with r = 10%, a new deposit of ₦100 can create up to ₦1,000 of total deposits.
+TEXT: Money market: short-term funds (treasury bills, call money). Capital market: long-term funds (shares, bonds, debentures) — in Nigeria, the Nigerian Exchange (NGX), regulated by the Securities and Exchange Commission (SEC).
+TEXT: Inflation is a persistent rise in the general price level. Types: demand-pull (too much money chasing too few goods), cost-push (rising costs of production), imported. Effects: hurts fixed-income earners and creditors, helps debtors. Control: tight monetary policy, cutting government spending, raising output. Deflation is the opposite.
+TIP: To fight inflation, the CBN "tightens": raises rates, sells securities, raises the reserve ratio.
+TRAP: Money as a "standard of deferred payment" means it is used to settle future payments (debts), not to measure today's value.
+CHECK: The problem of double coincidence of wants is associated with: || barter || money economy | banking | credit cards || Each trader must want what the other has.
+CHECK: The lender of last resort is the: || Central Bank || commercial bank | merchant bank | mortgage bank || It lends to banks in difficulty.
+CHECK: Inflation caused by too much money chasing too few goods is: || demand-pull inflation || cost-push inflation | hyperinflation only | deflation || Excess demand.
+
+@ eco-09 | National income | National income; Economic development; Unemployment | SS3
+= National income measures the total value of goods and services a country produces in a year. It shows how rich an economy is and how it grows.
+KEY: GDP = value of all final goods and services produced within a country in a year. GNP = GDP + net income from abroad. NNP = GNP − depreciation (capital consumption). Per capita income = national income ÷ population.
+PIC: GDP is like the total harvest from all the farms inside your village; GNP adds what villagers earn on farms outside and subtracts what outsiders take home.
+LIST: Methods of measurement: output (product) method — sum of value added ; income method — sum of factor incomes (wages, rent, interest, profit) ; expenditure method — C + I + G + (X − M) ; Problems: double counting, unrecorded subsistence output, inadequate data, price changes, illiteracy
+TEXT: Uses of national income figures: compare living standards, measure growth, plan, and compare countries. Limitations: per capita income ignores distribution of income and quality of life.
+TEXT: Economic growth is an increase in real output; economic development is growth plus improvement in welfare (health, education, reduced poverty). Unemployment types: frictional (between jobs), structural (change in industries), cyclical (recession), seasonal (e.g. farm work), disguised (too many workers on a task).
+TIP: Expenditure method: "C + I + G + net exports".
+TRAP: Transfer payments (pensions, gifts, scholarships) are NOT included in national income — nothing was produced in return.
+CHECK: GNP minus depreciation gives: || NNP || GDP | per capita income | disposable income || Net national product.
+CHECK: Which is NOT included in national income? || pensions (transfer payments) || wages | rent | profits || No output is produced in return.
+CHECK: Unemployment caused by a change in the pattern of demand or technology is: || structural || frictional | seasonal | disguised || Skills no longer match jobs.
+
+@ eco-10 | Public finance and taxation | Public finance; Taxation; Public enterprises; Public goods | SS3
+= Government collects revenue (mainly taxes) and spends it on services. Its budget shows planned income and spending for the year.
+KEY: Budget: surplus (revenue > expenditure), deficit (expenditure > revenue), balanced. Direct taxes are paid by the people on whom they are levied (personal income tax, company income tax). Indirect taxes are on goods and services and can be shifted (VAT, customs and excise duties).
+PIC: A direct tax is taken straight from your pocket; an indirect tax hides inside the price of what you buy.
+LIST: Canons of taxation (Adam Smith): equity, certainty, convenience, economy ; Progressive tax: rate rises with income ; Proportional tax: same rate for all incomes ; Regressive tax: rate falls as income rises (takes a bigger share of a poor person's income) ; Incidence of tax: who finally bears it
+TEXT: Reasons for public enterprises (e.g. power, railways): provide essential services, prevent exploitation by private monopolies, need large capital, and generate revenue. Problems: inefficiency, political interference, corruption. Privatisation transfers them to private owners; commercialisation makes them run for profit while still government-owned.
+TEXT: Public debt: internal (borrowed from citizens and banks inside the country) or external (from foreign governments and institutions). Revenue allocation in Nigeria shares the Federation Account among federal, state and local governments.
+TIP: VAT is an indirect tax; PAYE is a direct tax.
+TRAP: The incidence of an indirect tax falls more on consumers when demand is inelastic.
+CHECK: A tax whose rate increases as income increases is: || progressive || regressive | proportional | indirect || Higher earners pay a larger percentage.
+CHECK: Value Added Tax (VAT) is: || an indirect tax || a direct tax | a poll tax | a capital gains tax || It is levied on goods and services.
+CHECK: When government expenditure exceeds revenue, the budget is: || a deficit budget || a surplus budget | a balanced budget | a supplementary budget || Spending > income.
+
+@ eco-11 | International trade and balance of payments | International trade; Economic integration; International organisations | SS3
+= Countries trade because they are good at different things. Each should specialise where its opportunity cost is lowest.
+KEY: Comparative advantage: a country should specialise in the good it produces at a lower opportunity cost, even if it is better at producing everything (absolute advantage). Terms of trade = (index of export prices ÷ index of import prices) × 100.
+PIC: A lawyer may type faster than her secretary, but she earns more by doing law and letting the secretary type.
+TEXT: Balance of trade = visible exports − visible imports (goods). Balance of payments = record of all transactions with the rest of the world: current account (goods, services, income, transfers), capital and financial account. A deficit can be corrected by devaluation, import restrictions, export promotion and borrowing.
+LIST: Barriers to trade: tariffs (import duties) ; quotas ; embargo (total ban) ; exchange control ; Economic integration: free trade area ; customs union (plus common external tariff) ; common market (plus free movement of labour and capital) ; economic union ; ECOWAS (1975, Lagos; headquarters Abuja) ; African Continental Free Trade Area (AfCFTA)
+LIST: International organisations: IMF (short-term balance of payments support, exchange stability) ; World Bank/IBRD (long-term development loans) ; WTO (rules of trade) ; ADB/AfDB (African Development Bank, Abidjan) ; OPEC (oil-exporting countries; Nigeria joined in 1971)
+EX: Worked example: terms of trade || Export price index 120, import price index 150.\nTerms of trade = 120/150 × 100 = 80 → unfavourable (below 100).
+TIP: Terms of trade above 100 = favourable; below 100 = unfavourable.
+TRAP: Devaluation makes exports CHEAPER to foreigners and imports DEARER at home.
+CHECK: Specialisation in international trade is based on the principle of: || comparative advantage || absolute advantage only | diminishing returns | demand and supply || Lowest opportunity cost.
+CHECK: A total ban on trade with a country is a(n): || embargo || quota | tariff | subsidy || Complete prohibition.
+CHECK: The institution that gives short-term help for balance of payments problems is the: || IMF || World Bank | ECOWAS | AfDB || International Monetary Fund.
+
+@ eco-12 | Population, business organisations and agriculture | Population; Business organisations; Agriculture; Economic systems | SS2
+= People are both producers and consumers. Businesses organise production, and agriculture still employs the most Nigerians.
+KEY: Optimum population: the size that gives the highest output per head with the available resources. Over-population: too many people for the resources (falling income per head); under-population: too few to use the resources fully. Malthus: population grows geometrically while food grows arithmetically.
+PIC: An optimum population is like the right number of cooks in a kitchen: too few and food is slow; too many and they get in each other's way.
+LIST: Business organisations: sole proprietorship — one owner, unlimited liability, quick decisions ; partnership — 2 to 20 partners, deed of partnership, usually unlimited liability ; private limited company (Ltd) — shares not sold to the public ; public limited company (Plc) — shares sold on the stock exchange, limited liability ; cooperative society — members, one man one vote ; public corporation — owned by government
+TEXT: Limited liability: owners can lose only what they invested, not their personal property. Sources of finance: personal savings, loans, shares, debentures, retained profit, trade credit.
+TEXT: Agriculture in Nigeria provides food, raw materials, employment, foreign exchange and market for industrial goods. Problems: land tenure, small farm sizes, poor storage and transport, low mechanisation, poor credit, pests and diseases. Solutions: credit schemes, extension services, irrigation, mechanisation, storage facilities, guaranteed prices.
+TEXT: Population structure: age distribution (dependants 0–14 and 65+, working population 15–64); dependency ratio = dependants ÷ working population. Census is the official count of the population.
+TIP: "Plc" = shares to the PUBLIC; "Ltd" = private.
+TRAP: In a partnership, a sleeping (dormant) partner contributes capital but takes no part in management.
+CHECK: The owners of a public limited company are its: || shareholders || directors | managers | debenture holders || Shareholders own the company.
+CHECK: Malthus believed that food production increases: || arithmetically || geometrically | exponentially | not at all || Population grows geometrically.
+CHECK: The liability of a sole proprietor is: || unlimited || limited | shared with partners | zero || Personal property can be taken to pay debts.

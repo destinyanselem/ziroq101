@@ -1,0 +1,204 @@
+# topic | level | exams (ALL or WN = WAEC/NECO style) | question || correct || wrong | wrong | wrong || explanation
+Kinetic theory | easy | ALL | The change of state from solid directly to gas is called || sublimation || evaporation | condensation | deposition || Sublimation skips the liquid state, e.g. iodine, NH₄Cl and naphthalene.
+Kinetic theory | medium | ALL | Which of the following explains why gases diffuse faster than liquids? || Gas particles are far apart and move randomly at high speed || Gas particles are heavier | Gas particles attract each other strongly | Gas particles vibrate about fixed points || In gases the forces between particles are very weak and the spaces are large, so particles move fast and freely.
+Kinetic theory | medium | ALL | According to the kinetic theory, the average kinetic energy of gas particles is proportional to the || absolute temperature || pressure only | volume | molar mass || Average kinetic energy ∝ T in kelvin.
+Kinetic theory | hard | ALL | Ammonia (M = 17) and hydrogen chloride (M = 36.5) are released at opposite ends of a tube. The white ring forms || nearer the hydrogen chloride end || nearer the ammonia end | exactly in the middle | at the ammonia end itself || Lighter NH₃ diffuses faster (Graham's law), so it travels further and meets HCl nearer the HCl end.
+Mixtures | easy | ALL | Which of the following is a mixture? || air || sodium chloride | distilled water | carbon(IV) oxide || Air is a mixture of N₂, O₂, CO₂, noble gases and water vapour in no fixed ratio.
+Mixtures | medium | WN | Which of the following is NOT a property of a compound? || Its components can be separated by physical means || It has a fixed composition by mass | Heat change occurs when it is formed | Its properties differ from those of its elements || Compounds are separated only by chemical means; mixtures are separated physically.
+Separation techniques | easy | ALL | The best method of separating a mixture of sand and iodine is || sublimation || filtration | distillation | decantation || Iodine sublimes on heating and collects on a cool surface, leaving the sand.
+Separation techniques | easy | ALL | Kerosene and water can best be separated by using a || separating funnel || filter paper | fractionating column | centrifuge || They are immiscible liquids that form two layers.
+Separation techniques | medium | ALL | Fractional distillation of liquid air separates nitrogen from oxygen because they have different || boiling points || densities | solubilities | atomic numbers || N₂ boils at −196 °C and O₂ at −183 °C, so they come off at different temperatures.
+Separation techniques | medium | ALL | In paper chromatography, the component that travels furthest is the one that is || most soluble in the solvent and least adsorbed on the paper || least soluble in the solvent | most strongly adsorbed on the paper | present in the largest amount || Rf depends on solubility in the mobile phase versus adsorption by the stationary phase.
+Separation techniques | hard | WN | A substance has Rf value 0.6. If the solvent front moved 15 cm, how far did the substance move? || 9.0 cm || 6.0 cm | 25.0 cm | 0.9 cm || Rf = distance moved by spot ÷ distance moved by solvent, so 0.6 × 15 = 9.0 cm.
+Atomic structure | easy | ALL | The particle with a relative mass of 1 and no charge is the || neutron || proton | electron | positron || The neutron has mass ≈ 1 u and zero charge.
+Atomic structure | medium | ALL | The maximum number of electrons that the third shell (n = 3) can hold is || 18 || 8 | 2 | 32 || Maximum = 2n² = 2 × 9 = 18.
+Atomic structure | medium | ALL | Which of the following orbitals is filled immediately after 4s? || 3d || 4p | 3p | 4d || By the Aufbau order: 3p, 4s, 3d, 4p.
+Atomic structure | hard | ALL | The electronic configuration of chromium (Z = 24) is || [Ar] 3d⁵ 4s¹ || [Ar] 3d⁴ 4s² | [Ar] 3d⁶ | [Ar] 4s² 4p⁴ || A half-filled 3d sub-shell is extra stable, so one 4s electron moves into 3d.
+Atomic structure | medium | WN | Isotopes of an element have the same || number of protons || mass number | number of neutrons | physical properties || Isotopes differ only in the number of neutrons.
+Atomic structure | hard | ALL | The principle that no two electrons in an atom can have the same four quantum numbers is || Pauli's exclusion principle || Hund's rule | the Aufbau principle | Heisenberg's uncertainty principle || So each orbital holds at most two electrons, with opposite spins.
+Periodic table | easy | ALL | Elements in the same group of the Periodic Table have the same || number of valence electrons || atomic mass | number of shells | number of neutrons || Group number = number of outer-shell electrons for main-group elements.
+Periodic table | medium | ALL | Down Group I, reactivity increases because || the outer electron is further from the nucleus and is lost more easily || nuclear charge decreases | electronegativity increases | atomic radius decreases || Ionisation energy falls down the group as shielding and distance increase.
+Periodic table | medium | ALL | Which of the following has the highest first ionisation energy? || helium || hydrogen | lithium | sodium || He has a full 1s shell with a small radius, so it holds its electrons most tightly.
+Periodic table | hard | ALL | Across Period 3 from sodium to chlorine, the oxides change from || basic through amphoteric to acidic || acidic to basic | basic to neutral | amphoteric to basic || Na₂O and MgO are basic, Al₂O₃ amphoteric, SiO₂, P₄O₁₀, SO₃ and Cl₂O₇ acidic.
+Periodic table | medium | WN | Which of the following elements is a halogen? || bromine || argon | sulphur | phosphorus || The halogens (Group VII) are F, Cl, Br, I and At.
+Chemical bonding | easy | ALL | The bond formed by the sharing of electrons between two atoms is || covalent || ionic | metallic | hydrogen || In a covalent bond each atom provides electrons to a shared pair.
+Chemical bonding | medium | ALL | The shape of a water molecule is || bent (V-shaped) || linear | tetrahedral | trigonal planar || Two lone pairs on oxygen push the two O–H bonds together (bond angle about 104.5°).
+Chemical bonding | medium | ALL | A dative (coordinate) bond is present in || the ammonium ion, NH₄⁺ || methane | sodium chloride | hydrogen gas || NH₃ donates its lone pair to H⁺, forming a coordinate bond.
+Chemical bonding | hard | ALL | The high boiling point of water compared with hydrogen sulphide is due to || hydrogen bonding || van der Waals forces only | covalent bonds | ionic bonds || Strong hydrogen bonds between H₂O molecules need extra energy to break.
+Chemical bonding | medium | ALL | Metals conduct electricity because they have || delocalised (mobile) electrons || free ions | shared electron pairs | strong ionic bonds || A metal is a lattice of positive ions in a sea of delocalised electrons.
+Chemical bonding | hard | ALL | The shape of the methane molecule is || tetrahedral with a bond angle of 109.5° || square planar with 90° | trigonal pyramidal with 107° | linear with 180° || Four bond pairs and no lone pairs give a tetrahedral arrangement.
+Formulae | easy | ALL | The valency of the sulphate ion, SO₄²⁻, is || 2 || 1 | 4 | 6 || Its charge is 2−, so its valency is 2.
+Formulae | medium | ALL | What is the formula of aluminium tetraoxosulphate(VI)? || Al₂(SO₄)₃ || AlSO₄ | Al₃(SO₄)₂ | Al(SO₄)₂ || Al³⁺ and SO₄²⁻: cross the charges to get Al₂(SO₄)₃.
+Equations | medium | ALL | In the balanced equation aC₃H₈ + bO₂ → cCO₂ + dH₂O, the value of b is || 5 || 3 | 4 | 7 || C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.
+Mole concept | easy | ALL | The number of particles in one mole of a substance is || 6.02 × 10²³ || 6.02 × 10²² | 3.01 × 10²³ | 1.00 × 10²³ || This is the Avogadro constant.
+Mole concept | medium | ALL | How many moles are in 4.4 g of CO₂? [C = 12, O = 16] || 0.1 || 0.4 | 1.0 | 0.01 || Molar mass of CO₂ = 44 g/mol; 4.4 ÷ 44 = 0.1 mol.
+Mole concept | medium | ALL | What is the percentage by mass of nitrogen in NH₄NO₃? [N = 14, H = 1, O = 16] || 35% || 17.5% | 28% | 46% || M = 80; mass of N = 28; 28/80 × 100 = 35%.
+Mole concept | hard | ALL | What volume of oxygen at s.t.p. is needed to burn 8 g of methane completely? [C = 12, H = 1; molar volume = 22.4 dm³] || 22.4 dm³ || 11.2 dm³ | 44.8 dm³ | 5.6 dm³ || CH₄ + 2O₂ → CO₂ + 2H₂O; 8 g = 0.5 mol CH₄ needs 1 mol O₂ = 22.4 dm³.
+Mole concept | hard | ALL | A compound contains 40% C, 6.7% H and 53.3% O. Its molar mass is 60 g/mol. Its molecular formula is || C₂H₄O₂ || CH₂O | C₃H₈O | C₂H₆O || Empirical formula CH₂O (mass 30); 60 ÷ 30 = 2, giving C₂H₄O₂.
+Stoichiometry | medium | ALL | What mass of calcium oxide is obtained by heating 50 g of calcium carbonate? [Ca = 40, C = 12, O = 16] || 28 g || 56 g | 44 g | 22 g || CaCO₃ → CaO + CO₂; 100 g gives 56 g, so 50 g gives 28 g.
+Stoichiometry | hard | WN | 2.0 g of hydrogen reacts with excess nitrogen. What mass of ammonia is formed? [N = 14, H = 1] || 11.3 g || 17.0 g | 34.0 g | 5.7 g || N₂ + 3H₂ → 2NH₃: 1 mol H₂ gives 2/3 mol NH₃ = 0.667 × 17 = 11.3 g.
+Gas laws | easy | ALL | At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure. This is || Boyle's law || Charles' law | Gay-Lussac's law | Graham's law || PV = constant at constant temperature.
+Gas laws | medium | ALL | A gas occupies 200 cm³ at 27 °C. At what temperature will it occupy 400 cm³ at constant pressure? || 327 °C || 54 °C | 600 °C | 127 °C || V/T constant: T₂ = 300 × 2 = 600 K = 327 °C.
+Gas laws | medium | ALL | Which gas diffuses fastest under the same conditions? || hydrogen || oxygen | chlorine | carbon(IV) oxide || Rate ∝ 1/√M, and H₂ has the smallest molar mass.
+Gas laws | hard | ALL | The rate of diffusion of gas X is twice that of oxygen (M = 32). The molar mass of X is || 8 g/mol || 16 g/mol | 64 g/mol | 128 g/mol || r_X/r_O₂ = √(32/M) = 2, so 32/M = 4 and M = 8.
+Gas laws | hard | ALL | Which of the following is NOT an assumption of the kinetic theory of gases? || The molecules attract one another strongly || Collisions are perfectly elastic | The volume of the molecules is negligible | The molecules move randomly in straight lines || An ideal gas has no intermolecular attractions.
+Acids and bases | easy | ALL | A solution with pH 2 is || strongly acidic || weakly acidic | neutral | strongly alkaline || pH below 3 indicates a strong acid solution.
+Acids and bases | medium | ALL | Which of the following is a weak acid? || ethanoic acid || hydrochloric acid | trioxonitrate(V) acid | tetraoxosulphate(VI) acid || Ethanoic acid ionises only partially in water.
+Acids and bases | medium | ALL | The pH of a 0.01 mol/dm³ solution of NaOH is || 12 || 2 | 10 | 14 || [OH⁻] = 10⁻², pOH = 2, pH = 14 − 2 = 12.
+Acids and bases | hard | ALL | According to Brønsted–Lowry, in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, water acts as || an acid || a base | a salt | an indicator || Water donates a proton to NH₃, so it is the acid.
+Acids and bases | medium | WN | Which of the following substances is amphoteric? || zinc oxide || sodium oxide | sulphur(IV) oxide | calcium oxide || ZnO reacts with both acids and strong alkalis.
+Salts | easy | ALL | Which salt is insoluble in water? || silver chloride || sodium chloride | potassium trioxonitrate(V) | ammonium chloride || All Na⁺, K⁺, NH₄⁺ and nitrate salts are soluble; AgCl is not.
+Salts | medium | ALL | A salt that absorbs moisture from the air but does not dissolve in it is || hygroscopic || deliquescent | efflorescent | anhydrous || Deliquescent salts absorb enough water to dissolve; hygroscopic ones only absorb it.
+Salts | medium | ALL | Na₂CO₃·10H₂O loses some of its water of crystallisation to the air. This is || efflorescence || deliquescence | hygroscopy | sublimation || Washing soda crystals turn to a white powder on exposure.
+Salts | hard | WN | Which of the following is an acid salt? || NaHCO₃ || Na₂CO₃ | Zn(OH)Cl | CaCl₂ || It still contains a replaceable hydrogen atom.
+Solubility | medium | ALL | 25 g of a salt saturates 50 g of water at 40 °C. Its solubility in g per 100 g water is || 50 || 25 | 12.5 | 75 || 25 g per 50 g water = 50 g per 100 g water.
+Solubility | hard | ALL | The solubility of a salt is 2.0 mol/dm³ at 60 °C and 0.5 mol/dm³ at 20 °C. If 1 dm³ of the saturated solution is cooled from 60 °C to 20 °C, the amount of salt deposited is || 1.5 mol || 2.5 mol | 0.5 mol | 4.0 mol || 2.0 − 0.5 = 1.5 mol crystallises out.
+Volumetric analysis | easy | ALL | The apparatus used to measure exactly 25.0 cm³ of the base into a conical flask is the || pipette || burette | measuring cylinder | beaker || A pipette delivers one fixed, accurate volume.
+Volumetric analysis | medium | ALL | Which indicator is most suitable for titrating a strong acid with a weak base? || methyl orange || phenolphthalein | litmus | universal indicator || The end point is acidic, where methyl orange changes colour.
+Volumetric analysis | medium | ALL | 20.0 cm³ of 0.10 mol/dm³ HCl neutralises 25.0 cm³ of NaOH. The concentration of the NaOH is || 0.080 mol/dm³ || 0.125 mol/dm³ | 0.100 mol/dm³ | 0.050 mol/dm³ || 1:1 ratio: C_B = 0.10 × 20.0 ÷ 25.0 = 0.080 mol/dm³.
+Volumetric analysis | hard | ALL | 25.0 cm³ of 0.10 mol/dm³ Na₂CO₃ needs 20.0 cm³ of HCl for complete reaction. The concentration of the HCl is || 0.25 mol/dm³ || 0.125 mol/dm³ | 0.20 mol/dm³ | 0.50 mol/dm³ || Na₂CO₃ + 2HCl: mol HCl = 2 × 0.0025 = 0.005; 0.005 ÷ 0.020 = 0.25 mol/dm³.
+Volumetric analysis | medium | WN | Before use, a burette should be rinsed with || the solution it is to contain || distilled water only | the solution in the flask | tap water || Rinsing with water alone would dilute the acid.
+Redox | easy | ALL | Oxidation is || loss of electrons || gain of electrons | gain of hydrogen | removal of oxygen || OIL RIG: Oxidation Is Loss, Reduction Is Gain.
+Redox | medium | ALL | The oxidation number of nitrogen in HNO₃ is || +5 || +3 | −3 | +6 || +1 + N + 3(−2) = 0, so N = +5.
+Redox | medium | ALL | In 2FeCl₂ + Cl₂ → 2FeCl₃, the reducing agent is || FeCl₂ || Cl₂ | FeCl₃ | Fe³⁺ || Fe²⁺ is oxidised to Fe³⁺, so FeCl₂ is the reducing agent.
+Redox | hard | ALL | In MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O, the change in oxidation number of manganese is || +7 to +2 || +6 to +2 | +7 to +4 | +4 to +2 || Mn is +7 in MnO₄⁻; gaining 5 electrons reduces it to +2.
+Redox | hard | WN | Which of the following is NOT a redox reaction? || NaOH + HCl → NaCl + H₂O || Zn + CuSO₄ → ZnSO₄ + Cu | 2Na + Cl₂ → 2NaCl | CuO + H₂ → Cu + H₂O || Neutralisation involves no change in oxidation numbers.
+Electrolysis | easy | ALL | The electrode at which oxidation occurs during electrolysis is the || anode || cathode | salt bridge | electrolyte || Anions lose electrons at the anode (An Ox).
+Electrolysis | medium | ALL | During the electrolysis of acidified water using platinum electrodes, the ratio of the volumes of hydrogen to oxygen is || 2 : 1 || 1 : 2 | 1 : 1 | 3 : 1 || 2H₂O → 2H₂ + O₂.
+Electrolysis | medium | ALL | In the electrolysis of concentrated sodium chloride solution, the product at the anode is || chlorine || oxygen | sodium | hydrogen || At high concentration, Cl⁻ is discharged in preference to OH⁻.
+Electrolysis | hard | ALL | What quantity of electricity deposits 0.5 mol of silver from AgNO₃ solution? [F = 96 500 C/mol] || 48 250 C || 96 500 C | 193 000 C | 24 125 C || Ag⁺ + e⁻ → Ag: 0.5 mol needs 0.5 F = 48 250 C.
+Electrolysis | hard | ALL | The same quantity of electricity deposits 0.1 mol of copper. How many moles of silver would it deposit? || 0.2 mol || 0.1 mol | 0.05 mol | 0.4 mol || Cu²⁺ needs 2 F per mole; Ag⁺ needs 1 F, so twice as many moles of Ag.
+Rates of reaction | easy | ALL | A substance that speeds up a reaction without being used up is a || catalyst || reactant | inhibitor | product || A catalyst provides an alternative route of lower activation energy.
+Rates of reaction | medium | ALL | Powdered marble reacts faster with acid than marble chips because powder has a larger || surface area || mass | concentration | activation energy || More particles are exposed, so there are more collisions per second.
+Rates of reaction | medium | ALL | A catalyst increases the rate of a reaction by || lowering the activation energy || raising the temperature | increasing the concentration | increasing the enthalpy change || More collisions then have enough energy to react.
+Rates of reaction | hard | ALL | For many reactions, a rise of 10 °C roughly doubles the rate. This is mainly because || a larger fraction of collisions have energy ≥ the activation energy || the number of collisions doubles | the activation energy halves | the concentration increases || Particle speeds increase a little, but the number of energetic collisions increases a lot.
+Chemical equilibrium | medium | ALL | For 2SO₂ + O₂ ⇌ 2SO₃ (ΔH negative), a higher yield of SO₃ is favoured by || high pressure and low temperature || low pressure and high temperature | low pressure and low temperature | adding a catalyst || Fewer gas molecules on the right and an exothermic forward reaction.
+Chemical equilibrium | hard | ALL | For H₂(g) + I₂(g) ⇌ 2HI(g), increasing the pressure || has no effect on the position of equilibrium || favours the forward reaction | favours the backward reaction | changes the value of K || There are 2 moles of gas on each side.
+Chemical equilibrium | hard | WN | The equilibrium constant K of a reaction changes only when the || temperature changes || pressure changes | concentration changes | catalyst is added || K depends on temperature alone.
+Energy changes | easy | ALL | A reaction in which heat is given out to the surroundings is || exothermic || endothermic | reversible | photochemical || Exothermic reactions have negative ΔH.
+Energy changes | medium | ALL | Dissolving ammonium chloride in water makes the solution cold. The process is || endothermic || exothermic | a redox reaction | a neutralisation || Heat is absorbed from the water.
+Energy changes | hard | ALL | The heat of neutralisation of a strong acid by a strong base is about || −57 kJ/mol || +57 kJ/mol | −114 kJ/mol | −28 kJ/mol || It is always H⁺ + OH⁻ → H₂O, so it is nearly constant.
+Organic chemistry | easy | ALL | The general formula of the alkanes is || CₙH₂ₙ₊₂ || CₙH₂ₙ | CₙH₂ₙ₋₂ | CₙH₂ₙ₊₁OH || e.g. methane CH₄, ethane C₂H₆.
+Organic chemistry | medium | ALL | The functional group of the alkanols is || –OH || –COOH | –CHO | C=C || e.g. ethanol, CH₃CH₂OH.
+Organic chemistry | medium | ALL | Ethene reacts with bromine to give 1,2-dibromoethane. The reaction is || addition || substitution | elimination | condensation || The C=C double bond opens and Br₂ adds across it.
+Organic chemistry | medium | ALL | Methane reacts with chlorine in sunlight by || substitution || addition | polymerisation | hydrolysis || A hydrogen atom is replaced by chlorine: CH₄ + Cl₂ → CH₃Cl + HCl.
+Organic chemistry | hard | ALL | The IUPAC name of CH₃CH(CH₃)CH₂CH₃ is || 2-methylbutane || 3-methylbutane | pentane | 2-ethylpropane || The longest chain has 4 carbons with a methyl on carbon 2.
+Organic chemistry | hard | ALL | Which compound turns acidified potassium dichromate(VI) from orange to green? || ethanol || ethanoic acid | ethane | propanone || Primary alkanols are oxidised; Cr₂O₇²⁻ is reduced to green Cr³⁺.
+Organic chemistry | medium | WN | Soap is made by boiling fats or oils with || sodium hydroxide || hydrochloric acid | ethanol | water only || This alkaline hydrolysis is called saponification.
+Organic chemistry | hard | ALL | Which of the following hydrocarbons is an alkyne? || C₃H₄ || C₃H₈ | C₃H₆ | C₄H₁₀ || Alkynes are CₙH₂ₙ₋₂; for n = 3 this is C₃H₄ (propyne).
+Hydrocarbons | medium | ALL | The gas produced when water is added to calcium carbide is || ethyne || ethene | methane | ethane || CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂.
+Polymers | medium | ALL | Which of the following is a natural polymer? || starch || polyethene | nylon | PVC || Starch is a polymer of glucose made by plants.
+Polymers | hard | ALL | Nylon is formed by || condensation polymerisation || addition polymerisation | cracking | fermentation || Monomers join with loss of small molecules (water or HCl).
+Petroleum | medium | ALL | The quality of petrol is measured by its || octane number || cetane number | boiling point | density || A higher octane number means less knocking in engines.
+Qualitative analysis | easy | ALL | A gas that turns limewater milky is || carbon(IV) oxide || oxygen | hydrogen | ammonia || CO₂ + Ca(OH)₂ → CaCO₃ (white precipitate) + H₂O.
+Qualitative analysis | medium | ALL | A salt solution gives a white precipitate with NaOH that dissolves in excess, and also dissolves in excess aqueous ammonia. The cation is || Zn²⁺ || Al³⁺ | Pb²⁺ | Ca²⁺ || Zn(OH)₂ dissolves in both; Al(OH)₃ and Pb(OH)₂ do not dissolve in excess NH₃.
+Qualitative analysis | medium | ALL | A blue precipitate that dissolves in excess aqueous ammonia to give a deep blue solution shows the presence of || Cu²⁺ || Fe²⁺ | Fe³⁺ | Zn²⁺ || The deep blue complex is [Cu(NH₃)₄]²⁺.
+Qualitative analysis | medium | WN | A reddish-brown precipitate with sodium hydroxide solution indicates || Fe³⁺ || Fe²⁺ | Cu²⁺ | Al³⁺ || Fe(OH)₃ is reddish-brown; Fe(OH)₂ is dirty green.
+Qualitative analysis | hard | ALL | A solution gives a white precipitate with BaCl₂ which dissolves with effervescence in dilute HCl. The anion is || CO₃²⁻ || SO₄²⁻ | Cl⁻ | NO₃⁻ || BaCO₃ dissolves in acid, giving CO₂; BaSO₄ would not dissolve.
+Qualitative analysis | hard | ALL | The flame colour of calcium compounds is || brick-red || golden yellow | lilac | blue-green || Na gives yellow, K lilac, Cu blue-green.
+Tests for gases | medium | ALL | A gas turns damp red litmus paper blue and forms white fumes with HCl. The gas is || ammonia || chlorine | hydrogen chloride | sulphur(IV) oxide || Ammonia is the common alkaline gas; NH₃ + HCl → NH₄Cl.
+Tests for gases | medium | ALL | A gas that bleaches damp litmus paper is || chlorine || oxygen | nitrogen | carbon(II) oxide || Chlorine first turns blue litmus red, then bleaches it.
+Metals | easy | ALL | Which metal is stored under paraffin oil? || sodium || aluminium | copper | lead || Sodium reacts vigorously with air and water.
+Metals | medium | ALL | The main ore of aluminium is || bauxite || haematite | galena | cassiterite || Bauxite is Al₂O₃·2H₂O; haematite is iron ore, galena lead, cassiterite tin.
+Metals | medium | ALL | Cryolite is added in the extraction of aluminium to || lower the melting point of the alumina || reduce the alumina | protect the anode | remove impurities || Molten cryolite dissolves alumina near 950 °C instead of 2050 °C.
+Metals | hard | ALL | Which metal will NOT liberate hydrogen from dilute hydrochloric acid? || copper || zinc | iron | magnesium || Copper is below hydrogen in the electrochemical series.
+Water | medium | ALL | Temporary hardness of water is caused by dissolved || calcium hydrogentrioxocarbonate(IV) || calcium tetraoxosulphate(VI) | magnesium chloride | sodium chloride || Ca(HCO₃)₂ decomposes on boiling.
+Industrial chemistry | medium | ALL | The catalyst used in the Contact process is || vanadium(V) oxide || iron | nickel | platinum-rhodium gauze || V₂O₅ catalyses 2SO₂ + O₂ → 2SO₃.
+Industrial chemistry | medium | WN | Nickel is used as a catalyst in the || hardening of oils to make margarine || Haber process | Contact process | Ostwald process || Hydrogenation of unsaturated oils uses Ni.
+Environmental chemistry | medium | ALL | The gas mainly responsible for acid rain is || sulphur(IV) oxide || carbon(II) oxide | methane | nitrogen || SO₂ dissolves in rain to form H₂SO₃ and H₂SO₄.
+Environmental chemistry | medium | ALL | Chlorofluorocarbons (CFCs) are harmful because they || deplete the ozone layer || cause acid rain | are poisonous to fish | cause hard water || Chlorine atoms from CFCs break down O₃ in the stratosphere.
+Oxides | medium | ALL | Carbon(II) oxide is poisonous because it || combines with haemoglobin to form carboxyhaemoglobin || is acidic | corrodes the lungs | is denser than air || This reduces the blood's ability to carry oxygen.
+Oxides | hard | ALL | Which of the following is a neutral oxide? || dinitrogen(I) oxide || nitrogen(IV) oxide | sulphur(VI) oxide | calcium oxide || N₂O, CO and H₂O are neutral oxides.
+Symbols | easy | ALL | The chemical symbol of sodium is || Na || S | So | Sd || From Latin natrium.
+Symbols | easy | ALL | The chemical symbol of potassium is || K || P | Po | Pt || From kalium.
+Symbols | medium | ALL | The symbol Fe stands for || iron || fluorine | francium | fermium || From ferrum.
+Symbols | medium | ALL | The symbol Pb stands for || lead || platinum | phosphorus | palladium || From plumbum.
+Formulae | medium | ALL | The formula of calcium chloride is || CaCl₂ || CaCl | Ca₂Cl | CaCl₃ || Ca²⁺ and two Cl⁻.
+Formulae | medium | ALL | The formula of aluminium oxide is || Al₂O₃ || AlO | Al₃O₂ | AlO₃ || Al³⁺ and O²⁻: cross valencies.
+Formulae | medium | ALL | The valency of the sulphate radical is || 2 || 1 | 3 | 4 || SO₄²⁻.
+Formulae | hard | ALL | The oxidation number of manganese in KMnO₄ is || +7 || +2 | +4 | +6 || 1 + Mn − 8 = 0.
+Formulae | hard | ALL | The oxidation number of chromium in K₂Cr₂O₇ is || +6 || +3 | +7 | +12 || 2 + 2Cr − 14 = 0.
+Mole concept | medium | ALL | The number of moles in 22 g of CO₂ is || 0.5 || 1 | 2 | 0.25 || 22 ÷ 44. [C = 12, O = 16]
+Mole concept | medium | ALL | The mass of 2 moles of water is || 36 g || 18 g | 9 g | 72 g || 2 × 18. [H = 1, O = 16]
+Mole concept | hard | ALL | The number of molecules in 0.5 mol of oxygen gas is || 3.01 × 10²³ || 6.02 × 10²³ | 1.20 × 10²⁴ | 3.01 × 10²² || 0.5 × 6.02 × 10²³.
+Mole concept | hard | ALL | The volume occupied by 0.25 mol of a gas at s.t.p. is || 5.6 dm³ || 22.4 dm³ | 11.2 dm³ | 2.24 dm³ || 0.25 × 22.4.
+Mole concept | hard | ALL | The molar mass of CaCO₃ is || 100 g mol⁻¹ || 84 g mol⁻¹ | 50 g mol⁻¹ | 116 g mol⁻¹ || 40 + 12 + 48.
+Mole concept | hard | ALL | The percentage by mass of nitrogen in NH₄NO₃ is || 35% || 17.5% | 28% | 46% || 28 ÷ 80 × 100. [N = 14, H = 1, O = 16]
+Stoichiometry | hard | ALL | What mass of CaO is formed when 50 g of CaCO₃ is heated completely? || 28 g || 56 g | 50 g | 22 g || CaCO₃ → CaO + CO₂; 0.5 mol. [Ca = 40, C = 12, O = 16]
+Stoichiometry | hard | ALL | What volume of hydrogen at s.t.p. is produced when 6.5 g of zinc reacts with excess HCl? || 2.24 dm³ || 4.48 dm³ | 1.12 dm³ | 22.4 dm³ || 0.1 mol Zn gives 0.1 mol H₂. [Zn = 65]
+Stoichiometry | hard | ALL | The empirical formula of a compound with 40% carbon, 6.7% hydrogen and 53.3% oxygen is || CH₂O || CHO | CH₃O | C₂H₄O || Mole ratio 3.33 : 6.7 : 3.33.
+Stoichiometry | hard | WN | A compound has empirical formula CH₂ and molar mass 56 g mol⁻¹. Its molecular formula is || C₄H₈ || C₂H₄ | C₃H₆ | C₅H₁₀ || 56 ÷ 14 = 4.
+Gas laws | medium | ALL | Boyle's law states that at constant temperature, the volume of a gas is || inversely proportional to its pressure || directly proportional to its pressure | independent of pressure | proportional to temperature || PV = constant.
+Gas laws | hard | ALL | A gas occupies 200 cm³ at 27 °C. At constant pressure, its volume at 127 °C is || 267 cm³ || 150 cm³ | 941 cm³ | 400 cm³ || V₂ = 200 × 400/300.
+Gas laws | hard | ALL | The rates of diffusion of hydrogen and oxygen are in the ratio || 4 : 1 || 1 : 4 | 16 : 1 | 1 : 16 || Graham's law: √(32/2) = 4.
+Gas laws | hard | WN | Gay-Lussac's law of combining volumes applies to || gases || solids | liquids | all substances || Simple whole-number ratios.
+Kinetic theory | medium | ALL | The change of a solid directly into a gas is || sublimation || evaporation | condensation | melting || e.g. iodine, NH₄Cl.
+Kinetic theory | medium | ALL | Which of these substances sublimes? || iodine || sodium chloride | copper(II) sulphate | sand || Purple vapour.
+Kinetic theory | hard | ALL | Gases diffuse faster than liquids because their particles || move faster and are far apart || are heavier | are closer together | do not move || Large spaces.
+Atomic structure | medium | ALL | The number of neutrons in ²³Na (atomic number 11) is || 12 || 11 | 23 | 34 || 23 − 11.
+Atomic structure | medium | ALL | Isotopes of an element have the same || number of protons || number of neutrons | mass number | physical properties || Different neutrons.
+Atomic structure | hard | ALL | The electronic configuration of chlorine (atomic number 17) is || 2, 8, 7 || 2, 8, 8 | 2, 7, 8 | 2, 8, 6 || Group 7.
+Atomic structure | hard | ALL | The relative atomic mass of chlorine is 35.5 because || it is a mixture of isotopes ³⁵Cl and ³⁷Cl || it has half a proton | it has 35.5 neutrons | it is radioactive || Weighted average.
+Atomic structure | hard | ALL | The subshell that is filled after 4s is || 3d || 4p | 4d | 3p || Aufbau order.
+Atomic structure | hard | WN | The maximum number of electrons in the d subshell is || 10 || 2 | 6 | 14 || Five orbitals.
+Periodic table | medium | ALL | Elements in the same group have the same number of || valence electrons || shells | neutrons | protons || Similar properties.
+Periodic table | medium | ALL | Across a period from left to right, atomic radius generally || decreases || increases | stays the same | doubles || Greater nuclear charge.
+Periodic table | hard | ALL | Down Group 1, reactivity of the metals || increases || decreases | stays the same | stops || Outer electron lost more easily.
+Periodic table | hard | ALL | Down Group 7, the reactivity of the halogens || decreases || increases | stays the same | is zero || Fluorine is most reactive.
+Periodic table | hard | ALL | The element with the highest electronegativity is || fluorine || oxygen | chlorine | caesium || Pauling scale 4.0.
+Periodic table | hard | WN | Transition metals typically form || coloured compounds and show variable valency || only white compounds | only one ion | no complexes || e.g. Fe²⁺, Fe³⁺.
+Chemical bonding | medium | ALL | The bond formed by sharing electrons is || covalent || ionic | metallic | hydrogen || Non-metals.
+Chemical bonding | medium | ALL | Sodium chloride is held together by || ionic (electrovalent) bonds || covalent bonds | metallic bonds | hydrogen bonds || Electron transfer.
+Chemical bonding | hard | ALL | A coordinate (dative) bond is present in || NH₄⁺ || CH₄ | NaCl | H₂ || Lone pair from N to H⁺.
+Chemical bonding | hard | ALL | The high boiling point of water compared with H₂S is due to || hydrogen bonding || ionic bonding | metallic bonding | van der Waals forces only || Strong intermolecular forces.
+Chemical bonding | hard | ALL | The shape of the methane molecule is || tetrahedral || linear | trigonal planar | bent || Bond angle 109.5°.
+Chemical bonding | hard | WN | The shape of the water molecule is || bent (V-shaped) || linear | tetrahedral | trigonal planar || Two lone pairs.
+Acids and bases | medium | ALL | An acid turns blue litmus || red || blue | green | colourless || Acid test.
+Acids and bases | medium | ALL | A solution with pH 12 is || strongly alkaline || strongly acidic | neutral | weakly acidic || Above 7.
+Acids and bases | hard | ALL | The pH of 0.01 mol dm⁻³ HCl is || 2 || 1 | 0.01 | 12 || −log(10⁻²).
+Acids and bases | hard | ALL | A weak acid is one that || ionises only partially in water || has a low concentration | does not react | has pH above 7 || e.g. ethanoic acid.
+Acids and bases | hard | WN | A substance that can act as both an acid and a base is || amphoteric || neutral | basic only | acidic only || e.g. Al₂O₃, ZnO.
+Salts | medium | ALL | The salt formed when sulphuric acid reacts with sodium hydroxide is || sodium sulphate || sodium chloride | sodium nitrate | sodium carbonate || Neutralisation.
+Salts | hard | ALL | A salt that absorbs water from the air and dissolves in it is || deliquescent || efflorescent | hygroscopic only | anhydrous || e.g. CaCl₂, NaOH.
+Salts | hard | ALL | A crystal that loses its water of crystallisation to the air is || efflorescent || deliquescent | hygroscopic | hydrated permanently || e.g. Na₂CO₃·10H₂O.
+Salts | hard | WN | An acid salt is || NaHSO₄ || Na₂SO₄ | NaCl | KNO₃ || Replaceable hydrogen left.
+Volumetric analysis | hard | ALL | 25.0 cm³ of NaOH was neutralised by 20.0 cm³ of 0.10 mol dm⁻³ HCl. The concentration of the NaOH is || 0.080 mol dm⁻³ || 0.125 mol dm⁻³ | 0.10 mol dm⁻³ | 0.050 mol dm⁻³ || 0.002 mol ÷ 0.025 dm³.
+Volumetric analysis | hard | ALL | The indicator suitable for titrating a strong acid against a weak base is || methyl orange || phenolphthalein | litmus only | universal indicator || End point in acid range.
+Volumetric analysis | hard | WN | The indicator suitable for titrating a weak acid against a strong base is || phenolphthalein || methyl orange | methyl red | starch || End point in alkaline range.
+Redox | medium | ALL | Oxidation is || loss of electrons || gain of electrons | gain of hydrogen | loss of oxygen || OIL RIG.
+Redox | hard | ALL | In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, the reducing agent is || Zn || Cu²⁺ | Zn²⁺ | Cu || Zn loses electrons.
+Redox | hard | WN | An oxidising agent || accepts electrons || donates electrons | is itself oxidised | always contains hydrogen || It is reduced.
+Electrolysis | medium | ALL | During electrolysis, cations move to the || cathode || anode | salt bridge | electrolyte surface only || Negative electrode.
+Electrolysis | hard | ALL | The product at the anode in the electrolysis of dilute sulphuric acid with platinum electrodes is || oxygen || hydrogen | sulphur dioxide | sulphur || OH⁻ discharged.
+Electrolysis | hard | ALL | The quantity of electricity needed to deposit 1 mole of copper from Cu²⁺ is || 2 faradays (193,000 C) || 1 faraday | 3 faradays | 0.5 faraday || Cu²⁺ + 2e⁻.
+Electrolysis | hard | WN | A current of 2 A flowing for 965 s passes a charge of || 1,930 C || 965 C | 482.5 C | 3,860 C || Q = It.
+Energy changes | medium | ALL | A reaction that gives out heat is || exothermic || endothermic | reversible | photochemical || ΔH negative.
+Energy changes | hard | ALL | Dissolving ammonium nitrate in water makes the solution cold because the process is || endothermic || exothermic | neutralisation | combustion || Absorbs heat.
+Energy changes | hard | WN | The heat change when one mole of water is formed in neutralisation is the || heat of neutralisation || heat of combustion | heat of formation | heat of solution || About −57 kJ mol⁻¹.
+Rates of reaction | medium | ALL | Increasing temperature increases the rate of reaction mainly because || more particles have energy above the activation energy || the activation energy increases | fewer collisions occur | the catalyst is used up || More effective collisions.
+Rates of reaction | hard | ALL | Powdered marble reacts faster with acid than marble chips because it has || a larger surface area || a higher mass | a lower temperature | less calcium || More contact.
+Chemical equilibrium | hard | ALL | For N₂ + 3H₂ ⇌ 2NH₃ (ΔH negative), increasing pressure will || shift equilibrium to the right || shift it to the left | have no effect | stop the reaction || Fewer gas molecules on the right.
+Chemical equilibrium | hard | ALL | A catalyst in a reversible reaction || speeds up attainment of equilibrium without changing its position || shifts equilibrium right | increases the yield | is consumed || Same position.
+Water | medium | ALL | Temporary hardness of water is caused by || calcium hydrogencarbonate || calcium sulphate | sodium chloride | magnesium sulphate || Removed by boiling.
+Water | hard | ALL | Permanent hardness of water can be removed by || adding washing soda || boiling | filtration | chlorination || Precipitates Ca²⁺ as CaCO₃.
+Metals | medium | ALL | The most reactive metal among these is || potassium || iron | copper | silver || Top of activity series.
+Metals | hard | ALL | Aluminium is extracted by || electrolysis of molten alumina in cryolite || reduction with carbon | heating the ore alone | displacement with copper || Too reactive for carbon.
+Metals | hard | ALL | Rusting of iron requires || both air (oxygen) and water || only water | only air | only heat || Hydrated iron(III) oxide.
+Metals | hard | WN | Galvanising is the coating of iron with || zinc || tin | copper | lead || Sacrificial protection.
+Non-metals | hard | ALL | The industrial preparation of ammonia is called the || Haber process || Contact process | Ostwald process | Solvay process || N₂ + 3H₂, iron catalyst.
+Non-metals | hard | ALL | The catalyst used in the Contact process is || vanadium(V) oxide || iron | platinum | nickel || SO₂ to SO₃.
+Non-metals | hard | WN | The Ostwald process is used to manufacture || nitric acid || sulphuric acid | ammonia | sodium carbonate || Oxidation of ammonia.
+Organic chemistry | medium | ALL | The general formula of the alkanes is || CₙH₂ₙ₊₂ || CₙH₂ₙ | CₙH₂ₙ₋₂ | CₙH₂ₙ₊₁OH || Saturated.
+Organic chemistry | medium | ALL | Alkenes decolourise bromine water because they are || unsaturated || saturated | aromatic | ionic || Addition reaction.
+Organic chemistry | hard | ALL | The IUPAC name of CH₃CH₂CH₂OH is || propan-1-ol || propanal | propanone | propanoic acid || Three carbons, OH at C-1.
+Organic chemistry | hard | ALL | The reaction between an alkanoic acid and an alkanol is || esterification || saponification | hydrolysis | polymerisation || Gives ester and water.
+Organic chemistry | hard | ALL | Soap is made by || saponification of fats with an alkali || esterification | fermentation | cracking || Fat + NaOH.
+Organic chemistry | hard | ALL | Ethanol is produced industrially from sugars by || fermentation with yeast || cracking | polymerisation | distillation of air || Zymase enzyme.
+Organic chemistry | hard | WN | Compounds with the same molecular formula but different structures are || isomers || isotopes | allotropes | homologues || Structural isomerism.
+Petroleum | hard | ALL | Breaking large hydrocarbon molecules into smaller ones is || cracking || reforming | polymerisation | fractional distillation || Gives petrol and alkenes.
+Petroleum | hard | WN | The quality of petrol is measured by its || octane number || cetane number | boiling point | colour || Anti-knock rating.
+Polymers | hard | ALL | Polythene is made by || addition polymerisation of ethene || condensation of glucose | cracking of methane | fermentation || Many ethene units.
+Polymers | hard | WN | Nylon is formed by || condensation polymerisation || addition polymerisation | cracking | hydrolysis || Water eliminated.
+Environmental chemistry | medium | ALL | Acid rain is caused mainly by || sulphur dioxide and nitrogen oxides || carbon monoxide | methane | oxygen || From burning fuels.
+Environmental chemistry | hard | ALL | Carbon monoxide is poisonous because it || combines with haemoglobin to form carboxyhaemoglobin || dissolves in blood plasma | causes acid rain only | destroys ozone || Blocks oxygen transport.
+Environmental chemistry | hard | WN | Chlorofluorocarbons (CFCs) are harmful because they || deplete the ozone layer || cause rusting | cause hard water | form soap scum || Release chlorine radicals.

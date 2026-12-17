@@ -1,0 +1,180 @@
+# Civic Education theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
+
+@ civ-t01 | WAEC/NECO | Values
+(a) | 2 | What are values?
+- Ideals, beliefs or standards that a society considers worthy/desirable
+- They guide the behaviour/conduct of people
+(b) | 4 | Explain four ways in which honesty can promote national development.
+- Reduces corruption, so public funds are used for development
+- Builds trust between government and citizens
+- Attracts investors because business dealings are reliable
+- Improves the country's image abroad
+- Reduces crime and examination malpractice, producing competent workers
+(c) | 4 | Identify four agents through which values are learned.
+- Family
+- School
+- Religious institutions
+- Peer group
+- Mass media
+- Community/traditional institutions
+
+@ civ-t02 | WAEC/NECO | Citizenship
+(a) | 3 | State three ways of acquiring Nigerian citizenship.
+- By birth
+- By registration
+- By naturalisation
+(b) | 4 | Highlight four duties of a citizen to the state.
+- Obeying the laws of the land
+- Paying taxes
+- Voting during elections
+- Defending the country
+- Respecting national symbols
+- Protecting public property / reporting crimes
+(c) | 3 | State three ways a person can lose Nigerian citizenship.
+- Renunciation (voluntarily giving it up)
+- Deprivation by the President for a citizen by registration/naturalisation (e.g. disloyalty, serious crime within a period)
+- Acquiring another country's citizenship when not a citizen by birth
+
+@ civ-t03 | WAEC/NECO | Human rights
+(a) | 2 | What are human rights?
+- Basic rights and freedoms to which every human being is entitled
+- by virtue of being human (protected by law)
+(b) | 4 | State four characteristics of human rights.
+- Universal (apply to all people)
+- Inalienable (cannot be taken away arbitrarily)
+- Limited (subject to law and the rights of others)
+- Justiciable/enforceable in court
+- Indivisible and interdependent
+(c) | 4 | Mention four institutions that protect human rights in Nigeria.
+- The courts (judiciary)
+- National Human Rights Commission
+- Legal Aid Council
+- The press/mass media
+- Civil society organisations / NGOs (e.g. Amnesty International)
+- The Nigerian Bar Association
+
+@ civ-t04 | WAEC/NECO | Rule of law
+(a) | 3 | State the three principles of the rule of law.
+- Supremacy of the law
+- Equality before the law
+- Protection of fundamental rights (impartial justice)
+(b) | 4 | Explain four factors that limit the application of the rule of law in Nigeria.
+- Immunity clause for certain office holders
+- Diplomatic immunity
+- State of emergency
+- Delegated legislation
+- Poverty and illiteracy (people cannot seek justice)
+- Corruption / executive lawlessness
+(c) | 3 | State three benefits of the rule of law to a society.
+- Protects citizens' rights and freedoms
+- Prevents arbitrary use of power
+- Promotes peace, order and stability
+- Encourages investment
+
+@ civ-t05 | WAEC/NECO | Drug abuse
+(a) | 2 | What is drug abuse?
+- The use of drugs without a doctor's prescription / in excess
+- or for non-medical purposes
+(b) | 4 | State four causes of drug abuse among youths.
+- Peer pressure
+- Curiosity
+- Frustration/depression
+- Broken homes / poor parental care
+- Easy availability of drugs
+(c) | 4 | Explain four effects of drug abuse on the individual and society.
+- Addiction and damage to health (liver, brain, mental illness)
+- Crime and violence
+- School dropout and poor performance
+- Accidents
+- Loss of manpower to the nation
+(d) | 2 | Name two government agencies that control drugs in Nigeria.
+- NDLEA
+- NAFDAC
+
+@ civ-t06 | WAEC/NECO | Popular participation
+(a) | 2 | What is popular participation?
+- Active involvement of citizens in the political process
+- e.g. voting, contesting, joining parties, debating public issues
+(b) | 4 | Highlight four causes of political apathy in Nigeria.
+- Electoral malpractices/rigging
+- Political violence and insecurity
+- Unfulfilled promises by politicians/bad governance
+- Poverty and illiteracy
+- Lack of trust in INEC/government
+(c) | 4 | Suggest four ways of encouraging citizens to participate in elections.
+- Free and fair elections
+- Voter education/enlightenment
+- Adequate security during elections
+- Good governance by leaders
+- Punishment of electoral offenders
+
+@ civ-t07 | WAEC/NECO | Human trafficking
+(a) | 2 | Define human trafficking.
+- Recruitment, transport or harbouring of people by force, fraud or deception
+- for the purpose of exploitation (forced labour, prostitution, slavery)
+(b) | 4 | State four causes of human trafficking in Nigeria.
+- Poverty
+- Unemployment
+- Ignorance/illiteracy
+- Greed / desire for quick wealth
+- Large family size / broken homes
+- Weak law enforcement / porous borders
+(c) | 4 | Suggest four ways of preventing human trafficking.
+- Public enlightenment campaigns
+- Job creation / poverty reduction
+- Strict enforcement of anti-trafficking laws (NAPTIP)
+- Border security
+- Parents monitoring their children / avoiding suspicious offers
+
+@ civ-t08 | WAEC/NECO | Cultism
+(a) | 2 | What is cultism?
+- Membership/activities of a secret society
+- whose aims, membership and activities are hidden, often violent
+(b) | 4 | State four reasons why students join secret cults.
+- Peer pressure
+- Desire for protection
+- Desire for power/recognition
+- Poor parental upbringing
+- Drug abuse
+(c) | 4 | Suggest four ways of curbing cultism in schools.
+- Guidance and counselling
+- Strict sanctions/expulsion and prosecution
+- Parental supervision
+- Encouraging positive clubs and sports
+- Moral and religious education
+
+@ civ-t09 | WAEC/NECO | National symbols and unity
+(a) | 4 | Mention four national symbols of Nigeria.
+- National flag
+- Coat of arms
+- National anthem
+- National pledge
+- National motto / currency / national flower
+(b) | 3 | State what each of the following represents on the Nigerian coat of arms: (i) the eagle (ii) the two horses (iii) the white "Y".
+- Eagle: strength
+- Horses: dignity
+- White Y: the rivers Niger and Benue
+(c) | 4 | Explain four ways in which national unity can be promoted in Nigeria.
+- NYSC scheme
+- Unity schools
+- Federal character principle in appointments
+- Inter-ethnic marriage and sports/festivals
+- Equitable distribution of resources
+- Religious tolerance
+
+@ civ-t10 | WAEC/NECO | Public service
+(a) | 2 | What is the civil service?
+- The body of permanent officials employed in government ministries and departments
+- who advise government and implement its policies
+(b) | 4 | State four characteristics of the civil service.
+- Permanence
+- Neutrality/political impartiality
+- Anonymity
+- Appointment and promotion on merit
+- Hierarchy
+(c) | 4 | Identify four problems of the public service in Nigeria.
+- Corruption
+- Red tape (bureaucratic delay)
+- Political interference
+- Poor remuneration
+- Nepotism / tribalism in appointments

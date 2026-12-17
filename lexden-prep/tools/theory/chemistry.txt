@@ -1,0 +1,193 @@
+# Chemistry theory questions in the WAEC/NECO Paper 2 style. Format:
+#   @ id | exam | topic
+#   > stem (optional)
+#   (a) | marks | question
+#   - marking point
+#   ! examiner's tip (optional)
+
+@ chem-t01 | WAEC/NECO | Atomic structure and periodic table
+> Element X has atomic number 17 and mass number 35.
+(a)(i) | 2 | Write the electronic configuration of X and state its group and period in the Periodic Table.
+- 2, 8, 7 (or 1s² 2s² 2p⁶ 3s² 3p⁵)
+- Group VII (17) and Period 3
+(a)(ii) | 2 | How many protons and neutrons are in the nucleus of an atom of X?
+- 17 protons
+- 18 neutrons (35 − 17)
+(b) | 2 | X exists naturally as two isotopes, ³⁵X (75%) and ³⁷X (25%). Calculate the relative atomic mass of X.
+- (35 × 75 + 37 × 25) ÷ 100 shown
+- = 35.5
+! Always show the weighted-average working: one mark is for the method.
+(c) | 3 | Element Y has atomic number 11. State the type of bond formed between X and Y, give the formula of the compound and one physical property of it.
+- Ionic (electrovalent) bond
+- YX (e.g. NaCl): Y loses one electron, X gains one
+- High melting/boiling point; OR soluble in water; OR conducts electricity when molten or in solution
+(d) | 2 | Explain why the atomic radius decreases across Period 3 from Na to Cl.
+- Nuclear charge (number of protons) increases across the period
+- Electrons are added to the same shell, so the outer electrons are pulled closer to the nucleus
+
+@ chem-t02 | WAEC/NECO | The mole and stoichiometry
+> [H = 1, C = 12, O = 16, Na = 23, Ca = 40; molar volume of gas at s.t.p. = 22.4 dm³]
+(a) | 2 | Define (i) the mole (ii) molar mass.
+- Mole: the amount of substance containing as many particles as there are atoms in 12 g of carbon-12 (6.02 × 10²³ particles)
+- Molar mass: the mass of one mole of a substance, in g mol⁻¹
+(b) | 4 | 10.0 g of calcium trioxocarbonate(IV), CaCO₃, is heated strongly until there is no further change. Write the equation and calculate the volume of carbon(IV) oxide produced at s.t.p.
+- CaCO₃ → CaO + CO₂ (balanced)
+- Molar mass of CaCO₃ = 100 g mol⁻¹
+- Moles of CaCO₃ = 10.0 ÷ 100 = 0.100 mol = moles of CO₂
+- Volume = 0.100 × 22.4 = 2.24 dm³
+(c) | 3 | Calculate the mass of sodium hydroxide needed to make 250 cm³ of a 0.20 mol dm⁻³ solution.
+- Moles = 0.20 × 250/1000 = 0.050 mol
+- Molar mass NaOH = 40 g mol⁻¹
+- Mass = 0.050 × 40 = 2.0 g
+(d) | 2 | A hydrocarbon contains 85.7% carbon by mass. Find its empirical formula.
+- C: 85.7/12 = 7.14; H: 14.3/1 = 14.3
+- Ratio 1 : 2, so empirical formula CH₂
+
+@ chem-t03 | WAEC/NECO | Acids, bases and salts
+(a) | 2 | Define an acid (i) according to Arrhenius (ii) according to Brønsted–Lowry.
+- Arrhenius: a substance that produces hydrogen ions (H₃O⁺) as the only positive ions in water
+- Brønsted–Lowry: a proton (H⁺) donor
+(b) | 3 | State three methods of preparing salts, giving an example of each.
+- Acid + metal/base/carbonate (e.g. Zn + H₂SO₄ → ZnSO₄ + H₂)
+- Precipitation/double decomposition (e.g. BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl)
+- Direct combination (synthesis) (e.g. 2Fe + 3Cl₂ → 2FeCl₃)
+- Neutralisation/titration of acid with alkali (e.g. NaOH + HCl → NaCl + H₂O)
+! Any three methods with a correct example each.
+(c) | 2 | Explain the difference between a strong acid and a concentrated acid.
+- Strong acid: completely ionised in water
+- Concentrated acid: a large amount of acid dissolved in a small volume of water
+(d) | 3 | Classify each salt as acidic, basic or normal: NaHSO₄, Pb(OH)Cl, Na₂SO₄.
+- NaHSO₄: acid salt
+- Pb(OH)Cl: basic salt
+- Na₂SO₄: normal salt
+(e) | 2 | What is meant by deliquescence? Give one example of a deliquescent substance.
+- Absorbs water from the air and dissolves in it to form a solution
+- e.g. CaCl₂, NaOH, MgCl₂, FeCl₃ (any one)
+
+@ chem-t04 | WAEC/NECO | Electrolysis
+(a) | 2 | Define electrolysis and state Faraday's first law.
+- Decomposition of an electrolyte (molten or in solution) by passing electricity through it
+- The mass of substance liberated is directly proportional to the quantity of electricity passed
+(b) | 4 | Dilute copper(II) tetraoxosulphate(VI) solution is electrolysed using copper electrodes. State what happens at the cathode and at the anode, with equations.
+- Cathode: copper is deposited (the cathode gains mass)
+- Cu²⁺ + 2e⁻ → Cu
+- Anode: copper dissolves (the anode loses mass)
+- Cu → Cu²⁺ + 2e⁻
+(c) | 2 | Why does the blue colour of the solution remain unchanged in (b)?
+- Cu²⁺ ions removed at the cathode are replaced at the same rate by copper dissolving from the anode
+- So the concentration of Cu²⁺ stays constant
+(d) | 3 | Calculate the mass of copper deposited when a current of 2.0 A flows for 1 hour 20 minutes 25 seconds. [Cu = 64, F = 96 500 C mol⁻¹]
+- Q = It = 2.0 × 4825 = 9650 C
+- 2 × 96 500 C deposits 64 g of Cu
+- Mass = 64 × 9650 ÷ 193 000 = 3.2 g
+(e) | 2 | State two industrial applications of electrolysis.
+- Electroplating
+- Extraction of reactive metals (Na, Al)
+- Purification/refining of copper
+- Manufacture of NaOH and Cl₂
+! Any two.
+
+@ chem-t05 | WAEC/NECO | Rates of reaction and equilibrium
+(a) | 3 | State three factors that affect the rate of a chemical reaction and explain how one of them works using the collision theory.
+- Any two of: concentration/pressure, temperature, surface area, catalyst, light
+- Third factor named correctly
+- Explanation e.g. higher temperature gives particles more kinetic energy, so more collisions have energy ≥ activation energy
+(b) | 3 | N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹. State the effect on the yield of ammonia of (i) raising the temperature (ii) raising the pressure (iii) adding a catalyst.
+- Raising temperature: yield decreases (forward reaction is exothermic)
+- Raising pressure: yield increases (fewer gas molecules on the right)
+- Catalyst: no effect on yield; equilibrium is reached faster
+(c) | 2 | Name the process in (b) and the catalyst used industrially.
+- Haber process
+- Finely divided iron (promoted with K₂O/Al₂O₃)
+(d) | 2 | State Le Chatelier's principle.
+- If a system in equilibrium is disturbed (by changing conditions)
+- the equilibrium shifts to oppose/annul the change
+(e) | 2 | Sketch and label an energy profile diagram for an exothermic reaction.
+- Reactants higher than products, with ΔH shown as negative (downward)
+- Hump labelled activation energy (Ea)
+
+@ chem-t06 | WAEC/NECO | Organic chemistry
+(a) | 3 | Write the structural formula and IUPAC name of (i) the third member of the alkanol series (ii) the second member of the alkanoic acid series.
+- CH₃CH₂CH₂OH
+- Propan-1-ol
+- CH₃COOH, ethanoic acid
+(b) | 3 | Write an equation for the reaction between ethanol and ethanoic acid. Name the type of reaction, the product and the catalyst.
+- CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O
+- Esterification; product is ethyl ethanoate
+- Catalyst: concentrated H₂SO₄
+(c) | 2 | Describe a test to distinguish ethene from ethane.
+- Bubble each gas through bromine water (or acidified KMnO₄)
+- Ethene decolourises it; ethane does not
+(d) | 2 | Draw and name two isomers of C₄H₁₀.
+- CH₃CH₂CH₂CH₃, butane
+- CH₃CH(CH₃)CH₃, 2-methylpropane
+(e) | 2 | Explain what is meant by cracking and why it is important in the petroleum industry.
+- Breaking large hydrocarbon molecules into smaller ones using heat and/or a catalyst
+- Increases the yield of petrol/useful fuels and produces alkenes for plastics
+
+@ chem-t07 | WAEC/NECO | Redox reactions
+(a) | 2 | Define oxidation in terms of (i) electron transfer (ii) oxidation number.
+- Loss of electrons
+- Increase in oxidation number
+(b) | 3 | Calculate the oxidation number of (i) Mn in KMnO₄ (ii) Cr in K₂Cr₂O₇ (iii) S in H₂SO₄.
+- Mn = +7
+- Cr = +6
+- S = +6
+(c) | 3 | In the reaction Zn + CuSO₄ → ZnSO₄ + Cu, identify the oxidising agent and the reducing agent, and write the half-equations.
+- Oxidising agent: Cu²⁺ (CuSO₄); reducing agent: Zn
+- Zn → Zn²⁺ + 2e⁻ (oxidation)
+- Cu²⁺ + 2e⁻ → Cu (reduction)
+(d) | 2 | State what is observed when iron(II) tetraoxosulphate(VI) is added to acidified potassium tetraoxomanganate(VII), and give the reason.
+- The purple colour is decolourised (turns colourless/pale)
+- Fe²⁺ reduces MnO₄⁻ to Mn²⁺ (Fe²⁺ is oxidised to Fe³⁺)
+
+@ chem-t08 | WAEC/NECO | Water, hardness and pollution
+(a) | 2 | Distinguish between temporary and permanent hardness of water.
+- Temporary hardness is caused by Ca(HCO₃)₂/Mg(HCO₃)₂ and is removed by boiling
+- Permanent hardness is caused by CaSO₄/MgSO₄ (chlorides) and is not removed by boiling
+(b) | 3 | Write an equation to show how boiling removes temporary hardness and give two other methods of removing hardness.
+- Ca(HCO₃)₂ → CaCO₃ + H₂O + CO₂
+- Adding washing soda (Na₂CO₃)
+- Ion exchange (permutit) OR distillation OR adding slaked lime (Clark's method)
+(c) | 2 | Give two advantages and one disadvantage of hard water.
+- Advantages: provides calcium for bones and teeth; tastes better; less likely to dissolve lead from pipes (any)
+- Disadvantage: wastes soap / forms scum / causes fur (scale) in kettles and boilers
+(d) | 3 | Name three pollutants of air and state one effect of each.
+- SO₂/NO₂: acid rain, respiratory problems
+- CO: combines with haemoglobin, reducing oxygen transport
+- CO₂: greenhouse effect / global warming; OR CFCs: ozone layer depletion; OR particulates/soot
+! Pollutant plus a matching effect earns each mark.
+
+@ chem-t09 | WAEC/NECO | Metals and extraction
+(a) | 3 | Describe the extraction of iron in the blast furnace, giving equations for the reduction of the ore and the removal of impurities.
+- Raw materials: haematite (Fe₂O₃), coke and limestone; hot air blown in
+- C + O₂ → CO₂; CO₂ + C → 2CO; Fe₂O₃ + 3CO → 2Fe + 3CO₂
+- CaCO₃ → CaO + CO₂; CaO + SiO₂ → CaSiO₃ (slag)
+(b) | 2 | Why is aluminium extracted by electrolysis and not by reduction with carbon?
+- Aluminium is high in the reactivity series (more reactive than carbon)
+- Carbon cannot reduce aluminium oxide
+(c) | 2 | State two ways of preventing rusting.
+- Painting / oiling / greasing
+- Galvanising (coating with zinc) or tin-plating
+- Sacrificial protection (attaching Mg/Zn); alloying (stainless steel)
+! Any two.
+(d) | 3 | Give the composition and one use of (i) brass (ii) bronze (iii) steel.
+- Brass: Cu and Zn — ornaments, door handles
+- Bronze: Cu and Sn — medals, statues
+- Steel: Fe and C — construction, tools
+
+@ chem-t10 | WAEC/NECO | Gases: preparation and tests
+(a) | 3 | Describe the laboratory preparation of oxygen from hydrogen peroxide. Include the equation, the catalyst and the method of collection.
+- 2H₂O₂ → 2H₂O + O₂
+- Manganese(IV) oxide (MnO₂) as catalyst
+- Collected over water (it is only slightly soluble)
+(b) | 2 | Give the test for oxygen and the result.
+- Insert a glowing splint
+- It relights
+(c) | 3 | Ammonia is prepared by heating ammonium chloride with calcium hydroxide. Write the equation and state the drying agent and the collection method.
+- 2NH₄Cl + Ca(OH)₂ → CaCl₂ + 2NH₃ + 2H₂O
+- Dried with quicklime (CaO) — not CaCl₂ or conc. H₂SO₄, which react with it
+- Collected by upward delivery (downward displacement of air), as it is lighter than air
+(d) | 2 | Explain the fountain experiment with ammonia.
+- Ammonia is very soluble in water
+- It dissolves, lowering the pressure in the flask, so water rushes up as a fountain (turning red litmus/phenolphthalein-coloured water alkaline)
