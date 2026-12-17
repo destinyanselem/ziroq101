@@ -4,16 +4,21 @@ Offline-first JAMB, WAEC and NECO practice and study app by Lexden Digital.
 Built for the Infinix Smart 7 HD (Android 12, about 2 GB RAM). minSdk 26, targetSdk 35 (Android 15),
 so Google Play Protect does not flag it as built for an old version of Android.
 
-- Package: `com.lexden.prep`, version 1.2.0 (versionCode 3)
-- APK size: about 250 KB. It uses only the Android framework: no libraries, no background services.
+- Package: `com.lexden.prep`, version 1.3.0 (versionCode 4)
+- APK size: about 550 KB. It uses only the Android framework: no libraries, no background services.
 - No permissions are declared; everything works offline. No ads, analytics or login.
-- 994 original objective questions: English Language 147, Mathematics 108, Biology 105,
-  Chemistry 211, Physics 205, Economics 108, Government 110. None are official past questions.
+- 3,369 original objective questions: English Language 294, Mathematics 300, Biology 303,
+  Chemistry 296, Physics 290, Economics 299, Government 110, Civic Education 295,
+  Computer Studies 293, Agricultural Science 292, Geography 292, Animal Husbandry 305.
+  None are official past questions. Civic Education and Animal Husbandry are WAEC/NECO only.
   - Most are JAMB-style and tagged for JAMB, WAEC and NECO; the rest are WAEC/NECO-style
     objective questions (tagged WAEC and NECO only).
   - Every question is rated Easy, Medium or Hard.
-- 20 WAEC/NECO-style theory (essay) questions with marking schemes: 10 Chemistry, 10 Physics.
-- 32 study lessons: 16 Chemistry and 16 Physics, covering the SS1 to SS3 syllabus.
+- 110 WAEC/NECO-style theory (Paper 2) questions with marking schemes: 9 English (essays,
+  comprehension, summary, grammar), 11 Mathematics and 10 in each other subject except Government.
+- 151 study lessons covering the SS1 to SS3 syllabus: Mathematics 16, Chemistry 16, Physics 16,
+  Biology 15, Geography 14, Agricultural Science 13, Animal Husbandry 13, English 12,
+  Economics 12, Civic Education 12, Computer Studies 12.
 - A virtual lab with six practicals.
 
 ## Features
@@ -45,7 +50,7 @@ so Google Play Protect does not flag it as built for an old version of Android.
   dark mode (follow system / off / on), and "Your questions" (import, save a template, remove).
 - About: version, "by Lexden Digital", and a note that the questions are original practice material,
   not official past questions.
-- Study (Home › Study): lessons for Chemistry and Physics. Each lesson gives the big idea, an
+- Study (Home › Study): lessons for eleven subjects. Each lesson gives the big idea, an
   everyday picture, clear steps and worked examples, a memory hook, the usual exam trap, then three
   quick checks with instant feedback. Finishing a lesson schedules a review (tomorrow if a check was
   missed, otherwise in a week, then every two weeks); due reviews appear at the top of Study. Each
