@@ -68,7 +68,7 @@ public class QuizActivity extends Activity {
             String[] ids = state == null ? null : state.getStringArray("ids");
             questions = ids != null
                     ? Questions.byIds(subject, ids)
-                    : Questions.pick(subject, exam, store.questionCount(), store.shuffle(), level);
+                    : pickQuestions();
         } catch (Exception e) {
             Toast.makeText(this, "This subject could not be opened.", Toast.LENGTH_LONG).show();
             finish();
@@ -103,6 +103,17 @@ public class QuizActivity extends Activity {
         }
         buildQuiz();
         if (practice()) startTimer();
+    }
+
+    /** Questions for a new session; "topics" (from a lesson) narrows them to those topics. */
+    private List<JSONObject> pickQuestions() throws org.json.JSONException {
+        String[] topics = getIntent().getStringArrayExtra("topics");
+        if (topics == null || topics.length == 0) {
+            return Questions.pick(subject, exam, store.questionCount(), store.shuffle(), level);
+        }
+        List<JSONObject> pool = Questions.withTopics(Questions.forExam(subject, exam), topics);
+        java.util.Collections.shuffle(pool);
+        return new java.util.ArrayList<>(pool.subList(0, Math.min(store.questionCount(), pool.size())));
     }
 
     @Override
@@ -664,6 +675,7 @@ public class QuizActivity extends Activity {
         i.putExtra("exam", exam);
         i.putExtra("level", level);
         i.putExtra("mode", mode);
+        i.putExtra("topics", getIntent().getStringArrayExtra("topics"));
         startActivity(i);
         finish();
     }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Portrait only, as specified for phones. No uses-permission entries on purpose: the app is fully offline and declares no INTERNET permission. -->
+<!-- Portrait only, as specified for phones. No uses-permission entries: everything, including the lessons and virtual lab, works offline. -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
@@ -35,6 +35,30 @@
         <activity
             android:name=".CbtActivity"
             android:configChanges="uiMode|keyboard|keyboardHidden|navigation|screenSize|smallestScreenSize|screenLayout"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity,DiscouragedApi" />
+        <activity
+            android:name=".LearnActivity"
+            android:configChanges="uiMode|keyboardHidden|screenSize|smallestScreenSize|screenLayout"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity,DiscouragedApi" />
+        <activity
+            android:name=".LessonActivity"
+            android:configChanges="uiMode|keyboardHidden|screenSize|smallestScreenSize|screenLayout"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity,DiscouragedApi" />
+        <activity
+            android:name=".LabActivity"
+            android:configChanges="uiMode|keyboardHidden|screenSize|smallestScreenSize|screenLayout"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity,DiscouragedApi" />
+        <activity
+            android:name=".TheoryActivity"
+            android:configChanges="uiMode|keyboardHidden|screenSize|smallestScreenSize|screenLayout"
             android:exported="false"
             android:screenOrientation="portrait"
             tools:ignore="LockedOrientationActivity,DiscouragedApi" />

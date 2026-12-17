@@ -1,0 +1,172 @@
+# Physics theory questions in the WAEC/NECO Paper 2 style. Same format as chemistry.txt.
+
+@ phy-t01 | WAEC/NECO | Motion and Newton's laws
+> [g = 10 m s⁻²]
+(a) | 2 | State Newton's second law of motion and define the newton.
+- The rate of change of momentum is proportional to the applied force and takes place in the direction of the force
+- 1 N is the force that gives a mass of 1 kg an acceleration of 1 m s⁻²
+(b) | 4 | A car of mass 1200 kg accelerates uniformly from rest to 20 m s⁻¹ in 8 s. Calculate (i) its acceleration (ii) the force producing it (iii) the distance covered.
+- a = (20 − 0)/8 = 2.5 m s⁻²
+- F = ma = 1200 × 2.5 = 3000 N
+- s = ½(u + v)t = ½ × 20 × 8
+- = 80 m
+(c) | 2 | Explain why a passenger in a moving bus jerks forward when the bus stops suddenly.
+- Inertia: the body tends to continue in its state of uniform motion (Newton's first law)
+- The bus is stopped by the brakes, but the upper body keeps moving forward
+(d) | 3 | A ball is thrown vertically upwards with a speed of 30 m s⁻¹. Calculate the maximum height reached and the total time of flight.
+- At maximum height v = 0: H = u²/2g = 900/20
+- = 45 m
+- Time of flight = 2u/g = 6 s
+
+@ phy-t02 | WAEC/NECO | Work, energy and power
+> [g = 10 m s⁻²]
+(a) | 2 | State the principle of conservation of energy.
+- Energy can neither be created nor destroyed
+- but can be changed from one form to another (total energy stays constant)
+(b) | 3 | A pump lifts 500 kg of water through a height of 12 m in 1 minute. Calculate the power of the pump.
+- Work = mgh = 500 × 10 × 12 = 60 000 J
+- Time = 60 s
+- Power = 60 000/60 = 1000 W (1 kW)
+(c) | 3 | A machine has a velocity ratio of 5. An effort of 250 N lifts a load of 1000 N. Calculate the mechanical advantage and efficiency, and give one reason the efficiency is less than 100%.
+- MA = 1000/250 = 4
+- Efficiency = MA/VR × 100% = 80%
+- Friction in moving parts / weight of movable parts (pulleys, rope)
+(d) | 2 | A 2 kg stone falls from a height of 20 m. Find its speed just before it hits the ground (ignore air resistance).
+- mgh = ½mv², so v = √(2gh)
+- v = √400 = 20 m s⁻¹
+
+@ phy-t03 | WAEC/NECO | Heat and gas laws
+(a) | 2 | Define specific heat capacity and give its S.I. unit.
+- The quantity of heat needed to raise the temperature of 1 kg of a substance by 1 K (1 °C)
+- J kg⁻¹ K⁻¹
+(b) | 4 | 0.2 kg of water at 30 °C is heated until it boils at 100 °C and then 0.05 kg of it is turned to steam. Calculate the total heat supplied. [c of water = 4200 J kg⁻¹ K⁻¹; specific latent heat of vaporisation = 2.3 × 10⁶ J kg⁻¹]
+- Q₁ = mcΔθ = 0.2 × 4200 × 70
+- = 58 800 J
+- Q₂ = mL = 0.05 × 2.3 × 10⁶ = 115 000 J
+- Total = 173 800 J (1.74 × 10⁵ J)
+(c) | 2 | State Charles' law.
+- The volume of a fixed mass of gas is directly proportional to its absolute (kelvin) temperature
+- provided the pressure is kept constant
+(d) | 3 | A gas occupies 300 cm³ at 27 °C and 750 mmHg. Find its volume at 127 °C and 600 mmHg.
+- P₁V₁/T₁ = P₂V₂/T₂ with T in kelvin (300 K and 400 K)
+- V₂ = 750 × 300 × 400 ÷ (300 × 600)
+- = 500 cm³
+
+@ phy-t04 | WAEC/NECO | Waves and sound
+(a) | 2 | Distinguish between transverse and longitudinal waves, giving one example of each.
+- Transverse: particles vibrate perpendicular to the direction of travel, e.g. light / water waves
+- Longitudinal: particles vibrate parallel to the direction of travel, e.g. sound
+(b) | 3 | A wave has a frequency of 500 Hz and a wavelength of 0.68 m. Calculate its speed, and its period.
+- v = fλ = 500 × 0.68
+- = 340 m s⁻¹
+- T = 1/f = 0.002 s
+(c) | 2 | A man standing 170 m from a cliff claps and hears the echo 1.0 s later. Calculate the speed of sound in air.
+- Total distance = 2 × 170 = 340 m
+- v = 340/1.0 = 340 m s⁻¹
+(d) | 3 | A pipe closed at one end is 0.17 m long. Calculate the frequency of its fundamental note (speed of sound = 340 m s⁻¹) and name the frequencies of its overtones.
+- Fundamental: L = λ/4, so λ = 0.68 m
+- f = 340/0.68 = 500 Hz
+- Overtones are odd multiples only: 1500 Hz, 2500 Hz …
+
+@ phy-t05 | WAEC/NECO | Light: reflection and refraction
+(a) | 2 | State the two laws of refraction.
+- The incident ray, the refracted ray and the normal at the point of incidence all lie in the same plane
+- Snell's law: sin i / sin r is constant for a given pair of media
+(b) | 3 | Light travels from air into glass of refractive index 1.5 at an angle of incidence of 30°. Calculate the angle of refraction.
+- sin r = sin 30°/1.5
+- = 0.333
+- r = 19.5°
+(c) | 3 | Define critical angle and calculate it for the glass in (b). State two conditions for total internal reflection.
+- The angle of incidence in the denser medium for which the angle of refraction is 90°
+- sin C = 1/n = 0.667, C = 41.8°
+- Light goes from denser to less dense medium AND angle of incidence is greater than C
+(d) | 3 | An object 4 cm tall is placed 30 cm from a converging lens of focal length 20 cm. Find the image distance, magnification and image height.
+- 1/v = 1/f − 1/u = 1/20 − 1/30 = 1/60, so v = 60 cm
+- m = v/u = 2
+- Image height = 8 cm (real, inverted)
+
+@ phy-t06 | WAEC/NECO | Current electricity
+(a) | 2 | State Ohm's law.
+- The current through a metallic conductor is directly proportional to the potential difference across its ends
+- provided the temperature and other physical conditions are constant
+(b) | 4 | A cell of e.m.f. 6 V and internal resistance 1 Ω is connected to a 3 Ω and a 6 Ω resistor in parallel. Calculate (i) the effective external resistance (ii) the current from the cell (iii) the terminal p.d. (iv) the lost volts.
+- R = (3 × 6)/(3 + 6) = 2 Ω
+- I = E/(R + r) = 6/3 = 2 A
+- Terminal p.d. = IR = 4 V
+- Lost volts = Ir = 2 V
+(c) | 3 | An electric iron rated 1000 W, 240 V is used for 2 hours a day. Calculate the current it takes and the cost of using it for 30 days at ₦50 per kWh.
+- I = P/V = 1000/240 = 4.17 A
+- Energy = 1 kW × 2 h × 30 = 60 kWh
+- Cost = 60 × 50 = ₦3000
+(d) | 2 | Why is a fuse connected to the live wire?
+- So that when the fuse blows, the appliance is disconnected from the high voltage
+- making it safe to touch/repair (no shock)
+
+@ phy-t07 | WAEC/NECO | Electromagnetic induction
+(a) | 2 | State Faraday's law and Lenz's law of electromagnetic induction.
+- Faraday: the induced e.m.f. is proportional to the rate of change of magnetic flux linkage
+- Lenz: the induced current flows in a direction to oppose the change producing it
+(b) | 3 | State three ways of increasing the e.m.f. of an a.c. generator.
+- Increase the speed of rotation
+- Increase the number of turns of the coil
+- Use a stronger magnet / increase the area of the coil / use a soft-iron core
+! Any three.
+(c) | 3 | A transformer has 200 turns in the primary and 4000 turns in the secondary. The primary is connected to 240 V a.c. Calculate the secondary voltage and state the type of transformer. If it is 90% efficient and the secondary current is 0.5 A, find the primary current.
+- Vs = 240 × 4000/200 = 4800 V; step-up transformer
+- Output power = 4800 × 0.5 = 2400 W
+- Input = 2400/0.9 = 2667 W; Ip = 2667/240 = 11.1 A
+(d) | 2 | Give two causes of energy loss in a transformer and how each is reduced.
+- Eddy currents — laminated core
+- Hysteresis — soft-iron core; resistance of coils (copper loss) — thick copper wire; flux leakage — good core design
+! Any two causes with matching remedy.
+
+@ phy-t08 | WAEC/NECO | Simple harmonic motion and pendulum
+> [g = 9.8 m s⁻²; π = 3.14]
+(a) | 2 | Define simple harmonic motion.
+- Motion in which the acceleration is directly proportional to the displacement from a fixed point
+- and is always directed towards that point
+(b) | 3 | In an experiment, a pendulum of length 0.80 m makes 20 oscillations in 36 s. Calculate the period and the value of g obtained.
+- T = 36/20 = 1.8 s
+- g = 4π²l/T²
+- = 4 × 9.86 × 0.80/3.24 = 9.7 m s⁻²
+(c) | 3 | State three precautions taken in the simple pendulum experiment.
+- Small amplitude (angle less than 10°)
+- Timing from the centre / using a fiducial mark; repeat timings and average
+- Rigid support so the string does not slip; avoid parallax in reading the metre rule
+! Any three.
+(d) | 2 | Explain why a graph of T² against l is preferred to T against l.
+- T² against l is a straight line through the origin (T² = 4π²l/g)
+- Its slope gives g directly (g = 4π²/slope)
+
+@ phy-t09 | WAEC/NECO | Radioactivity
+(a) | 3 | Compare alpha, beta and gamma radiations in terms of nature, charge and penetrating power.
+- Alpha: helium nuclei, positive (+2), least penetrating (stopped by paper)
+- Beta: fast electrons, negative (−1), stopped by a few mm of aluminium
+- Gamma: electromagnetic waves, no charge, most penetrating (reduced by thick lead)
+(b) | 2 | Define half-life.
+- The time taken for half the radioactive nuclei in a sample to decay
+- (or for the activity to fall to half its initial value)
+(c) | 3 | A radioactive sample has a half-life of 5 days. What fraction remains after 20 days? If the initial mass was 64 g, what mass remains?
+- 20/5 = 4 half-lives
+- Fraction = (½)⁴ = 1/16
+- Mass = 64/16 = 4 g
+(d) | 2 | Complete: ²³⁸₉₂U → ²³⁴₉₀Th + X. Identify X.
+- Mass number 4, atomic number 2
+- X is an alpha particle (⁴₂He)
+
+@ phy-t10 | WAEC/NECO | Pressure and fluids
+> [g = 10 m s⁻²; density of water = 1000 kg m⁻³; atmospheric pressure = 1.0 × 10⁵ Pa]
+(a) | 2 | State Archimedes' principle.
+- When a body is wholly or partially immersed in a fluid, it experiences an upthrust
+- equal to the weight of the fluid displaced
+(b) | 3 | A diver is 15 m below the surface of a lake. Calculate the pressure due to the water and the total pressure on the diver.
+- P = hρg = 15 × 1000 × 10
+- = 1.5 × 10⁵ Pa
+- Total = 1.5 × 10⁵ + 1.0 × 10⁵ = 2.5 × 10⁵ Pa
+(c) | 3 | A block weighs 6.0 N in air and 4.0 N when fully immersed in water. Calculate the upthrust, the volume of the block and its relative density.
+- Upthrust = 6.0 − 4.0 = 2.0 N
+- Volume = upthrust/(ρg) = 2.0/10 000 = 2.0 × 10⁻⁴ m³
+- Relative density = 6.0/2.0 = 3.0
+(d) | 2 | State the principle of operation of a hydraulic press and one application.
+- Pascal's principle: pressure applied to an enclosed fluid is transmitted equally in all directions
+- Applications: car brakes, car jack, hydraulic lift (any one)

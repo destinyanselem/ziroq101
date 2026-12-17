@@ -11,14 +11,14 @@ if (ksFile.exists()) {
 
 android {
     namespace 'com.lexden.prep'
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId 'com.lexden.prep'
         minSdk 26
-        targetSdk 31
-        versionCode 2
-        versionName '1.1.0'
+        targetSdk 35
+        versionCode 3
+        versionName '1.2.0'
     }
 
     signingConfigs {
@@ -47,9 +47,6 @@ android {
     }
 
     lint {
-        // targetSdk 31 is required for this sideloaded build (Infinix Smart 7 HD, Android 12).
-        // Google Play's newer target-SDK floor does not apply, so that single check is turned off.
-        disable 'ExpiredTargetSdkVersion'
         abortOnError true
         checkReleaseBuilds true
     }

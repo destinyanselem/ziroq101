@@ -68,6 +68,54 @@ final class Store {
     String cbtExam() { return prefs.getString("cbt_exam", "JAMB"); }
     void setCbtExam(String v) { prefs.edit().putString("cbt_exam", v).apply(); }
 
+    /** Study progress: lesson id -> {s: checks right, n: checks, at: time, times: times studied}. */
+    JSONObject lessonProgress() {
+        try {
+            return new JSONObject(prefs.getString("lessons", "{}"));
+        } catch (JSONException e) {
+            return new JSONObject();
+        }
+    }
+
+    void saveLesson(String id, int score, int total) {
+        JSONObject all = lessonProgress();
+        try {
+            JSONObject old = all.optJSONObject(id);
+            JSONObject p = new JSONObject();
+            p.put("s", score);
+            p.put("n", total);
+            p.put("at", System.currentTimeMillis());
+            p.put("times", old == null ? 1 : old.optInt("times", 1) + 1);
+            all.put(id, p);
+            prefs.edit().putString("lessons", all.toString()).apply();
+        } catch (JSONException e) {
+            // progress is a nice-to-have; never crash over it
+        }
+    }
+
+    /** Theory practice: question id -> {s: marks, n: out of, at: time}. */
+    JSONObject theoryProgress() {
+        try {
+            return new JSONObject(prefs.getString("theory", "{}"));
+        } catch (JSONException e) {
+            return new JSONObject();
+        }
+    }
+
+    void saveTheory(String id, int score, int total) {
+        JSONObject all = theoryProgress();
+        try {
+            JSONObject p = new JSONObject();
+            p.put("s", score);
+            p.put("n", total);
+            p.put("at", System.currentTimeMillis());
+            all.put(id, p);
+            prefs.edit().putString("theory", all.toString()).apply();
+        } catch (JSONException e) {
+            // never crash over progress
+        }
+    }
+
     JSONArray attempts() {
         try {
             return new JSONArray(prefs.getString(KEY_ATTEMPTS, "[]"));
@@ -89,7 +137,7 @@ final class Store {
 
     /** Clears attempt history only. Settings are kept. */
     void resetProgress() {
-        prefs.edit().remove(KEY_ATTEMPTS).apply();
+        prefs.edit().remove(KEY_ATTEMPTS).remove("lessons").remove("theory").apply();
     }
 
     /**

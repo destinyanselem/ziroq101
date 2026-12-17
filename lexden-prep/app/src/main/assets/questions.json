@@ -1,6 +1,6 @@
 {
  "_readme": "Lexden Prep question bank. To add questions, append objects to a subject's 'questions' array, or add a new subject object with id, name and questions; no code change is needed. Each question: id (unique), exams (any of JAMB, WAEC, NECO), topic, q, options (A-D), answer (one of A-D), explanation (1-2 sentences). Optional: passage (the id of an entry in the subject's 'passages' array of {id, title, text}), year and source (shown as a label), difficulty (easy, medium or hard; default medium). All bundled questions are original practice material written in the style of the exams, not official past questions.",
- "version": 4,
+ "version": 5,
  "subjects": [
   {
    "id": "english",
@@ -9200,6 +9200,1944 @@
      "explanation": "Silicon has properties between those of metals and non-metals.",
      "style": "waec",
      "difficulty": "medium"
+    },
+    {
+     "id": "chem-110",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Kinetic theory",
+     "q": "The change of state from solid directly to gas is called",
+     "options": {
+      "A": "condensation",
+      "B": "evaporation",
+      "C": "sublimation",
+      "D": "deposition"
+     },
+     "answer": "C",
+     "explanation": "Sublimation skips the liquid state, e.g. iodine, NH₄Cl and naphthalene.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-111",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Kinetic theory",
+     "q": "Which of the following explains why gases diffuse faster than liquids?",
+     "options": {
+      "A": "Gas particles attract each other strongly",
+      "B": "Gas particles vibrate about fixed points",
+      "C": "Gas particles are heavier",
+      "D": "Gas particles are far apart and move randomly at high speed"
+     },
+     "answer": "D",
+     "explanation": "In gases the forces between particles are very weak and the spaces are large, so particles move fast and freely.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-112",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Kinetic theory",
+     "q": "According to the kinetic theory, the average kinetic energy of gas particles is proportional to the",
+     "options": {
+      "A": "volume",
+      "B": "molar mass",
+      "C": "absolute temperature",
+      "D": "pressure only"
+     },
+     "answer": "C",
+     "explanation": "Average kinetic energy ∝ T in kelvin.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-113",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Kinetic theory",
+     "q": "Ammonia (M = 17) and hydrogen chloride (M = 36.5) are released at opposite ends of a tube. The white ring forms",
+     "options": {
+      "A": "at the ammonia end itself",
+      "B": "nearer the hydrogen chloride end",
+      "C": "exactly in the middle",
+      "D": "nearer the ammonia end"
+     },
+     "answer": "B",
+     "explanation": "Lighter NH₃ diffuses faster (Graham's law), so it travels further and meets HCl nearer the HCl end.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-114",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mixtures",
+     "q": "Which of the following is NOT a property of a compound?",
+     "options": {
+      "A": "Its properties differ from those of its elements",
+      "B": "Its components can be separated by physical means",
+      "C": "Heat change occurs when it is formed",
+      "D": "It has a fixed composition by mass"
+     },
+     "answer": "B",
+     "explanation": "Compounds are separated only by chemical means; mixtures are separated physically.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-115",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "The best method of separating a mixture of sand and iodine is",
+     "options": {
+      "A": "filtration",
+      "B": "decantation",
+      "C": "sublimation",
+      "D": "distillation"
+     },
+     "answer": "C",
+     "explanation": "Iodine sublimes on heating and collects on a cool surface, leaving the sand.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-116",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "Kerosene and water can best be separated by using a",
+     "options": {
+      "A": "separating funnel",
+      "B": "fractionating column",
+      "C": "filter paper",
+      "D": "centrifuge"
+     },
+     "answer": "A",
+     "explanation": "They are immiscible liquids that form two layers.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-117",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "Fractional distillation of liquid air separates nitrogen from oxygen because they have different",
+     "options": {
+      "A": "boiling points",
+      "B": "atomic numbers",
+      "C": "densities",
+      "D": "solubilities"
+     },
+     "answer": "A",
+     "explanation": "N₂ boils at −196 °C and O₂ at −183 °C, so they come off at different temperatures.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-118",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "In paper chromatography, the component that travels furthest is the one that is",
+     "options": {
+      "A": "most soluble in the solvent and least adsorbed on the paper",
+      "B": "least soluble in the solvent",
+      "C": "present in the largest amount",
+      "D": "most strongly adsorbed on the paper"
+     },
+     "answer": "A",
+     "explanation": "Rf depends on solubility in the mobile phase versus adsorption by the stationary phase.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-119",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation techniques",
+     "q": "A substance has Rf value 0.6. If the solvent front moved 15 cm, how far did the substance move?",
+     "options": {
+      "A": "9.0 cm",
+      "B": "0.9 cm",
+      "C": "6.0 cm",
+      "D": "25.0 cm"
+     },
+     "answer": "A",
+     "explanation": "Rf = distance moved by spot ÷ distance moved by solvent, so 0.6 × 15 = 9.0 cm.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-120",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "The particle with a relative mass of 1 and no charge is the",
+     "options": {
+      "A": "electron",
+      "B": "neutron",
+      "C": "positron",
+      "D": "proton"
+     },
+     "answer": "B",
+     "explanation": "The neutron has mass ≈ 1 u and zero charge.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-121",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "The maximum number of electrons that the third shell (n = 3) can hold is",
+     "options": {
+      "A": "18",
+      "B": "32",
+      "C": "2",
+      "D": "8"
+     },
+     "answer": "A",
+     "explanation": "Maximum = 2n² = 2 × 9 = 18.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-122",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "Which of the following orbitals is filled immediately after 4s?",
+     "options": {
+      "A": "3p",
+      "B": "4d",
+      "C": "3d",
+      "D": "4p"
+     },
+     "answer": "C",
+     "explanation": "By the Aufbau order: 3p, 4s, 3d, 4p.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-123",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "The electronic configuration of chromium (Z = 24) is",
+     "options": {
+      "A": "[Ar] 3d⁶",
+      "B": "[Ar] 3d⁴ 4s²",
+      "C": "[Ar] 3d⁵ 4s¹",
+      "D": "[Ar] 4s² 4p⁴"
+     },
+     "answer": "C",
+     "explanation": "A half-filled 3d sub-shell is extra stable, so one 4s electron moves into 3d.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-124",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "Isotopes of an element have the same",
+     "options": {
+      "A": "physical properties",
+      "B": "number of neutrons",
+      "C": "number of protons",
+      "D": "mass number"
+     },
+     "answer": "C",
+     "explanation": "Isotopes differ only in the number of neutrons.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-125",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic structure",
+     "q": "The principle that no two electrons in an atom can have the same four quantum numbers is",
+     "options": {
+      "A": "Hund's rule",
+      "B": "the Aufbau principle",
+      "C": "Heisenberg's uncertainty principle",
+      "D": "Pauli's exclusion principle"
+     },
+     "answer": "D",
+     "explanation": "So each orbital holds at most two electrons, with opposite spins.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-126",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Elements in the same group of the Periodic Table have the same",
+     "options": {
+      "A": "number of shells",
+      "B": "number of neutrons",
+      "C": "number of valence electrons",
+      "D": "atomic mass"
+     },
+     "answer": "C",
+     "explanation": "Group number = number of outer-shell electrons for main-group elements.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-127",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Down Group I, reactivity increases because",
+     "options": {
+      "A": "atomic radius decreases",
+      "B": "nuclear charge decreases",
+      "C": "the outer electron is further from the nucleus and is lost more easily",
+      "D": "electronegativity increases"
+     },
+     "answer": "C",
+     "explanation": "Ionisation energy falls down the group as shielding and distance increase.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-128",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Which of the following has the highest first ionisation energy?",
+     "options": {
+      "A": "hydrogen",
+      "B": "sodium",
+      "C": "lithium",
+      "D": "helium"
+     },
+     "answer": "D",
+     "explanation": "He has a full 1s shell with a small radius, so it holds its electrons most tightly.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-129",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Across Period 3 from sodium to chlorine, the oxides change from",
+     "options": {
+      "A": "amphoteric to basic",
+      "B": "basic through amphoteric to acidic",
+      "C": "acidic to basic",
+      "D": "basic to neutral"
+     },
+     "answer": "B",
+     "explanation": "Na₂O and MgO are basic, Al₂O₃ amphoteric, SiO₂, P₄O₁₀, SO₃ and Cl₂O₇ acidic.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-130",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Periodic table",
+     "q": "Which of the following elements is a halogen?",
+     "options": {
+      "A": "argon",
+      "B": "bromine",
+      "C": "sulphur",
+      "D": "phosphorus"
+     },
+     "answer": "B",
+     "explanation": "The halogens (Group VII) are F, Cl, Br, I and At.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-131",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical bonding",
+     "q": "The bond formed by the sharing of electrons between two atoms is",
+     "options": {
+      "A": "hydrogen",
+      "B": "ionic",
+      "C": "metallic",
+      "D": "covalent"
+     },
+     "answer": "D",
+     "explanation": "In a covalent bond each atom provides electrons to a shared pair.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-132",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical bonding",
+     "q": "The shape of a water molecule is",
+     "options": {
+      "A": "linear",
+      "B": "bent (V-shaped)",
+      "C": "trigonal planar",
+      "D": "tetrahedral"
+     },
+     "answer": "B",
+     "explanation": "Two lone pairs on oxygen push the two O–H bonds together (bond angle about 104.5°).",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-133",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical bonding",
+     "q": "The high boiling point of water compared with hydrogen sulphide is due to",
+     "options": {
+      "A": "hydrogen bonding",
+      "B": "ionic bonds",
+      "C": "covalent bonds",
+      "D": "van der Waals forces only"
+     },
+     "answer": "A",
+     "explanation": "Strong hydrogen bonds between H₂O molecules need extra energy to break.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-134",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical bonding",
+     "q": "Metals conduct electricity because they have",
+     "options": {
+      "A": "free ions",
+      "B": "delocalised (mobile) electrons",
+      "C": "shared electron pairs",
+      "D": "strong ionic bonds"
+     },
+     "answer": "B",
+     "explanation": "A metal is a lattice of positive ions in a sea of delocalised electrons.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-135",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical bonding",
+     "q": "The shape of the methane molecule is",
+     "options": {
+      "A": "linear with 180°",
+      "B": "trigonal pyramidal with 107°",
+      "C": "tetrahedral with a bond angle of 109.5°",
+      "D": "square planar with 90°"
+     },
+     "answer": "C",
+     "explanation": "Four bond pairs and no lone pairs give a tetrahedral arrangement.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-136",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Formulae",
+     "q": "The valency of the sulphate ion, SO₄²⁻, is",
+     "options": {
+      "A": "4",
+      "B": "6",
+      "C": "1",
+      "D": "2"
+     },
+     "answer": "D",
+     "explanation": "Its charge is 2−, so its valency is 2.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-137",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Formulae",
+     "q": "What is the formula of aluminium tetraoxosulphate(VI)?",
+     "options": {
+      "A": "Al₂(SO₄)₃",
+      "B": "Al₃(SO₄)₂",
+      "C": "AlSO₄",
+      "D": "Al(SO₄)₂"
+     },
+     "answer": "A",
+     "explanation": "Al³⁺ and SO₄²⁻: cross the charges to get Al₂(SO₄)₃.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-138",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equations",
+     "q": "In the balanced equation aC₃H₈ + bO₂ → cCO₂ + dH₂O, the value of b is",
+     "options": {
+      "A": "4",
+      "B": "3",
+      "C": "7",
+      "D": "5"
+     },
+     "answer": "D",
+     "explanation": "C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-139",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "The number of particles in one mole of a substance is",
+     "options": {
+      "A": "3.01 × 10²³",
+      "B": "1.00 × 10²³",
+      "C": "6.02 × 10²³",
+      "D": "6.02 × 10²²"
+     },
+     "answer": "C",
+     "explanation": "This is the Avogadro constant.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-140",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "What is the percentage by mass of nitrogen in NH₄NO₃? [N = 14, H = 1, O = 16]",
+     "options": {
+      "A": "28%",
+      "B": "35%",
+      "C": "46%",
+      "D": "17.5%"
+     },
+     "answer": "B",
+     "explanation": "M = 80; mass of N = 28; 28/80 × 100 = 35%.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-141",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "What volume of oxygen at s.t.p. is needed to burn 8 g of methane completely? [C = 12, H = 1; molar volume = 22.4 dm³]",
+     "options": {
+      "A": "5.6 dm³",
+      "B": "11.2 dm³",
+      "C": "22.4 dm³",
+      "D": "44.8 dm³"
+     },
+     "answer": "C",
+     "explanation": "CH₄ + 2O₂ → CO₂ + 2H₂O; 8 g = 0.5 mol CH₄ needs 1 mol O₂ = 22.4 dm³.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-142",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mole concept",
+     "q": "A compound contains 40% C, 6.7% H and 53.3% O. Its molar mass is 60 g/mol. Its molecular formula is",
+     "options": {
+      "A": "CH₂O",
+      "B": "C₂H₄O₂",
+      "C": "C₂H₆O",
+      "D": "C₃H₈O"
+     },
+     "answer": "B",
+     "explanation": "Empirical formula CH₂O (mass 30); 60 ÷ 30 = 2, giving C₂H₄O₂.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-143",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Stoichiometry",
+     "q": "What mass of calcium oxide is obtained by heating 50 g of calcium carbonate? [Ca = 40, C = 12, O = 16]",
+     "options": {
+      "A": "56 g",
+      "B": "28 g",
+      "C": "44 g",
+      "D": "22 g"
+     },
+     "answer": "B",
+     "explanation": "CaCO₃ → CaO + CO₂; 100 g gives 56 g, so 50 g gives 28 g.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-144",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Stoichiometry",
+     "q": "2.0 g of hydrogen reacts with excess nitrogen. What mass of ammonia is formed? [N = 14, H = 1]",
+     "options": {
+      "A": "17.0 g",
+      "B": "34.0 g",
+      "C": "5.7 g",
+      "D": "11.3 g"
+     },
+     "answer": "D",
+     "explanation": "N₂ + 3H₂ → 2NH₃: 1 mol H₂ gives 2/3 mol NH₃ = 0.667 × 17 = 11.3 g.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-145",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "At constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure. This is",
+     "options": {
+      "A": "Graham's law",
+      "B": "Boyle's law",
+      "C": "Charles' law",
+      "D": "Gay-Lussac's law"
+     },
+     "answer": "B",
+     "explanation": "PV = constant at constant temperature.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-146",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "A gas occupies 200 cm³ at 27 °C. At what temperature will it occupy 400 cm³ at constant pressure?",
+     "options": {
+      "A": "54 °C",
+      "B": "127 °C",
+      "C": "600 °C",
+      "D": "327 °C"
+     },
+     "answer": "D",
+     "explanation": "V/T constant: T₂ = 300 × 2 = 600 K = 327 °C.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-147",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "Which gas diffuses fastest under the same conditions?",
+     "options": {
+      "A": "hydrogen",
+      "B": "chlorine",
+      "C": "oxygen",
+      "D": "carbon(IV) oxide"
+     },
+     "answer": "A",
+     "explanation": "Rate ∝ 1/√M, and H₂ has the smallest molar mass.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-148",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "The rate of diffusion of gas X is twice that of oxygen (M = 32). The molar mass of X is",
+     "options": {
+      "A": "16 g/mol",
+      "B": "128 g/mol",
+      "C": "64 g/mol",
+      "D": "8 g/mol"
+     },
+     "answer": "D",
+     "explanation": "r_X/r_O₂ = √(32/M) = 2, so 32/M = 4 and M = 8.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-149",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "Which of the following is NOT an assumption of the kinetic theory of gases?",
+     "options": {
+      "A": "The volume of the molecules is negligible",
+      "B": "Collisions are perfectly elastic",
+      "C": "The molecules move randomly in straight lines",
+      "D": "The molecules attract one another strongly"
+     },
+     "answer": "D",
+     "explanation": "An ideal gas has no intermolecular attractions.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-150",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "A solution with pH 2 is",
+     "options": {
+      "A": "neutral",
+      "B": "strongly acidic",
+      "C": "strongly alkaline",
+      "D": "weakly acidic"
+     },
+     "answer": "B",
+     "explanation": "pH below 3 indicates a strong acid solution.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-151",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "Which of the following is a weak acid?",
+     "options": {
+      "A": "ethanoic acid",
+      "B": "trioxonitrate(V) acid",
+      "C": "hydrochloric acid",
+      "D": "tetraoxosulphate(VI) acid"
+     },
+     "answer": "A",
+     "explanation": "Ethanoic acid ionises only partially in water.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-152",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "The pH of a 0.01 mol/dm³ solution of NaOH is",
+     "options": {
+      "A": "12",
+      "B": "14",
+      "C": "10",
+      "D": "2"
+     },
+     "answer": "A",
+     "explanation": "[OH⁻] = 10⁻², pOH = 2, pH = 14 − 2 = 12.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-153",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "According to Brønsted–Lowry, in NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, water acts as",
+     "options": {
+      "A": "a salt",
+      "B": "a base",
+      "C": "an indicator",
+      "D": "an acid"
+     },
+     "answer": "D",
+     "explanation": "Water donates a proton to NH₃, so it is the acid.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-154",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Acids and bases",
+     "q": "Which of the following substances is amphoteric?",
+     "options": {
+      "A": "zinc oxide",
+      "B": "sulphur(IV) oxide",
+      "C": "sodium oxide",
+      "D": "calcium oxide"
+     },
+     "answer": "A",
+     "explanation": "ZnO reacts with both acids and strong alkalis.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-155",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Salts",
+     "q": "Which salt is insoluble in water?",
+     "options": {
+      "A": "silver chloride",
+      "B": "ammonium chloride",
+      "C": "sodium chloride",
+      "D": "potassium trioxonitrate(V)"
+     },
+     "answer": "A",
+     "explanation": "All Na⁺, K⁺, NH₄⁺ and nitrate salts are soluble; AgCl is not.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-156",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Salts",
+     "q": "A salt that absorbs moisture from the air but does not dissolve in it is",
+     "options": {
+      "A": "efflorescent",
+      "B": "hygroscopic",
+      "C": "deliquescent",
+      "D": "anhydrous"
+     },
+     "answer": "B",
+     "explanation": "Deliquescent salts absorb enough water to dissolve; hygroscopic ones only absorb it.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-157",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Salts",
+     "q": "Na₂CO₃·10H₂O loses some of its water of crystallisation to the air. This is",
+     "options": {
+      "A": "hygroscopy",
+      "B": "deliquescence",
+      "C": "sublimation",
+      "D": "efflorescence"
+     },
+     "answer": "D",
+     "explanation": "Washing soda crystals turn to a white powder on exposure.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-158",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Salts",
+     "q": "Which of the following is an acid salt?",
+     "options": {
+      "A": "NaHCO₃",
+      "B": "Zn(OH)Cl",
+      "C": "Na₂CO₃",
+      "D": "CaCl₂"
+     },
+     "answer": "A",
+     "explanation": "It still contains a replaceable hydrogen atom.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-159",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Solubility",
+     "q": "25 g of a salt saturates 50 g of water at 40 °C. Its solubility in g per 100 g water is",
+     "options": {
+      "A": "25",
+      "B": "75",
+      "C": "12.5",
+      "D": "50"
+     },
+     "answer": "D",
+     "explanation": "25 g per 50 g water = 50 g per 100 g water.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-160",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Solubility",
+     "q": "The solubility of a salt is 2.0 mol/dm³ at 60 °C and 0.5 mol/dm³ at 20 °C. If 1 dm³ of the saturated solution is cooled from 60 °C to 20 °C, the amount of salt deposited is",
+     "options": {
+      "A": "1.5 mol",
+      "B": "0.5 mol",
+      "C": "2.5 mol",
+      "D": "4.0 mol"
+     },
+     "answer": "A",
+     "explanation": "2.0 − 0.5 = 1.5 mol crystallises out.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-161",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volumetric analysis",
+     "q": "The apparatus used to measure exactly 25.0 cm³ of the base into a conical flask is the",
+     "options": {
+      "A": "burette",
+      "B": "pipette",
+      "C": "beaker",
+      "D": "measuring cylinder"
+     },
+     "answer": "B",
+     "explanation": "A pipette delivers one fixed, accurate volume.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-162",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volumetric analysis",
+     "q": "Which indicator is most suitable for titrating a strong acid with a weak base?",
+     "options": {
+      "A": "phenolphthalein",
+      "B": "universal indicator",
+      "C": "methyl orange",
+      "D": "litmus"
+     },
+     "answer": "C",
+     "explanation": "The end point is acidic, where methyl orange changes colour.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-163",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volumetric analysis",
+     "q": "20.0 cm³ of 0.10 mol/dm³ HCl neutralises 25.0 cm³ of NaOH. The concentration of the NaOH is",
+     "options": {
+      "A": "0.080 mol/dm³",
+      "B": "0.100 mol/dm³",
+      "C": "0.125 mol/dm³",
+      "D": "0.050 mol/dm³"
+     },
+     "answer": "A",
+     "explanation": "1:1 ratio: C_B = 0.10 × 20.0 ÷ 25.0 = 0.080 mol/dm³.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-164",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volumetric analysis",
+     "q": "25.0 cm³ of 0.10 mol/dm³ Na₂CO₃ needs 20.0 cm³ of HCl for complete reaction. The concentration of the HCl is",
+     "options": {
+      "A": "0.20 mol/dm³",
+      "B": "0.125 mol/dm³",
+      "C": "0.25 mol/dm³",
+      "D": "0.50 mol/dm³"
+     },
+     "answer": "C",
+     "explanation": "Na₂CO₃ + 2HCl: mol HCl = 2 × 0.0025 = 0.005; 0.005 ÷ 0.020 = 0.25 mol/dm³.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-165",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Volumetric analysis",
+     "q": "Before use, a burette should be rinsed with",
+     "options": {
+      "A": "distilled water only",
+      "B": "the solution in the flask",
+      "C": "the solution it is to contain",
+      "D": "tap water"
+     },
+     "answer": "C",
+     "explanation": "Rinsing with water alone would dilute the acid.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-166",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "Oxidation is",
+     "options": {
+      "A": "gain of electrons",
+      "B": "loss of electrons",
+      "C": "removal of oxygen",
+      "D": "gain of hydrogen"
+     },
+     "answer": "B",
+     "explanation": "OIL RIG: Oxidation Is Loss, Reduction Is Gain.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-167",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "The oxidation number of nitrogen in HNO₃ is",
+     "options": {
+      "A": "−3",
+      "B": "+3",
+      "C": "+5",
+      "D": "+6"
+     },
+     "answer": "C",
+     "explanation": "+1 + N + 3(−2) = 0, so N = +5.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-168",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "In 2FeCl₂ + Cl₂ → 2FeCl₃, the reducing agent is",
+     "options": {
+      "A": "Fe³⁺",
+      "B": "Cl₂",
+      "C": "FeCl₃",
+      "D": "FeCl₂"
+     },
+     "answer": "D",
+     "explanation": "Fe²⁺ is oxidised to Fe³⁺, so FeCl₂ is the reducing agent.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-169",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "In MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O, the change in oxidation number of manganese is",
+     "options": {
+      "A": "+7 to +4",
+      "B": "+6 to +2",
+      "C": "+7 to +2",
+      "D": "+4 to +2"
+     },
+     "answer": "C",
+     "explanation": "Mn is +7 in MnO₄⁻; gaining 5 electrons reduces it to +2.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-170",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Redox",
+     "q": "Which of the following is NOT a redox reaction?",
+     "options": {
+      "A": "NaOH + HCl → NaCl + H₂O",
+      "B": "CuO + H₂ → Cu + H₂O",
+      "C": "Zn + CuSO₄ → ZnSO₄ + Cu",
+      "D": "2Na + Cl₂ → 2NaCl"
+     },
+     "answer": "A",
+     "explanation": "Neutralisation involves no change in oxidation numbers.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-171",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrolysis",
+     "q": "The electrode at which oxidation occurs during electrolysis is the",
+     "options": {
+      "A": "anode",
+      "B": "salt bridge",
+      "C": "electrolyte",
+      "D": "cathode"
+     },
+     "answer": "A",
+     "explanation": "Anions lose electrons at the anode (An Ox).",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-172",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrolysis",
+     "q": "During the electrolysis of acidified water using platinum electrodes, the ratio of the volumes of hydrogen to oxygen is",
+     "options": {
+      "A": "1 : 2",
+      "B": "2 : 1",
+      "C": "1 : 1",
+      "D": "3 : 1"
+     },
+     "answer": "B",
+     "explanation": "2H₂O → 2H₂ + O₂.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-173",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrolysis",
+     "q": "What quantity of electricity deposits 0.5 mol of silver from AgNO₃ solution? [F = 96 500 C/mol]",
+     "options": {
+      "A": "193 000 C",
+      "B": "48 250 C",
+      "C": "96 500 C",
+      "D": "24 125 C"
+     },
+     "answer": "B",
+     "explanation": "Ag⁺ + e⁻ → Ag: 0.5 mol needs 0.5 F = 48 250 C.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-174",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrolysis",
+     "q": "The same quantity of electricity deposits 0.1 mol of copper. How many moles of silver would it deposit?",
+     "options": {
+      "A": "0.2 mol",
+      "B": "0.05 mol",
+      "C": "0.4 mol",
+      "D": "0.1 mol"
+     },
+     "answer": "A",
+     "explanation": "Cu²⁺ needs 2 F per mole; Ag⁺ needs 1 F, so twice as many moles of Ag.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-175",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rates of reaction",
+     "q": "A substance that speeds up a reaction without being used up is a",
+     "options": {
+      "A": "catalyst",
+      "B": "reactant",
+      "C": "product",
+      "D": "inhibitor"
+     },
+     "answer": "A",
+     "explanation": "A catalyst provides an alternative route of lower activation energy.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-176",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rates of reaction",
+     "q": "Powdered marble reacts faster with acid than marble chips because powder has a larger",
+     "options": {
+      "A": "surface area",
+      "B": "concentration",
+      "C": "mass",
+      "D": "activation energy"
+     },
+     "answer": "A",
+     "explanation": "More particles are exposed, so there are more collisions per second.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-177",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rates of reaction",
+     "q": "For many reactions, a rise of 10 °C roughly doubles the rate. This is mainly because",
+     "options": {
+      "A": "the activation energy halves",
+      "B": "a larger fraction of collisions have energy ≥ the activation energy",
+      "C": "the number of collisions doubles",
+      "D": "the concentration increases"
+     },
+     "answer": "B",
+     "explanation": "Particle speeds increase a little, but the number of energetic collisions increases a lot.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-178",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical equilibrium",
+     "q": "For 2SO₂ + O₂ ⇌ 2SO₃ (ΔH negative), a higher yield of SO₃ is favoured by",
+     "options": {
+      "A": "high pressure and low temperature",
+      "B": "adding a catalyst",
+      "C": "low pressure and low temperature",
+      "D": "low pressure and high temperature"
+     },
+     "answer": "A",
+     "explanation": "Fewer gas molecules on the right and an exothermic forward reaction.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-179",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical equilibrium",
+     "q": "For H₂(g) + I₂(g) ⇌ 2HI(g), increasing the pressure",
+     "options": {
+      "A": "favours the backward reaction",
+      "B": "has no effect on the position of equilibrium",
+      "C": "changes the value of K",
+      "D": "favours the forward reaction"
+     },
+     "answer": "B",
+     "explanation": "There are 2 moles of gas on each side.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-180",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Chemical equilibrium",
+     "q": "The equilibrium constant K of a reaction changes only when the",
+     "options": {
+      "A": "temperature changes",
+      "B": "catalyst is added",
+      "C": "pressure changes",
+      "D": "concentration changes"
+     },
+     "answer": "A",
+     "explanation": "K depends on temperature alone.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-181",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Energy changes",
+     "q": "A reaction in which heat is given out to the surroundings is",
+     "options": {
+      "A": "endothermic",
+      "B": "exothermic",
+      "C": "reversible",
+      "D": "photochemical"
+     },
+     "answer": "B",
+     "explanation": "Exothermic reactions have negative ΔH.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-182",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Energy changes",
+     "q": "Dissolving ammonium chloride in water makes the solution cold. The process is",
+     "options": {
+      "A": "a redox reaction",
+      "B": "exothermic",
+      "C": "endothermic",
+      "D": "a neutralisation"
+     },
+     "answer": "C",
+     "explanation": "Heat is absorbed from the water.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-183",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Energy changes",
+     "q": "The heat of neutralisation of a strong acid by a strong base is about",
+     "options": {
+      "A": "−114 kJ/mol",
+      "B": "−57 kJ/mol",
+      "C": "+57 kJ/mol",
+      "D": "−28 kJ/mol"
+     },
+     "answer": "B",
+     "explanation": "It is always H⁺ + OH⁻ → H₂O, so it is nearly constant.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-184",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "The general formula of the alkanes is",
+     "options": {
+      "A": "CₙH₂ₙ₊₁OH",
+      "B": "CₙH₂ₙ₊₂",
+      "C": "CₙH₂ₙ₋₂",
+      "D": "CₙH₂ₙ"
+     },
+     "answer": "B",
+     "explanation": "e.g. methane CH₄, ethane C₂H₆.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-185",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "The functional group of the alkanols is",
+     "options": {
+      "A": "–COOH",
+      "B": "–CHO",
+      "C": "–OH",
+      "D": "C=C"
+     },
+     "answer": "C",
+     "explanation": "e.g. ethanol, CH₃CH₂OH.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-186",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Ethene reacts with bromine to give 1,2-dibromoethane. The reaction is",
+     "options": {
+      "A": "condensation",
+      "B": "substitution",
+      "C": "addition",
+      "D": "elimination"
+     },
+     "answer": "C",
+     "explanation": "The C=C double bond opens and Br₂ adds across it.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-187",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Methane reacts with chlorine in sunlight by",
+     "options": {
+      "A": "addition",
+      "B": "hydrolysis",
+      "C": "substitution",
+      "D": "polymerisation"
+     },
+     "answer": "C",
+     "explanation": "A hydrogen atom is replaced by chlorine: CH₄ + Cl₂ → CH₃Cl + HCl.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-188",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "The IUPAC name of CH₃CH(CH₃)CH₂CH₃ is",
+     "options": {
+      "A": "3-methylbutane",
+      "B": "2-methylbutane",
+      "C": "pentane",
+      "D": "2-ethylpropane"
+     },
+     "answer": "B",
+     "explanation": "The longest chain has 4 carbons with a methyl on carbon 2.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-189",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Which compound turns acidified potassium dichromate(VI) from orange to green?",
+     "options": {
+      "A": "ethanoic acid",
+      "B": "ethanol",
+      "C": "ethane",
+      "D": "propanone"
+     },
+     "answer": "B",
+     "explanation": "Primary alkanols are oxidised; Cr₂O₇²⁻ is reduced to green Cr³⁺.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-190",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Organic chemistry",
+     "q": "Which of the following hydrocarbons is an alkyne?",
+     "options": {
+      "A": "C₄H₁₀",
+      "B": "C₃H₆",
+      "C": "C₃H₈",
+      "D": "C₃H₄"
+     },
+     "answer": "D",
+     "explanation": "Alkynes are CₙH₂ₙ₋₂; for n = 3 this is C₃H₄ (propyne).",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-191",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Hydrocarbons",
+     "q": "The gas produced when water is added to calcium carbide is",
+     "options": {
+      "A": "ethene",
+      "B": "methane",
+      "C": "ethyne",
+      "D": "ethane"
+     },
+     "answer": "C",
+     "explanation": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-192",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Polymers",
+     "q": "Which of the following is a natural polymer?",
+     "options": {
+      "A": "nylon",
+      "B": "starch",
+      "C": "PVC",
+      "D": "polyethene"
+     },
+     "answer": "B",
+     "explanation": "Starch is a polymer of glucose made by plants.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-193",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Polymers",
+     "q": "Nylon is formed by",
+     "options": {
+      "A": "addition polymerisation",
+      "B": "cracking",
+      "C": "fermentation",
+      "D": "condensation polymerisation"
+     },
+     "answer": "D",
+     "explanation": "Monomers join with loss of small molecules (water or HCl).",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-194",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Petroleum",
+     "q": "The quality of petrol is measured by its",
+     "options": {
+      "A": "boiling point",
+      "B": "octane number",
+      "C": "density",
+      "D": "cetane number"
+     },
+     "answer": "B",
+     "explanation": "A higher octane number means less knocking in engines.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-195",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Qualitative analysis",
+     "q": "A salt solution gives a white precipitate with NaOH that dissolves in excess, and also dissolves in excess aqueous ammonia. The cation is",
+     "options": {
+      "A": "Zn²⁺",
+      "B": "Al³⁺",
+      "C": "Ca²⁺",
+      "D": "Pb²⁺"
+     },
+     "answer": "A",
+     "explanation": "Zn(OH)₂ dissolves in both; Al(OH)₃ and Pb(OH)₂ do not dissolve in excess NH₃.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-196",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Qualitative analysis",
+     "q": "A blue precipitate that dissolves in excess aqueous ammonia to give a deep blue solution shows the presence of",
+     "options": {
+      "A": "Zn²⁺",
+      "B": "Fe²⁺",
+      "C": "Cu²⁺",
+      "D": "Fe³⁺"
+     },
+     "answer": "C",
+     "explanation": "The deep blue complex is [Cu(NH₃)₄]²⁺.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-197",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Qualitative analysis",
+     "q": "A reddish-brown precipitate with sodium hydroxide solution indicates",
+     "options": {
+      "A": "Fe³⁺",
+      "B": "Cu²⁺",
+      "C": "Fe²⁺",
+      "D": "Al³⁺"
+     },
+     "answer": "A",
+     "explanation": "Fe(OH)₃ is reddish-brown; Fe(OH)₂ is dirty green.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-198",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Qualitative analysis",
+     "q": "A solution gives a white precipitate with BaCl₂ which dissolves with effervescence in dilute HCl. The anion is",
+     "options": {
+      "A": "Cl⁻",
+      "B": "SO₄²⁻",
+      "C": "NO₃⁻",
+      "D": "CO₃²⁻"
+     },
+     "answer": "D",
+     "explanation": "BaCO₃ dissolves in acid, giving CO₂; BaSO₄ would not dissolve.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-199",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Qualitative analysis",
+     "q": "The flame colour of calcium compounds is",
+     "options": {
+      "A": "golden yellow",
+      "B": "brick-red",
+      "C": "blue-green",
+      "D": "lilac"
+     },
+     "answer": "B",
+     "explanation": "Na gives yellow, K lilac, Cu blue-green.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-200",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tests for gases",
+     "q": "A gas turns damp red litmus paper blue and forms white fumes with HCl. The gas is",
+     "options": {
+      "A": "chlorine",
+      "B": "ammonia",
+      "C": "hydrogen chloride",
+      "D": "sulphur(IV) oxide"
+     },
+     "answer": "B",
+     "explanation": "Ammonia is the common alkaline gas; NH₃ + HCl → NH₄Cl.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-201",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tests for gases",
+     "q": "A gas that bleaches damp litmus paper is",
+     "options": {
+      "A": "oxygen",
+      "B": "chlorine",
+      "C": "nitrogen",
+      "D": "carbon(II) oxide"
+     },
+     "answer": "B",
+     "explanation": "Chlorine first turns blue litmus red, then bleaches it.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-202",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Metals",
+     "q": "Which metal is stored under paraffin oil?",
+     "options": {
+      "A": "copper",
+      "B": "sodium",
+      "C": "aluminium",
+      "D": "lead"
+     },
+     "answer": "B",
+     "explanation": "Sodium reacts vigorously with air and water.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "chem-203",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Metals",
+     "q": "The main ore of aluminium is",
+     "options": {
+      "A": "galena",
+      "B": "cassiterite",
+      "C": "bauxite",
+      "D": "haematite"
+     },
+     "answer": "C",
+     "explanation": "Bauxite is Al₂O₃·2H₂O; haematite is iron ore, galena lead, cassiterite tin.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-204",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Metals",
+     "q": "Cryolite is added in the extraction of aluminium to",
+     "options": {
+      "A": "protect the anode",
+      "B": "lower the melting point of the alumina",
+      "C": "reduce the alumina",
+      "D": "remove impurities"
+     },
+     "answer": "B",
+     "explanation": "Molten cryolite dissolves alumina near 950 °C instead of 2050 °C.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-205",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Metals",
+     "q": "Which metal will NOT liberate hydrogen from dilute hydrochloric acid?",
+     "options": {
+      "A": "copper",
+      "B": "iron",
+      "C": "zinc",
+      "D": "magnesium"
+     },
+     "answer": "A",
+     "explanation": "Copper is below hydrogen in the electrochemical series.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "chem-206",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industrial chemistry",
+     "q": "The catalyst used in the Contact process is",
+     "options": {
+      "A": "platinum-rhodium gauze",
+      "B": "iron",
+      "C": "nickel",
+      "D": "vanadium(V) oxide"
+     },
+     "answer": "D",
+     "explanation": "V₂O₅ catalyses 2SO₂ + O₂ → 2SO₃.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-207",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Industrial chemistry",
+     "q": "Nickel is used as a catalyst in the",
+     "options": {
+      "A": "Haber process",
+      "B": "Ostwald process",
+      "C": "Contact process",
+      "D": "hardening of oils to make margarine"
+     },
+     "answer": "D",
+     "explanation": "Hydrogenation of unsaturated oils uses Ni.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-208",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environmental chemistry",
+     "q": "The gas mainly responsible for acid rain is",
+     "options": {
+      "A": "sulphur(IV) oxide",
+      "B": "methane",
+      "C": "carbon(II) oxide",
+      "D": "nitrogen"
+     },
+     "answer": "A",
+     "explanation": "SO₂ dissolves in rain to form H₂SO₃ and H₂SO₄.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-209",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Environmental chemistry",
+     "q": "Chlorofluorocarbons (CFCs) are harmful because they",
+     "options": {
+      "A": "cause acid rain",
+      "B": "deplete the ozone layer",
+      "C": "cause hard water",
+      "D": "are poisonous to fish"
+     },
+     "answer": "B",
+     "explanation": "Chlorine atoms from CFCs break down O₃ in the stratosphere.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-210",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oxides",
+     "q": "Carbon(II) oxide is poisonous because it",
+     "options": {
+      "A": "is denser than air",
+      "B": "combines with haemoglobin to form carboxyhaemoglobin",
+      "C": "is acidic",
+      "D": "corrodes the lungs"
+     },
+     "answer": "B",
+     "explanation": "This reduces the blood's ability to carry oxygen.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "chem-211",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oxides",
+     "q": "Which of the following is a neutral oxide?",
+     "options": {
+      "A": "calcium oxide",
+      "B": "nitrogen(IV) oxide",
+      "C": "sulphur(VI) oxide",
+      "D": "dinitrogen(I) oxide"
+     },
+     "answer": "D",
+     "explanation": "N₂O, CO and H₂O are neutral oxides.",
+     "difficulty": "hard"
     }
    ]
   },
@@ -11287,6 +13225,1868 @@
      "explanation": "T = 1/f = 1/25 = 0.04 s.",
      "style": "waec",
      "difficulty": "easy"
+    },
+    {
+     "id": "phy-108",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Measurement",
+     "q": "Which of the following is a derived quantity?",
+     "options": {
+      "A": "mass",
+      "B": "length",
+      "C": "velocity",
+      "D": "time"
+     },
+     "answer": "C",
+     "explanation": "Velocity = displacement ÷ time, so it is derived from length and time.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-109",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Measurement",
+     "q": "The dimensions of force are",
+     "options": {
+      "A": "MLT⁻²",
+      "B": "ML²T⁻²",
+      "C": "MLT⁻¹",
+      "D": "ML⁻¹T⁻²"
+     },
+     "answer": "A",
+     "explanation": "F = ma: kg × m s⁻².",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-110",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Measurement",
+     "q": "The dimensions of pressure are",
+     "options": {
+      "A": "MLT⁻²",
+      "B": "ML⁻¹T⁻²",
+      "C": "ML²T⁻²",
+      "D": "ML⁻²T⁻¹"
+     },
+     "answer": "B",
+     "explanation": "Pressure = force/area = MLT⁻² ÷ L².",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-111",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Units",
+     "q": "The SI unit of power is the",
+     "options": {
+      "A": "watt",
+      "B": "joule",
+      "C": "newton",
+      "D": "pascal"
+     },
+     "answer": "A",
+     "explanation": "1 W = 1 J/s.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-112",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Units",
+     "q": "The kilowatt-hour is a unit of",
+     "options": {
+      "A": "power",
+      "B": "energy",
+      "C": "charge",
+      "D": "current"
+     },
+     "answer": "B",
+     "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-113",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scalars and vectors",
+     "q": "Which of the following is a vector quantity?",
+     "options": {
+      "A": "mass",
+      "B": "energy",
+      "C": "speed",
+      "D": "displacement"
+     },
+     "answer": "D",
+     "explanation": "A vector has both magnitude and direction.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-114",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scalars and vectors",
+     "q": "Two forces of 3 N and 4 N act at right angles. Their resultant is",
+     "options": {
+      "A": "5 N",
+      "B": "12 N",
+      "C": "7 N",
+      "D": "1 N"
+     },
+     "answer": "A",
+     "explanation": "√(3² + 4²) = 5 N.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-115",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Scalars and vectors",
+     "q": "A force of 20 N acts at 60° to the horizontal. Its horizontal component is",
+     "options": {
+      "A": "10 N",
+      "B": "11.5 N",
+      "C": "17.3 N",
+      "D": "20 N"
+     },
+     "answer": "A",
+     "explanation": "F cos 60° = 20 × 0.5 = 10 N.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-116",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "The slope of a velocity–time graph gives the",
+     "options": {
+      "A": "speed",
+      "B": "distance",
+      "C": "acceleration",
+      "D": "displacement"
+     },
+     "answer": "C",
+     "explanation": "a = change in velocity ÷ time.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-117",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "The area under a velocity–time graph represents",
+     "options": {
+      "A": "power",
+      "B": "acceleration",
+      "C": "displacement",
+      "D": "force"
+     },
+     "answer": "C",
+     "explanation": "Area = velocity × time.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-118",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "A car starts from rest and accelerates uniformly at 2 m/s² for 5 s. Its final velocity is",
+     "options": {
+      "A": "7 m/s",
+      "B": "25 m/s",
+      "C": "10 m/s",
+      "D": "2.5 m/s"
+     },
+     "answer": "C",
+     "explanation": "v = u + at = 0 + 2 × 5.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-119",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "A body moving at 10 m/s comes to rest with a uniform retardation of 2 m/s². The distance covered is",
+     "options": {
+      "A": "20 m",
+      "B": "25 m",
+      "C": "50 m",
+      "D": "5 m"
+     },
+     "answer": "B",
+     "explanation": "v² = u² − 2as: 0 = 100 − 4s, so s = 25 m.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-120",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Motion",
+     "q": "A stone is dropped from the top of a tower and hits the ground after 3 s. The height of the tower is [g = 10 m/s²]",
+     "options": {
+      "A": "90 m",
+      "B": "30 m",
+      "C": "15 m",
+      "D": "45 m"
+     },
+     "answer": "D",
+     "explanation": "s = ½gt² = ½ × 10 × 9 = 45 m.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-121",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Projectiles",
+     "q": "A ball is projected horizontally at 20 m/s from a height of 45 m. How far from the foot of the cliff does it land? [g = 10 m/s²]",
+     "options": {
+      "A": "60 m",
+      "B": "30 m",
+      "C": "90 m",
+      "D": "45 m"
+     },
+     "answer": "A",
+     "explanation": "t = √(2h/g) = 3 s; x = 20 × 3 = 60 m.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-122",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Projectiles",
+     "q": "At the highest point of its path, a projectile has",
+     "options": {
+      "A": "zero acceleration",
+      "B": "maximum speed",
+      "C": "zero horizontal velocity",
+      "D": "zero vertical velocity"
+     },
+     "answer": "D",
+     "explanation": "The horizontal velocity stays constant and g still acts.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-123",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Circular motion",
+     "q": "A 2 kg mass moves in a circle of radius 0.5 m at 3 m/s. The centripetal force is",
+     "options": {
+      "A": "9 N",
+      "B": "18 N",
+      "C": "12 N",
+      "D": "36 N"
+     },
+     "answer": "D",
+     "explanation": "F = mv²/r = 2 × 9 ÷ 0.5 = 36 N.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-124",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gravitation",
+     "q": "If the distance between two masses is doubled, the gravitational force between them becomes",
+     "options": {
+      "A": "one quarter",
+      "B": "four times",
+      "C": "half",
+      "D": "twice"
+     },
+     "answer": "A",
+     "explanation": "F ∝ 1/r².",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-125",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gravitation",
+     "q": "The escape velocity from the Earth's surface is about",
+     "options": {
+      "A": "30 km/s",
+      "B": "3.0 km/s",
+      "C": "7.9 km/s",
+      "D": "11.2 km/s"
+     },
+     "answer": "D",
+     "explanation": "v = √(2gR) ≈ 11.2 km/s.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-126",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Newton's laws",
+     "q": "The tendency of a body to remain at rest or in uniform motion is called",
+     "options": {
+      "A": "friction",
+      "B": "inertia",
+      "C": "momentum",
+      "D": "impulse"
+     },
+     "answer": "B",
+     "explanation": "Newton's first law.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-127",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Newton's laws",
+     "q": "A resultant force of 12 N acts on a 4 kg mass. Its acceleration is",
+     "options": {
+      "A": "0.33 m/s²",
+      "B": "48 m/s²",
+      "C": "3 m/s²",
+      "D": "16 m/s²"
+     },
+     "answer": "C",
+     "explanation": "a = F/m = 12/4.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-128",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Newton's laws",
+     "q": "\"To every action there is an equal and opposite reaction\" is Newton's",
+     "options": {
+      "A": "first law",
+      "B": "second law",
+      "C": "third law",
+      "D": "law of gravitation"
+     },
+     "answer": "C",
+     "explanation": "Action and reaction act on different bodies.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-129",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Newton's laws",
+     "q": "A 60 kg man stands in a lift accelerating upwards at 2 m/s². The reaction of the floor on him is [g = 10 m/s²]",
+     "options": {
+      "A": "120 N",
+      "B": "480 N",
+      "C": "600 N",
+      "D": "720 N"
+     },
+     "answer": "D",
+     "explanation": "R − mg = ma, so R = 60(10 + 2) = 720 N.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-130",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Momentum",
+     "q": "Momentum is the product of",
+     "options": {
+      "A": "mass and velocity",
+      "B": "mass and acceleration",
+      "C": "force and time",
+      "D": "force and distance"
+     },
+     "answer": "A",
+     "explanation": "p = mv, unit kg m/s.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-131",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Momentum",
+     "q": "A 2 kg ball moving at 3 m/s hits a wall and rebounds at 3 m/s. The change in momentum is",
+     "options": {
+      "A": "0",
+      "B": "3 kg m/s",
+      "C": "6 kg m/s",
+      "D": "12 kg m/s"
+     },
+     "answer": "D",
+     "explanation": "Δp = 2(3) − 2(−3) = 12 kg m/s.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-132",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Momentum",
+     "q": "A 4 kg trolley moving at 5 m/s collides with a stationary 1 kg trolley and they stick together. Their common velocity is",
+     "options": {
+      "A": "2.5 m/s",
+      "B": "5 m/s",
+      "C": "1 m/s",
+      "D": "4 m/s"
+     },
+     "answer": "D",
+     "explanation": "4 × 5 = 5v, so v = 4 m/s.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-133",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forces",
+     "q": "The impulse of a force is equal to the",
+     "options": {
+      "A": "change in momentum",
+      "B": "change in kinetic energy",
+      "C": "work done",
+      "D": "power"
+     },
+     "answer": "A",
+     "explanation": "Impulse = Ft = Δ(mv).",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-134",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Friction",
+     "q": "A block of weight 50 N needs a horizontal force of 10 N to move it at constant speed. The coefficient of kinetic friction is",
+     "options": {
+      "A": "0.5",
+      "B": "0.2",
+      "C": "5",
+      "D": "2"
+     },
+     "answer": "B",
+     "explanation": "μ = F/R = 10/50.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-135",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Friction",
+     "q": "Which of the following is an advantage of friction?",
+     "options": {
+      "A": "It reduces efficiency",
+      "B": "It enables us to walk without slipping",
+      "C": "It produces unwanted heat",
+      "D": "It causes wear of machine parts"
+     },
+     "answer": "B",
+     "explanation": "The others are disadvantages.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-136",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "Work is done when",
+     "options": {
+      "A": "a force is applied",
+      "B": "a body has mass",
+      "C": "a force moves its point of application",
+      "D": "a body is at rest"
+     },
+     "answer": "C",
+     "explanation": "W = F × distance moved in the direction of the force.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-137",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "A 2 kg body is moving at 4 m/s. Its kinetic energy is",
+     "options": {
+      "A": "16 J",
+      "B": "4 J",
+      "C": "32 J",
+      "D": "8 J"
+     },
+     "answer": "A",
+     "explanation": "KE = ½mv² = ½ × 2 × 16.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-138",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "A boy of mass 50 kg climbs 10 m of stairs in 20 s. His power is [g = 10 m/s²]",
+     "options": {
+      "A": "100 W",
+      "B": "250 W",
+      "C": "5000 W",
+      "D": "500 W"
+     },
+     "answer": "B",
+     "explanation": "P = mgh/t = 5000/20.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-139",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "A machine of velocity ratio 4 is 75% efficient. What effort lifts a load of 600 N?",
+     "options": {
+      "A": "800 N",
+      "B": "450 N",
+      "C": "150 N",
+      "D": "200 N"
+     },
+     "answer": "D",
+     "explanation": "MA = 0.75 × 4 = 3; effort = 600/3 = 200 N.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-140",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Work, energy and power",
+     "q": "The velocity ratio of an inclined plane of length 10 m and height 2 m is",
+     "options": {
+      "A": "12",
+      "B": "5",
+      "C": "0.2",
+      "D": "20"
+     },
+     "answer": "B",
+     "explanation": "VR = length ÷ height.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-141",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Energy",
+     "q": "Which of the following is a renewable source of energy?",
+     "options": {
+      "A": "petroleum",
+      "B": "coal",
+      "C": "solar",
+      "D": "natural gas"
+     },
+     "answer": "C",
+     "explanation": "It is not used up.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-142",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Moments",
+     "q": "The moment of a force is the product of the force and the",
+     "options": {
+      "A": "time it acts",
+      "B": "distance moved",
+      "C": "perpendicular distance from the pivot to its line of action",
+      "D": "mass of the body"
+     },
+     "answer": "C",
+     "explanation": "Moment = F × d, unit N m.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-143",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Moments",
+     "q": "A uniform metre rule is balanced at the 50 cm mark. A 2 N weight hangs at the 20 cm mark. Where must a 3 N weight hang to balance it?",
+     "options": {
+      "A": "80 cm mark",
+      "B": "90 cm mark",
+      "C": "70 cm mark",
+      "D": "60 cm mark"
+     },
+     "answer": "C",
+     "explanation": "2 × 30 = 3 × d, d = 20 cm from the pivot.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-144",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Moments",
+     "q": "A body is in stable equilibrium if, when slightly displaced, its centre of gravity",
+     "options": {
+      "A": "falls",
+      "B": "moves sideways",
+      "C": "rises",
+      "D": "stays at the same height"
+     },
+     "answer": "C",
+     "explanation": "It then returns to its original position.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-145",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Density",
+     "q": "A block of mass 600 g has a volume of 200 cm³. Its density is",
+     "options": {
+      "A": "3 g/cm³",
+      "B": "0.33 g/cm³",
+      "C": "120 g/cm³",
+      "D": "800 g/cm³"
+     },
+     "answer": "A",
+     "explanation": "ρ = m/V.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-146",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Density",
+     "q": "The relative density of a liquid is 0.8. The mass of 500 cm³ of it is",
+     "options": {
+      "A": "625 g",
+      "B": "800 g",
+      "C": "400 g",
+      "D": "500 g"
+     },
+     "answer": "C",
+     "explanation": "ρ = 0.8 g/cm³; m = 0.8 × 500.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-147",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Flotation",
+     "q": "A floating body displaces its own",
+     "options": {
+      "A": "volume of the fluid",
+      "B": "mass of air",
+      "C": "density of fluid",
+      "D": "weight of the fluid"
+     },
+     "answer": "D",
+     "explanation": "Law of flotation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-148",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Flotation",
+     "q": "A block of wood of density 600 kg/m³ floats in water. The fraction of its volume below the surface is",
+     "options": {
+      "A": "0.4",
+      "B": "0.6",
+      "C": "1.0",
+      "D": "0.06"
+     },
+     "answer": "B",
+     "explanation": "Fraction submerged = ρ_wood ÷ ρ_water.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-149",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Properties of matter",
+     "q": "The rise of water in a narrow glass tube is due to",
+     "options": {
+      "A": "diffusion",
+      "B": "capillarity",
+      "C": "osmosis",
+      "D": "viscosity"
+     },
+     "answer": "B",
+     "explanation": "Adhesion between water and glass is greater than cohesion.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-150",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure",
+     "q": "Pressure is defined as",
+     "options": {
+      "A": "force × area",
+      "B": "force per unit area",
+      "C": "mass per unit volume",
+      "D": "weight × height"
+     },
+     "answer": "B",
+     "explanation": "P = F/A, unit pascal.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-151",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure",
+     "q": "The pressure at a depth of 5 m in water is [ρ = 1000 kg/m³, g = 10 m/s²]",
+     "options": {
+      "A": "5 × 10³ Pa",
+      "B": "5 × 10⁴ Pa",
+      "C": "5 × 10⁵ Pa",
+      "D": "2 × 10³ Pa"
+     },
+     "answer": "B",
+     "explanation": "P = hρg.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-152",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure",
+     "q": "The instrument used to measure atmospheric pressure is the",
+     "options": {
+      "A": "manometer",
+      "B": "hygrometer",
+      "C": "hydrometer",
+      "D": "barometer"
+     },
+     "answer": "D",
+     "explanation": "A manometer measures gas pressure differences.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-153",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure",
+     "q": "In a hydraulic press, the small piston has area 2 cm² and the large one 100 cm². A force of 40 N on the small piston can lift",
+     "options": {
+      "A": "400 N",
+      "B": "5000 N",
+      "C": "800 N",
+      "D": "2000 N"
+     },
+     "answer": "D",
+     "explanation": "F₂ = F₁ × A₂/A₁ = 40 × 50.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-154",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fluids",
+     "q": "The lift on an aircraft wing is explained by",
+     "options": {
+      "A": "Pascal's principle",
+      "B": "Archimedes' principle",
+      "C": "Hooke's law",
+      "D": "Bernoulli's principle"
+     },
+     "answer": "D",
+     "explanation": "Faster air over the curved top gives lower pressure above the wing.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-155",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Hooke's law states that extension is proportional to the applied force provided the",
+     "options": {
+      "A": "spring is compressed",
+      "B": "elastic limit is not exceeded",
+      "C": "load is removed",
+      "D": "temperature changes"
+     },
+     "answer": "B",
+     "explanation": "Beyond the elastic limit the spring is permanently deformed.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-156",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "A spring stretches 4 cm under a load of 20 N. Its extension under 30 N is",
+     "options": {
+      "A": "5 cm",
+      "B": "6 cm",
+      "C": "8 cm",
+      "D": "2.7 cm"
+     },
+     "answer": "B",
+     "explanation": "k = 5 N/cm, so e = 30/5.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-157",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "The energy stored in a spring of force constant 200 N/m stretched by 0.1 m is",
+     "options": {
+      "A": "1 J",
+      "B": "10 J",
+      "C": "20 J",
+      "D": "2 J"
+     },
+     "answer": "A",
+     "explanation": "E = ½ke² = ½ × 200 × 0.01.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-158",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elasticity",
+     "q": "Young's modulus is the ratio of",
+     "options": {
+      "A": "tensile stress to tensile strain",
+      "B": "force to extension",
+      "C": "load to area",
+      "D": "strain to stress"
+     },
+     "answer": "A",
+     "explanation": "Unit: N/m² (Pa).",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-159",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Simple harmonic motion",
+     "q": "The period of a simple pendulum depends on",
+     "options": {
+      "A": "the amplitude (if small)",
+      "B": "the mass of the bob",
+      "C": "the material of the bob",
+      "D": "its length and g"
+     },
+     "answer": "D",
+     "explanation": "T = 2π√(l/g).",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-160",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Simple harmonic motion",
+     "q": "If the length of a simple pendulum is made four times as long, its period becomes",
+     "options": {
+      "A": "four times as long",
+      "B": "unchanged",
+      "C": "twice as long",
+      "D": "half as long"
+     },
+     "answer": "C",
+     "explanation": "T ∝ √l; √4 = 2.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-161",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oscillations",
+     "q": "A body makes 50 oscillations in 25 s. Its frequency is",
+     "options": {
+      "A": "1250 Hz",
+      "B": "25 Hz",
+      "C": "2 Hz",
+      "D": "0.5 Hz"
+     },
+     "answer": "C",
+     "explanation": "f = 50/25.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-162",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oscillations",
+     "q": "The increase in amplitude of a system when driven at its natural frequency is",
+     "options": {
+      "A": "resonance",
+      "B": "damping",
+      "C": "diffraction",
+      "D": "interference"
+     },
+     "answer": "A",
+     "explanation": "Examples: the Tacoma bridge, tuning a radio.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-163",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "The quantity of heat needed to change 1 kg of a solid to liquid without change of temperature is the",
+     "options": {
+      "A": "specific heat capacity",
+      "B": "latent heat of vaporisation",
+      "C": "specific latent heat of fusion",
+      "D": "heat capacity"
+     },
+     "answer": "C",
+     "explanation": "The energy breaks bonds instead of raising the temperature.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-164",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "How much heat raises the temperature of 2 kg of water by 5 °C? [c = 4200 J/kg K]",
+     "options": {
+      "A": "8400 J",
+      "B": "21 000 J",
+      "C": "4200 J",
+      "D": "42 000 J"
+     },
+     "answer": "D",
+     "explanation": "Q = mcΔθ = 2 × 4200 × 5.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-165",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "100 °C on the Kelvin scale is",
+     "options": {
+      "A": "373 K",
+      "B": "173 K",
+      "C": "100 K",
+      "D": "273 K"
+     },
+     "answer": "A",
+     "explanation": "T = θ + 273.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-166",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat",
+     "q": "0.5 kg of ice at 0 °C is melted. How much heat is absorbed? [L = 3.36 × 10⁵ J/kg]",
+     "options": {
+      "A": "3.36 × 10⁵ J",
+      "B": "1.68 × 10⁵ J",
+      "C": "1.68 × 10⁴ J",
+      "D": "6.72 × 10⁵ J"
+     },
+     "answer": "B",
+     "explanation": "Q = mL.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-167",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Thermal expansion",
+     "q": "Gaps are left between railway lines to allow for",
+     "options": {
+      "A": "contraction in rain",
+      "B": "vibration of trains",
+      "C": "expansion in hot weather",
+      "D": "easy repair"
+     },
+     "answer": "C",
+     "explanation": "Steel expands when heated.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-168",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Thermal expansion",
+     "q": "A metal rod 2 m long with linear expansivity 1.2 × 10⁻⁵ K⁻¹ is heated through 50 K. Its expansion is",
+     "options": {
+      "A": "0.6 mm",
+      "B": "12 mm",
+      "C": "1.2 mm",
+      "D": "2.4 mm"
+     },
+     "answer": "C",
+     "explanation": "ΔL = αLΔθ = 1.2×10⁻⁵ × 2 × 50 = 1.2 × 10⁻³ m.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-169",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Thermal expansion",
+     "q": "Water has its maximum density at",
+     "options": {
+      "A": "100 °C",
+      "B": "0 °C",
+      "C": "4 °C",
+      "D": "−4 °C"
+     },
+     "answer": "C",
+     "explanation": "This anomalous expansion lets aquatic life survive under ice.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-170",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat transfer",
+     "q": "Heat from the Sun reaches the Earth by",
+     "options": {
+      "A": "convection",
+      "B": "radiation",
+      "C": "conduction",
+      "D": "evaporation"
+     },
+     "answer": "B",
+     "explanation": "Space is a vacuum; only radiation crosses it.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-171",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat transfer",
+     "q": "Land and sea breezes are caused by",
+     "options": {
+      "A": "conduction",
+      "B": "convection currents",
+      "C": "evaporation",
+      "D": "radiation only"
+     },
+     "answer": "B",
+     "explanation": "Land heats and cools faster than sea.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-172",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Heat transfer",
+     "q": "The vacuum in a vacuum flask reduces heat loss by",
+     "options": {
+      "A": "radiation",
+      "B": "conduction and convection",
+      "C": "evaporation",
+      "D": "radiation and evaporation"
+     },
+     "answer": "B",
+     "explanation": "Silvered walls reduce radiation.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-173",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Kinetic theory",
+     "q": "Brownian motion of smoke particles provides evidence that",
+     "options": {
+      "A": "air molecules are in constant random motion",
+      "B": "air is a liquid",
+      "C": "smoke is lighter than air",
+      "D": "particles attract each other"
+     },
+     "answer": "A",
+     "explanation": "Unseen molecules bombard the visible particles unevenly.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-174",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Gas laws",
+     "q": "A fixed mass of gas at 27 °C has its pressure doubled at constant volume. Its new temperature is",
+     "options": {
+      "A": "327 °C",
+      "B": "54 °C",
+      "C": "13.5 °C",
+      "D": "600 °C"
+     },
+     "answer": "A",
+     "explanation": "P/T constant: T = 600 K = 327 °C.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-175",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "Sound waves are",
+     "options": {
+      "A": "transverse",
+      "B": "longitudinal",
+      "C": "stationary only",
+      "D": "electromagnetic"
+     },
+     "answer": "B",
+     "explanation": "Air particles vibrate along the direction of travel.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-176",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "A wave of frequency 50 Hz has wavelength 4 m. Its speed is",
+     "options": {
+      "A": "0.08 m/s",
+      "B": "12.5 m/s",
+      "C": "200 m/s",
+      "D": "54 m/s"
+     },
+     "answer": "C",
+     "explanation": "v = fλ.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-177",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "The bending of waves around obstacles is called",
+     "options": {
+      "A": "diffraction",
+      "B": "polarisation",
+      "C": "refraction",
+      "D": "reflection"
+     },
+     "answer": "A",
+     "explanation": "It is greatest when the gap is about one wavelength.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-178",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "Which property shows that light is a transverse wave?",
+     "options": {
+      "A": "polarisation",
+      "B": "reflection",
+      "C": "refraction",
+      "D": "diffraction"
+     },
+     "answer": "A",
+     "explanation": "Only transverse waves can be polarised.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-179",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "The pitch of a note depends on its",
+     "options": {
+      "A": "speed",
+      "B": "quality",
+      "C": "amplitude",
+      "D": "frequency"
+     },
+     "answer": "D",
+     "explanation": "Loudness depends on amplitude.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-180",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "The distance between two successive nodes of a stationary wave is",
+     "options": {
+      "A": "one wavelength",
+      "B": "two wavelengths",
+      "C": "a quarter wavelength",
+      "D": "half a wavelength"
+     },
+     "answer": "D",
+     "explanation": "Node to node = λ/2.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-181",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waves",
+     "q": "The fundamental frequency of a string is 200 Hz. If the tension is quadrupled, the new frequency is",
+     "options": {
+      "A": "800 Hz",
+      "B": "400 Hz",
+      "C": "100 Hz",
+      "D": "200 Hz"
+     },
+     "answer": "B",
+     "explanation": "f ∝ √T, √4 = 2.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-182",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "The refractive index of a glass is 1.5. The speed of light in it is [c = 3 × 10⁸ m/s]",
+     "options": {
+      "A": "3 × 10⁸ m/s",
+      "B": "2 × 10⁸ m/s",
+      "C": "1.5 × 10⁸ m/s",
+      "D": "4.5 × 10⁸ m/s"
+     },
+     "answer": "B",
+     "explanation": "v = c/n.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-183",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "A converging lens has focal length 10 cm. Its power is",
+     "options": {
+      "A": "−10 D",
+      "B": "+1 D",
+      "C": "+0.1 D",
+      "D": "+10 D"
+     },
+     "answer": "D",
+     "explanation": "P = 1/f in metres = 1/0.1.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-184",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "A short-sighted person is corrected with a",
+     "options": {
+      "A": "converging (convex) lens",
+      "B": "diverging (concave) lens",
+      "C": "plane mirror",
+      "D": "prism"
+     },
+     "answer": "B",
+     "explanation": "Myopia: the image forms in front of the retina.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-185",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Light",
+     "q": "An object is placed 15 cm from a concave mirror of focal length 10 cm. The image distance is",
+     "options": {
+      "A": "25 cm",
+      "B": "6 cm",
+      "C": "5 cm",
+      "D": "30 cm"
+     },
+     "answer": "D",
+     "explanation": "1/v = 1/10 − 1/15 = 1/30.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-186",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Optics",
+     "q": "The angular magnification of a simple microscope is greatest when the image is formed at the",
+     "options": {
+      "A": "near point (25 cm)",
+      "B": "focal point",
+      "C": "infinity",
+      "D": "centre of curvature"
+     },
+     "answer": "A",
+     "explanation": "M = 1 + D/f.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-187",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrostatics",
+     "q": "Like charges",
+     "options": {
+      "A": "have no effect",
+      "B": "attract",
+      "C": "repel",
+      "D": "neutralise"
+     },
+     "answer": "C",
+     "explanation": "Unlike charges attract.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-188",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrostatics",
+     "q": "The capacitance of a capacitor that stores 20 μC at 10 V is",
+     "options": {
+      "A": "20 μF",
+      "B": "2 μF",
+      "C": "200 μF",
+      "D": "0.5 μF"
+     },
+     "answer": "B",
+     "explanation": "C = Q/V.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-189",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrostatics",
+     "q": "Two charges repel with force F. If both charges are doubled and the distance stays the same, the force becomes",
+     "options": {
+      "A": "F/2",
+      "B": "F",
+      "C": "2F",
+      "D": "4F"
+     },
+     "answer": "D",
+     "explanation": "F ∝ q₁q₂.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-190",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Current electricity",
+     "q": "The SI unit of electric charge is the",
+     "options": {
+      "A": "coulomb",
+      "B": "volt",
+      "C": "ampere",
+      "D": "ohm"
+     },
+     "answer": "A",
+     "explanation": "1 C = 1 A × 1 s.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "phy-191",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Current electricity",
+     "q": "Three 6 Ω resistors are connected in parallel. Their effective resistance is",
+     "options": {
+      "A": "6 Ω",
+      "B": "3 Ω",
+      "C": "2 Ω",
+      "D": "18 Ω"
+     },
+     "answer": "C",
+     "explanation": "1/R = 3/6.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-192",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Current electricity",
+     "q": "A current of 2 A flows for 5 minutes. The charge passed is",
+     "options": {
+      "A": "10 C",
+      "B": "600 C",
+      "C": "150 C",
+      "D": "2.5 C"
+     },
+     "answer": "B",
+     "explanation": "Q = It = 2 × 300.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-193",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Current electricity",
+     "q": "A cell of e.m.f. 3 V and internal resistance 1 Ω supplies a 5 Ω resistor. The terminal p.d. is",
+     "options": {
+      "A": "0.5 V",
+      "B": "2.5 V",
+      "C": "3 V",
+      "D": "2 V"
+     },
+     "answer": "B",
+     "explanation": "I = 3/6 = 0.5 A; V = IR = 2.5 V.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-194",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Current electricity",
+     "q": "The resistance of a wire is 4 Ω. Another wire of the same material, twice as long and twice the cross-sectional area, has resistance",
+     "options": {
+      "A": "8 Ω",
+      "B": "16 Ω",
+      "C": "2 Ω",
+      "D": "4 Ω"
+     },
+     "answer": "D",
+     "explanation": "R ∝ L/A: doubling both leaves R unchanged.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-195",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrical energy",
+     "q": "A 60 W bulb is used for 5 hours. The energy used is",
+     "options": {
+      "A": "12 kWh",
+      "B": "0.3 kWh",
+      "C": "3 kWh",
+      "D": "300 kWh"
+     },
+     "answer": "B",
+     "explanation": "0.06 kW × 5 h.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-196",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electrical energy",
+     "q": "A 2 kW heater runs on 240 V mains. The most suitable fuse is",
+     "options": {
+      "A": "30 A",
+      "B": "5 A",
+      "C": "3 A",
+      "D": "10 A"
+     },
+     "answer": "D",
+     "explanation": "I = 2000/240 ≈ 8.3 A; choose the next rating above.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-197",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Magnetism",
+     "q": "Which material is best for making permanent magnets?",
+     "options": {
+      "A": "copper",
+      "B": "soft iron",
+      "C": "steel",
+      "D": "aluminium"
+     },
+     "answer": "C",
+     "explanation": "Steel keeps its magnetism; soft iron loses it easily.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-198",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electromagnetism",
+     "q": "The direction of the force on a current-carrying conductor in a magnetic field is given by",
+     "options": {
+      "A": "the corkscrew rule",
+      "B": "Fleming's left-hand rule",
+      "C": "Fleming's right-hand rule",
+      "D": "Lenz's law"
+     },
+     "answer": "B",
+     "explanation": "The left-hand rule is for motors.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-199",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electromagnetic induction",
+     "q": "A transformer works only with alternating current because",
+     "options": {
+      "A": "it needs a changing magnetic flux",
+      "B": "a.c. has a higher voltage",
+      "C": "d.c. heats the coils",
+      "D": "d.c. is too large"
+     },
+     "answer": "A",
+     "explanation": "Induction requires changing flux linkage.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-200",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electromagnetic induction",
+     "q": "A transformer has 100 primary turns and 2000 secondary turns. With 12 V a.c. input, the output voltage is",
+     "options": {
+      "A": "120 V",
+      "B": "24 V",
+      "C": "240 V",
+      "D": "0.6 V"
+     },
+     "answer": "C",
+     "explanation": "Vs = Vp × Ns/Np = 12 × 20.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-201",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Atomic physics",
+     "q": "The photoelectric effect provides evidence for the",
+     "options": {
+      "A": "nuclear model",
+      "B": "existence of neutrons",
+      "C": "wave nature of light",
+      "D": "particle nature of light"
+     },
+     "answer": "D",
+     "explanation": "Light arrives in packets (photons) of energy hf.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-202",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Radioactivity",
+     "q": "When a nucleus emits a beta particle, its",
+     "options": {
+      "A": "atomic number decreases by 1",
+      "B": "mass number decreases by 4",
+      "C": "atomic number increases by 1 and mass number is unchanged",
+      "D": "mass number increases by 1"
+     },
+     "answer": "C",
+     "explanation": "A neutron becomes a proton and an electron.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-203",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nuclear physics",
+     "q": "In nuclear fission, a heavy nucleus",
+     "options": {
+      "A": "splits into lighter nuclei with release of energy",
+      "B": "emits only gamma rays",
+      "C": "absorbs energy",
+      "D": "joins with another nucleus"
+     },
+     "answer": "A",
+     "explanation": "e.g. U-235 + n → Ba + Kr + 3n + energy.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "phy-204",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electronics",
+     "q": "A p-n junction diode allows current to flow",
+     "options": {
+      "A": "only with a.c.",
+      "B": "only at high voltage",
+      "C": "in both directions",
+      "D": "in one direction only"
+     },
+     "answer": "D",
+     "explanation": "So diodes are used for rectification.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "phy-205",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Electronics",
+     "q": "The process of converting a.c. to d.c. is",
+     "options": {
+      "A": "amplification",
+      "B": "modulation",
+      "C": "induction",
+      "D": "rectification"
+     },
+     "answer": "D",
+     "explanation": "A diode or bridge rectifier does this.",
+     "style": "waec",
+     "difficulty": "hard"
     }
    ]
   },

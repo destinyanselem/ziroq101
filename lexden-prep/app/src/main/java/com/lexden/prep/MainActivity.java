@@ -191,6 +191,15 @@ public class MainActivity extends Activity {
 
     private void buildHome(LinearLayout body) {
         body.addView(cbtCard(), ui.full(4));
+        LinearLayout learnRow = ui.row();
+        learnRow.setGravity(android.view.Gravity.TOP);
+        learnRow.addView(featureCard("📖", "Study", "Lessons made simple, quick checks and reviews",
+                v -> startActivity(LearnActivity.intent(this, false))), ui.weight(0));
+        View gap = new View(this);
+        learnRow.addView(gap, new LinearLayout.LayoutParams(ui.dp(10), 1));
+        learnRow.addView(featureCard("🧪", "Virtual lab", "Real reactions, titration, circuits and more",
+                v -> startActivity(LearnActivity.intent(this, true))), ui.weight(0));
+        body.addView(learnRow, ui.full(10));
 
         String exam = store.exam();
         body.addView(ui.heading("Practice by exam"), ui.full(20));
@@ -271,6 +280,23 @@ public class MainActivity extends Activity {
         TextView go = ui.bold("Start a mock  ›", 15, Ui.ACCENT);
         card.addView(go, ui.full(10));
         card.setContentDescription("CBT Mock. Sit a timed computer-based test like the real UTME, or one subject in JAMB, WAEC or NECO style.");
+        return card;
+    }
+
+    private View featureCard(String icon, String title, String detail, View.OnClickListener onClick) {
+        LinearLayout card = ui.column();
+        card.setBackground(ui.ripple(ui.outlined(ui.card, ui.line, 16)));
+        card.setPadding(ui.dp(14), ui.dp(12), ui.dp(14), ui.dp(14));
+        card.setClickable(true);
+        card.setOnClickListener(onClick);
+        LinearLayout top = ui.row();
+        top.addView(ui.text(icon, 20, ui.fg));
+        TextView t = ui.bold(title, 16, ui.fg);
+        t.setPadding(ui.dp(8), 0, 0, 0);
+        top.addView(t);
+        card.addView(top);
+        card.addView(ui.text(detail, 13, ui.muted), ui.full(4));
+        card.setContentDescription(title + ". " + detail);
         return card;
     }
 
@@ -793,7 +819,7 @@ public class MainActivity extends Activity {
     private void confirmReset() {
         ui.dialog()
                 .setTitle("Reset progress?")
-                .setMessage("This deletes all saved attempts, averages and weak-subject data. Your settings are kept.")
+                .setMessage("This deletes all saved attempts, averages, weak-subject data and study progress. Your settings are kept.")
                 .setPositiveButton("Reset", (d, w) -> {
                     store.resetProgress();
                     Toast.makeText(this, "Progress reset", Toast.LENGTH_SHORT).show();

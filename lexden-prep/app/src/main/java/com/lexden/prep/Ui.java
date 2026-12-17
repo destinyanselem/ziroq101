@@ -226,7 +226,79 @@ final class Ui {
         return p;
     }
 
-    /** mm:ss, or h:mm:ss from one hour up. */
+    /** Brand-coloured top bar with a back arrow, a title and an optional subtitle. */
+    LinearLayout topBar(String title, String subtitle, View.OnClickListener onBack) {
+        LinearLayout h = row();
+        h.setBackgroundColor(BRAND);
+        h.setPadding(dp(4), dp(6), dp(12), dp(6));
+        TextView back = bold("←", 24, WHITE);
+        back.setGravity(Gravity.CENTER);
+        back.setContentDescription("Back");
+        back.setBackground(ripple(round(BRAND, 24)));
+        back.setClickable(true);
+        back.setOnClickListener(onBack);
+        h.addView(back, new LinearLayout.LayoutParams(dp(48), dp(48)));
+        LinearLayout titles = column();
+        titles.setPadding(dp(4), 0, 0, 0);
+        TextView t = bold(title, 18, WHITE);
+        t.setMaxLines(2);
+        titles.addView(t);
+        if (subtitle != null && !subtitle.isEmpty()) titles.addView(text(subtitle, 12, 0xFFC9D6F2));
+        h.addView(titles, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        return h;
+    }
+
+    /** A tappable row with a title, a detail line and a chevron. */
+    LinearLayout navRow(CharSequence title, CharSequence detail, int detailColor, View.OnClickListener onClick) {
+        LinearLayout r = row();
+        r.setPadding(0, dp(8), 0, dp(8));
+        r.setMinimumHeight(dp(52));
+        r.setBackground(ripple(round(card, 8)));
+        r.setClickable(true);
+        r.setOnClickListener(onClick);
+        LinearLayout texts = column();
+        texts.addView(text(title, 16, fg));
+        if (detail != null && detail.length() > 0) texts.addView(text(detail, 13, detailColor));
+        r.addView(texts, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        r.addView(bold("›", 22, muted));
+        r.setContentDescription(title + (detail == null ? "" : ", " + detail));
+        return r;
+    }
+
+    View divider() {
+        View d = new View(c);
+        d.setBackgroundColor(line);
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, Math.max(1, dp(1)));
+        lp.topMargin = dp(4);
+        lp.bottomMargin = dp(4);
+        d.setLayoutParams(lp);
+        return d;
+    }
+
+    /** A labelled box with a coloured edge, for key ideas, tips and warnings in lessons. */
+    LinearLayout callout(String label, CharSequence body, int color) {
+        LinearLayout box = row();
+        box.setGravity(Gravity.TOP);
+        box.setBackground(outlined(card, line, 12));
+        View edge = new View(c);
+        edge.setBackground(round(color, 3));
+        LinearLayout.LayoutParams elp = new LinearLayout.LayoutParams(dp(5), ViewGroup.LayoutParams.MATCH_PARENT);
+        box.addView(edge, elp);
+        LinearLayout texts = column();
+        texts.setPadding(dp(12), dp(10), dp(12), dp(12));
+        texts.addView(bold(label, 13, color));
+        TextView t = text(body, 16, fg);
+        t.setPadding(0, dp(4), 0, 0);
+        texts.addView(t);
+        box.addView(texts, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f));
+        return box;
+    }
+
+    /** Colour used for "remember" and analogy boxes. */
+    int amber() {
+        return dark ? 0xFFFFD166 : 0xFF8A5A00;
+    }
+
     /** A small tag such as "Hard", coloured by difficulty, for question headers. */
     TextView levelTag(String level) {
         int color = "easy".equals(level) ? good : "hard".equals(level) ? bad : (dark ? 0xFFFFD166 : 0xFF8A5A00);
@@ -236,6 +308,7 @@ final class Ui {
         return t;
     }
 
+    /** mm:ss, or h:mm:ss from one hour up. */
     static String clock(long ms) {
         long s = Math.max(0L, ms / 1000L);
         if (s >= 3600) return String.format(Locale.US, "%d:%02d:%02d", s / 3600, (s / 60) % 60, s % 60);

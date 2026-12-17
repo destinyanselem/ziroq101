@@ -209,6 +209,21 @@ final class Questions {
         return out;
     }
 
+    /** Questions in the pool whose topic matches one of these names (case is ignored). */
+    static List<JSONObject> withTopics(List<JSONObject> pool, String[] topics) {
+        List<JSONObject> out = new ArrayList<>();
+        for (JSONObject q : pool) {
+            String t = q.optString("topic");
+            for (String want : topics) {
+                if (t.equalsIgnoreCase(want)) {
+                    out.add(q);
+                    break;
+                }
+            }
+        }
+        return out;
+    }
+
     /** The passage object with this id in the subject, or null. */
     static JSONObject passage(JSONObject subject, String id) {
         if (id == null || id.length() == 0) return null;

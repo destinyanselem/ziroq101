@@ -1,17 +1,20 @@
 # Lexden Prep (Android)
 
-Offline JAMB, WAEC and NECO practice app by Lexden Digital.
-Built for the Infinix Smart 7 HD (Android 12, about 2 GB RAM). minSdk 26, targetSdk 31.
+Offline-first JAMB, WAEC and NECO practice and study app by Lexden Digital.
+Built for the Infinix Smart 7 HD (Android 12, about 2 GB RAM). minSdk 26, targetSdk 35 (Android 15),
+so Google Play Protect does not flag it as built for an old version of Android.
 
-- Package: `com.lexden.prep`, version 1.1.0 (versionCode 2)
-- APK size: about 140 KB. It uses only the Android framework: no libraries, no background services.
-- No permissions at all, including no INTERNET permission. No ads, analytics, login or network code.
-- 794 original questions: English Language 147, Mathematics 108, Biology 105, Chemistry 109,
-  Physics 107, Economics 108, Government 110. None are official past questions.
-  - 724 are JAMB-style and tagged for JAMB, WAEC and NECO (version 1.1.0 added 376 of them,
-    including two comprehension passages and a cloze passage in English).
-  - 70 are WAEC/NECO-style objective questions (10 a subject, tagged WAEC and NECO only).
-  - Every question is rated Easy, Medium or Hard (192 Easy, 474 Medium, 128 Hard).
+- Package: `com.lexden.prep`, version 1.2.0 (versionCode 3)
+- APK size: about 250 KB. It uses only the Android framework: no libraries, no background services.
+- No permissions are declared; everything works offline. No ads, analytics or login.
+- 994 original objective questions: English Language 147, Mathematics 108, Biology 105,
+  Chemistry 211, Physics 205, Economics 108, Government 110. None are official past questions.
+  - Most are JAMB-style and tagged for JAMB, WAEC and NECO; the rest are WAEC/NECO-style
+    objective questions (tagged WAEC and NECO only).
+  - Every question is rated Easy, Medium or Hard.
+- 20 WAEC/NECO-style theory (essay) questions with marking schemes: 10 Chemistry, 10 Physics.
+- 32 study lessons: 16 Chemistry and 16 Physics, covering the SS1 to SS3 syllabus.
+- A virtual lab with six practicals.
 
 ## Features
 
@@ -42,6 +45,32 @@ Built for the Infinix Smart 7 HD (Android 12, about 2 GB RAM). minSdk 26, target
   dark mode (follow system / off / on), and "Your questions" (import, save a template, remove).
 - About: version, "by Lexden Digital", and a note that the questions are original practice material,
   not official past questions.
+- Study (Home › Study): lessons for Chemistry and Physics. Each lesson gives the big idea, an
+  everyday picture, clear steps and worked examples, a memory hook, the usual exam trap, then three
+  quick checks with instant feedback. Finishing a lesson schedules a review (tomorrow if a check was
+  missed, otherwise in a week, then every two weeks); due reviews appear at the top of Study. Each
+  lesson links to practice questions on its topics and to the matching lab.
+- Theory questions (Study › subject › Theory questions): multi-part WAEC/NECO Paper 2-style
+  questions with marks. Write the answer, open the marking scheme, tick the points you made, and
+  the app adds up the marks the way an examiner does.
+- Virtual lab (Home › Virtual lab):
+  - Chemistry bench (free play): about 40 reagents (acids, alkalis, test reagents, salt solutions,
+    indicators and solids). Add a few drops or an excess, heat, shake, test the gas (splints,
+    limewater, litmus, HCl rod, anhydrous CuSO₄, smell) and do flame tests. A rules engine gives
+    the real observations: hydroxide precipitates and their behaviour in excess NaOH or NH₃,
+    anion tests, metals and acids, displacement, redox colour changes, thermal decomposition,
+    indicator colours. Each step is written as observation, inference and equation.
+  - Salt analysis practical: an unknown salt X as in the WAEC/NECO practical; test it, then
+    identify the cation and the anion.
+  - Titration: burette with tap and drop controls, indicator colour change at the end point, a
+    titre table (rough plus accurate), the concordant average and a concentration answer check
+    with full working (HCl or H₂SO₄ against NaOH).
+  - Electric circuits: 1 to 4 cells, two bulbs in series or parallel, ammeter, voltmeter, switch
+    and fuse (which blows above its rating), and an Ohm's-law V–I graph.
+  - Simple pendulum: a swinging pendulum, your own stopwatch timing of 20 oscillations, a table,
+    the T²–l graph and g from its slope.
+  - Generator: a coil turning between magnets with speed, turns and field controls, slip rings or
+    a split-ring commutator, a live e.m.f. trace and a bulb.
 - Splash screen, adaptive "LD" launcher icon, portrait only, and dark mode.
 - A test in progress survives Android closing the app in the background (common on 2 GB phones):
   the answers and the timer are restored, and the clock keeps running while the app is closed.
@@ -83,7 +112,17 @@ Edit `app/src/main/assets/questions.json`. No code change is needed.
   each `{id, title, text}`), `year` and `source`, which are shown as a label, and `difficulty`
   (`easy`, `medium` or `hard`; a question without one counts as medium).
 - Do not mention option letters in explanations, so options can be reordered safely.
+- Or write lines in `tools/new_questions/<subject>.txt` and run `python3 tools/merge_new_questions.py`
+  (it shuffles the options and skips near-duplicates).
 - Check the file before building: `python3 tools/check_questions.py`.
+
+## Lessons and theory questions
+
+- Lessons are written in `tools/lessons/<subject>.txt` (the format is described at the top of
+  `tools/build_lessons.py`) and built into `app/src/main/assets/lessons.json` with
+  `python3 tools/build_lessons.py`.
+- Theory questions are written in `tools/theory/<subject>.txt` and built into
+  `app/src/main/assets/theory.json` with `python3 tools/build_theory.py`.
   The app also skips a malformed question instead of crashing.
 
 ## Importing questions on the phone
@@ -107,3 +146,6 @@ permission; the file is chosen with Android's file picker.
 1. Copy `lexden-prep.apk` to the phone (WhatsApp to yourself, USB cable, or Bluetooth).
 2. Open it from Files (or the chat). If Android asks, allow "Install unknown apps" for that app.
 3. Tap Install, then Open.
+4. If Google Play Protect shows a warning, tap "More details", then "Install anyway". Apps
+   installed from outside the Play Store can still be scanned; version 1.2.0 targets Android 15,
+   which removes the "built for an older version of Android" reason for the warning.
