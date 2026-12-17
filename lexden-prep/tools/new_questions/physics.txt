@@ -105,3 +105,105 @@ Radioactivity | hard | ALL | When a nucleus emits a beta particle, its || atomic
 Nuclear physics | hard | ALL | In nuclear fission, a heavy nucleus || splits into lighter nuclei with release of energy || joins with another nucleus | emits only gamma rays | absorbs energy || e.g. U-235 + n → Ba + Kr + 3n + energy.
 Electronics | medium | ALL | A p-n junction diode allows current to flow || in one direction only || in both directions | only with a.c. | only at high voltage || So diodes are used for rectification.
 Electronics | hard | WN | The process of converting a.c. to d.c. is || rectification || amplification | modulation | induction || A diode or bridge rectifier does this.
+Measurement | easy | ALL | The SI unit of mass is the || kilogram || gram | newton | pound || Base unit.
+Measurement | medium | ALL | The instrument for measuring the diameter of a thin wire accurately is the || micrometer screw gauge || metre rule | vernier caliper | tape rule || Reads to 0.01 mm.
+Measurement | medium | ALL | A vernier caliper can read to || 0.01 cm (0.1 mm) || 1 cm | 0.001 mm | 1 mm || Vernier scale.
+Units | medium | ALL | The unit kg m s⁻² is equivalent to the || newton || joule | watt | pascal || F = ma.
+Units | hard | ALL | The dimensions of power are || ML²T⁻³ || MLT⁻² | ML²T⁻² | ML⁻¹T⁻² || Work per unit time.
+Units | hard | ALL | The SI unit of momentum is || kg m s⁻¹ || kg m s⁻² | N m | J s⁻¹ || Mass × velocity.
+Scalars and vectors | easy | ALL | Which of these is a vector quantity? || displacement || speed | mass | energy || Has direction.
+Scalars and vectors | hard | ALL | Two forces of 3 N and 4 N act at right angles. Their resultant is || 5 N || 7 N | 1 N | 12 N || √(9 + 16).
+Scalars and vectors | hard | ALL | The horizontal component of a 20 N force at 60° to the horizontal is || 10 N || 17.3 N | 20 N | 5 N || 20 cos 60°.
+Motion | medium | ALL | The slope of a distance–time graph gives || speed || acceleration | distance | force || Rate of change of distance.
+Motion | medium | ALL | The area under a velocity–time graph gives || displacement (distance) || acceleration | speed | force || Area = v × t.
+Motion | hard | ALL | A car accelerates uniformly from rest to 20 m s⁻¹ in 5 s. Its acceleration is || 4 m s⁻² || 100 m s⁻² | 0.25 m s⁻² | 25 m s⁻² || 20 ÷ 5.
+Motion | hard | ALL | A body starts from rest with acceleration 2 m s⁻². The distance covered in 5 s is || 25 m || 10 m | 50 m | 5 m || s = ½at².
+Motion | hard | ALL | A stone dropped from rest falls for 3 s. Its velocity is (g = 10 m s⁻²) || 30 m s⁻¹ || 45 m s⁻¹ | 3.3 m s⁻¹ | 90 m s⁻¹ || v = gt.
+Motion | hard | ALL | A ball is thrown up at 20 m s⁻¹. The maximum height reached is (g = 10 m s⁻²) || 20 m || 40 m | 10 m | 200 m || h = u²/2g.
+Projectiles | hard | ALL | A projectile is fired at 40 m s⁻¹ at 30° to the horizontal. Its time of flight is (g = 10 m s⁻²) || 4 s || 2 s | 8 s | 6.9 s || T = 2u sinθ/g.
+Projectiles | hard | WN | At the highest point of its path, the vertical velocity of a projectile is || zero || maximum | equal to the initial speed | negative maximum || Only horizontal velocity remains.
+Newton's laws | medium | ALL | The tendency of a body to remain at rest or in uniform motion is || inertia || momentum | impulse | friction || Newton's first law.
+Newton's laws | hard | ALL | A force of 20 N acts on a 4 kg mass. The acceleration is || 5 m s⁻² || 80 m s⁻² | 0.2 m s⁻² | 16 m s⁻² || a = F/m.
+Newton's laws | hard | ALL | A 60 kg man stands in a lift accelerating upwards at 2 m s⁻². The reaction of the floor is (g = 10 m s⁻²) || 720 N || 600 N | 480 N | 120 N || R = m(g + a).
+Newton's laws | hard | WN | The recoil of a gun is explained by Newton's || third law || first law | second law | law of gravitation || Action and reaction.
+Momentum | hard | ALL | A 2 kg body moving at 3 m s⁻¹ collides and sticks to a stationary 1 kg body. Their common velocity is || 2 m s⁻¹ || 3 m s⁻¹ | 1 m s⁻¹ | 6 m s⁻¹ || 6 ÷ 3.
+Momentum | hard | ALL | Impulse is equal to the || change in momentum || rate of change of momentum | product of mass and acceleration | work done || F × t.
+Momentum | hard | WN | In an elastic collision, || both momentum and kinetic energy are conserved || only kinetic energy is conserved | momentum is lost | the bodies stick together || Perfectly elastic.
+Friction | medium | ALL | Friction can be reduced by || lubrication || roughening surfaces | increasing the normal force | removing ball bearings || Oil or grease.
+Friction | hard | ALL | A 10 kg box on a floor with coefficient of friction 0.3 needs a force of at least how much to move it? (g = 10 m s⁻²) || 30 N || 3 N | 300 N | 100 N || F = μmg.
+Work, energy and power | medium | ALL | Work done is zero when the force is || perpendicular to the displacement || parallel to the displacement | very large | constant || W = Fs cosθ.
+Work, energy and power | hard | ALL | The kinetic energy of a 2 kg mass moving at 3 m s⁻¹ is || 9 J || 6 J | 18 J | 3 J || ½mv².
+Work, energy and power | hard | ALL | The potential energy of a 5 kg mass at a height of 4 m is (g = 10 m s⁻²) || 200 J || 20 J | 50 J | 2,000 J || mgh.
+Work, energy and power | hard | ALL | A machine does 600 J of work in 2 minutes. Its power is || 5 W || 300 W | 1,200 W | 0.2 W || 600 ÷ 120.
+Work, energy and power | hard | WN | The efficiency of a machine is always less than 100% because of || friction || its velocity ratio | its load | its mechanical advantage being high || Energy losses.
+Machines | medium | ALL | Mechanical advantage is the ratio of || load to effort || effort to load | distance moved by effort to distance moved by load | work output to work input || MA = L/E.
+Machines | hard | ALL | A machine has a velocity ratio of 5 and an efficiency of 80%. Its mechanical advantage is || 4 || 6.25 | 5 | 0.16 || MA = efficiency × VR.
+Machines | hard | ALL | A pulley system with 4 supporting strands has a velocity ratio of || 4 || 2 | 8 | 1 || Number of strands.
+Machines | hard | WN | The velocity ratio of an inclined plane of length 5 m and height 1 m is || 5 || 1 | 0.2 | 6 || L ÷ h.
+Moments | medium | ALL | The SI unit of moment of a force is || newton metre (N m) || newton | joule per second | kg m s⁻¹ || Force × distance.
+Moments | hard | ALL | A uniform metre rule is balanced at the 50 cm mark. A 2 N weight at 20 cm is balanced by a weight at 80 cm of || 2 N || 4 N | 1 N | 3 N || Equal distances.
+Moments | hard | WN | A body is in stable equilibrium if, when slightly displaced, its centre of gravity || rises || falls | stays at the same level | moves sideways only || Returns to position.
+Circular motion | hard | ALL | The force that keeps a body moving in a circle is the || centripetal force || centrifugal force | frictional force only | weight only || Directed to the centre.
+Circular motion | hard | ALL | A 2 kg mass moves in a circle of radius 2 m at 4 m s⁻¹. The centripetal force is || 16 N || 8 N | 4 N | 32 N || mv²/r.
+Gravitation | hard | ALL | The acceleration due to gravity at the surface of the Earth is about || 9.8 m s⁻² || 1.6 m s⁻² | 98 m s⁻² | 0.98 m s⁻² || Approximately 10.
+Gravitation | hard | WN | The escape velocity from the Earth is about || 11 km s⁻¹ || 3 km s⁻¹ | 340 m s⁻¹ | 300,000 km s⁻¹ || 11.2 km/s.
+Simple harmonic motion | hard | ALL | The period of a simple pendulum depends on its || length and the acceleration due to gravity || mass | amplitude only | colour || T = 2π√(l/g).
+Simple harmonic motion | hard | ALL | A pendulum makes 20 oscillations in 40 s. Its frequency is || 0.5 Hz || 2 Hz | 20 Hz | 800 Hz || 20 ÷ 40.
+Pressure | medium | ALL | Pressure in a liquid increases with || depth || volume of container | shape of container | surface area || P = hρg.
+Pressure | hard | ALL | The pressure at a depth of 10 m in water (density 1,000 kg m⁻³, g = 10 m s⁻²) due to the water is || 100,000 Pa || 10,000 Pa | 1,000 Pa | 1,000,000 Pa || hρg.
+Pressure | hard | ALL | A force of 50 N acts on an area of 0.5 m². The pressure is || 100 Pa || 25 Pa | 0.01 Pa | 50.5 Pa || F/A.
+Pressure | hard | WN | The hydraulic press works on the principle of || Pascal || Archimedes | Bernoulli | Hooke || Pressure transmitted equally.
+Flotation | hard | ALL | A body floats when the upthrust on it equals its || weight || volume | density | mass only || Law of flotation.
+Flotation | hard | ALL | A body weighs 10 N in air and 6 N fully immersed in water. The upthrust is || 4 N || 16 N | 6 N | 10 N || Loss in weight.
+Density | hard | ALL | The relative density of a substance with density 2,700 kg m⁻³ is || 2.7 || 27 | 0.27 | 2,700 || Compared with water.
+Elasticity | hard | ALL | A spring stretches 2 cm under a 4 N load. Its force constant is || 200 N m⁻¹ || 2 N m⁻¹ | 8 N m⁻¹ | 0.5 N m⁻¹ || 4 ÷ 0.02.
+Elasticity | hard | WN | Young's modulus is the ratio of || tensile stress to tensile strain || strain to stress | force to extension | load to area || Stiffness.
+Heat | medium | ALL | The quantity of heat needed to raise the temperature of 1 kg of a substance by 1 K is its || specific heat capacity || latent heat | heat capacity | thermal conductivity || J kg⁻¹ K⁻¹.
+Heat | hard | ALL | The heat required to raise 2 kg of water from 20 °C to 70 °C is (c = 4,200 J kg⁻¹ K⁻¹) || 420,000 J || 84,000 J | 168,000 J | 210,000 J || mcΔθ = 2 × 4,200 × 50.
+Heat | hard | ALL | The heat needed to melt 0.5 kg of ice at 0 °C is (L = 336,000 J kg⁻¹) || 168,000 J || 336,000 J | 672,000 J | 84,000 J || mL.
+Heat | hard | WN | Evaporation causes cooling because || the more energetic molecules escape || all molecules slow down | heat is added | pressure increases || Average KE falls.
+Heat transfer | medium | ALL | Heat from the Sun reaches the Earth by || radiation || conduction | convection | evaporation || Through a vacuum.
+Heat transfer | hard | ALL | The vacuum in a vacuum flask reduces heat loss by || conduction and convection || radiation only | evaporation only | reflection || No particles.
+Thermal expansion | hard | ALL | Gaps are left between railway lines to allow for || expansion in hot weather || contraction of wheels | electrical insulation | drainage || Prevents buckling.
+Thermal expansion | hard | WN | A bimetallic strip bends when heated because the two metals have different || linear expansivities || densities | colours | masses || Unequal expansion.
+Gas laws | hard | ALL | A gas at constant temperature has a volume of 2 m³ at 100 kPa. At 200 kPa its volume is || 1 m³ || 4 m³ | 2 m³ | 0.5 m³ || Boyle's law.
+Gas laws | hard | WN | The absolute zero of temperature is || −273 °C || 0 °C | −100 °C | −373 °C || 0 K.
+Waves | medium | ALL | Waves in which particles vibrate perpendicular to the direction of travel are || transverse waves || longitudinal waves | sound waves | stationary waves only || e.g. light, water ripples.
+Waves | hard | ALL | A wave has frequency 50 Hz and wavelength 4 m. Its speed is || 200 m s⁻¹ || 12.5 m s⁻¹ | 54 m s⁻¹ | 0.08 m s⁻¹ || v = fλ.
+Waves | hard | ALL | Sound cannot travel through || a vacuum || water | steel | air || Needs a medium.
+Waves | hard | ALL | The loudness of a sound depends on its || amplitude || frequency | wavelength | speed || Pitch depends on frequency.
+Waves | hard | ALL | An echo is heard 2 s after a shout from a cliff. If sound travels at 340 m s⁻¹, the cliff is || 340 m away || 680 m away | 170 m away | 1,360 m away || Distance = vt/2.
+Waves | hard | WN | The bending of waves round obstacles is || diffraction || refraction | reflection | polarisation || Spreading.
+Waves | hard | WN | Only transverse waves can be || polarised || reflected | refracted | diffracted || Vibration in one plane.
+Light | medium | ALL | The image in a plane mirror is || virtual, upright and laterally inverted || real and inverted | magnified | real and upright || Same size.
+Light | hard | ALL | An object is 30 cm from a converging lens of focal length 10 cm. The image distance is || 15 cm || 20 cm | 7.5 cm | 30 cm || 1/v = 1/10 − 1/30.
+Light | hard | ALL | The refractive index of a medium in which light travels at 2 × 10⁸ m s⁻¹ is || 1.5 || 0.67 | 2 | 6 || 3 × 10⁸ ÷ 2 × 10⁸.
+Light | hard | ALL | Total internal reflection occurs when light travels from || a denser to a less dense medium at an angle greater than the critical angle || a less dense to a denser medium | air to glass at any angle | water to glass || Optical fibres.
+Light | hard | ALL | A short-sighted person is corrected with a || diverging (concave) lens || converging lens | plane mirror | prism || Myopia.
+Light | hard | WN | The power of a lens of focal length 25 cm is || 4 dioptres || 0.25 dioptres | 25 dioptres | 2.5 dioptres || P = 1/f (in metres).
+Light | hard | WN | The colour of light with the longest wavelength in the visible spectrum is || red || violet | blue | green || About 700 nm.
+Electrostatics | medium | ALL | Like charges || repel || attract | neutralise | have no effect || Unlike charges attract.
+Electrostatics | hard | ALL | The capacitance of a capacitor that stores 20 μC at 10 V is || 2 μF || 200 μF | 0.5 μF | 30 μF || C = Q/V.
+Electrostatics | hard | WN | A lightning conductor works by || discharging charge from the air through a pointed rod to earth || storing charge | repelling lightning | insulating the building || Point action.
+Current electricity | medium | ALL | The SI unit of electrical resistance is the || ohm || volt | ampere | coulomb || Ω.
+Current electricity | hard | ALL | Three 6 Ω resistors in parallel have an effective resistance of || 2 Ω || 18 Ω | 6 Ω | 3 Ω || 6 ÷ 3.
+Current electricity | hard | ALL | A cell of e.m.f. 3 V and internal resistance 1 Ω is connected to a 5 Ω resistor. The current is || 0.5 A || 0.6 A | 3 A | 0.75 A || I = E/(R + r).
+Current electricity | hard | ALL | The resistance of a wire is doubled when its || length is doubled || area is doubled | length is halved | temperature is lowered greatly || R ∝ l/A.
+Current electricity | hard | WN | A potentiometer is used to || compare e.m.f.s of cells || measure mass | store charge | step up voltage || Null method.
+Electrical energy | hard | ALL | A 2 kW heater used for 3 hours consumes || 6 kWh || 0.67 kWh | 5 kWh | 1.5 kWh || P × t.
+Electrical energy | hard | ALL | A 240 V, 60 W lamp draws a current of || 0.25 A || 4 A | 14,400 A | 180 A || I = P/V.
+Electrical energy | hard | WN | The fuse in a plug should be connected to the || live wire || neutral wire | earth wire | casing || Cuts supply if current is too high.
+Magnetism | medium | ALL | A magnetic material among these is || iron || copper | aluminium | brass || Ferromagnetic.
+Magnetism | hard | WN | The angle between the magnetic meridian and the geographic meridian is the || angle of declination || angle of dip | critical angle | angle of incidence || Variation.
+Electromagnetism | hard | ALL | The direction of force on a current-carrying conductor in a magnetic field is given by || Fleming's left-hand rule || Fleming's right-hand rule | Lenz's law | Ohm's law || Motor rule.
+Electromagnetic induction | hard | ALL | A transformer has 100 primary turns and 500 secondary turns. With 20 V input, the output is || 100 V || 4 V | 500 V | 2,000 V || Vs/Vp = Ns/Np.
+Electromagnetic induction | hard | ALL | Transformers work only with || alternating current || direct current | static charges | batteries || Changing flux needed.
+Electromagnetic induction | hard | WN | The laminated core of a transformer reduces || eddy current losses || copper losses | flux leakage | hysteresis to zero || Thin insulated sheets.
+Radioactivity | hard | ALL | A radioactive sample has a half-life of 4 days. The fraction left after 12 days is || 1/8 || 1/4 | 1/3 | 1/16 || Three half-lives.
+Radioactivity | hard | ALL | Alpha particles are || helium nuclei || electrons | electromagnetic waves | neutrons || Two protons, two neutrons.
+Radioactivity | hard | ALL | When a nucleus emits a beta particle, its atomic number || increases by 1 || decreases by 1 | decreases by 2 | stays the same || Neutron → proton.
+Radioactivity | hard | WN | When ²³⁸U emits an alpha particle, the mass number of the new nucleus is || 234 || 236 | 238 | 242 || Loses 4.
+Atomic physics | hard | ALL | The photoelectric effect shows that light behaves as || particles (photons) || waves only | sound | magnetic fields || Einstein.
+Atomic physics | hard | WN | The energy of a photon is given by || E = hf || E = mc | E = ½mv | E = Vq² || Planck.
+Electronics | hard | ALL | A semiconductor diode allows current to flow || in one direction only || in both directions equally | only with a.c. | not at all || Rectification.
+Electronics | hard | WN | Adding a pentavalent impurity to silicon produces || an n-type semiconductor || a p-type semiconductor | an insulator | a superconductor || Extra electrons.
