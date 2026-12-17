@@ -44473,6 +44473,5560 @@
      "difficulty": "medium"
     }
    ]
+  },
+  {
+   "id": "agric",
+   "name": "Agricultural Science",
+   "questions": [
+    {
+     "id": "agr-001",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "Agriculture is best defined as",
+     "options": {
+      "A": "the buying and selling of food",
+      "B": "the study of animals only",
+      "C": "the cultivation of crops and rearing of animals for man's use",
+      "D": "the processing of crude oil"
+     },
+     "answer": "C",
+     "explanation": "It includes crops, livestock, fisheries and forestry.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-002",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "The rearing of fish is known as",
+     "options": {
+      "A": "sericulture",
+      "B": "fishery (aquaculture)",
+      "C": "apiculture",
+      "D": "horticulture"
+     },
+     "answer": "B",
+     "explanation": "Fish farming.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-003",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "The keeping of bees for honey is",
+     "options": {
+      "A": "pomology",
+      "B": "sericulture",
+      "C": "apiculture",
+      "D": "aquaculture"
+     },
+     "answer": "C",
+     "explanation": "Apis = bee.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-004",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "The rearing of silkworms is",
+     "options": {
+      "A": "sericulture",
+      "B": "olericulture",
+      "C": "pisciculture",
+      "D": "apiculture"
+     },
+     "answer": "A",
+     "explanation": "For silk production.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-005",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "Which of these is NOT a branch of agriculture?",
+     "options": {
+      "A": "geology",
+      "B": "fisheries",
+      "C": "soil science",
+      "D": "forestry"
+     },
+     "answer": "A",
+     "explanation": "Geology studies rocks.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-006",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "Agriculture supplies raw materials to industries. An example is",
+     "options": {
+      "A": "iron ore for steel",
+      "B": "cotton for textiles",
+      "C": "limestone for cement",
+      "D": "crude oil for refineries"
+     },
+     "answer": "B",
+     "explanation": "Agro-allied industries.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-007",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "Farming that produces mainly for sale is",
+     "options": {
+      "A": "shifting cultivation",
+      "B": "commercial agriculture",
+      "C": "nomadic herding",
+      "D": "subsistence agriculture"
+     },
+     "answer": "B",
+     "explanation": "Profit-oriented.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-008",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "Which of these was NOT an agricultural programme of the Nigerian government?",
+     "options": {
+      "A": "Operation Feed the Nation",
+      "B": "Universal Basic Education",
+      "C": "River Basin Development Authorities",
+      "D": "Green Revolution"
+     },
+     "answer": "B",
+     "explanation": "UBE is an education programme.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-009",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "Operation Feed the Nation was launched in",
+     "options": {
+      "A": "1999",
+      "B": "1960",
+      "C": "1976",
+      "D": "1980"
+     },
+     "answer": "C",
+     "explanation": "Under General Obasanjo.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-010",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction to agriculture",
+     "q": "The Green Revolution programme was launched in",
+     "options": {
+      "A": "1976",
+      "B": "1990",
+      "C": "1980",
+      "D": "1970"
+     },
+     "answer": "C",
+     "explanation": "Under President Shagari.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-011",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural development",
+     "q": "One major cause of low agricultural productivity in Nigeria is",
+     "options": {
+      "A": "good roads",
+      "B": "use of crude tools",
+      "C": "high mechanisation",
+      "D": "too much credit"
+     },
+     "answer": "B",
+     "explanation": "Hoes and cutlasses limit output.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-012",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural development",
+     "q": "The movement of young people from villages to cities reduces agricultural production because it",
+     "options": {
+      "A": "increases land",
+      "B": "improves technology",
+      "C": "increases demand",
+      "D": "reduces farm labour"
+     },
+     "answer": "D",
+     "explanation": "Rural–urban migration.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-013",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural development",
+     "q": "Agricultural Development Projects (ADPs) in Nigeria were mainly funded with the help of the",
+     "options": {
+      "A": "OPEC",
+      "B": "UNESCO",
+      "C": "World Bank",
+      "D": "ECOWAS"
+     },
+     "answer": "C",
+     "explanation": "Integrated rural development.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-014",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land",
+     "q": "Land as a factor of production in agriculture is",
+     "options": {
+      "A": "unlimited",
+      "B": "mobile",
+      "C": "fixed in supply",
+      "D": "man-made"
+     },
+     "answer": "C",
+     "explanation": "It cannot be increased.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-015",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land",
+     "q": "Which of these affects the availability of land for agriculture?",
+     "options": {
+      "A": "crop variety",
+      "B": "rainfall only",
+      "C": "population growth",
+      "D": "fertiliser type"
+     },
+     "answer": "C",
+     "explanation": "More people, more demand for land.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-016",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land tenure",
+     "q": "The system of owning and using land is",
+     "options": {
+      "A": "land tenure",
+      "B": "land survey",
+      "C": "land reform",
+      "D": "land use only"
+     },
+     "answer": "A",
+     "explanation": "Includes rights of use and transfer.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-017",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land tenure",
+     "q": "Under the communal land tenure system, land belongs to",
+     "options": {
+      "A": "the federal government",
+      "B": "the individual farmer",
+      "C": "the community or family",
+      "D": "foreign companies"
+     },
+     "answer": "C",
+     "explanation": "Members have user rights.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-018",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land tenure",
+     "q": "Under the Land Use Act, the document that gives a person right of occupancy is the",
+     "options": {
+      "A": "lease agreement",
+      "B": "certificate of occupancy",
+      "C": "deed of gift",
+      "D": "power of attorney"
+     },
+     "answer": "B",
+     "explanation": "C of O.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-019",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land tenure",
+     "q": "A major disadvantage of the inheritance system of land tenure is",
+     "options": {
+      "A": "large farms",
+      "B": "fragmentation of land",
+      "C": "security of tenure",
+      "D": "easy mechanisation"
+     },
+     "answer": "B",
+     "explanation": "Land is divided among children.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-020",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land tenure",
+     "q": "Under the pledge system, land is",
+     "options": {
+      "A": "rented for cash",
+      "B": "sold outright",
+      "C": "given as a gift",
+      "D": "given to a creditor as security for a loan until it is repaid"
+     },
+     "answer": "D",
+     "explanation": "The owner can redeem it.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-021",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Land tenure",
+     "q": "The Land Use Act was promulgated in",
+     "options": {
+      "A": "1978",
+      "B": "1999",
+      "C": "1984",
+      "D": "1960"
+     },
+     "answer": "A",
+     "explanation": "Land Use Decree No. 6.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-022",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil formation",
+     "q": "The breaking down of rocks to form soil is",
+     "options": {
+      "A": "leaching",
+      "B": "weathering",
+      "C": "erosion",
+      "D": "deposition"
+     },
+     "answer": "B",
+     "explanation": "Physical, chemical or biological.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-023",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil formation",
+     "q": "Breaking of rocks by alternate heating and cooling is",
+     "options": {
+      "A": "physical weathering",
+      "B": "chemical weathering",
+      "C": "leaching",
+      "D": "biological weathering"
+     },
+     "answer": "A",
+     "explanation": "Expansion and contraction.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-024",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil formation",
+     "q": "The reaction of rock minerals with water is",
+     "options": {
+      "A": "oxidation",
+      "B": "carbonation",
+      "C": "hydrolysis",
+      "D": "hydration"
+     },
+     "answer": "C",
+     "explanation": "A chemical weathering process.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-025",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil formation",
+     "q": "The original rock from which soil is formed is the",
+     "options": {
+      "A": "subsoil",
+      "B": "parent material",
+      "C": "bedrock only",
+      "D": "humus"
+     },
+     "answer": "B",
+     "explanation": "It affects soil properties.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-026",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil formation",
+     "q": "Carbonation is the reaction of rocks with",
+     "options": {
+      "A": "oxygen",
+      "B": "organic acids only",
+      "C": "nitrogen",
+      "D": "carbonic acid (CO₂ in water)"
+     },
+     "answer": "D",
+     "explanation": "Limestone dissolves.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-027",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil formation",
+     "q": "Which is an example of biological weathering?",
+     "options": {
+      "A": "hydrolysis",
+      "B": "oxidation",
+      "C": "plant roots splitting rocks",
+      "D": "frost action"
+     },
+     "answer": "C",
+     "explanation": "Roots widen cracks.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-028",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "The relative proportion of sand, silt and clay in a soil is its",
+     "options": {
+      "A": "colour",
+      "B": "pH",
+      "C": "structure",
+      "D": "texture"
+     },
+     "answer": "D",
+     "explanation": "Feel test.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-029",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "Soil with the highest water-holding capacity is",
+     "options": {
+      "A": "loamy sand",
+      "B": "gravel",
+      "C": "clay",
+      "D": "sand"
+     },
+     "answer": "C",
+     "explanation": "Fine particles, small pores.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-030",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "Soil with the best drainage is",
+     "options": {
+      "A": "sandy soil",
+      "B": "clay soil",
+      "C": "loam",
+      "D": "silty clay"
+     },
+     "answer": "A",
+     "explanation": "Large pores.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-031",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "The arrangement of soil particles into aggregates is soil",
+     "options": {
+      "A": "structure",
+      "B": "profile",
+      "C": "texture",
+      "D": "pH"
+     },
+     "answer": "A",
+     "explanation": "e.g. crumb structure.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-032",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "The dark colour of topsoil is mainly due to",
+     "options": {
+      "A": "iron oxide",
+      "B": "clay",
+      "C": "sand",
+      "D": "humus"
+     },
+     "answer": "D",
+     "explanation": "Decomposed organic matter.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-033",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "The upward movement of water through tiny pores in the soil is",
+     "options": {
+      "A": "capillarity",
+      "B": "infiltration",
+      "C": "percolation",
+      "D": "leaching"
+     },
+     "answer": "A",
+     "explanation": "Highest in clay.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-034",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "The downward washing of nutrients beyond the root zone is",
+     "options": {
+      "A": "erosion",
+      "B": "leaching",
+      "C": "evaporation",
+      "D": "capillarity"
+     },
+     "answer": "B",
+     "explanation": "Common in sandy soils with heavy rain.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-035",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "A soil with pH 5.0 is",
+     "options": {
+      "A": "acidic",
+      "B": "neutral",
+      "C": "alkaline",
+      "D": "saline"
+     },
+     "answer": "A",
+     "explanation": "Below 7.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-036",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "The vertical section of soil showing its layers is the",
+     "options": {
+      "A": "soil sample",
+      "B": "soil structure",
+      "C": "soil texture",
+      "D": "soil profile"
+     },
+     "answer": "D",
+     "explanation": "Horizons A, B, C.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-037",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil properties",
+     "q": "A soil sample shaken in water settles into layers. The bottom layer is mainly",
+     "options": {
+      "A": "gravel and sand",
+      "B": "humus",
+      "C": "clay",
+      "D": "silt"
+     },
+     "answer": "A",
+     "explanation": "Heavier particles settle first.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-038",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "A fertile soil is one that",
+     "options": {
+      "A": "has no organisms",
+      "B": "is always sandy",
+      "C": "has no water",
+      "D": "contains adequate nutrients for crop growth"
+     },
+     "answer": "D",
+     "explanation": "It supports good yields.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-039",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "Which of these is a macronutrient?",
+     "options": {
+      "A": "copper",
+      "B": "boron",
+      "C": "zinc",
+      "D": "potassium"
+     },
+     "answer": "D",
+     "explanation": "Needed in large quantities.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-040",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "Which of these is a micronutrient?",
+     "options": {
+      "A": "iron",
+      "B": "phosphorus",
+      "C": "potassium",
+      "D": "nitrogen"
+     },
+     "answer": "A",
+     "explanation": "Needed in small amounts.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-041",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "Phosphorus in plants mainly promotes",
+     "options": {
+      "A": "stem colour",
+      "B": "root development and seed formation",
+      "C": "leafy growth",
+      "D": "wilting"
+     },
+     "answer": "B",
+     "explanation": "P for roots.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-042",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "Potassium helps plants mainly by",
+     "options": {
+      "A": "reducing fruit size",
+      "B": "making leaves yellow",
+      "C": "causing wilting",
+      "D": "increasing resistance to diseases"
+     },
+     "answer": "D",
+     "explanation": "Also improves fruit quality.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-043",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "Leguminous plants increase soil nitrogen through",
+     "options": {
+      "A": "photosynthesis",
+      "B": "leaching",
+      "C": "nitrogen fixation by Rhizobium in root nodules",
+      "D": "absorbing nitrates only"
+     },
+     "answer": "C",
+     "explanation": "Symbiotic fixation.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-044",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "Bush fallowing restores soil fertility by",
+     "options": {
+      "A": "allowing natural vegetation to grow and add organic matter",
+      "B": "adding fertilisers",
+      "C": "irrigation",
+      "D": "ploughing"
+     },
+     "answer": "A",
+     "explanation": "Resting the land.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-045",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "The conversion of ammonium compounds to nitrates by bacteria is",
+     "options": {
+      "A": "ammonification",
+      "B": "nitrification",
+      "C": "denitrification",
+      "D": "nitrogen fixation"
+     },
+     "answer": "B",
+     "explanation": "Nitrosomonas and Nitrobacter.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-046",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil fertility",
+     "q": "The loss of nitrogen as gas from waterlogged soils by bacteria is",
+     "options": {
+      "A": "fixation",
+      "B": "nitrification",
+      "C": "mineralisation",
+      "D": "denitrification"
+     },
+     "answer": "D",
+     "explanation": "Pseudomonas.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-047",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "NPK fertiliser supplies",
+     "options": {
+      "A": "nickel, phosphorus and potassium",
+      "B": "nitrogen, potassium and calcium",
+      "C": "sodium, phosphorus and potassium",
+      "D": "nitrogen, phosphorus and potassium"
+     },
+     "answer": "D",
+     "explanation": "N-P-K.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-048",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "Urea is a source of",
+     "options": {
+      "A": "phosphorus",
+      "B": "potassium",
+      "C": "calcium",
+      "D": "nitrogen"
+     },
+     "answer": "D",
+     "explanation": "46% N.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-049",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "Single superphosphate supplies mainly",
+     "options": {
+      "A": "potassium",
+      "B": "phosphorus",
+      "C": "nitrogen",
+      "D": "magnesium"
+     },
+     "answer": "B",
+     "explanation": "P fertiliser.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-050",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "Muriate of potash supplies",
+     "options": {
+      "A": "potassium",
+      "B": "sulphur",
+      "C": "nitrogen",
+      "D": "phosphorus"
+     },
+     "answer": "A",
+     "explanation": "KCl.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-051",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "A fertiliser containing more than one nutrient is a",
+     "options": {
+      "A": "lime",
+      "B": "compound fertiliser",
+      "C": "straight fertiliser",
+      "D": "organic manure"
+     },
+     "answer": "B",
+     "explanation": "e.g. NPK 15-15-15.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-052",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "Spraying fertiliser solution on the leaves of plants is",
+     "options": {
+      "A": "side dressing",
+      "B": "foliar application",
+      "C": "band placement",
+      "D": "broadcasting"
+     },
+     "answer": "B",
+     "explanation": "Absorbed through leaves.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-053",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "How much nitrogen is in a 50 kg bag of NPK 20-10-10?",
+     "options": {
+      "A": "2 kg",
+      "B": "20 kg",
+      "C": "10 kg",
+      "D": "5 kg"
+     },
+     "answer": "C",
+     "explanation": "20% of 50.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-054",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "Applying fertiliser in a circle around a single plant is",
+     "options": {
+      "A": "top dressing only",
+      "B": "broadcasting",
+      "C": "foliar application",
+      "D": "ring placement"
+     },
+     "answer": "D",
+     "explanation": "For tree crops.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-055",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fertilisers",
+     "q": "Excessive fertiliser washed into rivers causes",
+     "options": {
+      "A": "soil erosion",
+      "B": "eutrophication",
+      "C": "leaching of clay",
+      "D": "liming"
+     },
+     "answer": "B",
+     "explanation": "Algal blooms.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-056",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Manures",
+     "q": "Animal dung mixed with bedding materials forms",
+     "options": {
+      "A": "compost",
+      "B": "green manure",
+      "C": "farmyard manure",
+      "D": "fertiliser"
+     },
+     "answer": "C",
+     "explanation": "FYM.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-057",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Manures",
+     "q": "Decomposed plant and animal wastes in a heap or pit form",
+     "options": {
+      "A": "NPK",
+      "B": "green manure",
+      "C": "compost",
+      "D": "lime"
+     },
+     "answer": "C",
+     "explanation": "Composting.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-058",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Manures",
+     "q": "An advantage of organic manure over inorganic fertiliser is that it",
+     "options": {
+      "A": "improves soil structure",
+      "B": "is less bulky",
+      "C": "is easy to measure",
+      "D": "acts very quickly"
+     },
+     "answer": "A",
+     "explanation": "Adds humus.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-059",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Manures",
+     "q": "A disadvantage of organic manure is that it is",
+     "options": {
+      "A": "bulky and releases nutrients slowly",
+      "B": "very acidic",
+      "C": "too concentrated",
+      "D": "expensive to import"
+     },
+     "answer": "A",
+     "explanation": "Large quantities needed.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-060",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Manures",
+     "q": "Which of these is commonly used as green manure?",
+     "options": {
+      "A": "cassava",
+      "B": "maize",
+      "C": "Mucuna",
+      "D": "Imperata"
+     },
+     "answer": "C",
+     "explanation": "A legume cover crop.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-061",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "The tool used for clearing bush is the",
+     "options": {
+      "A": "cutlass",
+      "B": "dibber",
+      "C": "rake",
+      "D": "watering can"
+     },
+     "answer": "A",
+     "explanation": "Machete.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-062",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "The tool used for carrying farm materials over a short distance is the",
+     "options": {
+      "A": "sickle",
+      "B": "hoe",
+      "C": "wheelbarrow",
+      "D": "shovel"
+     },
+     "answer": "C",
+     "explanation": "One-wheeled cart.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-063",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "Secateurs are used for",
+     "options": {
+      "A": "pruning",
+      "B": "digging",
+      "C": "weeding",
+      "D": "levelling"
+     },
+     "answer": "A",
+     "explanation": "Cutting small branches.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-064",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "The tool for making holes for planting seeds is the",
+     "options": {
+      "A": "sickle",
+      "B": "rake",
+      "C": "dibber",
+      "D": "hand fork"
+     },
+     "answer": "C",
+     "explanation": "Also called a dibble.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-065",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "A sickle is used for",
+     "options": {
+      "A": "spraying",
+      "B": "harvesting grasses and cereals",
+      "C": "digging",
+      "D": "felling trees"
+     },
+     "answer": "B",
+     "explanation": "Curved blade.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-066",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "Which tool is used for felling trees?",
+     "options": {
+      "A": "trowel",
+      "B": "axe",
+      "C": "rake",
+      "D": "spade"
+     },
+     "answer": "B",
+     "explanation": "Heavy cutting.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-067",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "A garden rake is used mainly for",
+     "options": {
+      "A": "levelling soil and gathering debris",
+      "B": "applying pesticides",
+      "C": "harvesting",
+      "D": "cutting trees"
+     },
+     "answer": "A",
+     "explanation": "Fine soil surface.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-068",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm tools",
+     "q": "The tool used for transplanting seedlings is the",
+     "options": {
+      "A": "hand trowel",
+      "B": "sickle",
+      "C": "pickaxe",
+      "D": "axe"
+     },
+     "answer": "A",
+     "explanation": "Small scoop.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-069",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm machinery",
+     "q": "The main source of power on a mechanised farm is the",
+     "options": {
+      "A": "tractor",
+      "B": "hoe",
+      "C": "bull",
+      "D": "cutlass"
+     },
+     "answer": "A",
+     "explanation": "Pulls implements.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-070",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm machinery",
+     "q": "Primary tillage is done with a",
+     "options": {
+      "A": "harrow",
+      "B": "planter",
+      "C": "ridger",
+      "D": "plough"
+     },
+     "answer": "D",
+     "explanation": "It turns the soil.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-071",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm machinery",
+     "q": "A disc harrow is used to",
+     "options": {
+      "A": "break clods and level soil",
+      "B": "plant seeds",
+      "C": "spray chemicals",
+      "D": "harvest crops"
+     },
+     "answer": "A",
+     "explanation": "Secondary tillage.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-072",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm machinery",
+     "q": "The implement used to remove weeds between crop rows is a",
+     "options": {
+      "A": "ridger",
+      "B": "trailer",
+      "C": "cultivator",
+      "D": "plough"
+     },
+     "answer": "C",
+     "explanation": "Inter-row weeding.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-073",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm machinery",
+     "q": "The part of a mouldboard plough that cuts the soil horizontally is the",
+     "options": {
+      "A": "share",
+      "B": "landside",
+      "C": "mouldboard",
+      "D": "frog"
+     },
+     "answer": "A",
+     "explanation": "The mouldboard turns the furrow slice.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-074",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm machinery",
+     "q": "A machine that separates grains from the stalks is a",
+     "options": {
+      "A": "planter",
+      "B": "baler",
+      "C": "mower",
+      "D": "thresher"
+     },
+     "answer": "D",
+     "explanation": "Threshing.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-075",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Farm machinery",
+     "q": "Grass is cut and pressed into bales using a",
+     "options": {
+      "A": "cultivator",
+      "B": "ridger",
+      "C": "harrow",
+      "D": "baler"
+     },
+     "answer": "D",
+     "explanation": "For hay.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-076",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mechanisation",
+     "q": "One advantage of farm mechanisation is",
+     "options": {
+      "A": "timeliness of operations",
+      "B": "small farms",
+      "C": "soil compaction",
+      "D": "higher labour cost"
+     },
+     "answer": "A",
+     "explanation": "Work done on time.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-077",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mechanisation",
+     "q": "A problem associated with the use of heavy machinery on farms is",
+     "options": {
+      "A": "reduced drudgery",
+      "B": "high yield",
+      "C": "soil compaction",
+      "D": "fast work"
+     },
+     "answer": "C",
+     "explanation": "Damages soil structure.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-078",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Mechanisation",
+     "q": "Small and scattered farm holdings make mechanisation",
+     "options": {
+      "A": "unnecessary always",
+      "B": "difficult and uneconomical",
+      "C": "cheaper",
+      "D": "easier"
+     },
+     "answer": "B",
+     "explanation": "Machines need large areas.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-079",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Which of these is a cereal crop?",
+     "options": {
+      "A": "yam",
+      "B": "cowpea",
+      "C": "rice",
+      "D": "cassava"
+     },
+     "answer": "C",
+     "explanation": "Cereals are grasses.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-080",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Which of these is a legume?",
+     "options": {
+      "A": "millet",
+      "B": "groundnut",
+      "C": "sorghum",
+      "D": "maize"
+     },
+     "answer": "B",
+     "explanation": "Legumes have pods and root nodules.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-081",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Yam is classified as a",
+     "options": {
+      "A": "cereal",
+      "B": "fibre crop",
+      "C": "legume",
+      "D": "tuber crop"
+     },
+     "answer": "D",
+     "explanation": "Stem tuber.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-082",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Which of these is a beverage crop?",
+     "options": {
+      "A": "yam",
+      "B": "cocoa",
+      "C": "rubber",
+      "D": "cotton"
+     },
+     "answer": "B",
+     "explanation": "Beverages include cocoa, coffee, tea.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-083",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Kenaf and jute are grown for",
+     "options": {
+      "A": "oil",
+      "B": "fibre",
+      "C": "latex",
+      "D": "food"
+     },
+     "answer": "B",
+     "explanation": "Fibre crops.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-084",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "The botanical name of maize is",
+     "options": {
+      "A": "Oryza sativa",
+      "B": "Zea mays",
+      "C": "Sorghum bicolor",
+      "D": "Manihot esculenta"
+     },
+     "answer": "B",
+     "explanation": "Oryza is rice.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-085",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "The botanical name of cassava is",
+     "options": {
+      "A": "Zea mays",
+      "B": "Dioscorea rotundata",
+      "C": "Manihot esculenta",
+      "D": "Vigna unguiculata"
+     },
+     "answer": "C",
+     "explanation": "Dioscorea is yam.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-086",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "The botanical name of cowpea is",
+     "options": {
+      "A": "Glycine max",
+      "B": "Arachis hypogaea",
+      "C": "Vigna unguiculata",
+      "D": "Zea mays"
+     },
+     "answer": "C",
+     "explanation": "Arachis is groundnut.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-087",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "The botanical name of white yam is",
+     "options": {
+      "A": "Ipomoea batatas",
+      "B": "Colocasia esculenta",
+      "C": "Dioscorea alata",
+      "D": "Dioscorea rotundata"
+     },
+     "answer": "D",
+     "explanation": "D. alata is water yam.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-088",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Glycine max is the botanical name of",
+     "options": {
+      "A": "groundnut",
+      "B": "soybean",
+      "C": "cowpea",
+      "D": "pigeon pea"
+     },
+     "answer": "B",
+     "explanation": "A legume rich in protein and oil.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-089",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Which of these crops is grown mainly in the northern part of Nigeria?",
+     "options": {
+      "A": "millet",
+      "B": "oil palm",
+      "C": "rubber",
+      "D": "cocoa"
+     },
+     "answer": "A",
+     "explanation": "Drought-tolerant cereal.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-090",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop production",
+     "q": "Crops that complete their life cycle in one growing season are",
+     "options": {
+      "A": "evergreens",
+      "B": "annuals",
+      "C": "perennials",
+      "D": "biennials"
+     },
+     "answer": "B",
+     "explanation": "e.g. maize.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-091",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "Propagating plants from seeds is",
+     "options": {
+      "A": "vegetative propagation",
+      "B": "grafting",
+      "C": "sexual propagation",
+      "D": "budding"
+     },
+     "answer": "C",
+     "explanation": "Seeds come from fertilisation.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-092",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "Cassava is usually propagated by",
+     "options": {
+      "A": "budding",
+      "B": "stem cuttings",
+      "C": "seeds",
+      "D": "suckers"
+     },
+     "answer": "B",
+     "explanation": "Stem cuttings.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-093",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "Plantain and banana are propagated mainly by",
+     "options": {
+      "A": "grafting",
+      "B": "suckers",
+      "C": "stem cuttings",
+      "D": "seeds"
+     },
+     "answer": "B",
+     "explanation": "Shoots from the base.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-094",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "Yam is propagated using",
+     "options": {
+      "A": "stem cuttings",
+      "B": "seeds",
+      "C": "layering",
+      "D": "setts or minisetts"
+     },
+     "answer": "D",
+     "explanation": "Tuber pieces.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-095",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "Pineapple can be propagated using",
+     "options": {
+      "A": "runners",
+      "B": "crowns and slips",
+      "C": "seeds only",
+      "D": "grafting"
+     },
+     "answer": "B",
+     "explanation": "Vegetative parts.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-096",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "In grafting, the part that provides the root system is the",
+     "options": {
+      "A": "rootstock (stock)",
+      "B": "bud",
+      "C": "cambium",
+      "D": "scion"
+     },
+     "answer": "A",
+     "explanation": "The scion is the shoot.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-097",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "The success of grafting and budding depends on the contact of the",
+     "options": {
+      "A": "cambium of stock and scion",
+      "B": "xylem only",
+      "C": "bark only",
+      "D": "leaves"
+     },
+     "answer": "A",
+     "explanation": "Cambium layers must unite.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-098",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "Bending a branch to the soil and covering it so it roots before separation is",
+     "options": {
+      "A": "marcotting by seed",
+      "B": "grafting",
+      "C": "budding",
+      "D": "layering"
+     },
+     "answer": "D",
+     "explanation": "Simple layering.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-099",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "Marcotting is also called",
+     "options": {
+      "A": "tip layering",
+      "B": "air layering",
+      "C": "budding",
+      "D": "grafting"
+     },
+     "answer": "B",
+     "explanation": "Rooting a branch in the air.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-100",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "An advantage of vegetative propagation is that",
+     "options": {
+      "A": "seeds are produced",
+      "B": "it promotes variation",
+      "C": "it prevents disease spread",
+      "D": "offspring are identical to the parent"
+     },
+     "answer": "D",
+     "explanation": "Clones keep desired qualities.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-101",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "A disadvantage of vegetative propagation is that",
+     "options": {
+      "A": "it is slow to mature",
+      "B": "diseases are easily transferred to new plants",
+      "C": "it needs pollination",
+      "D": "offspring vary"
+     },
+     "answer": "B",
+     "explanation": "Infected planting material.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-102",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "The percentage of seeds that germinate in a test is the",
+     "options": {
+      "A": "plant population",
+      "B": "dormancy",
+      "C": "germination percentage (viability)",
+      "D": "seed rate"
+     },
+     "answer": "C",
+     "explanation": "Germinated ÷ total × 100.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-103",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Propagation",
+     "q": "80 of 100 seeds germinated in a test. The germination percentage is",
+     "options": {
+      "A": "20%",
+      "B": "100%",
+      "C": "8%",
+      "D": "80%"
+     },
+     "answer": "D",
+     "explanation": "80/100 × 100.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-104",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Seeds",
+     "q": "Seed dormancy can be broken by",
+     "options": {
+      "A": "waterlogging",
+      "B": "scarification",
+      "C": "storage in heat",
+      "D": "deep burial"
+     },
+     "answer": "B",
+     "explanation": "Scratching the seed coat.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-105",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Seeds",
+     "q": "A good seed for planting should be",
+     "options": {
+      "A": "broken",
+      "B": "immature",
+      "C": "old and wrinkled",
+      "D": "viable and free from disease"
+     },
+     "answer": "D",
+     "explanation": "Quality seed.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-106",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Seeds",
+     "q": "Treating seeds with chemicals before planting is called",
+     "options": {
+      "A": "seed dormancy",
+      "B": "scarification",
+      "C": "seed dressing",
+      "D": "seed rate"
+     },
+     "answer": "C",
+     "explanation": "Protects against pests and diseases.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-107",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Removing excess seedlings to give the right spacing is",
+     "options": {
+      "A": "mulching",
+      "B": "staking",
+      "C": "thinning",
+      "D": "pruning"
+     },
+     "answer": "C",
+     "explanation": "Reduces competition.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-108",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Covering the soil surface with dry grass or leaves is",
+     "options": {
+      "A": "thinning",
+      "B": "staking",
+      "C": "ridging",
+      "D": "mulching"
+     },
+     "answer": "D",
+     "explanation": "Conserves moisture.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-109",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Supporting climbing plants like yam with sticks is",
+     "options": {
+      "A": "pruning",
+      "B": "earthing up",
+      "C": "thinning",
+      "D": "staking"
+     },
+     "answer": "D",
+     "explanation": "Gives the vine more sunlight.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-110",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Heaping soil around the base of plants is",
+     "options": {
+      "A": "supplying",
+      "B": "thinning",
+      "C": "mulching",
+      "D": "earthing up"
+     },
+     "answer": "D",
+     "explanation": "e.g. for groundnut and cassava.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-111",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Replacing seeds that failed to germinate is",
+     "options": {
+      "A": "pruning",
+      "B": "weeding",
+      "C": "thinning",
+      "D": "supplying"
+     },
+     "answer": "D",
+     "explanation": "Filling gaps.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-112",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Moving seedlings from the nursery to the field is",
+     "options": {
+      "A": "pricking out",
+      "B": "thinning",
+      "C": "hardening off",
+      "D": "transplanting"
+     },
+     "answer": "D",
+     "explanation": "e.g. tomato and pepper.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-113",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Gradually exposing nursery seedlings to field conditions before transplanting is",
+     "options": {
+      "A": "supplying",
+      "B": "hardening off",
+      "C": "thinning",
+      "D": "pricking out"
+     },
+     "answer": "B",
+     "explanation": "Reduces transplanting shock.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-114",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "The number of plants per hectare at 1 m × 1 m spacing is",
+     "options": {
+      "A": "1,000",
+      "B": "100",
+      "C": "10,000",
+      "D": "100,000"
+     },
+     "answer": "C",
+     "explanation": "10,000 m² ÷ 1 m².",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-115",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "A maize farm uses 75 cm × 25 cm spacing with one plant per stand. The plant population per hectare is about",
+     "options": {
+      "A": "25,000",
+      "B": "75,000",
+      "C": "53,333",
+      "D": "40,000"
+     },
+     "answer": "C",
+     "explanation": "10,000 ÷ (0.75 × 0.25).",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-116",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "A major advantage of mulching is that it",
+     "options": {
+      "A": "raises soil temperature always",
+      "B": "reduces evaporation of soil water",
+      "C": "increases erosion",
+      "D": "encourages weeds"
+     },
+     "answer": "B",
+     "explanation": "Also suppresses weeds.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-117",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cultural practices",
+     "q": "Removing the flower buds of tobacco to improve leaf quality is",
+     "options": {
+      "A": "pruning",
+      "B": "staking",
+      "C": "thinning",
+      "D": "topping"
+     },
+     "answer": "D",
+     "explanation": "Directs food to the leaves.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-118",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "Growing two or more crops on the same land at the same time is",
+     "options": {
+      "A": "monocropping",
+      "B": "shifting cultivation",
+      "C": "crop rotation",
+      "D": "mixed cropping"
+     },
+     "answer": "D",
+     "explanation": "Common in traditional farming.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-119",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "Growing one crop on a piece of land year after year is",
+     "options": {
+      "A": "monocropping",
+      "B": "intercropping",
+      "C": "mixed cropping",
+      "D": "crop rotation"
+     },
+     "answer": "A",
+     "explanation": "Monoculture.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-120",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "Growing different crops in a planned order on the same land in successive seasons is",
+     "options": {
+      "A": "crop rotation",
+      "B": "mixed cropping",
+      "C": "bush fallowing",
+      "D": "monocropping"
+     },
+     "answer": "A",
+     "explanation": "Maintains fertility.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-121",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "In crop rotation, a legume is included mainly to",
+     "options": {
+      "A": "use up all nutrients",
+      "B": "increase pests",
+      "C": "add nitrogen to the soil",
+      "D": "shade weeds only"
+     },
+     "answer": "C",
+     "explanation": "N fixation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-122",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "In crop rotation, deep-rooted crops follow shallow-rooted crops to",
+     "options": {
+      "A": "use nutrients from different soil depths",
+      "B": "encourage pests",
+      "C": "reduce yield",
+      "D": "increase erosion"
+     },
+     "answer": "A",
+     "explanation": "Better nutrient use.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-123",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "Growing crops in rows between rows of trees or shrubs that are pruned is",
+     "options": {
+      "A": "alley cropping",
+      "B": "monocropping",
+      "C": "relay cropping",
+      "D": "strip cropping"
+     },
+     "answer": "A",
+     "explanation": "Agroforestry practice.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-124",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "A major disadvantage of shifting cultivation is that it",
+     "options": {
+      "A": "needs much capital",
+      "B": "requires a large area of land",
+      "C": "builds soil fertility",
+      "D": "uses heavy machines"
+     },
+     "answer": "B",
+     "explanation": "Not suited to high population.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-125",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cropping systems",
+     "q": "Planting a second crop into a standing crop before it is harvested is",
+     "options": {
+      "A": "monocropping",
+      "B": "alley cropping",
+      "C": "relay cropping",
+      "D": "sequential cropping"
+     },
+     "answer": "C",
+     "explanation": "Overlap in time.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-126",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "The best soil for growing yam is",
+     "options": {
+      "A": "waterlogged clay",
+      "B": "deep, loamy, well-drained soil",
+      "C": "rocky soil",
+      "D": "saline soil"
+     },
+     "answer": "B",
+     "explanation": "Tubers need room to expand.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-127",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "Rice grown in flooded fields is",
+     "options": {
+      "A": "dry rice",
+      "B": "upland rice",
+      "C": "swamp (lowland) rice",
+      "D": "hill rice"
+     },
+     "answer": "C",
+     "explanation": "Paddy.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-128",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "Groundnut pods develop",
+     "options": {
+      "A": "on top of the plant",
+      "B": "from roots",
+      "C": "from leaves",
+      "D": "underground from pegs"
+     },
+     "answer": "D",
+     "explanation": "Geocarpy.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-129",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "The cotton fibre is obtained from the",
+     "options": {
+      "A": "roots",
+      "B": "leaves",
+      "C": "stem",
+      "D": "seed hairs (lint)"
+     },
+     "answer": "D",
+     "explanation": "Lint on seeds.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-130",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "Sorghum is also called",
+     "options": {
+      "A": "guinea corn",
+      "B": "rice",
+      "C": "maize",
+      "D": "millet"
+     },
+     "answer": "A",
+     "explanation": "A cereal grown in the north.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-131",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "The poisonous substance in some cassava varieties is",
+     "options": {
+      "A": "aflatoxin",
+      "B": "hydrocyanic acid (cyanide)",
+      "C": "solanine",
+      "D": "nicotine"
+     },
+     "answer": "B",
+     "explanation": "Removed by processing.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-132",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "Gari is processed from",
+     "options": {
+      "A": "cassava",
+      "B": "yam",
+      "C": "maize",
+      "D": "cocoyam"
+     },
+     "answer": "A",
+     "explanation": "Peeling, grating, fermenting, frying.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-133",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Field crops",
+     "q": "Maize is ready for harvest as dry grain when the",
+     "options": {
+      "A": "tassels appear",
+      "B": "leaves are green",
+      "C": "silk is fresh",
+      "D": "husks turn brown and dry"
+     },
+     "answer": "D",
+     "explanation": "Physiological maturity.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-134",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "Cocoa is grown mainly in",
+     "options": {
+      "A": "Lake Chad area",
+      "B": "the far north",
+      "C": "south-western Nigeria",
+      "D": "the Sahel"
+     },
+     "answer": "C",
+     "explanation": "Ondo, Osun, Ogun.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-135",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "The rubber tree yields latex through",
+     "options": {
+      "A": "harvesting fruits",
+      "B": "tapping",
+      "C": "pruning",
+      "D": "budding"
+     },
+     "answer": "B",
+     "explanation": "Cutting the bark.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-136",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "Oil palm produces palm oil from the",
+     "options": {
+      "A": "shell",
+      "B": "mesocarp",
+      "C": "kernel",
+      "D": "leaves"
+     },
+     "answer": "B",
+     "explanation": "Kernel gives palm kernel oil.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-137",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "Palm kernel oil is obtained from the",
+     "options": {
+      "A": "trunk",
+      "B": "mesocarp",
+      "C": "fronds",
+      "D": "kernel"
+     },
+     "answer": "D",
+     "explanation": "The seed inside the shell.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-138",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "Fermentation of cocoa beans is done mainly to",
+     "options": {
+      "A": "increase weight",
+      "B": "add moisture",
+      "C": "develop flavour and colour",
+      "D": "kill all seeds for planting"
+     },
+     "answer": "C",
+     "explanation": "Before drying.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-139",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "The botanical name of cocoa is",
+     "options": {
+      "A": "Cola nitida",
+      "B": "Theobroma cacao",
+      "C": "Elaeis guineensis",
+      "D": "Hevea brasiliensis"
+     },
+     "answer": "B",
+     "explanation": "Elaeis is oil palm.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-140",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "The botanical name of the rubber tree is",
+     "options": {
+      "A": "Anacardium occidentale",
+      "B": "Theobroma cacao",
+      "C": "Elaeis guineensis",
+      "D": "Hevea brasiliensis"
+     },
+     "answer": "D",
+     "explanation": "Anacardium is cashew.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-141",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "Cocoa seedlings in the nursery need",
+     "options": {
+      "A": "shade",
+      "B": "waterlogging",
+      "C": "full sunlight",
+      "D": "no watering"
+     },
+     "answer": "A",
+     "explanation": "Young cocoa is shade-loving.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-142",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Tree crops",
+     "q": "The Tenera oil palm is a cross between",
+     "options": {
+      "A": "Pisifera and Pisifera",
+      "B": "Dura and Pisifera",
+      "C": "Dura and Dura",
+      "D": "wild palms only"
+     },
+     "answer": "B",
+     "explanation": "Higher oil yield.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-143",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetables",
+     "q": "Which of these is a leafy vegetable?",
+     "options": {
+      "A": "Amaranthus",
+      "B": "tomato",
+      "C": "okra",
+      "D": "pepper"
+     },
+     "answer": "A",
+     "explanation": "Grown for leaves.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-144",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetables",
+     "q": "Tomato is a",
+     "options": {
+      "A": "root vegetable",
+      "B": "bulb vegetable",
+      "C": "fruit vegetable",
+      "D": "leafy vegetable"
+     },
+     "answer": "C",
+     "explanation": "Fruit is eaten.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-145",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetables",
+     "q": "Onion is grown for its",
+     "options": {
+      "A": "root",
+      "B": "bulb",
+      "C": "seed",
+      "D": "leaf only"
+     },
+     "answer": "B",
+     "explanation": "Modified leaves.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-146",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetables",
+     "q": "The cultivation of vegetables, fruits and flowers is",
+     "options": {
+      "A": "silviculture",
+      "B": "agronomy",
+      "C": "pomology only",
+      "D": "horticulture"
+     },
+     "answer": "D",
+     "explanation": "Garden crops.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-147",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetables",
+     "q": "The botanical name of tomato is",
+     "options": {
+      "A": "Lycopersicon esculentum (Solanum lycopersicum)",
+      "B": "Allium cepa",
+      "C": "Capsicum annuum",
+      "D": "Abelmoschus esculentus"
+     },
+     "answer": "A",
+     "explanation": "Capsicum is pepper.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-148",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Vegetables",
+     "q": "The botanical name of okra is",
+     "options": {
+      "A": "Celosia argentea",
+      "B": "Abelmoschus esculentus",
+      "C": "Telfairia occidentalis",
+      "D": "Allium cepa"
+     },
+     "answer": "B",
+     "explanation": "Telfairia is fluted pumpkin.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-149",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "An organism that damages crops is a",
+     "options": {
+      "A": "fungus only",
+      "B": "pest",
+      "C": "weed",
+      "D": "fertiliser"
+     },
+     "answer": "B",
+     "explanation": "Insects, rodents, birds.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-150",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "Insects with biting and chewing mouthparts include",
+     "options": {
+      "A": "grasshoppers",
+      "B": "cotton stainers",
+      "C": "aphids",
+      "D": "mealybugs"
+     },
+     "answer": "A",
+     "explanation": "They eat leaves.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-151",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "Aphids damage crops by",
+     "options": {
+      "A": "chewing roots",
+      "B": "eating seeds",
+      "C": "boring stems",
+      "D": "sucking sap"
+     },
+     "answer": "D",
+     "explanation": "Piercing-sucking mouthparts.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-152",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "The stem borer attacks mainly",
+     "options": {
+      "A": "cocoa pods",
+      "B": "maize and sorghum",
+      "C": "cassava roots",
+      "D": "yam tubers"
+     },
+     "answer": "B",
+     "explanation": "Larvae tunnel in stems.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-153",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "The pest that attacks stored grains is the",
+     "options": {
+      "A": "weevil",
+      "B": "stem borer",
+      "C": "grasshopper",
+      "D": "army worm"
+     },
+     "answer": "A",
+     "explanation": "Store pest.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-154",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "The capsid (mirid) is a major pest of",
+     "options": {
+      "A": "yam",
+      "B": "maize",
+      "C": "rice",
+      "D": "cocoa"
+     },
+     "answer": "D",
+     "explanation": "Sucks sap from pods and shoots.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-155",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "Using natural enemies to control pests is",
+     "options": {
+      "A": "cultural control",
+      "B": "biological control",
+      "C": "mechanical control",
+      "D": "chemical control"
+     },
+     "answer": "B",
+     "explanation": "e.g. ladybirds eat aphids.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-156",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "A chemical that kills insects is an",
+     "options": {
+      "A": "insecticide",
+      "B": "nematicide",
+      "C": "herbicide",
+      "D": "fungicide"
+     },
+     "answer": "A",
+     "explanation": "Insect killer.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-157",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "A chemical that kills fungi is a",
+     "options": {
+      "A": "herbicide",
+      "B": "fungicide",
+      "C": "rodenticide",
+      "D": "insecticide"
+     },
+     "answer": "B",
+     "explanation": "Fungus killer.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-158",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "Insecticides absorbed into the plant sap that kill sucking insects are",
+     "options": {
+      "A": "systemic insecticides",
+      "B": "stomach poisons only",
+      "C": "contact insecticides",
+      "D": "fumigants"
+     },
+     "answer": "A",
+     "explanation": "They move in the plant.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-159",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop protection",
+     "q": "Combining several methods to control pests with little harm to the environment is",
+     "options": {
+      "A": "integrated pest management",
+      "B": "monocropping",
+      "C": "bush burning",
+      "D": "chemical control only"
+     },
+     "answer": "A",
+     "explanation": "IPM.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-160",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop diseases",
+     "q": "Cassava mosaic disease is caused by a",
+     "options": {
+      "A": "bacterium",
+      "B": "virus",
+      "C": "nematode",
+      "D": "fungus"
+     },
+     "answer": "B",
+     "explanation": "Spread by whiteflies.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-161",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop diseases",
+     "q": "The vector of cassava mosaic disease is the",
+     "options": {
+      "A": "aphid",
+      "B": "weevil",
+      "C": "whitefly",
+      "D": "grasshopper"
+     },
+     "answer": "C",
+     "explanation": "Bemisia tabaci.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-162",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop diseases",
+     "q": "Black pod disease of cocoa is caused by a",
+     "options": {
+      "A": "virus",
+      "B": "bacterium",
+      "C": "insect",
+      "D": "fungus"
+     },
+     "answer": "D",
+     "explanation": "Phytophthora.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-163",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop diseases",
+     "q": "Rosette disease of groundnut is transmitted by",
+     "options": {
+      "A": "whiteflies",
+      "B": "weevils",
+      "C": "aphids",
+      "D": "beetles"
+     },
+     "answer": "C",
+     "explanation": "A viral disease.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-164",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop diseases",
+     "q": "Leaf blight of cassava is caused by a",
+     "options": {
+      "A": "virus",
+      "B": "nematode",
+      "C": "bacterium",
+      "D": "fungus"
+     },
+     "answer": "C",
+     "explanation": "Cassava bacterial blight.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-165",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop diseases",
+     "q": "A typical symptom of a viral disease of plants is",
+     "options": {
+      "A": "rotting of pods",
+      "B": "mottling and curling of leaves",
+      "C": "wilting only",
+      "D": "white powder on leaves"
+     },
+     "answer": "B",
+     "explanation": "Mosaic pattern.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-166",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Crop diseases",
+     "q": "Smut of maize and sorghum is caused by a",
+     "options": {
+      "A": "bacterium",
+      "B": "aphid",
+      "C": "virus",
+      "D": "fungus"
+     },
+     "answer": "D",
+     "explanation": "Black spores.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-167",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weeds",
+     "q": "A weed is",
+     "options": {
+      "A": "a crop pest insect",
+      "B": "any wild animal",
+      "C": "a plant growing where it is not wanted",
+      "D": "a fungus"
+     },
+     "answer": "C",
+     "explanation": "Competes with crops.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-168",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weeds",
+     "q": "Weeds reduce crop yield mainly by",
+     "options": {
+      "A": "adding nutrients",
+      "B": "fixing nitrogen",
+      "C": "competing for nutrients, water and light",
+      "D": "improving soil structure"
+     },
+     "answer": "C",
+     "explanation": "Competition.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-169",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weeds",
+     "q": "Spear grass is botanically called",
+     "options": {
+      "A": "Tridax procumbens",
+      "B": "Imperata cylindrica",
+      "C": "Euphorbia hirta",
+      "D": "Striga hermonthica"
+     },
+     "answer": "B",
+     "explanation": "A troublesome perennial weed.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-170",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weeds",
+     "q": "Striga is a parasitic weed of",
+     "options": {
+      "A": "cereals such as maize and sorghum",
+      "B": "oil palm",
+      "C": "yam",
+      "D": "cocoa"
+     },
+     "answer": "A",
+     "explanation": "Witchweed.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-171",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weeds",
+     "q": "A herbicide that kills only certain weeds without harming the crop is",
+     "options": {
+      "A": "selective",
+      "B": "contact only",
+      "C": "systemic only",
+      "D": "non-selective"
+     },
+     "answer": "A",
+     "explanation": "e.g. 2,4-D on broadleaf weeds.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-172",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weeds",
+     "q": "Weeding with hand hoes is an example of",
+     "options": {
+      "A": "mechanical (physical) weed control",
+      "B": "chemical control",
+      "C": "cultural control only",
+      "D": "biological control"
+     },
+     "answer": "A",
+     "explanation": "Manual removal.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-173",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Weeds",
+     "q": "Weeds may be beneficial because they",
+     "options": {
+      "A": "compete for light",
+      "B": "harbour pests",
+      "C": "reduce soil erosion by covering the soil",
+      "D": "reduce yields"
+     },
+     "answer": "C",
+     "explanation": "Cover and organic matter.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-174",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Harvesting and storage",
+     "q": "Drying grains before storage mainly",
+     "options": {
+      "A": "improves germination always",
+      "B": "increases weight",
+      "C": "adds nutrients",
+      "D": "reduces moisture to prevent mould and pests"
+     },
+     "answer": "D",
+     "explanation": "Safe moisture content.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-175",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Harvesting and storage",
+     "q": "Yams are traditionally stored in a",
+     "options": {
+      "A": "cold room only",
+      "B": "yam barn",
+      "C": "rhombus",
+      "D": "silo"
+     },
+     "answer": "B",
+     "explanation": "Tied on racks.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-176",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Harvesting and storage",
+     "q": "A large tower used for storing grains is a",
+     "options": {
+      "A": "silo",
+      "B": "crib",
+      "C": "rhombus",
+      "D": "barn"
+     },
+     "answer": "A",
+     "explanation": "Bulk storage.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-177",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Harvesting and storage",
+     "q": "Aflatoxin in stored groundnuts is produced by",
+     "options": {
+      "A": "rodents",
+      "B": "bacteria",
+      "C": "Aspergillus flavus (a fungus)",
+      "D": "weevils"
+     },
+     "answer": "C",
+     "explanation": "Toxic mould.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-178",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Harvesting and storage",
+     "q": "The use of cribs for storing maize allows",
+     "options": {
+      "A": "water to enter",
+      "B": "sunlight to germinate seeds",
+      "C": "pests to multiply",
+      "D": "air circulation to keep cobs dry"
+     },
+     "answer": "D",
+     "explanation": "Ventilated store.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-179",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "Animals with four-chambered stomachs that chew the cud are",
+     "options": {
+      "A": "rodents",
+      "B": "poultry",
+      "C": "ruminants",
+      "D": "monogastrics"
+     },
+     "answer": "C",
+     "explanation": "e.g. cattle, sheep, goats.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-180",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "Which of these is a monogastric animal?",
+     "options": {
+      "A": "goat",
+      "B": "pig",
+      "C": "cow",
+      "D": "sheep"
+     },
+     "answer": "B",
+     "explanation": "Single stomach.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-181",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "The largest compartment of the ruminant stomach is the",
+     "options": {
+      "A": "rumen",
+      "B": "omasum",
+      "C": "abomasum",
+      "D": "reticulum"
+     },
+     "answer": "A",
+     "explanation": "Microbial fermentation.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-182",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "The \"true stomach\" of a ruminant is the",
+     "options": {
+      "A": "omasum",
+      "B": "reticulum",
+      "C": "abomasum",
+      "D": "rumen"
+     },
+     "answer": "C",
+     "explanation": "Secretes gastric juice.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-183",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "A breed of cattle found in northern Nigeria is",
+     "options": {
+      "A": "Jersey",
+      "B": "Large White",
+      "C": "White Fulani",
+      "D": "Friesian"
+     },
+     "answer": "C",
+     "explanation": "Indigenous zebu.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-184",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "N'Dama cattle are valued because they are",
+     "options": {
+      "A": "very large",
+      "B": "tolerant of trypanosomiasis",
+      "C": "high milk producers",
+      "D": "hornless"
+     },
+     "answer": "B",
+     "explanation": "Trypanotolerant.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-185",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "The West African Dwarf is a breed of",
+     "options": {
+      "A": "pig",
+      "B": "cattle",
+      "C": "poultry",
+      "D": "goat (and sheep)"
+     },
+     "answer": "D",
+     "explanation": "Small ruminant of the south.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-186",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "Large White and Landrace are breeds of",
+     "options": {
+      "A": "rabbits",
+      "B": "pigs",
+      "C": "goats",
+      "D": "cattle"
+     },
+     "answer": "B",
+     "explanation": "Exotic pig breeds.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-187",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "A castrated male cattle is a",
+     "options": {
+      "A": "calf",
+      "B": "steer (bullock)",
+      "C": "bull",
+      "D": "heifer"
+     },
+     "answer": "B",
+     "explanation": "Castration improves temperament.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-188",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "A young female pig that has not farrowed is a",
+     "options": {
+      "A": "gilt",
+      "B": "sow",
+      "C": "barrow",
+      "D": "boar"
+     },
+     "answer": "A",
+     "explanation": "Sow has farrowed.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-189",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "The act of giving birth in pigs is",
+     "options": {
+      "A": "farrowing",
+      "B": "kidding",
+      "C": "calving",
+      "D": "lambing"
+     },
+     "answer": "A",
+     "explanation": "Goats kid; sheep lamb.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-190",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "The gestation period of a cow is about",
+     "options": {
+      "A": "12 months",
+      "B": "9 months (283 days)",
+      "C": "3 months",
+      "D": "5 months"
+     },
+     "answer": "B",
+     "explanation": "Similar to humans.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-191",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "The gestation period of a sow is about",
+     "options": {
+      "A": "283 days",
+      "B": "114 days",
+      "C": "150 days",
+      "D": "21 days"
+     },
+     "answer": "B",
+     "explanation": "3 months, 3 weeks, 3 days.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-192",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "Broilers are poultry kept for",
+     "options": {
+      "A": "meat",
+      "B": "feathers",
+      "C": "eggs",
+      "D": "breeding only"
+     },
+     "answer": "A",
+     "explanation": "Grow fast.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-193",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "Layers are poultry kept mainly for",
+     "options": {
+      "A": "manure",
+      "B": "feathers",
+      "C": "eggs",
+      "D": "meat"
+     },
+     "answer": "C",
+     "explanation": "Egg production.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-194",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "The system in which poultry are kept in cages is",
+     "options": {
+      "A": "battery cage system",
+      "B": "semi-intensive",
+      "C": "deep litter",
+      "D": "free range"
+     },
+     "answer": "A",
+     "explanation": "Intensive system.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-195",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "In the deep litter system, the floor is covered with",
+     "options": {
+      "A": "wood shavings or sawdust",
+      "B": "wire mesh",
+      "C": "sand only",
+      "D": "concrete only"
+     },
+     "answer": "A",
+     "explanation": "Absorbs droppings.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-196",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "Incubation of chicken eggs takes",
+     "options": {
+      "A": "35 days",
+      "B": "21 days",
+      "C": "14 days",
+      "D": "28 days"
+     },
+     "answer": "B",
+     "explanation": "Duck eggs take 28.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-197",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal production",
+     "q": "Debeaking in poultry is done to",
+     "options": {
+      "A": "improve feed taste",
+      "B": "prevent diseases",
+      "C": "prevent cannibalism and feather pecking",
+      "D": "increase egg size"
+     },
+     "answer": "C",
+     "explanation": "Trimming the beak.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-198",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal nutrition",
+     "q": "Feed nutrients needed for growth and repair are",
+     "options": {
+      "A": "water only",
+      "B": "fats",
+      "C": "proteins",
+      "D": "carbohydrates"
+     },
+     "answer": "C",
+     "explanation": "Body building.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-199",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal nutrition",
+     "q": "Feed that is high in fibre and low in energy is",
+     "options": {
+      "A": "concentrate",
+      "B": "supplement",
+      "C": "premix",
+      "D": "roughage"
+     },
+     "answer": "D",
+     "explanation": "e.g. hay, grass.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-200",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal nutrition",
+     "q": "Feeds that are high in energy or protein and low in fibre are",
+     "options": {
+      "A": "concentrates",
+      "B": "pasture",
+      "C": "silage",
+      "D": "roughages"
+     },
+     "answer": "A",
+     "explanation": "e.g. maize, soybean meal.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-201",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal nutrition",
+     "q": "Green forage preserved by fermentation in an airtight pit is",
+     "options": {
+      "A": "hay",
+      "B": "straw",
+      "C": "concentrate",
+      "D": "silage"
+     },
+     "answer": "D",
+     "explanation": "Anaerobic fermentation.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-202",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal nutrition",
+     "q": "Grass cut and dried for later feeding is",
+     "options": {
+      "A": "haylage",
+      "B": "silage",
+      "C": "hay",
+      "D": "browse"
+     },
+     "answer": "C",
+     "explanation": "Conserved forage.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-203",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal nutrition",
+     "q": "A deficiency of iron in piglets causes",
+     "options": {
+      "A": "anaemia",
+      "B": "goitre",
+      "C": "rickets",
+      "D": "milk fever"
+     },
+     "answer": "A",
+     "explanation": "Iron injections given.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-204",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal nutrition",
+     "q": "A ration that supplies all nutrients in the right proportions is a",
+     "options": {
+      "A": "balanced ration",
+      "B": "maintenance ration only",
+      "C": "supplement",
+      "D": "roughage"
+     },
+     "answer": "A",
+     "explanation": "Meets the animal's needs.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-205",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Newcastle disease affects",
+     "options": {
+      "A": "goats",
+      "B": "pigs",
+      "C": "cattle",
+      "D": "poultry"
+     },
+     "answer": "D",
+     "explanation": "Viral disease of birds.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-206",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Trypanosomiasis in cattle is transmitted by",
+     "options": {
+      "A": "tsetse fly",
+      "B": "housefly",
+      "C": "tick",
+      "D": "mosquito"
+     },
+     "answer": "A",
+     "explanation": "Sleeping sickness.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-207",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Coccidiosis in poultry is caused by a",
+     "options": {
+      "A": "fungus",
+      "B": "protozoan",
+      "C": "bacterium",
+      "D": "virus"
+     },
+     "answer": "B",
+     "explanation": "Eimeria; bloody droppings.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-208",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Rinderpest was a viral disease of",
+     "options": {
+      "A": "fish",
+      "B": "rabbits",
+      "C": "cattle",
+      "D": "poultry"
+     },
+     "answer": "C",
+     "explanation": "Now eradicated.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-209",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Ticks are",
+     "options": {
+      "A": "bacteria",
+      "B": "viruses",
+      "C": "external parasites",
+      "D": "internal parasites"
+     },
+     "answer": "C",
+     "explanation": "Ectoparasites.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-210",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Tapeworms and liver flukes are",
+     "options": {
+      "A": "ectoparasites",
+      "B": "fungi",
+      "C": "internal parasites (endoparasites)",
+      "D": "viruses"
+     },
+     "answer": "C",
+     "explanation": "Live inside the host.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-211",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Drugs used to kill worms in animals are",
+     "options": {
+      "A": "antibiotics",
+      "B": "vaccines",
+      "C": "anthelmintics",
+      "D": "acaricides"
+     },
+     "answer": "C",
+     "explanation": "Dewormers.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-212",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Chemicals used to control ticks are",
+     "options": {
+      "A": "vaccines",
+      "B": "acaricides",
+      "C": "anthelmintics",
+      "D": "herbicides"
+     },
+     "answer": "B",
+     "explanation": "Applied by dipping or spraying.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-213",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Animal health",
+     "q": "Isolating newly bought animals before mixing them with the herd is",
+     "options": {
+      "A": "vaccination",
+      "B": "dipping",
+      "C": "quarantine",
+      "D": "culling"
+     },
+     "answer": "C",
+     "explanation": "Prevents disease introduction.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-214",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Which of these is a pasture grass?",
+     "options": {
+      "A": "Panicum maximum (guinea grass)",
+      "B": "Centrosema pubescens",
+      "C": "Imperata",
+      "D": "Stylosanthes"
+     },
+     "answer": "A",
+     "explanation": "Centrosema and Stylo are legumes.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-215",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Including legumes in pasture improves",
+     "options": {
+      "A": "the protein content of the forage",
+      "B": "soil erosion",
+      "C": "fibre only",
+      "D": "weed growth"
+     },
+     "answer": "A",
+     "explanation": "Legumes are rich in protein.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-216",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Allowing too many animals on a pasture leads to",
+     "options": {
+      "A": "rotational grazing",
+      "B": "overgrazing",
+      "C": "zero grazing",
+      "D": "paddocking"
+     },
+     "answer": "B",
+     "explanation": "Destroys pasture.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-217",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Dividing pasture into paddocks grazed in turns is",
+     "options": {
+      "A": "rotational grazing",
+      "B": "overgrazing",
+      "C": "continuous grazing",
+      "D": "zero grazing"
+     },
+     "answer": "A",
+     "explanation": "Allows regrowth.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-218",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "The management of forests for timber and other products is",
+     "options": {
+      "A": "forestry",
+      "B": "horticulture",
+      "C": "fishery",
+      "D": "agronomy"
+     },
+     "answer": "A",
+     "explanation": "Silviculture.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-219",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "Planting trees on land that has never been forested is",
+     "options": {
+      "A": "regeneration",
+      "B": "afforestation",
+      "C": "deforestation",
+      "D": "reforestation"
+     },
+     "answer": "B",
+     "explanation": "New forest.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-220",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "Replanting trees in an area where forest was removed is",
+     "options": {
+      "A": "afforestation",
+      "B": "deforestation",
+      "C": "lumbering",
+      "D": "reforestation"
+     },
+     "answer": "D",
+     "explanation": "Restoring forest.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-221",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "An area of forest protected by law is a",
+     "options": {
+      "A": "game park only",
+      "B": "forest reserve",
+      "C": "plantation",
+      "D": "farmland"
+     },
+     "answer": "B",
+     "explanation": "Protected forest.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-222",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "Iroko and mahogany are",
+     "options": {
+      "A": "fruit trees",
+      "B": "timber trees",
+      "C": "fibre crops",
+      "D": "oil crops"
+     },
+     "answer": "B",
+     "explanation": "Hardwoods.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-223",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "Growing trees and crops together on the same land is",
+     "options": {
+      "A": "monocropping",
+      "B": "afforestation only",
+      "C": "shifting cultivation",
+      "D": "agroforestry"
+     },
+     "answer": "D",
+     "explanation": "e.g. alley cropping, taungya.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-224",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "The taungya system involves",
+     "options": {
+      "A": "farmers growing food crops between young forest trees",
+      "B": "grazing in reserves",
+      "C": "fishing in forests",
+      "D": "burning forests"
+     },
+     "answer": "A",
+     "explanation": "Agroforestry.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-225",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forestry",
+     "q": "One effect of deforestation is",
+     "options": {
+      "A": "more wildlife",
+      "B": "better soil structure",
+      "C": "increased soil erosion",
+      "D": "increased rainfall always"
+     },
+     "answer": "C",
+     "explanation": "Loss of cover.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-226",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "Tilapia and catfish are",
+     "options": {
+      "A": "fish",
+      "B": "crustaceans",
+      "C": "molluscs",
+      "D": "amphibians"
+     },
+     "answer": "A",
+     "explanation": "Common farmed fish.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-227",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "The breathing organ of fish is the",
+     "options": {
+      "A": "gills",
+      "B": "skin only",
+      "C": "lungs",
+      "D": "fins"
+     },
+     "answer": "A",
+     "explanation": "Extract dissolved oxygen.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-228",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "Fishing in rivers and lakes is",
+     "options": {
+      "A": "inland fishery",
+      "B": "marine fishery",
+      "C": "offshore fishery",
+      "D": "deep-sea fishery"
+     },
+     "answer": "A",
+     "explanation": "Freshwater.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-229",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "A fishing gear made of netting that is dragged along the bottom is a",
+     "options": {
+      "A": "fish trap",
+      "B": "cast net",
+      "C": "hook and line",
+      "D": "trawl net"
+     },
+     "answer": "D",
+     "explanation": "Used by trawlers.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-230",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "The scientific name of the African catfish is",
+     "options": {
+      "A": "Gymnarchus niloticus",
+      "B": "Clarias gariepinus",
+      "C": "Tilapia zillii",
+      "D": "Heterotis niloticus"
+     },
+     "answer": "B",
+     "explanation": "Widely farmed.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-231",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "Fish are preserved by smoking mainly to",
+     "options": {
+      "A": "remove moisture and add flavour",
+      "B": "add fat",
+      "C": "increase water content",
+      "D": "attract insects"
+     },
+     "answer": "A",
+     "explanation": "Reduces spoilage.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-232",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "Liming of a fish pond is done to",
+     "options": {
+      "A": "correct acidity of the pond water and soil",
+      "B": "increase turbidity",
+      "C": "reduce oxygen",
+      "D": "kill all fish"
+     },
+     "answer": "A",
+     "explanation": "Raises pH.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-233",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fisheries",
+     "q": "Applying manure to a fish pond increases the growth of",
+     "options": {
+      "A": "plankton (fish food)",
+      "B": "weeds only",
+      "C": "predators",
+      "D": "parasites"
+     },
+     "answer": "A",
+     "explanation": "Natural food.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-234",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Wildlife",
+     "q": "An area where wild animals are protected and can be viewed by tourists is a",
+     "options": {
+      "A": "forest reserve only",
+      "B": "farm settlement",
+      "C": "game reserve or national park",
+      "D": "ranch"
+     },
+     "answer": "C",
+     "explanation": "e.g. Yankari.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-235",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Wildlife",
+     "q": "Yankari Game Reserve is in",
+     "options": {
+      "A": "Kwara State",
+      "B": "Bauchi State",
+      "C": "Ogun State",
+      "D": "Cross River State"
+     },
+     "answer": "B",
+     "explanation": "North-east Nigeria.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-236",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Wildlife",
+     "q": "Domesticating grasscutters for meat is an example of",
+     "options": {
+      "A": "mini-livestock farming",
+      "B": "sericulture",
+      "C": "fish farming",
+      "D": "apiculture"
+     },
+     "answer": "A",
+     "explanation": "Micro-livestock.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-237",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "The four factors of production are land, labour, capital and",
+     "options": {
+      "A": "money",
+      "B": "profit",
+      "C": "market",
+      "D": "entrepreneur (management)"
+     },
+     "answer": "D",
+     "explanation": "Combined to produce.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-238",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "The reward for land as a factor of production is",
+     "options": {
+      "A": "interest",
+      "B": "profit",
+      "C": "wages",
+      "D": "rent"
+     },
+     "answer": "D",
+     "explanation": "Wages for labour, interest for capital.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-239",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "The law that says output per extra unit of input eventually falls is the law of",
+     "options": {
+      "A": "comparative cost",
+      "B": "supply",
+      "C": "diminishing returns",
+      "D": "demand"
+     },
+     "answer": "C",
+     "explanation": "Variable proportions.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-240",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "Costs that do not change with the level of output are",
+     "options": {
+      "A": "marginal costs",
+      "B": "fixed costs",
+      "C": "total revenue",
+      "D": "variable costs"
+     },
+     "answer": "B",
+     "explanation": "e.g. land rent.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-241",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "The cost of seeds and fertilisers that rises with output is a",
+     "options": {
+      "A": "variable cost",
+      "B": "overhead only",
+      "C": "sunk cost",
+      "D": "fixed cost"
+     },
+     "answer": "A",
+     "explanation": "Varies with production.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-242",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "A farmer sold produce for ₦150,000. Total cost was ₦110,000. The profit is",
+     "options": {
+      "A": "₦260,000",
+      "B": "₦150,000",
+      "C": "₦40,000",
+      "D": "₦110,000"
+     },
+     "answer": "C",
+     "explanation": "Revenue − cost.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-243",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "A tractor costing ₦2,000,000 with a scrap value of ₦200,000 lasts 6 years. The annual straight-line depreciation is",
+     "options": {
+      "A": "₦366,667",
+      "B": "₦200,000",
+      "C": "₦300,000",
+      "D": "₦333,333"
+     },
+     "answer": "C",
+     "explanation": "(2,000,000 − 200,000) ÷ 6.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-244",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "A record of all assets and liabilities of a farm at a particular date is a",
+     "options": {
+      "A": "balance sheet",
+      "B": "cash book",
+      "C": "inventory only",
+      "D": "profit and loss account"
+     },
+     "answer": "A",
+     "explanation": "Shows net worth.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-245",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "A list of all items on a farm and their values is the",
+     "options": {
+      "A": "budget",
+      "B": "balance sheet",
+      "C": "farm diary",
+      "D": "farm inventory"
+     },
+     "answer": "D",
+     "explanation": "Stock-taking.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-246",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "Farm records help the farmer to",
+     "options": {
+      "A": "increase rainfall",
+      "B": "avoid paying taxes illegally",
+      "C": "know whether the farm is making a profit",
+      "D": "reduce soil pH"
+     },
+     "answer": "C",
+     "explanation": "Planning and control.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-247",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural economics",
+     "q": "The demand for agricultural products is usually",
+     "options": {
+      "A": "price inelastic",
+      "B": "always elastic",
+      "C": "infinitely elastic",
+      "D": "perfectly elastic"
+     },
+     "answer": "A",
+     "explanation": "Food is a necessity.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-248",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural finance",
+     "q": "Money borrowed by a farmer for production is",
+     "options": {
+      "A": "tax",
+      "B": "agricultural credit",
+      "C": "grant only",
+      "D": "subsidy"
+     },
+     "answer": "B",
+     "explanation": "Loan.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-249",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural finance",
+     "q": "A bank set up to give loans to farmers in Nigeria is the",
+     "options": {
+      "A": "Bank of Agriculture",
+      "B": "World Bank",
+      "C": "Central Bank only",
+      "D": "First Bank"
+     },
+     "answer": "A",
+     "explanation": "Formerly NACB.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-250",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural finance",
+     "q": "Something of value pledged to secure a loan is",
+     "options": {
+      "A": "interest",
+      "B": "subsidy",
+      "C": "principal",
+      "D": "collateral"
+     },
+     "answer": "D",
+     "explanation": "Security.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-251",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural finance",
+     "q": "A thrift and credit cooperative helps farmers by",
+     "options": {
+      "A": "printing money",
+      "B": "selling land",
+      "C": "pooling savings to give members loans",
+      "D": "setting prices nationally"
+     },
+     "answer": "C",
+     "explanation": "Mutual help.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-252",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural finance",
+     "q": "An informal source of farm credit is",
+     "options": {
+      "A": "Central Bank",
+      "B": "esusu (rotating savings)",
+      "C": "Bank of Agriculture",
+      "D": "commercial bank"
+     },
+     "answer": "B",
+     "explanation": "Traditional savings club.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-253",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural finance",
+     "q": "Agricultural insurance protects farmers against",
+     "options": {
+      "A": "losses from hazards like floods and pests",
+      "B": "high profits",
+      "C": "good harvests",
+      "D": "low taxes"
+     },
+     "answer": "A",
+     "explanation": "Risk management.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-254",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "Agricultural marketing involves",
+     "options": {
+      "A": "only planting",
+      "B": "only harvesting",
+      "C": "all activities in moving produce from farm to consumer",
+      "D": "only processing"
+     },
+     "answer": "C",
+     "explanation": "Includes storage and transport.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-255",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "A person who buys from producers and sells to retailers is a",
+     "options": {
+      "A": "extension agent",
+      "B": "wholesaler",
+      "C": "farmer",
+      "D": "consumer"
+     },
+     "answer": "B",
+     "explanation": "Middleman.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-256",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "The difference between the price the consumer pays and the price the farmer receives is the",
+     "options": {
+      "A": "subsidy",
+      "B": "marketing margin",
+      "C": "profit only",
+      "D": "rent"
+     },
+     "answer": "B",
+     "explanation": "Cost of marketing services.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-257",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "Marketing boards in Nigeria were established mainly to",
+     "options": {
+      "A": "train farmers",
+      "B": "stabilise prices of export crops",
+      "C": "give loans only",
+      "D": "produce crops"
+     },
+     "answer": "B",
+     "explanation": "Abolished in 1986.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-258",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "Grading of agricultural produce means",
+     "options": {
+      "A": "sorting produce into classes of quality",
+      "B": "weighing only",
+      "C": "packaging only",
+      "D": "transporting"
+     },
+     "answer": "A",
+     "explanation": "Uniform quality.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-259",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "Processing tomatoes into paste adds",
+     "options": {
+      "A": "form utility",
+      "B": "possession utility",
+      "C": "time utility",
+      "D": "place utility"
+     },
+     "answer": "A",
+     "explanation": "Changes the form.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-260",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Extension",
+     "q": "Agricultural extension means",
+     "options": {
+      "A": "selling farm produce",
+      "B": "building roads",
+      "C": "buying land",
+      "D": "teaching farmers new and better farming methods"
+     },
+     "answer": "D",
+     "explanation": "Education outreach.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-261",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Extension",
+     "q": "An extension worker shows farmers how to do a practice by a",
+     "options": {
+      "A": "lecture only",
+      "B": "method demonstration",
+      "C": "newspaper",
+      "D": "radio only"
+     },
+     "answer": "B",
+     "explanation": "Learning by seeing.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-262",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Extension",
+     "q": "A result demonstration shows farmers",
+     "options": {
+      "A": "the outcome of a new practice compared with the old",
+      "B": "how to sharpen a hoe",
+      "C": "the history of farming",
+      "D": "weather forecasts"
+     },
+     "answer": "A",
+     "explanation": "Seeing results.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-263",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Extension",
+     "q": "The first set of farmers to adopt a new practice are",
+     "options": {
+      "A": "laggards",
+      "B": "innovators",
+      "C": "late majority",
+      "D": "early majority"
+     },
+     "answer": "B",
+     "explanation": "Adoption categories.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-264",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Extension",
+     "q": "Farmers who are the last to adopt new practices are",
+     "options": {
+      "A": "innovators",
+      "B": "laggards",
+      "C": "early majority",
+      "D": "early adopters"
+     },
+     "answer": "B",
+     "explanation": "Slowest group.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-265",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Extension",
+     "q": "A major problem of agricultural extension in Nigeria is",
+     "options": {
+      "A": "free transport",
+      "B": "high literacy",
+      "C": "too many workers",
+      "D": "too few extension workers for many farmers"
+     },
+     "answer": "D",
+     "explanation": "Poor ratio.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-266",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rural sociology",
+     "q": "An association of farmers who work together for common benefit is a",
+     "options": {
+      "A": "limited company",
+      "B": "cooperative society",
+      "C": "public corporation",
+      "D": "sole proprietorship"
+     },
+     "answer": "B",
+     "explanation": "Members share benefits.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-267",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Irrigation",
+     "q": "The artificial supply of water to crops is",
+     "options": {
+      "A": "leaching",
+      "B": "irrigation",
+      "C": "drainage",
+      "D": "mulching"
+     },
+     "answer": "B",
+     "explanation": "Supplements rainfall.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-268",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Irrigation",
+     "q": "The removal of excess water from the soil is",
+     "options": {
+      "A": "drainage",
+      "B": "mulching",
+      "C": "capillarity",
+      "D": "irrigation"
+     },
+     "answer": "A",
+     "explanation": "Prevents waterlogging.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-269",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Irrigation",
+     "q": "Irrigation in which water is sprayed into the air to fall like rain is",
+     "options": {
+      "A": "sprinkler irrigation",
+      "B": "furrow irrigation",
+      "C": "basin irrigation",
+      "D": "drip irrigation"
+     },
+     "answer": "A",
+     "explanation": "Overhead.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-270",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Irrigation",
+     "q": "The irrigation method that supplies water slowly to the base of each plant is",
+     "options": {
+      "A": "sprinkler irrigation",
+      "B": "furrow irrigation",
+      "C": "drip (trickle) irrigation",
+      "D": "flood irrigation"
+     },
+     "answer": "C",
+     "explanation": "Most water-efficient.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-271",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Irrigation",
+     "q": "Poorly managed irrigation in dry areas can cause",
+     "options": {
+      "A": "erosion control",
+      "B": "salinisation",
+      "C": "leaching only",
+      "D": "acidity"
+     },
+     "answer": "B",
+     "explanation": "Salt build-up.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-272",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Irrigation",
+     "q": "Water flowing in channels between ridges is",
+     "options": {
+      "A": "drip irrigation",
+      "B": "overhead irrigation",
+      "C": "sprinkler irrigation",
+      "D": "furrow irrigation"
+     },
+     "answer": "D",
+     "explanation": "Surface irrigation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-273",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil erosion",
+     "q": "The removal of topsoil by water or wind is",
+     "options": {
+      "A": "soil erosion",
+      "B": "weathering",
+      "C": "deposition",
+      "D": "leaching"
+     },
+     "answer": "A",
+     "explanation": "Loss of fertile soil.",
+     "difficulty": "easy"
+    },
+    {
+     "id": "agr-274",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil erosion",
+     "q": "The type of erosion that forms deep channels is",
+     "options": {
+      "A": "splash erosion",
+      "B": "sheet erosion",
+      "C": "rill erosion",
+      "D": "gully erosion"
+     },
+     "answer": "D",
+     "explanation": "Most severe.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-275",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil erosion",
+     "q": "Erosion that removes a thin uniform layer of soil is",
+     "options": {
+      "A": "wind erosion only",
+      "B": "gully erosion",
+      "C": "sheet erosion",
+      "D": "rill erosion"
+     },
+     "answer": "C",
+     "explanation": "Hardly noticed.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-276",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil erosion",
+     "q": "Ploughing across the slope of a hill to reduce erosion is",
+     "options": {
+      "A": "up-and-down ploughing",
+      "B": "bush burning",
+      "C": "contour ploughing",
+      "D": "strip grazing"
+     },
+     "answer": "C",
+     "explanation": "Ridges slow water.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-277",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil erosion",
+     "q": "Building step-like platforms on steep slopes is",
+     "options": {
+      "A": "contouring only",
+      "B": "mulching",
+      "C": "terracing",
+      "D": "ridging"
+     },
+     "answer": "C",
+     "explanation": "Reduces runoff.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-278",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil erosion",
+     "q": "Rows of trees planted to reduce wind speed are",
+     "options": {
+      "A": "terraces",
+      "B": "contour ridges",
+      "C": "cover crops",
+      "D": "windbreaks (shelterbelts)"
+     },
+     "answer": "D",
+     "explanation": "Reduce wind erosion.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-279",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Soil erosion",
+     "q": "Gully erosion is a serious problem in",
+     "options": {
+      "A": "Lagos Island",
+      "B": "Lake Chad",
+      "C": "south-eastern Nigeria",
+      "D": "the Sahel only"
+     },
+     "answer": "C",
+     "explanation": "e.g. Anambra and Imo.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-280",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "Bush burning is harmful because it",
+     "options": {
+      "A": "destroys organic matter and soil organisms",
+      "B": "builds soil structure",
+      "C": "increases soil moisture",
+      "D": "adds humus"
+     },
+     "answer": "A",
+     "explanation": "Exposes soil.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-281",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "The vegetation zone most suitable for cattle rearing in Nigeria is the",
+     "options": {
+      "A": "Guinea and Sudan savanna",
+      "B": "rainforest",
+      "C": "freshwater swamp",
+      "D": "mangrove swamp"
+     },
+     "answer": "A",
+     "explanation": "Tsetse-free grassland.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-282",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "Cocoa and oil palm grow best in the",
+     "options": {
+      "A": "Sahel savanna",
+      "B": "rainforest zone",
+      "C": "montane grassland",
+      "D": "Sudan savanna"
+     },
+     "answer": "B",
+     "explanation": "High rainfall.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-283",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Ecology",
+     "q": "The interaction between legumes and Rhizobium bacteria is an example of",
+     "options": {
+      "A": "parasitism",
+      "B": "mutualism (symbiosis)",
+      "C": "competition",
+      "D": "predation"
+     },
+     "answer": "B",
+     "explanation": "Both benefit.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-284",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural biotechnology",
+     "q": "The cross-breeding of two different varieties to combine good qualities is",
+     "options": {
+      "A": "hybridisation",
+      "B": "selection only",
+      "C": "cloning",
+      "D": "mutation"
+     },
+     "answer": "A",
+     "explanation": "Hybrid vigour.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-285",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural biotechnology",
+     "q": "The superior performance of a hybrid over both parents is",
+     "options": {
+      "A": "inbreeding depression",
+      "B": "hybrid vigour (heterosis)",
+      "C": "dormancy",
+      "D": "mutation"
+     },
+     "answer": "B",
+     "explanation": "Heterosis.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-286",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural biotechnology",
+     "q": "Mating closely related animals is",
+     "options": {
+      "A": "outbreeding",
+      "B": "upgrading",
+      "C": "inbreeding",
+      "D": "crossbreeding"
+     },
+     "answer": "C",
+     "explanation": "Can cause inbreeding depression.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-287",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural biotechnology",
+     "q": "Introducing semen into a female's reproductive tract without mating is",
+     "options": {
+      "A": "natural mating",
+      "B": "embryo transfer",
+      "C": "cloning",
+      "D": "artificial insemination"
+     },
+     "answer": "D",
+     "explanation": "AI.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-288",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural biotechnology",
+     "q": "Plants whose genes have been changed by genetic engineering are",
+     "options": {
+      "A": "wild types",
+      "B": "hybrids only",
+      "C": "genetically modified (GM) crops",
+      "D": "mutants from radiation only"
+     },
+     "answer": "C",
+     "explanation": "e.g. Bt cotton.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-289",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Agricultural biotechnology",
+     "q": "Repeatedly mating local females with a superior exotic breed is",
+     "options": {
+      "A": "inbreeding",
+      "B": "line breeding",
+      "C": "upgrading (grading up)",
+      "D": "cloning"
+     },
+     "answer": "C",
+     "explanation": "Improves local stock.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-290",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Converting raw farm produce into more useful forms is",
+     "options": {
+      "A": "processing",
+      "B": "storage only",
+      "C": "marketing",
+      "D": "harvesting"
+     },
+     "answer": "A",
+     "explanation": "e.g. cassava to gari.",
+     "difficulty": "medium"
+    },
+    {
+     "id": "agr-291",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Parboiling of rice involves",
+     "options": {
+      "A": "fermentation",
+      "B": "soaking and steaming paddy before milling",
+      "C": "frying",
+      "D": "drying only"
+     },
+     "answer": "B",
+     "explanation": "Improves milling and nutrition.",
+     "difficulty": "hard"
+    },
+    {
+     "id": "agr-292",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Retting is a processing step used for",
+     "options": {
+      "A": "rice",
+      "B": "oil palm",
+      "C": "cocoa",
+      "D": "fibre crops like kenaf and jute"
+     },
+     "answer": "D",
+     "explanation": "Rotting to free fibres.",
+     "style": "waec",
+     "difficulty": "hard"
+    }
+   ]
   }
  ]
 }

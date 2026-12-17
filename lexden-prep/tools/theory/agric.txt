@@ -1,0 +1,199 @@
+# Agricultural Science theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
+
+@ agr-t01 | WAEC/NECO | Importance and problems of agriculture
+(a) | 4 | State four importance of agriculture to the Nigerian economy.
+- Provision of food
+- Provision of raw materials for industries
+- Provision of employment
+- Source of foreign exchange
+- Source of income/revenue
+- Market for industrial goods
+(b) | 4 | Explain four problems facing agricultural development in Nigeria.
+- Inadequate credit/finance for farmers
+- Land tenure problems (fragmentation)
+- Poor storage and processing facilities
+- Poor transport/rural infrastructure
+- Low level of mechanisation
+- Pests and diseases
+(c) | 2 | Name two government programmes aimed at improving agriculture in Nigeria.
+- Operation Feed the Nation
+- Green Revolution
+- Agricultural Development Projects (ADPs)
+- River Basin Development Authorities
+- Anchor Borrowers' Programme / ACGSF
+
+@ agr-t02 | WAEC/NECO | Soil
+(a) | 3 | State three factors of soil formation.
+- Parent rock/material
+- Climate
+- Living organisms
+- Topography (relief)
+- Time
+(b) | 4 | Compare sandy soil and clay soil under four headings.
+- Particle size: sandy large; clay very small
+- Water-holding capacity: sandy low; clay high
+- Aeration: sandy well aerated; clay poorly aerated
+- Drainage: sandy good; clay poor
+- Nutrient retention: sandy low; clay high
+(c) | 3 | Describe a simple experiment to show that soil contains water.
+- Heat a known mass of fresh soil in a dry test tube / crucible
+- Droplets of water condense on the cooler part of the tube (or mass decreases)
+- Showing that the soil contained water
+
+@ agr-t03 | WAEC/NECO | Soil fertility and fertilisers
+(a) | 3 | State one function and one deficiency symptom of nitrogen in crops.
+- Function: promotes vegetative/leafy growth; part of protein and chlorophyll
+- Deficiency: yellowing of leaves (chlorosis)
+- Stunted growth
+(b) | 4 | State four ways by which soil loses its fertility.
+- Leaching
+- Erosion
+- Crop removal (continuous cropping)
+- Bush burning
+- Volatilisation/denitrification
+(c) | 4 | State four methods of fertiliser application.
+- Broadcasting
+- Band/ring placement
+- Side dressing
+- Top dressing
+- Foliar application
+(d) | 2 | A farmer needs 30 kg of nitrogen. How many kilograms of urea (46% N) are needed?
+- 30 × 100/46
+- = 65.2 kg (about 65 kg)
+
+@ agr-t04 | WAEC/NECO | Farm machinery
+(a) | 4 | Name four tractor-coupled implements and state one use of each.
+- Plough: primary tillage / turning the soil
+- Harrow: breaking clods / secondary tillage
+- Ridger: making ridges
+- Planter: planting seeds
+- Sprayer: applying chemicals
+- Trailer: conveying farm produce
+(b) | 4 | State four maintenance practices for farm machinery.
+- Clean after use
+- Lubricate/oil moving parts
+- Store in a shed
+- Replace worn-out parts
+- Regular servicing
+- Check tyre pressure and oil levels
+(c) | 3 | Give three problems of agricultural mechanisation in Nigeria.
+- High cost of machines
+- Small and fragmented farm holdings
+- Lack of spare parts and skilled operators
+- Unsuitable topography
+- Illiteracy of farmers
+
+@ agr-t05 | WAEC/NECO | Cropping systems
+(a) | 3 | Define (i) crop rotation (ii) intercropping (iii) mixed cropping.
+- Crop rotation: growing different crops in a definite sequence on the same piece of land
+- Intercropping: growing two or more crops on the same land in definite rows/pattern
+- Mixed cropping: growing two or more crops on the same land without a definite pattern
+(b) | 4 | State four advantages of crop rotation.
+- Maintains soil fertility
+- Controls pests and diseases
+- Controls weeds
+- Uses soil nutrients from different depths
+- Reduces erosion
+(c) | 3 | State three advantages of mulching.
+- Conserves soil moisture
+- Suppresses weeds
+- Regulates soil temperature
+- Prevents erosion
+- Adds organic matter on decay
+
+@ agr-t06 | WAEC/NECO | Maize production
+> Describe the cultivation of maize under the following headings.
+(a) | 2 | Land preparation.
+- Clearing the land
+- Ploughing and harrowing / ridging
+(b) | 2 | Planting (time and spacing).
+- At the beginning of the rainy season
+- Spacing about 75 cm × 25 cm (one seed per hole) or 75 cm × 50 cm (two seeds)
+(c) | 3 | Cultural practices.
+- Weeding (two to three times)
+- Fertiliser application (NPK, then urea/top dressing)
+- Thinning/supplying
+- Pest control
+(d) | 2 | One pest and one disease of maize.
+- Pest: stem borer / armyworm / weevil (storage)
+- Disease: maize streak / rust / smut / leaf blight
+(e) | 2 | Harvesting and storage.
+- Harvest when husks are dry/brown (about 90–120 days)
+- Dry and store in cribs/silos/hermetic bags, treated against weevils
+
+@ agr-t07 | WAEC/NECO | Crop pests and diseases
+(a) | 4 | Name four methods of pest control and give an example of each.
+- Cultural: crop rotation / early planting
+- Physical/mechanical: hand-picking / trapping
+- Chemical: use of insecticides
+- Biological: use of natural enemies (e.g. ladybird beetles)
+(b) | 3 | For cassava mosaic disease, state (i) the causal organism (ii) the vector (iii) one control measure.
+- Virus
+- Whitefly
+- Use resistant varieties / disease-free cuttings / rogue infected plants
+(c) | 3 | State three effects of weeds on crops.
+- Compete for nutrients, water, light and space
+- Harbour pests and diseases
+- Reduce crop yield and quality
+- Make harvesting difficult
+
+@ agr-t08 | WAEC/NECO | Agricultural marketing and finance
+(a) | 4 | State four functions of agricultural marketing.
+- Assembling
+- Grading and standardisation
+- Processing
+- Storage
+- Transportation
+- Packaging and advertising
+(b) | 3 | State three problems of agricultural marketing in Nigeria.
+- Perishability of produce
+- Poor roads/transport
+- Inadequate storage
+- Price fluctuation
+- Activities of middlemen
+(c) | 3 | Mention three sources of agricultural credit.
+- Commercial banks
+- Cooperative societies
+- Bank of Agriculture
+- Personal savings / friends and relatives
+- Government schemes (ACGSF)
+
+@ agr-t09 | WAEC/NECO | Soil erosion and conservation
+(a) | 3 | Name three types of erosion by water.
+- Splash erosion
+- Sheet erosion
+- Rill erosion
+- Gully erosion
+(b) | 4 | State four causes of soil erosion.
+- Deforestation
+- Overgrazing
+- Bush burning
+- Farming on slopes / ploughing up and down slopes
+- Heavy rainfall
+(c) | 4 | State four methods of controlling soil erosion.
+- Cover cropping
+- Contour ploughing
+- Terracing
+- Mulching
+- Afforestation / windbreaks
+- Strip cropping
+
+@ agr-t10 | WAEC/NECO | Fisheries and forestry
+(a) | 4 | State four management practices in a fish pond.
+- Liming the pond
+- Fertilising to encourage plankton
+- Supplementary feeding
+- Control of predators and weeds
+- Regular check of water quality and level
+(b) | 3 | Name three methods of preserving fish.
+- Smoking
+- Drying
+- Salting
+- Freezing
+- Canning
+(c) | 3 | State three importance of forests.
+- Source of timber and fuelwood
+- Source of food and medicine
+- Protection of soil against erosion
+- Habitat for wildlife
+- Regulation of climate / source of oxygen

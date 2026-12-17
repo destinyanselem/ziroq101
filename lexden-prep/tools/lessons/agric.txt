@@ -1,0 +1,167 @@
+# Agricultural Science lessons (WAEC/NECO/JAMB syllabus). Format: see tools/build_lessons.py
+
+@ agr-01 | Meaning and importance of agriculture | Introduction to agriculture; Agricultural development | SS1
+= Agriculture is the cultivation of crops and rearing of animals for human use. It feeds the nation, employs most rural people and supplies raw materials to industries.
+KEY: Branches: crop production, animal production (livestock), fisheries, forestry, agricultural economics and extension, soil science, agricultural engineering. Types: subsistence (to feed the family) and commercial (for sale and profit).
+PIC: Agriculture is the root of the economy's tree: oil may be a big fruit, but the roots feed everyone every day.
+LIST: Importance: provision of food ; raw materials for industries (cotton, cocoa, rubber, oil palm, hides) ; employment ; foreign exchange from exports ; income for farmers ; market for industrial products (fertilisers, machines) ; source of revenue for government
+LIST: Problems of agriculture in Nigeria: inadequate credit ; land tenure system ; poor storage and processing ; poor transport and roads ; low mechanisation (hoe and cutlass) ; pests and diseases ; illiteracy of farmers ; inadequate extension services ; climate change and insecurity ; rural–urban migration
+TEXT: Government programmes: Operation Feed the Nation (1976), Green Revolution (1980), River Basin Development Authorities, Agricultural Development Projects (ADPs), National Accelerated Food Production Programme, Agricultural Credit Guarantee Scheme Fund (ACGSF), Anchor Borrowers' Programme, Nigerian Agricultural Insurance Corporation.
+TIP: Problems and solutions come in pairs: "No credit → loans; no storage → silos; no roads → feeder roads".
+TRAP: Subsistence farming is mainly for family consumption; any surplus sold is small.
+CHECK: Farming mainly to feed the family is called: || subsistence agriculture || commercial agriculture | plantation agriculture | mechanised agriculture || Small-scale.
+CHECK: Which of these is a raw material for the textile industry? || cotton || cocoa | rubber | palm kernel || Cotton is spun into yarn.
+CHECK: A major problem of agriculture in Nigeria is: || inadequate credit facilities || too many tractors | excess storage | too many extension workers || Farmers lack capital.
+
+@ agr-02 | Land and the land tenure system | Land; Land tenure | SS1
+= Land is the farmer's most important resource. How land is owned and passed on decides how big and how secure a farm can be.
+KEY: Land tenure is the system of owning, using and transferring land. Types: communal (owned by the community), inheritance (passed from parents to children), leasehold (rented for a fixed period), freehold (outright purchase), gift, pledge, tenancy, government ownership (Land Use Act 1978).
+PIC: Inheritance divides land like cutting a pizza among more and more children: each generation gets a smaller slice (fragmentation).
+LIST: Problems of the land tenure system: fragmentation of land into small plots ; insecurity of tenure (land disputes) ; difficulty using land as collateral for loans ; discourages long-term investment and mechanisation ; Land Use Act 1978: vested all land in each state in the Governor, who holds it in trust for the people; land is obtained by a certificate of occupancy
+TEXT: Factors affecting land availability for agriculture: population pressure, urbanisation, industrialisation, soil fertility, topography, government policy, cultural practices.
+TIP: Land Use Act: "Land belongs to the Governor in trust for the people."
+TRAP: Communal ownership gives the farmer the right to USE the land, not to sell it.
+CHECK: The law that vests all land in a state in the Governor is the: || Land Use Act 1978 || Agricultural Credit Act | Forestry Act | Constitution of 1960 || Certificate of occupancy.
+CHECK: Division of land into very small plots through inheritance is called: || fragmentation || leasehold | consolidation | freehold || A major problem.
+CHECK: Land rented from an owner for a fixed period is held on: || leasehold || freehold | inheritance | communal tenure || Lease agreement.
+
+@ agr-03 | Soil: formation, composition and properties | Soil science; Soil formation; Soil properties | SS1
+= Soil is the thin living layer where crops grow. It forms slowly from rock and has mineral matter, organic matter, water, air and living things.
+KEY: Soil formation (weathering of parent rock): physical (temperature changes, water, wind), chemical (hydrolysis, oxidation, carbonation, solution), biological (roots, burrowing animals, microorganisms). Factors: parent rock, climate, living organisms, topography, time.
+PIC: Soil is a cake baked over thousands of years: rock is the flour, weather is the oven, and living things are the yeast.
+LIST: Soil composition (loam): mineral matter about 45% ; organic matter about 5% ; water about 25% ; air about 25% ; Soil profile: horizon O (litter) ; A (topsoil — dark, rich in humus) ; B (subsoil — accumulation of leached materials) ; C (weathered parent material) ; R (bedrock)
+TEXT: Soil texture is the relative proportion of sand, silt and clay. Sandy soil: large particles, well-drained, poorly retains water and nutrients, warms quickly. Clay soil: tiny particles, holds water, sticky when wet, cracks when dry, poorly aerated. Loamy soil: a balanced mixture — best for most crops.
+TEXT: Soil pH: acidic below 7, alkaline above 7; most crops do well at pH 6.0–7.0. Acidic soils are corrected by liming. Capillarity is highest in clay; porosity and drainage highest in sand.
+EX: Worked example: identify the soil || A soil feels gritty, water drains through it fast and crops wilt quickly in the dry season.\nIt is sandy soil: large particles and large pores.
+TIP: Order of particle size: gravel > sand > silt > clay.
+TRAP: Clay soil holds MORE water than sandy soil, but plants may not reach all of it, and it is poorly aerated.
+CHECK: The best soil for most crops is: || loamy soil || sandy soil | clay soil | gravel || A balance of sand, silt and clay.
+CHECK: The topsoil is horizon: || A || B | C | R || Rich in humus.
+CHECK: Acidic soil can be corrected by applying: || lime || sulphur | ammonium sulphate | water only || Liming raises pH.
+
+@ agr-04 | Soil fertility, fertilisers and manures | Soil fertility; Fertilisers; Manures | SS2
+= A fertile soil supplies all the nutrients crops need in the right amounts. Farmers keep it fertile with manures, fertilisers and good practices.
+KEY: Macronutrients: N, P, K (primary), Ca, Mg, S (secondary). Micronutrients (trace): Fe, Mn, Zn, Cu, B, Mo, Cl. Nitrogen — leaf growth and green colour; phosphorus — roots, flowering and seed formation; potassium — disease resistance and fruit quality.
+PIC: NPK = "Up, Down, All around": N for the leaves (up), P for the roots (down), K for the whole plant's health (all around).
+LIST: Organic manures: farmyard manure (animal dung + bedding) ; compost (decomposed plant materials) ; green manure (legumes ploughed in while green, e.g. Mucuna, Centrosema) ; poultry droppings ; Inorganic fertilisers: straight — one nutrient (urea, ammonium sulphate, single superphosphate, muriate of potash) ; compound/mixed — NPK 15-15-15, 20-10-10
+TEXT: Methods of fertiliser application: broadcasting, band/ring placement, side dressing, top dressing, foliar application (spraying on leaves), fertigation (with irrigation water). Ways soil loses fertility: leaching, erosion, crop removal, burning, continuous cropping. Ways to maintain fertility: crop rotation, manuring, fertilisers, cover cropping, bush fallowing, liming, mulching, planting legumes.
+EX: Worked example: reading a fertiliser bag || NPK 20-10-10 means 20% N, 10% P₂O₅ and 10% K₂O by mass.\nA 50 kg bag holds 10 kg N, 5 kg P₂O₅ and 5 kg K₂O.
+TIP: Legumes fix nitrogen with Rhizobium bacteria in their root nodules — nature's free fertiliser.
+TRAP: Too much fertiliser burns crops and pollutes rivers (eutrophication).
+CHECK: The nutrient mainly responsible for leafy growth is: || nitrogen || phosphorus | potassium | calcium || N for green leaves.
+CHECK: Ploughing in a leguminous crop while still green is: || green manuring || composting | farmyard manuring | mulching || Adds organic matter and nitrogen.
+CHECK: A 50 kg bag of NPK 15-15-15 contains how much nitrogen? || 7.5 kg || 15 kg | 5 kg | 50 kg || 15% of 50.
+
+@ agr-05 | Farm tools, machinery and mechanisation | Farm tools; Farm machinery; Mechanisation | SS1
+= Tools and machines make farm work faster and easier. Choosing and caring for them properly saves money.
+KEY: Simple tools: cutlass/machete (clearing), hoe (tilling, weeding, ridging), spade and shovel (digging and moving soil), rake (levelling, gathering), garden fork, sickle (harvesting grass and cereals), secateurs (pruning), watering can, wheelbarrow, knapsack sprayer (applying chemicals), axe (felling trees), dibber (making planting holes).
+PIC: A tractor is the farmer's horse with fifty horses inside it: the same field that takes a family a month with hoes takes a tractor a day.
+LIST: Tractor-drawn implements: plough (disc/mouldboard — primary tillage, turns soil) ; harrow (breaks clods — secondary tillage) ; ridger (makes ridges) ; planter/seed drill ; cultivator (weeding between rows) ; combine harvester (harvests, threshes and cleans grain) ; trailer ; sprayer ; mower
+TEXT: Maintenance: clean after use, oil moving parts, sharpen blades, store in a dry shed, replace worn parts, service engines regularly. Mechanisation advantages: speed, large-scale farming, timeliness, less drudgery. Problems in Nigeria: high cost, small fragmented farms, lack of spare parts and skilled operators, hilly terrain, illiteracy.
+TIP: Ploughing first, then harrowing, then ridging — rough to fine.
+TRAP: The harrow does SECONDARY tillage; the plough does PRIMARY tillage.
+CHECK: The implement used to break clods after ploughing is the: || harrow || ridger | planter | trailer || Secondary tillage.
+CHECK: A knapsack sprayer is used for: || applying pesticides || tilling soil | harvesting grains | watering only || Carried on the back.
+CHECK: A machine that harvests, threshes and cleans grain in one operation is a: || combine harvester || plough | cultivator | mower || Combines operations.
+
+@ agr-06 | Crop classification and propagation | Crop production; Propagation | SS1
+= Crops are grouped by their use and life cycle. They are propagated from seeds or from parts of the plant.
+KEY: Classification by use: cereals (maize, rice, sorghum, millet), legumes/pulses (cowpea, groundnut, soybean), roots and tubers (yam, cassava, cocoyam, sweet potato), vegetables (tomato, pepper, okra, amaranthus), fruits (orange, mango, pineapple), beverages (cocoa, coffee, tea, kola), oil crops (oil palm, groundnut, coconut), fibre crops (cotton, jute, kenaf), latex (rubber), spices (ginger, pepper).
+PIC: Classifying crops is like sorting a market: one stall for grains, one for tubers, one for fruits — so you know where to look.
+LIST: By life cycle: annuals (one season — maize, cowpea) ; biennials (two seasons — some onions, carrot) ; perennials (many years — cocoa, oil palm, citrus) ; Propagation: sexual — seeds ; asexual (vegetative) — stem cuttings (cassava, sugarcane), tubers (yam setts), suckers (banana, plantain, pineapple), budding (citrus), grafting (mango), layering, corms (cocoyam)
+TEXT: Advantages of vegetative propagation: offspring identical to the parent, faster maturity, plants that produce few viable seeds can be multiplied. Disadvantages: disease spreads to offspring, no variation, bulky planting materials.
+TEXT: Seed viability test: germinate 100 seeds on moist paper; % germination = (number germinated ÷ number sown) × 100. Seed dormancy can be broken by scarification, soaking, heat treatment or chemicals.
+TIP: Budding and grafting join a SCION (top part with desired fruits) to a STOCK (rootstock with strong roots).
+TRAP: Cassava is propagated by STEM cuttings, not by its roots.
+CHECK: Which crop is propagated by suckers? || plantain || maize | cassava | cowpea || Suckers grow from the base.
+CHECK: Cocoa and oil palm are examples of: || perennial crops || annual crops | biennial crops | cover crops || They live many years.
+CHECK: 80 out of 100 seeds germinated. The percentage germination is: || 80% || 20% | 100% | 8% || 80/100 × 100.
+
+@ agr-07 | Cultural practices and cropping systems | Cultural practices; Cropping systems | SS1
+= From clearing to harvest, a crop needs a sequence of operations done at the right time. How crops are combined in a field also matters.
+KEY: Cultural practices: land clearing, tillage (ploughing, harrowing, ridging), planting (at the right spacing and depth), thinning, supplying (replacing missing stands), weeding, fertiliser application, mulching, irrigation, pest and disease control, staking, pruning, harvesting, processing and storage.
+PIC: Growing a crop is like raising a child: there is a right time to feed, protect, correct and finally send them out — miss the timing and the result suffers.
+LIST: Cropping systems: monocropping (one crop) ; mixed cropping (two or more crops on the same land without a definite pattern) ; intercropping (two crops in definite rows) ; crop rotation (different crops in sequence on the same land) ; relay cropping (second crop planted before the first is harvested) ; bush fallowing / shifting cultivation ; plantation agriculture
+TEXT: Crop rotation principles: deep-rooted crops follow shallow-rooted ones; legumes are included to restore nitrogen; crops of the same family do not follow each other (to break pest and disease cycles). Example 4-year rotation: yam → maize → cowpea → cassava.
+TEXT: Mulching: covering the soil with dry grass or plastic. It conserves moisture, suppresses weeds, moderates soil temperature, prevents erosion and adds organic matter when it decays.
+TIP: Rotation rule of thumb: "Heavy feeder → Light feeder → Legume (giver)".
+TRAP: Thinning removes EXTRA seedlings; supplying fills GAPS with new seedlings.
+CHECK: Replacing seedlings that failed to germinate is: || supplying || thinning | pruning | staking || Filling gaps.
+CHECK: Growing different crops in sequence on the same land is: || crop rotation || mixed cropping | monocropping | intercropping || It maintains fertility.
+CHECK: Covering the soil surface with dry grass is: || mulching || ridging | thinning | harrowing || It conserves moisture.
+
+@ agr-08 | Field crops: cereals, legumes, roots and tubers | Field crops; Crop production | SS2
+= Nigeria's staple foods — yam, cassava, maize, rice and beans — each have their own planting times, spacing and care.
+KEY: Maize (Zea mays): plant at the start of rains, spacing 75 cm × 25 cm, matures in 90–120 days; pests: stem borer, armyworm; disease: maize streak virus, rust. Cassava (Manihot esculenta): stem cuttings 20–25 cm, spacing 1 m × 1 m, harvested 9–18 months; disease: cassava mosaic disease (spread by whitefly); contains cyanide, so it must be processed (fermented, dried) into garri, fufu or flour.
+PIC: Cassava is the "drought soldier": it survives poor soils and dry spells, and can stay in the ground for months like a living storehouse.
+LIST: Yam: setts or minisetts, mounds, staked ; harvested 6–10 months ; pest: yam beetle, nematodes ; Rice (Oryza sativa): upland or lowland (swamp) ; transplanted from nursery ; pest: birds (quelea), rice gall midge ; disease: rice blast ; Cowpea (Vigna unguiculata): legume, fixes nitrogen ; pests: pod borers, aphids, bruchid beetle (in storage) ; Groundnut: legume; disease: rosette (spread by aphids) ; Sorghum and millet: drought-tolerant cereals of the north
+TEXT: Harvesting indices: maize — dry husks and black layer on grain; cowpea — dry, brown pods; yam — vines dry and yellow. Storage: dry grains to safe moisture (about 12–13%), store in clean silos or hermetic bags, use approved chemicals against weevils.
+TIP: Most cereals and legumes do best when planted early in the rainy season.
+TRAP: Fresh cassava roots must be processed — raw bitter cassava can cause cyanide poisoning.
+CHECK: Cassava mosaic disease is transmitted by: || whiteflies || aphids | locusts | stem borers || A viral disease.
+CHECK: Groundnut rosette disease is spread by: || aphids || whiteflies | weevils | grasshoppers || A virus.
+CHECK: The planting material of cassava is: || stem cuttings || seeds | suckers | tubers || 20–25 cm long.
+
+@ agr-09 | Tree crops, vegetables and fruits | Tree crops; Vegetables; Horticulture | SS2
+= Tree crops earn foreign exchange; vegetables and fruits supply vitamins and minerals and quick income.
+KEY: Cocoa (Theobroma cacao): grown in the rainforest (Ondo, Cross River, Osun, Ogun), raised in nurseries, needs shade when young; disease: black pod (fungus, Phytophthora); pest: capsids (mirids); processed by fermentation and sun-drying of beans. Oil palm (Elaeis guineensis): palm oil from the mesocarp, palm kernel oil from the kernel; Tenera hybrid (Dura × Pisifera) gives the most oil.
+PIC: Cocoa beans are like coffee grounds before roasting: without proper fermentation and drying, the chocolate flavour never develops.
+LIST: Other tree crops: rubber (latex by tapping) ; kola nut ; cashew ; coffee ; citrus (budding) ; Vegetables: tomato (staking, fungal wilt) ; pepper ; okra ; amaranthus (green) ; onion (north) ; cabbage ; Fruits: pineapple (suckers, slips, crowns) ; mango (grafting) ; banana and plantain (suckers) ; pawpaw (seeds)
+TEXT: Nursery practice: raise seedlings in a nursery for good care, then transplant to the field. Nursery management: shading, watering, weeding, pest control, hardening off (gradually exposing seedlings to field conditions before transplanting).
+TEXT: Horticulture: the growing of fruits, vegetables, flowers and ornamental plants. Floriculture = flowers; olericulture = vegetables; pomology = fruits.
+TIP: Black pod of cocoa: remove infected pods and spray copper fungicides.
+TRAP: Palm OIL comes from the fleshy mesocarp; palm KERNEL oil comes from the seed inside the shell.
+CHECK: Black pod disease of cocoa is caused by a: || fungus || virus | bacterium | nematode || Phytophthora.
+CHECK: The oil palm variety with the highest oil yield is: || Tenera || Dura | Pisifera | Macrocarya || A hybrid.
+CHECK: Gradually exposing nursery seedlings to field conditions before transplanting is: || hardening off || pruning | thinning | grafting || Prepares them.
+
+@ agr-10 | Pests, diseases and weeds of crops | Crop protection; Pests; Weeds | SS2
+= Pests, diseases and weeds steal a large part of every harvest. Knowing the culprit tells you the right control.
+KEY: Pests are classified by mouthparts: biting and chewing (grasshoppers, locusts, beetles, armyworm caterpillars), piercing and sucking (aphids, whiteflies, mealybugs, capsids, cotton stainers). Other pests: birds (quelea), rodents (grasscutter, rats), nematodes, monkeys.
+PIC: A weed is a plant in the wrong place: maize growing in a yam farm is a weed there, just as grass is.
+LIST: Pest control methods: cultural (crop rotation, early planting, clean farm, resistant varieties) ; physical/mechanical (handpicking, traps, scaring) ; chemical (insecticides, fungicides, herbicides, rodenticides, nematicides) ; biological (natural enemies, e.g. ladybird beetles eat aphids) ; integrated pest management (IPM — combining methods) ; quarantine
+LIST: Crop diseases: fungal (black pod of cocoa, rice blast, maize rust) ; viral (cassava mosaic, maize streak, groundnut rosette) ; bacterial (bacterial wilt of tomato, bacterial blight of cassava) ; Symptoms: wilting, leaf spots, rot, mosaic patterns, stunting
+TEXT: Weeds compete with crops for light, water, nutrients and space; harbour pests; reduce quality; and make harvesting difficult. Examples: spear grass (Imperata cylindrica), Striga (witchweed — a parasitic weed of cereals), water hyacinth, Siam weed (Chromolaena odorata). Control: hand weeding, hoeing, mulching, herbicides (pre-emergence, post-emergence, selective, non-selective), crop rotation.
+TIP: Systemic insecticides move inside the plant, so they kill SUCKING pests; contact insecticides kill pests they touch.
+TRAP: Viral diseases cannot be cured by spraying; control the vector and use resistant varieties.
+CHECK: Aphids damage crops by: || sucking sap || chewing leaves | boring stems | eating roots only || Piercing-sucking insects.
+CHECK: Striga is a: || parasitic weed of cereals || fungal disease | soil insect | virus vector || It attaches to roots of maize and sorghum.
+CHECK: Using natural enemies to control pests is: || biological control || chemical control | cultural control | physical control || e.g. ladybirds against aphids.
+
+@ agr-11 | Forestry, fisheries and wildlife | Forestry; Fisheries; Wildlife | SS2
+= Forests, rivers and wild animals are renewable resources — but only if we harvest them wisely.
+KEY: Forestry is the management of forests for timber, fuelwood, food, medicine and environmental protection. Important timber trees: Iroko (Milicia excelsa), Obeche (Triplochiton scleroxylon), Mahogany (Khaya), Teak (Tectona grandis — exotic), Gmelina. Forest regulation: forest reserves, taxes and licences, controlled felling, afforestation and reforestation.
+PIC: A forest is a savings account: cut only the interest (mature trees) and replant, and it pays you forever; cut the capital and it is gone.
+LIST: Fisheries: capture fisheries (rivers, lakes, sea) and culture fisheries (fish ponds — aquaculture) ; Common cultured fish: tilapia, catfish (Clarias), carp ; Fishing gear: hook and line, cast net, gill net, trawl net, traps ; Pond management: liming, fertilising to grow plankton, feeding, controlling predators, water quality ; Fish preservation: smoking, drying, salting, freezing, canning
+TEXT: Agroforestry combines trees with crops and/or animals on the same land (e.g. alley cropping with Leucaena or Gliricidia). Wildlife conservation: game reserves and national parks (Yankari, Kainji Lake, Cross River, Old Oyo, Gashaka-Gumti); laws against poaching.
+TIP: Afforestation = planting where there was no forest; reforestation = replanting where forest was cut.
+TRAP: Teak and Gmelina are EXOTIC (introduced) species; Iroko and Obeche are indigenous.
+CHECK: Fish farming in ponds is called: || aquaculture || capture fishery | apiculture | sericulture || Culture fishery.
+CHECK: Replanting trees in a place where forest has been cut is: || reforestation || afforestation | deforestation | agroforestry || Re = again.
+CHECK: Which of these is a national park in Nigeria? || Yankari || Ikeja | Kano Zoo | Onitsha || In Bauchi State.
+
+@ agr-12 | Agricultural economics, marketing and extension | Agricultural economics; Marketing; Extension | SS3
+= Farming is a business. Farmers must plan, keep records, find finance, sell at good prices and learn new methods.
+KEY: Farm records: inventory (assets), farm diary, production records, sales and purchase records, labour records, cash book, profit and loss account. Profit = total revenue − total cost. Depreciation reduces the value of farm machines each year.
+PIC: Farm records are the farmer's mirror: without them he cannot see whether the farm is growing or dying.
+LIST: Sources of farm credit: personal savings ; friends and relatives ; cooperative societies ; commercial banks ; Bank of Agriculture ; money lenders ; government schemes (ACGSF) ; Problems: lack of collateral, high interest, delays, illiteracy
+TEXT: Agricultural marketing moves produce from the farm to the consumer: assembling, grading, processing, storage, transportation, packaging, advertising, financing, risk bearing. Problems: perishability, poor roads, poor storage, middlemen, price fluctuations, seasonality. Marketing channels: farmer → consumer; farmer → retailer → consumer; farmer → wholesaler → retailer → consumer.
+TEXT: Agricultural extension teaches farmers improved practices. Methods: individual (farm and home visits), group (demonstrations, field days, farmer field schools), mass (radio, TV, posters, mobile phones). Problems: few extension agents, poor funding, illiteracy, poor transport.
+EX: Worked example: profit || A farmer spent ₦150,000 on a maize farm and sold the harvest for ₦240,000.\nProfit = ₦240,000 − ₦150,000 = ₦90,000.
+TIP: Gross margin = total revenue − variable costs (fixed costs are not subtracted).
+TRAP: Labour of the farmer and family has an opportunity cost even if no money is paid.
+CHECK: The record of all assets on a farm is the: || inventory || cash book | farm diary | sales record || A stock list.
+CHECK: Teaching farmers improved methods of farming is: || agricultural extension || agricultural marketing | farm management | agricultural finance || Extension services.
+CHECK: Which method of extension reaches the most farmers at once? || radio and television || farm visit | home visit | office call || Mass media.
+
+@ agr-13 | Irrigation, drainage and soil conservation | Irrigation; Soil conservation; Soil erosion | SS2
+= Too little water and crops wilt; too much and roots drown; running water carries away the topsoil. Water management protects the farm.
+KEY: Irrigation: artificial application of water to crops. Methods: surface (flood, furrow, basin), sprinkler (overhead spray), drip/trickle (water drops at the root zone — most efficient), sub-surface. Drainage: removal of excess water from waterlogged soils using open ditches, tile drains or mole drains.
+PIC: Drip irrigation is like feeding a baby with a spoon — exactly at the mouth, no waste — while flood irrigation is like pouring the whole pot over the table.
+LIST: Types of erosion: splash (raindrops) ; sheet (thin layer removed evenly) ; rill (small channels) ; gully (deep, large channels — common in the south-east) ; wind erosion (north) ; Causes: deforestation, overgrazing, bush burning, cultivation on slopes, heavy rainfall ; Control: cover cropping, contour ploughing, terracing, strip cropping, mulching, afforestation, windbreaks/shelter belts, avoiding bush burning
+TEXT: Effects of erosion: loss of fertile topsoil, gullies destroy farmland, roads and houses, silting of rivers and dams, reduced yields.
+TIP: Contour ploughing: plough ACROSS the slope, never up and down it.
+TRAP: Gully erosion is the most destructive and the hardest to control.
+CHECK: The irrigation method that supplies water directly to the root zone in drops is: || drip irrigation || flood irrigation | sprinkler irrigation | furrow irrigation || Most water-efficient.
+CHECK: Ploughing across the slope of a hill to reduce erosion is: || contour ploughing || terracing | ridging | harrowing || It slows runoff.
+CHECK: Large deep channels cut by runoff water are: || gully erosion || sheet erosion | splash erosion | rill erosion || Common in Anambra and Imo.
