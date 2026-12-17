@@ -55581,6 +55581,5807 @@
      "difficulty": "hard"
     }
    ]
+  },
+  {
+   "id": "animalhusbandry",
+   "name": "Animal Husbandry",
+   "questions": [
+    {
+     "id": "ah-001",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Animal husbandry is the",
+     "options": {
+      "A": "breeding, feeding and care of farm animals",
+      "B": "study of wild animals only",
+      "C": "processing of crops",
+      "D": "growing of crops only"
+     },
+     "answer": "A",
+     "explanation": "Livestock management.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-002",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Animals that chew the cud are called",
+     "options": {
+      "A": "monogastrics",
+      "B": "ruminants",
+      "C": "poultry",
+      "D": "rodents"
+     },
+     "answer": "B",
+     "explanation": "Four-compartment stomach.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-003",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Which of these is a monogastric animal?",
+     "options": {
+      "A": "sheep",
+      "B": "cow",
+      "C": "goat",
+      "D": "rabbit"
+     },
+     "answer": "D",
+     "explanation": "Simple stomach.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-004",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Which of these animals is kept mainly for eggs?",
+     "options": {
+      "A": "barrow",
+      "B": "steer",
+      "C": "broiler",
+      "D": "layer"
+     },
+     "answer": "D",
+     "explanation": "Laying hen.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-005",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Animals used for work such as ploughing are kept for",
+     "options": {
+      "A": "wool",
+      "B": "draught power",
+      "C": "eggs",
+      "D": "meat only"
+     },
+     "answer": "B",
+     "explanation": "Work animals.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-006",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Micro-livestock includes",
+     "options": {
+      "A": "sheep and goats",
+      "B": "grasscutters, rabbits and snails",
+      "C": "cattle and camels",
+      "D": "horses and donkeys"
+     },
+     "answer": "B",
+     "explanation": "Small animals.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-007",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "The system in which animals roam freely to find their own feed is",
+     "options": {
+      "A": "the intensive system",
+      "B": "the extensive system",
+      "C": "zero grazing",
+      "D": "the battery cage system"
+     },
+     "answer": "B",
+     "explanation": "Low input.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-008",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "In the semi-intensive system, animals are",
+     "options": {
+      "A": "housed at night and allowed to graze by day",
+      "B": "kept only in feedlots",
+      "C": "always caged",
+      "D": "never housed"
+     },
+     "answer": "A",
+     "explanation": "Mixed system.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-009",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "An advantage of the intensive system is",
+     "options": {
+      "A": "no feed cost",
+      "B": "less labour skill",
+      "C": "low capital cost",
+      "D": "higher productivity per animal"
+     },
+     "answer": "D",
+     "explanation": "Controlled conditions.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-010",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "A disadvantage of the extensive system is",
+     "options": {
+      "A": "animals are exposed to theft, diseases and predators",
+      "B": "high labour cost",
+      "C": "high cost of housing",
+      "D": "high feed cost"
+     },
+     "answer": "A",
+     "explanation": "Little protection.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-011",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "The movement of Fulani herdsmen with their cattle in search of pasture is",
+     "options": {
+      "A": "feedlot system",
+      "B": "nomadic herding",
+      "C": "ranching",
+      "D": "zero grazing"
+     },
+     "answer": "B",
+     "explanation": "Pastoral nomadism.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-012",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Ranching is a system in which cattle are",
+     "options": {
+      "A": "kept on a large fenced area of pasture",
+      "B": "kept in cages",
+      "C": "moved from place to place",
+      "D": "fed only in stalls"
+     },
+     "answer": "A",
+     "explanation": "Commercial grazing.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-013",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "A major problem of livestock production in Nigeria is",
+     "options": {
+      "A": "excess pasture all year",
+      "B": "high cost of feed",
+      "C": "too many veterinarians",
+      "D": "overproduction of meat"
+     },
+     "answer": "B",
+     "explanation": "Feed is the main cost.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-014",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Feed cost usually accounts for about what proportion of total cost in intensive poultry production?",
+     "options": {
+      "A": "20%",
+      "B": "95%",
+      "C": "5–10%",
+      "D": "60–70%"
+     },
+     "answer": "D",
+     "explanation": "The largest cost.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-015",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "The White Fulani is a breed of",
+     "options": {
+      "A": "sheep",
+      "B": "pig",
+      "C": "goat",
+      "D": "cattle"
+     },
+     "answer": "D",
+     "explanation": "Also called Bunaji.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-016",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "Which cattle breed is resistant to trypanosomiasis?",
+     "options": {
+      "A": "Red Bororo",
+      "B": "White Fulani",
+      "C": "Friesian",
+      "D": "Muturu"
+     },
+     "answer": "D",
+     "explanation": "Trypanotolerant.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-017",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "The Jersey is an exotic breed of",
+     "options": {
+      "A": "goat",
+      "B": "dairy cattle",
+      "C": "pig",
+      "D": "beef cattle"
+     },
+     "answer": "B",
+     "explanation": "Rich, creamy milk.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-018",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "Aberdeen Angus and Hereford are",
+     "options": {
+      "A": "beef breeds of cattle",
+      "B": "dairy breeds",
+      "C": "breeds of sheep",
+      "D": "breeds of pigs"
+     },
+     "answer": "A",
+     "explanation": "Meat.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-019",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "The Red Sokoto goat is famous for its",
+     "options": {
+      "A": "milk",
+      "B": "high-quality skin",
+      "C": "meat only",
+      "D": "wool"
+     },
+     "answer": "B",
+     "explanation": "Morocco leather.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-020",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "Yankasa, Uda and Balami are breeds of",
+     "options": {
+      "A": "cattle",
+      "B": "pigs",
+      "C": "goats",
+      "D": "sheep"
+     },
+     "answer": "D",
+     "explanation": "Northern sheep.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-021",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "The West African Dwarf breed occurs in",
+     "options": {
+      "A": "pigs",
+      "B": "goats and sheep",
+      "C": "poultry",
+      "D": "cattle only"
+     },
+     "answer": "B",
+     "explanation": "Humid south.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-022",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "Duroc and Hampshire are breeds of",
+     "options": {
+      "A": "cattle",
+      "B": "sheep",
+      "C": "pigs",
+      "D": "rabbits"
+     },
+     "answer": "C",
+     "explanation": "Exotic pigs.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-023",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "Isa Brown and Harco are strains of",
+     "options": {
+      "A": "layers",
+      "B": "ducks",
+      "C": "turkeys",
+      "D": "broilers"
+     },
+     "answer": "A",
+     "explanation": "Egg layers.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-024",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "Arbor Acres and Ross are strains of",
+     "options": {
+      "A": "broilers",
+      "B": "turkeys",
+      "C": "guinea fowls",
+      "D": "layers"
+     },
+     "answer": "A",
+     "explanation": "Meat birds.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-025",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "Rhode Island Red is a",
+     "options": {
+      "A": "dual-purpose breed of chicken",
+      "B": "beef cattle",
+      "C": "pure layer strain only",
+      "D": "breed of duck"
+     },
+     "answer": "A",
+     "explanation": "Meat and eggs.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-026",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "New Zealand White and Californian are breeds of",
+     "options": {
+      "A": "pigs",
+      "B": "chickens",
+      "C": "goats",
+      "D": "rabbits"
+     },
+     "answer": "D",
+     "explanation": "Meat rabbits.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-027",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "A characteristic of local breeds of livestock is",
+     "options": {
+      "A": "very high milk yield",
+      "B": "very fast growth",
+      "C": "need for expensive feed",
+      "D": "tolerance to heat and local diseases"
+     },
+     "answer": "D",
+     "explanation": "Hardy.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-028",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeds",
+     "q": "An exotic breed is",
+     "options": {
+      "A": "always a crossbreed",
+      "B": "one brought in from another country",
+      "C": "a wild animal",
+      "D": "a native breed"
+     },
+     "answer": "B",
+     "explanation": "Imported.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-029",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A young cattle is a",
+     "options": {
+      "A": "calf",
+      "B": "piglet",
+      "C": "kid",
+      "D": "lamb"
+     },
+     "answer": "A",
+     "explanation": "Cattle young.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-030",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A mature male pig used for breeding is a",
+     "options": {
+      "A": "gilt",
+      "B": "boar",
+      "C": "sow",
+      "D": "barrow"
+     },
+     "answer": "B",
+     "explanation": "Breeding male.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-031",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A castrated male pig is a",
+     "options": {
+      "A": "gilt",
+      "B": "sow",
+      "C": "barrow",
+      "D": "boar"
+     },
+     "answer": "C",
+     "explanation": "Castrated.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-032",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A young female cow that has not calved is a",
+     "options": {
+      "A": "bull",
+      "B": "steer",
+      "C": "cow",
+      "D": "heifer"
+     },
+     "answer": "D",
+     "explanation": "Not yet calved.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-033",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A mature female sheep is a",
+     "options": {
+      "A": "nanny",
+      "B": "ewe",
+      "C": "sow",
+      "D": "doe"
+     },
+     "answer": "B",
+     "explanation": "Ram is the male.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-034",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A male goat is a",
+     "options": {
+      "A": "cock",
+      "B": "ram",
+      "C": "boar",
+      "D": "buck (billy)"
+     },
+     "answer": "D",
+     "explanation": "Doe is the female.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-035",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A young female chicken under one year is a",
+     "options": {
+      "A": "pullet",
+      "B": "hen",
+      "C": "capon",
+      "D": "cockerel"
+     },
+     "answer": "A",
+     "explanation": "Cockerel is young male.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-036",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A castrated male chicken is a",
+     "options": {
+      "A": "cockerel",
+      "B": "pullet",
+      "C": "drake",
+      "D": "capon"
+     },
+     "answer": "D",
+     "explanation": "Fattens well.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-037",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A male duck is a",
+     "options": {
+      "A": "tom",
+      "B": "gander",
+      "C": "drake",
+      "D": "cock"
+     },
+     "answer": "C",
+     "explanation": "Gander is male goose.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-038",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A castrated male sheep is a",
+     "options": {
+      "A": "wether",
+      "B": "hogget",
+      "C": "ewe",
+      "D": "ram"
+     },
+     "answer": "A",
+     "explanation": "Castrated ram.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-039",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "The act of giving birth in rabbits is",
+     "options": {
+      "A": "lambing",
+      "B": "farrowing",
+      "C": "kindling",
+      "D": "kidding"
+     },
+     "answer": "C",
+     "explanation": "Young are kits.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-040",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A group of cattle is called a",
+     "options": {
+      "A": "drove only",
+      "B": "flock",
+      "C": "litter",
+      "D": "herd"
+     },
+     "answer": "D",
+     "explanation": "Sheep form a flock.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-041",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "All the piglets born to a sow at one time are a",
+     "options": {
+      "A": "clutch",
+      "B": "flock",
+      "C": "herd",
+      "D": "litter"
+     },
+     "answer": "D",
+     "explanation": "Litter size.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-042",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "The largest compartment of the ruminant stomach is the",
+     "options": {
+      "A": "omasum",
+      "B": "reticulum",
+      "C": "rumen",
+      "D": "abomasum"
+     },
+     "answer": "C",
+     "explanation": "Fermentation vat.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-043",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "The compartment of the ruminant stomach with a honeycomb lining is the",
+     "options": {
+      "A": "omasum",
+      "B": "rumen",
+      "C": "reticulum",
+      "D": "abomasum"
+     },
+     "answer": "C",
+     "explanation": "Traps foreign bodies.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-044",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "The compartment with many leaf-like folds that absorbs water is the",
+     "options": {
+      "A": "omasum",
+      "B": "reticulum",
+      "C": "rumen",
+      "D": "abomasum"
+     },
+     "answer": "A",
+     "explanation": "Manyplies.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-045",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "The ruminant stomach compartment similar to the stomach of monogastrics is the",
+     "options": {
+      "A": "abomasum",
+      "B": "reticulum",
+      "C": "rumen",
+      "D": "omasum"
+     },
+     "answer": "A",
+     "explanation": "True stomach.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-046",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "Cellulose digestion in the rumen produces mainly",
+     "options": {
+      "A": "glucose only",
+      "B": "volatile fatty acids",
+      "C": "amino acids only",
+      "D": "vitamins A and D"
+     },
+     "answer": "B",
+     "explanation": "Acetic, propionic, butyric acids.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-047",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "In young calves, milk bypasses the rumen through the",
+     "options": {
+      "A": "oesophageal groove",
+      "B": "gizzard",
+      "C": "caecum",
+      "D": "crop"
+     },
+     "answer": "A",
+     "explanation": "Goes to the abomasum.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-048",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "Hardware disease in cattle results from swallowed metal lodging in the",
+     "options": {
+      "A": "reticulum",
+      "B": "caecum",
+      "C": "abomasum",
+      "D": "omasum"
+     },
+     "answer": "A",
+     "explanation": "Wire, nails.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-049",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "Bloat in ruminants is the",
+     "options": {
+      "A": "loss of hair",
+      "B": "accumulation of gas in the rumen",
+      "C": "swelling of the hoof",
+      "D": "inflammation of the udder"
+     },
+     "answer": "B",
+     "explanation": "Swollen left flank.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-050",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "In poultry, food is stored and softened in the",
+     "options": {
+      "A": "cloaca",
+      "B": "caeca",
+      "C": "gizzard",
+      "D": "crop"
+     },
+     "answer": "D",
+     "explanation": "Before the stomach.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-051",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "The glandular stomach of the fowl is the",
+     "options": {
+      "A": "proventriculus",
+      "B": "crop",
+      "C": "caecum",
+      "D": "gizzard"
+     },
+     "answer": "A",
+     "explanation": "Secretes enzymes.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-052",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "Grit is given to poultry to help the",
+     "options": {
+      "A": "intestine absorb water",
+      "B": "caeca ferment food",
+      "C": "crop store food",
+      "D": "gizzard grind food"
+     },
+     "answer": "D",
+     "explanation": "Birds have no teeth.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-053",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "The common opening for faeces, urine and eggs in birds is the",
+     "options": {
+      "A": "caecum",
+      "B": "cloaca",
+      "C": "oviduct",
+      "D": "crop"
+     },
+     "answer": "B",
+     "explanation": "Opens at the vent.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-054",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "Rabbits re-eat their soft night faeces, a practice called",
+     "options": {
+      "A": "rumination",
+      "B": "pica",
+      "C": "regurgitation",
+      "D": "coprophagy (caecotrophy)"
+     },
+     "answer": "D",
+     "explanation": "Recovers vitamins and protein.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-055",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Digestion",
+     "q": "In rabbits and horses, cellulose is digested mainly in the",
+     "options": {
+      "A": "gizzard",
+      "B": "rumen",
+      "C": "crop",
+      "D": "caecum"
+     },
+     "answer": "D",
+     "explanation": "Hindgut fermenters.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-056",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Physiology",
+     "q": "The normal body temperature of cattle is about",
+     "options": {
+      "A": "35 °C",
+      "B": "30 °C",
+      "C": "41.5 °C",
+      "D": "38.5 °C"
+     },
+     "answer": "D",
+     "explanation": "Check with a rectal thermometer.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-057",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Physiology",
+     "q": "The normal body temperature of a chicken is about",
+     "options": {
+      "A": "35 °C",
+      "B": "37 °C",
+      "C": "45 °C",
+      "D": "41 °C"
+     },
+     "answer": "D",
+     "explanation": "Birds are warmer.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-058",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Physiology",
+     "q": "The hormone that stimulates milk let-down is",
+     "options": {
+      "A": "testosterone",
+      "B": "insulin",
+      "C": "adrenaline",
+      "D": "oxytocin"
+     },
+     "answer": "D",
+     "explanation": "Released when the udder is stimulated.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-059",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Physiology",
+     "q": "The hormone that maintains pregnancy is",
+     "options": {
+      "A": "oxytocin",
+      "B": "progesterone",
+      "C": "testosterone",
+      "D": "oestrogen"
+     },
+     "answer": "B",
+     "explanation": "From the corpus luteum.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-060",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The male reproductive organ that produces sperm is the",
+     "options": {
+      "A": "ovary",
+      "B": "oviduct",
+      "C": "testis",
+      "D": "uterus"
+     },
+     "answer": "C",
+     "explanation": "Inside the scrotum.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-061",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "In the hen, the egg receives its shell in the",
+     "options": {
+      "A": "uterus (shell gland)",
+      "B": "isthmus",
+      "C": "infundibulum",
+      "D": "magnum"
+     },
+     "answer": "A",
+     "explanation": "About 20 hours.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-062",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "In the hen's oviduct, fertilisation takes place in the",
+     "options": {
+      "A": "isthmus",
+      "B": "magnum",
+      "C": "uterus",
+      "D": "infundibulum"
+     },
+     "answer": "D",
+     "explanation": "First part.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-063",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The albumen (egg white) is added in the",
+     "options": {
+      "A": "magnum",
+      "B": "vagina",
+      "C": "infundibulum",
+      "D": "uterus"
+     },
+     "answer": "A",
+     "explanation": "Longest part.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-064",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The shell membranes of an egg are added in the",
+     "options": {
+      "A": "magnum",
+      "B": "infundibulum",
+      "C": "isthmus",
+      "D": "cloaca"
+     },
+     "answer": "C",
+     "explanation": "Before the shell gland.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-065",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The period during which a female accepts the male is",
+     "options": {
+      "A": "heat (oestrus)",
+      "B": "parturition",
+      "C": "lactation",
+      "D": "gestation"
+     },
+     "answer": "A",
+     "explanation": "Short period.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-066",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The oestrous cycle of a cow lasts about",
+     "options": {
+      "A": "35 days",
+      "B": "7 days",
+      "C": "21 days",
+      "D": "17 days"
+     },
+     "answer": "C",
+     "explanation": "Heat every 3 weeks.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-067",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The oestrous cycle of a ewe lasts about",
+     "options": {
+      "A": "10 days",
+      "B": "21 days",
+      "C": "17 days",
+      "D": "28 days"
+     },
+     "answer": "C",
+     "explanation": "Shorter than cattle.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-068",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "A sign of heat in a cow is",
+     "options": {
+      "A": "mounting other cows",
+      "B": "refusing to stand",
+      "C": "increased appetite",
+      "D": "dry vulva"
+     },
+     "answer": "A",
+     "explanation": "Behavioural sign.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-069",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The gestation period of a sow is about",
+     "options": {
+      "A": "114 days",
+      "B": "283 days",
+      "C": "31 days",
+      "D": "150 days"
+     },
+     "answer": "A",
+     "explanation": "3 months, 3 weeks, 3 days.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-070",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The gestation period of a goat is about",
+     "options": {
+      "A": "60 days",
+      "B": "150 days",
+      "C": "114 days",
+      "D": "283 days"
+     },
+     "answer": "B",
+     "explanation": "About 5 months.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-071",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The gestation period of a rabbit is about",
+     "options": {
+      "A": "21 days",
+      "B": "114 days",
+      "C": "31 days",
+      "D": "63 days"
+     },
+     "answer": "C",
+     "explanation": "About a month.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-072",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "A cow served on 10 January with a gestation of 283 days will calve in",
+     "options": {
+      "A": "July",
+      "B": "October",
+      "C": "December",
+      "D": "March"
+     },
+     "answer": "B",
+     "explanation": "About 9.3 months later.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-073",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "Rabbits are described as induced ovulators because",
+     "options": {
+      "A": "mating triggers the release of eggs",
+      "B": "they never ovulate",
+      "C": "they ovulate only in the dry season",
+      "D": "they ovulate every 21 days"
+     },
+     "answer": "A",
+     "explanation": "No regular cycle.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-074",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The process of giving birth is",
+     "options": {
+      "A": "gestation",
+      "B": "ovulation",
+      "C": "parturition",
+      "D": "lactation"
+     },
+     "answer": "C",
+     "explanation": "Delivery.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-075",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "A sign that a sow is about to farrow is",
+     "options": {
+      "A": "she eats more than usual",
+      "B": "she becomes very calm and stops moving",
+      "C": "her vulva shrinks",
+      "D": "milk can be squeezed from the teats"
+     },
+     "answer": "D",
+     "explanation": "Also nest-building.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-076",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The period of milk production after giving birth is",
+     "options": {
+      "A": "gestation",
+      "B": "dry period",
+      "C": "lactation",
+      "D": "oestrus"
+     },
+     "answer": "C",
+     "explanation": "Lactation length.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-077",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "A dairy cow is usually dried off about",
+     "options": {
+      "A": "immediately after calving",
+      "B": "2 months before calving",
+      "C": "6 months after calving only",
+      "D": "2 days before calving"
+     },
+     "answer": "B",
+     "explanation": "Rests the udder.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-078",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "The membrane that is expelled after birth is the",
+     "options": {
+      "A": "udder",
+      "B": "cervix",
+      "C": "placenta (afterbirth)",
+      "D": "umbilical cord only"
+     },
+     "answer": "C",
+     "explanation": "Must be removed and buried.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-079",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "Failure of a female to conceive after repeated mating is",
+     "options": {
+      "A": "abortion",
+      "B": "lactation",
+      "C": "dystocia",
+      "D": "infertility (sterility)"
+     },
+     "answer": "D",
+     "explanation": "Reproductive failure.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-080",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "Difficult birth in farm animals is called",
+     "options": {
+      "A": "abortion",
+      "B": "dystocia",
+      "C": "colostrum",
+      "D": "parturition"
+     },
+     "answer": "B",
+     "explanation": "Needs assistance.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-081",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Reproduction",
+     "q": "Brucellosis in cattle commonly causes",
+     "options": {
+      "A": "lameness only",
+      "B": "blindness",
+      "C": "abortion",
+      "D": "bloat"
+     },
+     "answer": "C",
+     "explanation": "Contagious abortion.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-082",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Feeds that are high in fibre are",
+     "options": {
+      "A": "concentrates",
+      "B": "premixes",
+      "C": "supplements",
+      "D": "roughages"
+     },
+     "answer": "D",
+     "explanation": "e.g. hay.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-083",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Which of these is an energy feed?",
+     "options": {
+      "A": "fish meal",
+      "B": "bone meal",
+      "C": "blood meal",
+      "D": "maize"
+     },
+     "answer": "D",
+     "explanation": "Rich in starch.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-084",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Which of these is a protein feed of animal origin?",
+     "options": {
+      "A": "wheat offal",
+      "B": "fish meal",
+      "C": "cassava peel",
+      "D": "maize"
+     },
+     "answer": "B",
+     "explanation": "High-quality protein.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-085",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Bone meal and oyster shell are given to animals mainly as sources of",
+     "options": {
+      "A": "calcium and phosphorus",
+      "B": "protein",
+      "C": "energy",
+      "D": "vitamin C"
+     },
+     "answer": "A",
+     "explanation": "Minerals.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-086",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Layers need extra calcium in their feed for",
+     "options": {
+      "A": "flight",
+      "B": "feather growth",
+      "C": "strong eggshells",
+      "D": "beak growth"
+     },
+     "answer": "C",
+     "explanation": "Shell is calcium carbonate.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-087",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "A ration that supplies all the nutrients an animal needs in the right proportions is",
+     "options": {
+      "A": "a roughage",
+      "B": "a supplement only",
+      "C": "a maintenance ration only",
+      "D": "a balanced ration"
+     },
+     "answer": "D",
+     "explanation": "Complete feed.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-088",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "A ration given to an animal for growth, milk or egg production is a",
+     "options": {
+      "A": "creep ration only",
+      "B": "maintenance ration",
+      "C": "starvation ration",
+      "D": "production ration"
+     },
+     "answer": "D",
+     "explanation": "Above maintenance.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-089",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Feed given to piglets in an area the sow cannot reach is",
+     "options": {
+      "A": "silage",
+      "B": "layer mash",
+      "C": "finisher",
+      "D": "creep feed"
+     },
+     "answer": "D",
+     "explanation": "Before weaning.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-090",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Feed additives that prevent coccidiosis are",
+     "options": {
+      "A": "herbicides",
+      "B": "acaricides",
+      "C": "coccidiostats",
+      "D": "anthelmintics"
+     },
+     "answer": "C",
+     "explanation": "Added to poultry feed.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-091",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Urea can be fed to ruminants because rumen microbes",
+     "options": {
+      "A": "digest urea into fat",
+      "B": "store urea",
+      "C": "convert non-protein nitrogen into protein",
+      "D": "excrete it unchanged"
+     },
+     "answer": "C",
+     "explanation": "Microbial protein.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-092",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Rickets in young animals is caused by deficiency of",
+     "options": {
+      "A": "vitamin D, calcium or phosphorus",
+      "B": "iodine",
+      "C": "iron",
+      "D": "vitamin C"
+     },
+     "answer": "A",
+     "explanation": "Weak bones.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-093",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Milk fever in dairy cows is caused by a low level of blood",
+     "options": {
+      "A": "glucose",
+      "B": "calcium",
+      "C": "iron",
+      "D": "sodium"
+     },
+     "answer": "B",
+     "explanation": "Hypocalcaemia after calving.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-094",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Grass tetany is caused by a deficiency of",
+     "options": {
+      "A": "magnesium",
+      "B": "calcium",
+      "C": "zinc",
+      "D": "copper"
+     },
+     "answer": "A",
+     "explanation": "Lush spring grass.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-095",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Goitre in animals is caused by a deficiency of",
+     "options": {
+      "A": "iron",
+      "B": "calcium",
+      "C": "cobalt",
+      "D": "iodine"
+     },
+     "answer": "D",
+     "explanation": "Thyroid enlargement.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-096",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Curled toe paralysis in chicks is caused by deficiency of",
+     "options": {
+      "A": "vitamin C",
+      "B": "vitamin K",
+      "C": "riboflavin (vitamin B₂)",
+      "D": "vitamin A"
+     },
+     "answer": "C",
+     "explanation": "Toes curl inward.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-097",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Night blindness in animals is due to a lack of",
+     "options": {
+      "A": "vitamin D",
+      "B": "vitamin E",
+      "C": "vitamin A",
+      "D": "vitamin K"
+     },
+     "answer": "C",
+     "explanation": "Retinol.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-098",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Using Pearson's square, maize (9% CP) and soybean meal (45% CP) for a 18% CP ration are mixed in the ratio",
+     "options": {
+      "A": "1 : 1",
+      "B": "9 : 27",
+      "C": "27 : 9 (3 : 1)",
+      "D": "18 : 9"
+     },
+     "answer": "C",
+     "explanation": "45 − 18 = 27; 18 − 9 = 9.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-099",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Wheat offal and cassava peels are examples of",
+     "options": {
+      "A": "protein concentrates",
+      "B": "mineral supplements",
+      "C": "agro-industrial by-products used as feed",
+      "D": "vitamins"
+     },
+     "answer": "C",
+     "explanation": "Cheap feed sources.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-100",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Clean water is important to animals because it",
+     "options": {
+      "A": "replaces all feed",
+      "B": "supplies protein",
+      "C": "provides much energy",
+      "D": "helps digestion and regulates body temperature"
+     },
+     "answer": "D",
+     "explanation": "Essential nutrient.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-101",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Grass and legumes grown for livestock to graze are",
+     "options": {
+      "A": "pasture",
+      "B": "concentrate",
+      "C": "silage",
+      "D": "browse"
+     },
+     "answer": "A",
+     "explanation": "Grazing land.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-102",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Panicum maximum is commonly called",
+     "options": {
+      "A": "elephant grass",
+      "B": "gamba grass",
+      "C": "star grass",
+      "D": "guinea grass"
+     },
+     "answer": "D",
+     "explanation": "Pasture grass.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-103",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Pennisetum purpureum is commonly called",
+     "options": {
+      "A": "elephant grass",
+      "B": "spear grass",
+      "C": "carpet grass",
+      "D": "guinea grass"
+     },
+     "answer": "A",
+     "explanation": "Tall fodder grass.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-104",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "An example of a pasture legume is",
+     "options": {
+      "A": "Stylosanthes",
+      "B": "Andropogon",
+      "C": "Cynodon",
+      "D": "Brachiaria"
+     },
+     "answer": "A",
+     "explanation": "Stylo.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-105",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Leaves and twigs of trees and shrubs eaten by animals are",
+     "options": {
+      "A": "browse",
+      "B": "hay",
+      "C": "silage",
+      "D": "straw"
+     },
+     "answer": "A",
+     "explanation": "e.g. Gliricidia, Leucaena.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-106",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Leucaena leucocephala is a",
+     "options": {
+      "A": "browse legume tree",
+      "B": "weed",
+      "C": "pasture grass",
+      "D": "cereal"
+     },
+     "answer": "A",
+     "explanation": "Protein-rich.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-107",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "The number of animals per unit area of pasture is the",
+     "options": {
+      "A": "carrying capacity",
+      "B": "stocking rate",
+      "C": "herd size",
+      "D": "grazing pressure only"
+     },
+     "answer": "B",
+     "explanation": "Animals per hectare.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-108",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "The maximum number of animals a pasture can support without damage is its",
+     "options": {
+      "A": "herd size",
+      "B": "carrying capacity",
+      "C": "yield",
+      "D": "stocking rate"
+     },
+     "answer": "B",
+     "explanation": "Sustainable level.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-109",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Cutting forage and carrying it to housed animals is",
+     "options": {
+      "A": "rotational grazing",
+      "B": "strip grazing",
+      "C": "deferred grazing",
+      "D": "zero grazing (cut-and-carry)"
+     },
+     "answer": "D",
+     "explanation": "Animals do not graze.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-110",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Using an electric fence to allow animals to graze a narrow strip at a time is",
+     "options": {
+      "A": "strip grazing",
+      "B": "zero grazing",
+      "C": "overgrazing",
+      "D": "continuous grazing"
+     },
+     "answer": "A",
+     "explanation": "Intensive use.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-111",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Grass cut, dried and stored as livestock feed is",
+     "options": {
+      "A": "hay",
+      "B": "silage",
+      "C": "browse",
+      "D": "straw"
+     },
+     "answer": "A",
+     "explanation": "Dry season feed.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-112",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Molasses is added to silage to",
+     "options": {
+      "A": "provide sugar for fermentation",
+      "B": "reduce acidity",
+      "C": "dry the silage",
+      "D": "kill all bacteria"
+     },
+     "answer": "A",
+     "explanation": "Lactic acid bacteria.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-113",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Good silage has a pleasant smell and a pH of about",
+     "options": {
+      "A": "9.0",
+      "B": "4.0",
+      "C": "1.0",
+      "D": "7.0"
+     },
+     "answer": "B",
+     "explanation": "Acidic preservation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-114",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pasture",
+     "q": "Hay should be made from grass at",
+     "options": {
+      "A": "early flowering",
+      "B": "seedling stage",
+      "C": "seed shedding",
+      "D": "full dormancy"
+     },
+     "answer": "A",
+     "explanation": "Best nutrient content.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-115",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "A good livestock house in the tropics should be",
+     "options": {
+      "A": "sited in a valley",
+      "B": "well ventilated",
+      "C": "completely airtight",
+      "D": "built facing the sun directly"
+     },
+     "answer": "B",
+     "explanation": "Fresh air.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-116",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "In the tropics, poultry houses are usually oriented",
+     "options": {
+      "A": "in a circle",
+      "B": "north–south along their length",
+      "C": "randomly",
+      "D": "east–west along their length"
+     },
+     "answer": "D",
+     "explanation": "Reduces direct sunlight inside.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-117",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "Litter used on the floor of a deep litter house is usually",
+     "options": {
+      "A": "wood shavings or sawdust",
+      "B": "fresh grass",
+      "C": "sand",
+      "D": "concrete"
+     },
+     "answer": "A",
+     "explanation": "Absorbent.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-118",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "An advantage of the battery cage system is",
+     "options": {
+      "A": "easy collection of clean eggs",
+      "B": "birds exercise well",
+      "C": "birds can scratch freely",
+      "D": "low capital cost"
+     },
+     "answer": "A",
+     "explanation": "Intensive.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-119",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "A disadvantage of the deep litter system is",
+     "options": {
+      "A": "easy egg collection",
+      "B": "no labour needed",
+      "C": "higher risk of coccidiosis",
+      "D": "low feed wastage"
+     },
+     "answer": "C",
+     "explanation": "Contact with droppings.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-120",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "A rabbit hutch is raised off the ground to",
+     "options": {
+      "A": "encourage digging",
+      "B": "keep rabbits warm only",
+      "C": "protect rabbits from predators and dampness",
+      "D": "make feeding difficult"
+     },
+     "answer": "C",
+     "explanation": "Hygiene and safety.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-121",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "A footbath at the entrance of a farm house is used to",
+     "options": {
+      "A": "cool workers",
+      "B": "prevent the spread of diseases",
+      "C": "water animals",
+      "D": "wash eggs"
+     },
+     "answer": "B",
+     "explanation": "Disinfectant.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-122",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equipment",
+     "q": "The equipment used for hatching eggs artificially is the",
+     "options": {
+      "A": "brooder",
+      "B": "incubator",
+      "C": "drinker",
+      "D": "feeder"
+     },
+     "answer": "B",
+     "explanation": "Controlled temperature and humidity.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-123",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equipment",
+     "q": "The burdizzo is used for",
+     "options": {
+      "A": "bloodless castration",
+      "B": "drenching",
+      "C": "dehorning",
+      "D": "ear notching"
+     },
+     "answer": "A",
+     "explanation": "Crushes the spermatic cord.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-124",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equipment",
+     "q": "The elastrator is used to apply",
+     "options": {
+      "A": "rubber rings for castration or docking",
+      "B": "ear tags",
+      "C": "dewormers",
+      "D": "vaccines"
+     },
+     "answer": "A",
+     "explanation": "Cuts off blood supply.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-125",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equipment",
+     "q": "A drenching gun is used to",
+     "options": {
+      "A": "give liquid medicine by mouth",
+      "B": "trim hooves",
+      "C": "tag ears",
+      "D": "inject vaccines"
+     },
+     "answer": "A",
+     "explanation": "Deworming.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-126",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equipment",
+     "q": "A hot iron is used on young calves for",
+     "options": {
+      "A": "milking",
+      "B": "branding only",
+      "C": "disbudding (dehorning)",
+      "D": "castration"
+     },
+     "answer": "C",
+     "explanation": "Destroys horn buds.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-127",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Equipment",
+     "q": "A lactometer is used to measure",
+     "options": {
+      "A": "temperature",
+      "B": "the density of milk",
+      "C": "the fat content of milk only",
+      "D": "egg weight"
+     },
+     "answer": "B",
+     "explanation": "Detects added water.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-128",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "The mating of closely related animals is",
+     "options": {
+      "A": "crossbreeding",
+      "B": "inbreeding",
+      "C": "upgrading",
+      "D": "outcrossing"
+     },
+     "answer": "B",
+     "explanation": "e.g. brother and sister.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-129",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "The mating of animals of different breeds is",
+     "options": {
+      "A": "close breeding",
+      "B": "crossbreeding",
+      "C": "inbreeding",
+      "D": "line breeding"
+     },
+     "answer": "B",
+     "explanation": "Produces crossbreds.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-130",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "A disadvantage of inbreeding is",
+     "options": {
+      "A": "faster growth",
+      "B": "hybrid vigour",
+      "C": "reduced vigour and fertility",
+      "D": "increased variation"
+     },
+     "answer": "C",
+     "explanation": "Inbreeding depression.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-131",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Mating unrelated animals of the same breed is",
+     "options": {
+      "A": "line breeding",
+      "B": "outcrossing",
+      "C": "crossbreeding",
+      "D": "inbreeding"
+     },
+     "answer": "B",
+     "explanation": "Same breed, no relationship.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-132",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Line breeding is a form of",
+     "options": {
+      "A": "mild inbreeding to keep the traits of an outstanding ancestor",
+      "B": "random mating",
+      "C": "upgrading",
+      "D": "crossbreeding"
+     },
+     "answer": "A",
+     "explanation": "Close to one ancestor.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-133",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Mating local females with exotic males over several generations is",
+     "options": {
+      "A": "upgrading",
+      "B": "outcrossing",
+      "C": "inbreeding",
+      "D": "line breeding"
+     },
+     "answer": "A",
+     "explanation": "Grading up.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-134",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Removing unproductive animals from the herd is",
+     "options": {
+      "A": "docking",
+      "B": "castration",
+      "C": "culling",
+      "D": "weaning"
+     },
+     "answer": "C",
+     "explanation": "Improves the herd.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-135",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Selecting animals by their own appearance and performance is",
+     "options": {
+      "A": "pedigree selection",
+      "B": "sib testing",
+      "C": "progeny testing",
+      "D": "mass selection"
+     },
+     "answer": "D",
+     "explanation": "Individual selection.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-136",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Selecting animals based on records of their ancestors is",
+     "options": {
+      "A": "mass selection",
+      "B": "progeny testing",
+      "C": "pedigree selection",
+      "D": "culling"
+     },
+     "answer": "C",
+     "explanation": "Family history.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-137",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "A major advantage of artificial insemination is that",
+     "options": {
+      "A": "heat detection is unnecessary",
+      "B": "one superior male can serve many females",
+      "C": "it requires no skill",
+      "D": "it is always cheaper than natural mating in small farms"
+     },
+     "answer": "B",
+     "explanation": "Spreads good genes.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-138",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "A disadvantage of artificial insemination is",
+     "options": {
+      "A": "it needs many males",
+      "B": "it spreads venereal diseases",
+      "C": "it requires skilled personnel and equipment",
+      "D": "it reduces the number of offspring"
+     },
+     "answer": "C",
+     "explanation": "Technical.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-139",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Collecting semen from a bull is done with",
+     "options": {
+      "A": "an artificial vagina",
+      "B": "an elastrator",
+      "C": "a burdizzo",
+      "D": "a drench gun"
+     },
+     "answer": "A",
+     "explanation": "Semen collection.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-140",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "Transferring embryos from a superior female into recipient females is",
+     "options": {
+      "A": "cloning by grafting",
+      "B": "upgrading",
+      "C": "artificial insemination",
+      "D": "embryo transfer"
+     },
+     "answer": "D",
+     "explanation": "Multiplies superior females.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-141",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Breeding",
+     "q": "The ability of a characteristic to be passed from parents to offspring is",
+     "options": {
+      "A": "fertility",
+      "B": "prolificacy",
+      "C": "vigour",
+      "D": "heritability"
+     },
+     "answer": "D",
+     "explanation": "Genetic.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-142",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "A disease that spreads from one animal to another is",
+     "options": {
+      "A": "hereditary only",
+      "B": "contagious",
+      "C": "non-infectious",
+      "D": "nutritional"
+     },
+     "answer": "B",
+     "explanation": "Infectious.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-143",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "A sign of good health in a farm animal is",
+     "options": {
+      "A": "isolation from others",
+      "B": "rough coat",
+      "C": "alertness and good appetite",
+      "D": "discharge from eyes"
+     },
+     "answer": "C",
+     "explanation": "Healthy.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-144",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Isolating newly bought animals for some weeks before mixing them with others is",
+     "options": {
+      "A": "quarantine",
+      "B": "castration",
+      "C": "vaccination",
+      "D": "culling"
+     },
+     "answer": "A",
+     "explanation": "Prevents disease spread.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-145",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Giving animals vaccines makes them",
+     "options": {
+      "A": "immune to a disease",
+      "B": "cured of all diseases",
+      "C": "free of parasites",
+      "D": "grow faster"
+     },
+     "answer": "A",
+     "explanation": "Prevention.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-146",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Gumboro disease is also called",
+     "options": {
+      "A": "Marek's disease",
+      "B": "coccidiosis",
+      "C": "infectious bursal disease",
+      "D": "fowl typhoid"
+     },
+     "answer": "C",
+     "explanation": "Affects the bursa.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-147",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Marek's disease of poultry is caused by a",
+     "options": {
+      "A": "virus",
+      "B": "protozoan",
+      "C": "fungus",
+      "D": "bacterium"
+     },
+     "answer": "A",
+     "explanation": "Vaccinate at day 1.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-148",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Fowl pox is caused by a",
+     "options": {
+      "A": "bacterium",
+      "B": "virus",
+      "C": "fungus",
+      "D": "worm"
+     },
+     "answer": "B",
+     "explanation": "Scabs on comb and wattles.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-149",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Fowl typhoid is caused by",
+     "options": {
+      "A": "Salmonella gallinarum (a bacterium)",
+      "B": "a virus",
+      "C": "a protozoan",
+      "D": "a mite"
+     },
+     "answer": "A",
+     "explanation": "Bacterial disease.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-150",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Bloody droppings in young chicks are a sign of",
+     "options": {
+      "A": "fowl pox",
+      "B": "Marek's disease",
+      "C": "coccidiosis",
+      "D": "Newcastle disease"
+     },
+     "answer": "C",
+     "explanation": "Protozoan.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-151",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "African swine fever affects",
+     "options": {
+      "A": "pigs",
+      "B": "cattle",
+      "C": "poultry",
+      "D": "rabbits"
+     },
+     "answer": "A",
+     "explanation": "No vaccine available.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-152",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Foot-and-mouth disease is characterised by",
+     "options": {
+      "A": "bloody urine",
+      "B": "twisted neck",
+      "C": "soft-shelled eggs",
+      "D": "blisters in the mouth and on the feet"
+     },
+     "answer": "D",
+     "explanation": "Viral.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-153",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Anthrax is caused by",
+     "options": {
+      "A": "a protozoan",
+      "B": "a virus",
+      "C": "a fungus",
+      "D": "a bacterium"
+     },
+     "answer": "D",
+     "explanation": "Bacillus anthracis.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-154",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "The carcass of an animal that died of anthrax should be",
+     "options": {
+      "A": "fed to dogs",
+      "B": "burnt or buried deeply without opening",
+      "C": "opened for inspection",
+      "D": "sold at a discount"
+     },
+     "answer": "B",
+     "explanation": "Spores spread.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-155",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Peste des petits ruminants (PPR) affects mainly",
+     "options": {
+      "A": "poultry",
+      "B": "pigs",
+      "C": "goats and sheep",
+      "D": "cattle"
+     },
+     "answer": "C",
+     "explanation": "Goat plague.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-156",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Contagious bovine pleuropneumonia affects the",
+     "options": {
+      "A": "lungs of cattle",
+      "B": "feet of pigs",
+      "C": "udder of goats",
+      "D": "eyes of chickens"
+     },
+     "answer": "A",
+     "explanation": "CBPP.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-157",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Tuberculosis in cattle can spread to humans through",
+     "options": {
+      "A": "cooked meat",
+      "B": "raw milk",
+      "C": "wool",
+      "D": "eggs"
+     },
+     "answer": "B",
+     "explanation": "Pasteurise milk.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-158",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Redwater (babesiosis) in cattle is transmitted by",
+     "options": {
+      "A": "tsetse flies",
+      "B": "mosquitoes",
+      "C": "ticks",
+      "D": "snails"
+     },
+     "answer": "C",
+     "explanation": "Protozoan disease.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-159",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Trypanosomiasis in cattle is transmitted by",
+     "options": {
+      "A": "tsetse flies",
+      "B": "lice",
+      "C": "ticks",
+      "D": "mosquitoes"
+     },
+     "answer": "A",
+     "explanation": "Sleeping sickness.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-160",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Ringworm in animals is caused by a",
+     "options": {
+      "A": "virus",
+      "B": "worm",
+      "C": "fungus",
+      "D": "bacterium"
+     },
+     "answer": "C",
+     "explanation": "Circular hairless patches.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-161",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Diseases that can pass from animals to humans are",
+     "options": {
+      "A": "metabolic diseases",
+      "B": "hereditary diseases",
+      "C": "deficiency diseases",
+      "D": "zoonoses"
+     },
+     "answer": "D",
+     "explanation": "e.g. rabies, anthrax.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-162",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "An animal health worker who treats sick animals is a",
+     "options": {
+      "A": "forester",
+      "B": "veterinarian",
+      "C": "agronomist",
+      "D": "extension agent only"
+     },
+     "answer": "B",
+     "explanation": "Vet.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-163",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "A parasite that lives on the outside of the host is an",
+     "options": {
+      "A": "host",
+      "B": "vector only",
+      "C": "ectoparasite",
+      "D": "endoparasite"
+     },
+     "answer": "C",
+     "explanation": "e.g. tick.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-164",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "Lice and mites are examples of",
+     "options": {
+      "A": "bacteria",
+      "B": "endoparasites",
+      "C": "viruses",
+      "D": "ectoparasites"
+     },
+     "answer": "D",
+     "explanation": "External.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-165",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "The tapeworm lives in the host's",
+     "options": {
+      "A": "intestine",
+      "B": "hoof",
+      "C": "hair",
+      "D": "skin"
+     },
+     "answer": "A",
+     "explanation": "Endoparasite.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-166",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "Mange in animals is caused by",
+     "options": {
+      "A": "ticks",
+      "B": "bacteria",
+      "C": "mites",
+      "D": "worms"
+     },
+     "answer": "C",
+     "explanation": "Skin disease.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-167",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "The liver fluke is",
+     "options": {
+      "A": "Taenia solium",
+      "B": "Ascaris lumbricoides",
+      "C": "Eimeria tenella",
+      "D": "Fasciola hepatica"
+     },
+     "answer": "D",
+     "explanation": "Lives in bile ducts.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-168",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "Chemicals used to kill ticks and mites are",
+     "options": {
+      "A": "antibiotics",
+      "B": "coccidiostats",
+      "C": "acaricides",
+      "D": "anthelmintics"
+     },
+     "answer": "C",
+     "explanation": "Dipping or spraying.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-169",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "Chemicals used to kill internal worms are",
+     "options": {
+      "A": "anthelmintics",
+      "B": "insecticides",
+      "C": "fungicides",
+      "D": "acaricides"
+     },
+     "answer": "A",
+     "explanation": "Dewormers.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-170",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "Rotational grazing helps control endoparasites by",
+     "options": {
+      "A": "vaccinating animals",
+      "B": "feeding concentrates",
+      "C": "killing ticks directly",
+      "D": "breaking the life cycle of worms on pasture"
+     },
+     "answer": "D",
+     "explanation": "Larvae die before reinfection.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-171",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "Draining swampy pastures helps control the liver fluke by",
+     "options": {
+      "A": "killing tsetse flies",
+      "B": "destroying the habitat of its snail host",
+      "C": "removing ticks",
+      "D": "killing bacteria"
+     },
+     "answer": "B",
+     "explanation": "Intermediate host.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-172",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Parasites",
+     "q": "A major effect of heavy worm infestation is",
+     "options": {
+      "A": "better hide quality",
+      "B": "faster growth",
+      "C": "anaemia and weight loss",
+      "D": "more milk"
+     },
+     "answer": "C",
+     "explanation": "Parasites feed on the host.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-173",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Chickens raised mainly for meat are",
+     "options": {
+      "A": "capons only",
+      "B": "broilers",
+      "C": "pullets",
+      "D": "layers"
+     },
+     "answer": "B",
+     "explanation": "Fast-growing.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-174",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Chicken eggs hatch after about",
+     "options": {
+      "A": "28 days",
+      "B": "31 days",
+      "C": "14 days",
+      "D": "21 days"
+     },
+     "answer": "D",
+     "explanation": "Incubation period.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-175",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Duck and turkey eggs hatch after about",
+     "options": {
+      "A": "28 days",
+      "B": "21 days",
+      "C": "35 days",
+      "D": "18 days"
+     },
+     "answer": "A",
+     "explanation": "Longer incubation.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-176",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "The temperature for incubating chicken eggs is about",
+     "options": {
+      "A": "30 °C",
+      "B": "37.5 °C",
+      "C": "25 °C",
+      "D": "45 °C"
+     },
+     "answer": "B",
+     "explanation": "Close to the hen's body.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-177",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Eggs in an incubator are turned regularly to",
+     "options": {
+      "A": "cool the eggs",
+      "B": "clean the eggs",
+      "C": "increase humidity",
+      "D": "prevent the embryo sticking to the shell membrane"
+     },
+     "answer": "D",
+     "explanation": "Up to day 18.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-178",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Eggs are not turned during the last three days of incubation because",
+     "options": {
+      "A": "humidity is lowered",
+      "B": "the embryo is dead",
+      "C": "the chick is positioning to hatch",
+      "D": "the eggs are cold"
+     },
+     "answer": "C",
+     "explanation": "Hatching position.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-179",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Candling is used to",
+     "options": {
+      "A": "grade eggs by colour",
+      "B": "clean eggs",
+      "C": "hatch eggs",
+      "D": "detect fertile eggs and dead embryos"
+     },
+     "answer": "D",
+     "explanation": "Light through the shell.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-180",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Keeping day-old chicks warm in their first weeks is",
+     "options": {
+      "A": "culling",
+      "B": "candling",
+      "C": "brooding",
+      "D": "incubation"
+     },
+     "answer": "C",
+     "explanation": "Artificial heat.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-181",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Chicks moving away from the heat source and panting show that the brooder is",
+     "options": {
+      "A": "poorly lit",
+      "B": "too hot",
+      "C": "just right",
+      "D": "too cold"
+     },
+     "answer": "B",
+     "explanation": "Reduce heat.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-182",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Broilers usually reach market weight of about 2 kg in",
+     "options": {
+      "A": "1 year",
+      "B": "6 months",
+      "C": "6–8 weeks",
+      "D": "18–20 weeks"
+     },
+     "answer": "C",
+     "explanation": "Fast growth.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-183",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Layers usually begin to lay eggs at about",
+     "options": {
+      "A": "52 weeks",
+      "B": "18–20 weeks",
+      "C": "10 weeks",
+      "D": "6 weeks"
+     },
+     "answer": "B",
+     "explanation": "Point of lay.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-184",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "The feed given to laying hens is",
+     "options": {
+      "A": "chick mash",
+      "B": "layer's mash",
+      "C": "creep feed",
+      "D": "broiler finisher"
+     },
+     "answer": "B",
+     "explanation": "High calcium.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-185",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "450 eggs were collected in a day from 500 hens. The hen-day production is",
+     "options": {
+      "A": "50%",
+      "B": "45%",
+      "C": "110%",
+      "D": "90%"
+     },
+     "answer": "D",
+     "explanation": "450 ÷ 500 × 100.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-186",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "A good laying hen has",
+     "options": {
+      "A": "a bright red comb and a moist vent",
+      "B": "a pale shrunken comb",
+      "C": "a dry tight vent",
+      "D": "yellow beak and shanks always"
+     },
+     "answer": "A",
+     "explanation": "Active layer.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-187",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Cannibalism in poultry may be caused by",
+     "options": {
+      "A": "overcrowding and lack of protein",
+      "B": "adequate space",
+      "C": "low light",
+      "D": "balanced feed"
+     },
+     "answer": "A",
+     "explanation": "Stress and deficiencies.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-188",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Laying hens usually need about how many hours of light per day for good production?",
+     "options": {
+      "A": "2 hours",
+      "B": "24 hours",
+      "C": "6 hours",
+      "D": "16 hours"
+     },
+     "answer": "D",
+     "explanation": "Stimulates laying.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-189",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "The natural loss of old feathers and growth of new ones in poultry is",
+     "options": {
+      "A": "candling",
+      "B": "culling",
+      "C": "moulting",
+      "D": "brooding"
+     },
+     "answer": "C",
+     "explanation": "Laying stops.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-190",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "A hen that sits on eggs to hatch them is",
+     "options": {
+      "A": "moulting",
+      "B": "debeaked",
+      "C": "broody",
+      "D": "culled"
+     },
+     "answer": "C",
+     "explanation": "Natural incubation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-191",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "The Newcastle vaccine for day-old chicks is usually given by",
+     "options": {
+      "A": "injection into the leg only",
+      "B": "spraying on feed only",
+      "C": "the intraocular or oral route",
+      "D": "rubbing on the comb"
+     },
+     "answer": "C",
+     "explanation": "Eye drop.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-192",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Guinea fowls are valued mainly for",
+     "options": {
+      "A": "meat and eggs and hardiness",
+      "B": "milk",
+      "C": "wool",
+      "D": "draught power"
+     },
+     "answer": "A",
+     "explanation": "Local poultry.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-193",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "Dairy cows should be milked",
+     "options": {
+      "A": "at regular times, usually twice a day",
+      "B": "only once a week",
+      "C": "only when calves are sick",
+      "D": "at any random time"
+     },
+     "answer": "A",
+     "explanation": "Routine.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-194",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "Before milking, the udder should be",
+     "options": {
+      "A": "left dirty",
+      "B": "washed and dried",
+      "C": "dipped in hot water",
+      "D": "greased with oil"
+     },
+     "answer": "B",
+     "explanation": "Hygiene.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-195",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "Stripping the first jets of milk helps to",
+     "options": {
+      "A": "increase fat",
+      "B": "cool the milk",
+      "C": "detect mastitis",
+      "D": "feed the calf"
+     },
+     "answer": "C",
+     "explanation": "Check for clots.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-196",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "A teat dip is used after milking to",
+     "options": {
+      "A": "increase milk yield",
+      "B": "dry off the cow",
+      "C": "cool the cow",
+      "D": "prevent mastitis"
+     },
+     "answer": "D",
+     "explanation": "Disinfectant.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-197",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "The first milk produced after calving is",
+     "options": {
+      "A": "colostrum",
+      "B": "cream",
+      "C": "whey",
+      "D": "skimmed milk"
+     },
+     "answer": "A",
+     "explanation": "Rich in antibodies.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-198",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "Colostrum is important to newborn animals because it contains",
+     "options": {
+      "A": "only water",
+      "B": "no protein",
+      "C": "antibodies",
+      "D": "fibre"
+     },
+     "answer": "C",
+     "explanation": "Passive immunity.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-199",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "Calves are usually weaned at about",
+     "options": {
+      "A": "2 years",
+      "B": "1 week",
+      "C": "2 weeks",
+      "D": "3–6 months"
+     },
+     "answer": "D",
+     "explanation": "From milk.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-200",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "A feedlot is used for",
+     "options": {
+      "A": "keeping layers",
+      "B": "fish production",
+      "C": "fattening cattle intensively for slaughter",
+      "D": "breeding sheep"
+     },
+     "answer": "C",
+     "explanation": "Concentrated feeding.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-201",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Cattle production",
+     "q": "Cattle are identified permanently by",
+     "options": {
+      "A": "deworming",
+      "B": "branding or ear tagging",
+      "C": "washing",
+      "D": "spraying"
+     },
+     "answer": "B",
+     "explanation": "Marks.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-202",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sheep and goats",
+     "q": "Goats feed mainly by",
+     "options": {
+      "A": "browsing on shrubs and leaves",
+      "B": "rooting in soil",
+      "C": "eating grain only",
+      "D": "grazing only on short grass"
+     },
+     "answer": "A",
+     "explanation": "Browsers.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-203",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sheep and goats",
+     "q": "Sheep are mainly",
+     "options": {
+      "A": "carnivores",
+      "B": "grazers",
+      "C": "browsers only",
+      "D": "rooters"
+     },
+     "answer": "B",
+     "explanation": "Graze close to the ground.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-204",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sheep and goats",
+     "q": "Cutting off the tails of lambs is",
+     "options": {
+      "A": "docking",
+      "B": "castration",
+      "C": "crutching",
+      "D": "dehorning"
+     },
+     "answer": "A",
+     "explanation": "Cleanliness.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-205",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sheep and goats",
+     "q": "Shearing is the removal of",
+     "options": {
+      "A": "wool from sheep",
+      "B": "teeth from piglets",
+      "C": "feathers from poultry",
+      "D": "horns from cattle"
+     },
+     "answer": "A",
+     "explanation": "Wool harvest.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-206",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sheep and goats",
+     "q": "The age of sheep and goats can be estimated from their",
+     "options": {
+      "A": "hair colour",
+      "B": "horns only",
+      "C": "teeth",
+      "D": "hoof size"
+     },
+     "answer": "C",
+     "explanation": "Dentition.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-207",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Sheep and goats",
+     "q": "Flushing ewes means",
+     "options": {
+      "A": "washing them",
+      "B": "removing their wool",
+      "C": "deworming them only",
+      "D": "giving them extra feed before mating"
+     },
+     "answer": "D",
+     "explanation": "Increases ovulation.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-208",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "Piglets' needle teeth are clipped to",
+     "options": {
+      "A": "prevent injury to the sow's teats and other piglets",
+      "B": "help them chew",
+      "C": "improve appearance",
+      "D": "prevent anaemia"
+     },
+     "answer": "A",
+     "explanation": "Sharp teeth.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-209",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "Piglets are given iron injections within the first week to prevent",
+     "options": {
+      "A": "bloat",
+      "B": "anaemia",
+      "C": "rickets",
+      "D": "coccidiosis"
+     },
+     "answer": "B",
+     "explanation": "Iron deficiency.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-210",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "Piglets are usually weaned at about",
+     "options": {
+      "A": "1 week",
+      "B": "1 year",
+      "C": "6–8 weeks",
+      "D": "6 months"
+     },
+     "answer": "C",
+     "explanation": "From the sow.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-211",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "A sow usually gives birth to about",
+     "options": {
+      "A": "1–2 piglets",
+      "B": "50 piglets",
+      "C": "30 piglets",
+      "D": "8–12 piglets"
+     },
+     "answer": "D",
+     "explanation": "Litter size.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-212",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "Pigs are identified by",
+     "options": {
+      "A": "ear notching",
+      "B": "wing banding",
+      "C": "branding of hooves",
+      "D": "leg rings"
+     },
+     "answer": "A",
+     "explanation": "Notches in the ears.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-213",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "Wallowing in pigs helps them",
+     "options": {
+      "A": "grow hair",
+      "B": "find food",
+      "C": "gain weight",
+      "D": "cool their bodies"
+     },
+     "answer": "D",
+     "explanation": "Few sweat glands.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-214",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "The pig is described as prolific because",
+     "options": {
+      "A": "it eats only grass",
+      "B": "it lives long",
+      "C": "it grows slowly",
+      "D": "it gives birth to many young at a time"
+     },
+     "answer": "D",
+     "explanation": "Large litters.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-215",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pig production",
+     "q": "Pork tapeworm can be transmitted to humans through",
+     "options": {
+      "A": "eating undercooked infected pork",
+      "B": "drinking milk",
+      "C": "eating eggs",
+      "D": "contact with wool"
+     },
+     "answer": "A",
+     "explanation": "Taenia solium.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-216",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rabbit production",
+     "q": "Young rabbits are called",
+     "options": {
+      "A": "calves",
+      "B": "kids",
+      "C": "piglets",
+      "D": "kits (bunnies)"
+     },
+     "answer": "D",
+     "explanation": "Born blind.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-217",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rabbit production",
+     "q": "For mating, the doe should be taken to",
+     "options": {
+      "A": "the buck's hutch",
+      "B": "a separate field",
+      "C": "the buck should go to the doe",
+      "D": "another doe's hutch"
+     },
+     "answer": "A",
+     "explanation": "Doe is territorial.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-218",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rabbit production",
+     "q": "A nest box is put in the rabbit doe's hutch",
+     "options": {
+      "A": "a few days before kindling",
+      "B": "after weaning",
+      "C": "on the day of mating",
+      "D": "never"
+     },
+     "answer": "A",
+     "explanation": "Doe pulls fur to line it.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-219",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rabbit production",
+     "q": "Rabbits are good for meat production because they",
+     "options": {
+      "A": "are ruminants",
+      "B": "need very expensive feed",
+      "C": "breed quickly and convert forage efficiently",
+      "D": "produce milk for sale"
+     },
+     "answer": "C",
+     "explanation": "Fast multiplication.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-220",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Management practices",
+     "q": "Castration of male animals is done to",
+     "options": {
+      "A": "prevent anaemia",
+      "B": "increase horn growth",
+      "C": "increase fertility",
+      "D": "make them docile and improve meat quality"
+     },
+     "answer": "D",
+     "explanation": "Removes testes function.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-221",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Management practices",
+     "q": "Dehorning is done to",
+     "options": {
+      "A": "prevent worms",
+      "B": "prevent injury to animals and handlers",
+      "C": "improve milk taste",
+      "D": "increase fertility"
+     },
+     "answer": "B",
+     "explanation": "Safety.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-222",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Management practices",
+     "q": "Separating young animals from their mothers' milk is",
+     "options": {
+      "A": "docking",
+      "B": "weaning",
+      "C": "culling",
+      "D": "flushing"
+     },
+     "answer": "B",
+     "explanation": "Change to solid feed.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-223",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Management practices",
+     "q": "Removing the tip of the beak in poultry is",
+     "options": {
+      "A": "caponising",
+      "B": "debeaking",
+      "C": "dubbing",
+      "D": "candling"
+     },
+     "answer": "B",
+     "explanation": "Reduces pecking.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-224",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Management practices",
+     "q": "Trimming overgrown hooves of animals prevents",
+     "options": {
+      "A": "bloat",
+      "B": "lameness",
+      "C": "anaemia",
+      "D": "mastitis"
+     },
+     "answer": "B",
+     "explanation": "Foot care.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-225",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Management practices",
+     "q": "Restraining an animal for treatment can be done with a",
+     "options": {
+      "A": "incubator",
+      "B": "creep",
+      "C": "brooder",
+      "D": "crush"
+     },
+     "answer": "D",
+     "explanation": "Cattle restraint.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-226",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Management practices",
+     "q": "Identifying poultry is commonly done with",
+     "options": {
+      "A": "wing bands or leg rings",
+      "B": "branding",
+      "C": "ear notching",
+      "D": "tattooing the tail"
+     },
+     "answer": "A",
+     "explanation": "Numbered bands.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-227",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "The rearing of fish in ponds is",
+     "options": {
+      "A": "heliciculture",
+      "B": "apiculture",
+      "C": "aquaculture (fish farming)",
+      "D": "sericulture"
+     },
+     "answer": "C",
+     "explanation": "Pond culture.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-228",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "Young fish used to stock ponds are",
+     "options": {
+      "A": "broodstock",
+      "B": "fingerlings",
+      "C": "fry only",
+      "D": "spawn"
+     },
+     "answer": "B",
+     "explanation": "Small fish.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-229",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "Clarias gariepinus is commonly called",
+     "options": {
+      "A": "tilapia",
+      "B": "African catfish",
+      "C": "Heterotis",
+      "D": "carp"
+     },
+     "answer": "B",
+     "explanation": "Popular in Nigeria.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-230",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "A suitable soil for constructing an earthen fish pond is",
+     "options": {
+      "A": "gravel",
+      "B": "loose sand",
+      "C": "sandy soil",
+      "D": "clay soil"
+     },
+     "answer": "D",
+     "explanation": "Holds water.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-231",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "Fertilising a fish pond with manure encourages the growth of",
+     "options": {
+      "A": "plankton",
+      "B": "parasites",
+      "C": "weeds only",
+      "D": "predators"
+     },
+     "answer": "A",
+     "explanation": "Natural food.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-232",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "Fish in a pond gasping at the surface in the early morning indicates",
+     "options": {
+      "A": "low dissolved oxygen",
+      "B": "clean water",
+      "C": "high pH",
+      "D": "too much food"
+     },
+     "answer": "A",
+     "explanation": "Aerate the pond.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-233",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "Stocking too many fish in a pond results in",
+     "options": {
+      "A": "better water quality",
+      "B": "faster growth",
+      "C": "slow growth and oxygen shortage",
+      "D": "less feed needed"
+     },
+     "answer": "C",
+     "explanation": "Overstocking.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-234",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "The suitable pH range of water for fish culture is about",
+     "options": {
+      "A": "6.5–8.5",
+      "B": "1–3",
+      "C": "10–12",
+      "D": "2–4"
+     },
+     "answer": "A",
+     "explanation": "Near neutral.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-235",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "A net used to harvest fish by dragging it through a pond is a",
+     "options": {
+      "A": "seine net",
+      "B": "cast net",
+      "C": "gill net",
+      "D": "hook and line"
+     },
+     "answer": "A",
+     "explanation": "Seining.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-236",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "Growing fish and rice together is",
+     "options": {
+      "A": "apiculture",
+      "B": "integrated fish farming",
+      "C": "mariculture",
+      "D": "monoculture"
+     },
+     "answer": "B",
+     "explanation": "Combined system.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-237",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Fish farming",
+     "q": "Fish are preserved by smoking or drying to",
+     "options": {
+      "A": "reduce moisture and prevent spoilage",
+      "B": "increase bacteria",
+      "C": "attract flies",
+      "D": "add water"
+     },
+     "answer": "A",
+     "explanation": "Longer shelf life.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-238",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "The keeping of bees is",
+     "options": {
+      "A": "heliciculture",
+      "B": "sericulture",
+      "C": "apiculture",
+      "D": "aquaculture"
+     },
+     "answer": "C",
+     "explanation": "Beekeeping.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-239",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "In a honeybee colony, the male bees are",
+     "options": {
+      "A": "workers",
+      "B": "queens",
+      "C": "drones",
+      "D": "larvae"
+     },
+     "answer": "C",
+     "explanation": "Mate with the queen.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-240",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "The bees that collect nectar and build the comb are",
+     "options": {
+      "A": "drones",
+      "B": "pupae",
+      "C": "workers",
+      "D": "queens"
+     },
+     "answer": "C",
+     "explanation": "Sterile females.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-241",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "The special food fed to larvae that become queens is",
+     "options": {
+      "A": "propolis",
+      "B": "beeswax",
+      "C": "royal jelly",
+      "D": "pollen only"
+     },
+     "answer": "C",
+     "explanation": "Produced by workers.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-242",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "A sticky substance bees collect from plants to seal the hive is",
+     "options": {
+      "A": "propolis",
+      "B": "royal jelly",
+      "C": "beeswax",
+      "D": "nectar"
+     },
+     "answer": "A",
+     "explanation": "Bee glue.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-243",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "The Kenya top-bar hive is a type of",
+     "options": {
+      "A": "fish pond",
+      "B": "rabbit hutch",
+      "C": "modern beehive",
+      "D": "poultry cage"
+     },
+     "answer": "C",
+     "explanation": "Movable bars.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-244",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "Smoke is used when harvesting honey to",
+     "options": {
+      "A": "calm the bees",
+      "B": "improve honey taste",
+      "C": "attract more bees",
+      "D": "kill the bees"
+     },
+     "answer": "A",
+     "explanation": "Reduces stinging.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-245",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Apiculture",
+     "q": "The protective clothing used by beekeepers includes",
+     "options": {
+      "A": "only a hat",
+      "B": "a veil, gloves and overall",
+      "C": "a raincoat only",
+      "D": "swimming goggles"
+     },
+     "answer": "B",
+     "explanation": "Prevents stings.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-246",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Snail farming",
+     "q": "The rearing of snails is",
+     "options": {
+      "A": "aquaculture",
+      "B": "heliciculture",
+      "C": "apiculture",
+      "D": "sericulture"
+     },
+     "answer": "B",
+     "explanation": "Snail farming.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-247",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Snail farming",
+     "q": "The giant African land snail commonly reared in Nigeria is",
+     "options": {
+      "A": "Achatina fulica only",
+      "B": "Lymnaea",
+      "C": "Helix aspersa",
+      "D": "Archachatina marginata"
+     },
+     "answer": "D",
+     "explanation": "Big black snail.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-248",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Snail farming",
+     "q": "Snails need calcium in their diet for",
+     "options": {
+      "A": "shell formation",
+      "B": "flying",
+      "C": "egg colour",
+      "D": "hair growth"
+     },
+     "answer": "A",
+     "explanation": "Shell is calcium carbonate.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-249",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Snail farming",
+     "q": "Snail pens should be kept",
+     "options": {
+      "A": "waterlogged",
+      "B": "hot and dry",
+      "C": "in direct sun",
+      "D": "cool, humid and shaded"
+     },
+     "answer": "D",
+     "explanation": "Snails dehydrate easily.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-250",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Micro-livestock",
+     "q": "The grasscutter is also called",
+     "options": {
+      "A": "the rabbit",
+      "B": "the cane rat",
+      "C": "the guinea pig",
+      "D": "the squirrel"
+     },
+     "answer": "B",
+     "explanation": "Thryonomys swinderianus.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-251",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Micro-livestock",
+     "q": "A major reason for domesticating the grasscutter is",
+     "options": {
+      "A": "its meat is in high demand",
+      "B": "it lays eggs",
+      "C": "it produces wool",
+      "D": "it gives milk"
+     },
+     "answer": "A",
+     "explanation": "Bushmeat.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-252",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Heating milk to kill harmful organisms without boiling it is",
+     "options": {
+      "A": "homogenisation",
+      "B": "sterilisation by burning",
+      "C": "fermentation",
+      "D": "pasteurisation"
+     },
+     "answer": "D",
+     "explanation": "Louis Pasteur.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-253",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "In the High Temperature Short Time method, milk is heated to about",
+     "options": {
+      "A": "63 °C for 15 seconds",
+      "B": "100 °C for 30 minutes",
+      "C": "72 °C for 15 seconds",
+      "D": "40 °C for 1 hour"
+     },
+     "answer": "C",
+     "explanation": "HTST.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-254",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Breaking up fat globules in milk so that cream does not separate is",
+     "options": {
+      "A": "curdling",
+      "B": "churning",
+      "C": "pasteurisation",
+      "D": "homogenisation"
+     },
+     "answer": "D",
+     "explanation": "Uniform milk.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-255",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Butter is made by",
+     "options": {
+      "A": "boiling milk",
+      "B": "churning cream",
+      "C": "smoking milk",
+      "D": "adding rennet"
+     },
+     "answer": "B",
+     "explanation": "Fat separates.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-256",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "The enzyme used to curdle milk in cheese making is",
+     "options": {
+      "A": "pepsin only",
+      "B": "rennet",
+      "C": "lipase",
+      "D": "amylase"
+     },
+     "answer": "B",
+     "explanation": "Clotting.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-257",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Yoghurt is made by fermenting milk with",
+     "options": {
+      "A": "yeast only",
+      "B": "viruses",
+      "C": "lactic acid bacteria",
+      "D": "moulds"
+     },
+     "answer": "C",
+     "explanation": "Lactobacillus.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-258",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Converting raw hides and skins into leather is",
+     "options": {
+      "A": "curing only",
+      "B": "tanning",
+      "C": "flaying",
+      "D": "shearing"
+     },
+     "answer": "B",
+     "explanation": "Leather.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-259",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Removing the skin from a slaughtered animal is",
+     "options": {
+      "A": "dressing only",
+      "B": "flaying",
+      "C": "stunning",
+      "D": "tanning"
+     },
+     "answer": "B",
+     "explanation": "Skinning.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-260",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Making an animal unconscious before slaughter is",
+     "options": {
+      "A": "flaying",
+      "B": "stunning",
+      "C": "bleeding",
+      "D": "dressing"
+     },
+     "answer": "B",
+     "explanation": "Humane slaughter.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-261",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Meat preserved with salt is",
+     "options": {
+      "A": "canned",
+      "B": "smoked only",
+      "C": "cured",
+      "D": "frozen"
+     },
+     "answer": "C",
+     "explanation": "Salting.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-262",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Kilishi is a traditional Nigerian product made from",
+     "options": {
+      "A": "snail meat",
+      "B": "smoked fish",
+      "C": "dried spiced meat",
+      "D": "fermented milk"
+     },
+     "answer": "C",
+     "explanation": "Northern delicacy.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-263",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Processing",
+     "q": "Eggs are graded mainly according to",
+     "options": {
+      "A": "size and quality",
+      "B": "colour only",
+      "C": "the price",
+      "D": "the breed of hen"
+     },
+     "answer": "A",
+     "explanation": "Grading.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-264",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "A list of all items on a livestock farm and their values is the",
+     "options": {
+      "A": "inventory",
+      "B": "cash book",
+      "C": "balance sheet",
+      "D": "diary"
+     },
+     "answer": "A",
+     "explanation": "Stock-taking.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-265",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "A record of mating dates and births is a",
+     "options": {
+      "A": "feed record",
+      "B": "breeding record",
+      "C": "inventory",
+      "D": "sales record"
+     },
+     "answer": "B",
+     "explanation": "Reproduction.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-266",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "Feed conversion ratio is calculated as",
+     "options": {
+      "A": "feed cost × weight",
+      "B": "weight gained ÷ feed eaten",
+      "C": "weight × price",
+      "D": "feed eaten ÷ weight gained"
+     },
+     "answer": "D",
+     "explanation": "Efficiency.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-267",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "A broiler that ate 5 kg of feed and gained 2.5 kg has an FCR of",
+     "options": {
+      "A": "7.5",
+      "B": "2.0",
+      "C": "12.5",
+      "D": "0.5"
+     },
+     "answer": "B",
+     "explanation": "5 ÷ 2.5.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-268",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "Which feed conversion ratio is the most efficient?",
+     "options": {
+      "A": "4.0",
+      "B": "1.8",
+      "C": "3.2",
+      "D": "2.5"
+     },
+     "answer": "B",
+     "explanation": "Lower is better.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-269",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "A farmer sold 100 broilers at ₦4,000 each and spent ₦280,000. The profit is",
+     "options": {
+      "A": "₦400,000",
+      "B": "₦680,000",
+      "C": "₦120,000",
+      "D": "₦280,000"
+     },
+     "answer": "C",
+     "explanation": "400,000 − 280,000.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-270",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "Mortality rate in a flock of 500 birds where 25 died is",
+     "options": {
+      "A": "2.5%",
+      "B": "20%",
+      "C": "5%",
+      "D": "25%"
+     },
+     "answer": "C",
+     "explanation": "25 ÷ 500 × 100.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-271",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "A record of vaccinations and treatments is a",
+     "options": {
+      "A": "feed record",
+      "B": "sales record",
+      "C": "labour record",
+      "D": "health record"
+     },
+     "answer": "D",
+     "explanation": "Disease history.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-272",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Records",
+     "q": "Keeping farm records helps a farmer to",
+     "options": {
+      "A": "avoid all diseases",
+      "B": "stop vaccination",
+      "C": "increase rainfall",
+      "D": "get loans and measure profit"
+     },
+     "answer": "D",
+     "explanation": "Planning.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-273",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "Selling livestock products directly to consumers",
+     "options": {
+      "A": "is illegal",
+      "B": "gives the farmer more profit per unit",
+      "C": "always lowers income",
+      "D": "increases middlemen"
+     },
+     "answer": "B",
+     "explanation": "No middleman.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-274",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Marketing",
+     "q": "A problem of marketing livestock products in Nigeria is",
+     "options": {
+      "A": "poor storage facilities for perishable products",
+      "B": "too many cold rooms",
+      "C": "low demand for meat",
+      "D": "excess roads"
+     },
+     "answer": "A",
+     "explanation": "Spoilage.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-275",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waste management",
+     "q": "Poultry droppings can be used as",
+     "options": {
+      "A": "fuel for cars directly",
+      "B": "feed for humans",
+      "C": "building blocks",
+      "D": "manure for crops"
+     },
+     "answer": "D",
+     "explanation": "Rich in nitrogen.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-276",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waste management",
+     "q": "Animal dung can be converted into cooking gas in a",
+     "options": {
+      "A": "brooder",
+      "B": "silo",
+      "C": "biogas digester",
+      "D": "incubator"
+     },
+     "answer": "C",
+     "explanation": "Methane production.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-277",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Waste management",
+     "q": "Poor disposal of animal waste can cause",
+     "options": {
+      "A": "better soil only",
+      "B": "pollution and disease spread",
+      "C": "fewer flies",
+      "D": "cleaner water"
+     },
+     "answer": "B",
+     "explanation": "Environmental health.",
+     "style": "waec",
+     "difficulty": "hard"
+    },
+    {
+     "id": "ah-278",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A young goat is a",
+     "options": {
+      "A": "lamb",
+      "B": "calf",
+      "C": "kid",
+      "D": "foal"
+     },
+     "answer": "C",
+     "explanation": "Goat young.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-279",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A young sheep is a",
+     "options": {
+      "A": "piglet",
+      "B": "lamb",
+      "C": "calf",
+      "D": "kid"
+     },
+     "answer": "B",
+     "explanation": "Sheep young.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-280",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A mature female pig that has given birth is a",
+     "options": {
+      "A": "sow",
+      "B": "boar",
+      "C": "gilt",
+      "D": "barrow"
+     },
+     "answer": "A",
+     "explanation": "Has farrowed.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-281",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A mature male cattle used for breeding is a",
+     "options": {
+      "A": "bull",
+      "B": "steer",
+      "C": "heifer",
+      "D": "bullock"
+     },
+     "answer": "A",
+     "explanation": "Uncastrated.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-282",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A mature male chicken is a",
+     "options": {
+      "A": "cock",
+      "B": "hen",
+      "C": "capon",
+      "D": "pullet"
+     },
+     "answer": "A",
+     "explanation": "Rooster.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-283",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "A group of sheep is a",
+     "options": {
+      "A": "litter",
+      "B": "swarm",
+      "C": "flock",
+      "D": "herd"
+     },
+     "answer": "C",
+     "explanation": "Sheep and birds.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-284",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "Giving birth in cattle is",
+     "options": {
+      "A": "kidding",
+      "B": "calving",
+      "C": "lambing",
+      "D": "farrowing"
+     },
+     "answer": "B",
+     "explanation": "Cow gives birth.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-285",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "Giving birth in sheep is",
+     "options": {
+      "A": "calving",
+      "B": "kindling",
+      "C": "lambing",
+      "D": "kidding"
+     },
+     "answer": "C",
+     "explanation": "Ewe gives birth.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-286",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Terms",
+     "q": "Giving birth in pigs is",
+     "options": {
+      "A": "calving",
+      "B": "kindling",
+      "C": "farrowing",
+      "D": "kidding"
+     },
+     "answer": "C",
+     "explanation": "Sow gives birth.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-287",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Which of these products is obtained from sheep?",
+     "options": {
+      "A": "honey",
+      "B": "silk",
+      "C": "feathers",
+      "D": "wool"
+     },
+     "answer": "D",
+     "explanation": "Fleece.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-288",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "Hides are obtained from",
+     "options": {
+      "A": "goats",
+      "B": "cattle",
+      "C": "rabbits",
+      "D": "sheep"
+     },
+     "answer": "B",
+     "explanation": "Goats and sheep give skins.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-289",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "The meat of pigs is called",
+     "options": {
+      "A": "mutton",
+      "B": "beef",
+      "C": "pork",
+      "D": "chevon"
+     },
+     "answer": "C",
+     "explanation": "Beef from cattle.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-290",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "The meat of sheep is called",
+     "options": {
+      "A": "chevon",
+      "B": "veal",
+      "C": "mutton",
+      "D": "pork"
+     },
+     "answer": "C",
+     "explanation": "Chevon is goat meat.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-291",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "The meat of goats is called",
+     "options": {
+      "A": "chevon",
+      "B": "veal",
+      "C": "venison",
+      "D": "mutton"
+     },
+     "answer": "A",
+     "explanation": "Goat meat.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-292",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Introduction",
+     "q": "The meat of young calves is called",
+     "options": {
+      "A": "mutton",
+      "B": "pork",
+      "C": "beef",
+      "D": "veal"
+     },
+     "answer": "D",
+     "explanation": "Calf meat.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-293",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "The main source of energy in most livestock feeds is",
+     "options": {
+      "A": "minerals",
+      "B": "vitamins",
+      "C": "water",
+      "D": "carbohydrates"
+     },
+     "answer": "D",
+     "explanation": "Starch and sugars.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-294",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Proteins in animal feed are needed mainly for",
+     "options": {
+      "A": "energy only",
+      "B": "growth and repair",
+      "C": "cooling the body",
+      "D": "strong eggshells"
+     },
+     "answer": "B",
+     "explanation": "Body building.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-295",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nutrition",
+     "q": "Groundnut cake is a source of",
+     "options": {
+      "A": "calcium only",
+      "B": "vitamins only",
+      "C": "protein",
+      "D": "fibre only"
+     },
+     "answer": "C",
+     "explanation": "Oilseed cake.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-296",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "The best way to prevent viral diseases in poultry is",
+     "options": {
+      "A": "debeaking",
+      "B": "vaccination",
+      "C": "antibiotics",
+      "D": "deworming"
+     },
+     "answer": "B",
+     "explanation": "No cure for viruses.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-297",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "A sick animal should be",
+     "options": {
+      "A": "isolated from healthy ones",
+      "B": "mixed with the herd",
+      "C": "left without water",
+      "D": "sold immediately at the market"
+     },
+     "answer": "A",
+     "explanation": "Prevents spread.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-298",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Mastitis affects the",
+     "options": {
+      "A": "udder",
+      "B": "liver",
+      "C": "eye",
+      "D": "hoof"
+     },
+     "answer": "A",
+     "explanation": "Inflamed udder.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-299",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Health",
+     "q": "Coughing, sneezing and nasal discharge in poultry suggest a",
+     "options": {
+      "A": "respiratory disease",
+      "B": "eye injury",
+      "C": "skin disease only",
+      "D": "foot disease"
+     },
+     "answer": "A",
+     "explanation": "Breathing tract.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-300",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "A pen where pigs are kept is a",
+     "options": {
+      "A": "kraal",
+      "B": "hutch",
+      "C": "sty",
+      "D": "coop"
+     },
+     "answer": "C",
+     "explanation": "Pigsty.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-301",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "Rabbits are housed in a",
+     "options": {
+      "A": "hutch",
+      "B": "kraal",
+      "C": "sty",
+      "D": "stable"
+     },
+     "answer": "A",
+     "explanation": "Raised cage.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-302",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Housing",
+     "q": "An enclosure for keeping cattle at night in traditional systems is a",
+     "options": {
+      "A": "kraal",
+      "B": "sty",
+      "C": "coop",
+      "D": "hutch"
+     },
+     "answer": "A",
+     "explanation": "Corral.",
+     "style": "waec",
+     "difficulty": "medium"
+    },
+    {
+     "id": "ah-303",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Equipment for giving water to poultry is a",
+     "options": {
+      "A": "brooder",
+      "B": "feeder",
+      "C": "drinker",
+      "D": "incubator"
+     },
+     "answer": "C",
+     "explanation": "Waterer.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-304",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Equipment for holding feed for poultry is a",
+     "options": {
+      "A": "drinker",
+      "B": "feeder",
+      "C": "perch",
+      "D": "candler"
+     },
+     "answer": "B",
+     "explanation": "Trough or tube.",
+     "style": "waec",
+     "difficulty": "easy"
+    },
+    {
+     "id": "ah-305",
+     "exams": [
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Poultry production",
+     "q": "Nest boxes are provided in a layer house for",
+     "options": {
+      "A": "hens to lay eggs",
+      "B": "chicks to sleep",
+      "C": "storing feed",
+      "D": "brooding"
+     },
+     "answer": "A",
+     "explanation": "Clean eggs.",
+     "style": "waec",
+     "difficulty": "medium"
+    }
+   ]
   }
  ]
 }
