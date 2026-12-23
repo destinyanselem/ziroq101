@@ -1,8 +1,8 @@
 # English Language Paper 2 (WAEC/NECO): essay, comprehension and summary. Original passages.
 
-@ eng-t01 | WAEC/NECO | Essay: formal letter
+@ eng-t01 | WAEC/NECO | Essay: formal letter | 2A essay formal
 > Write a letter to the Chairman of your Local Government Council complaining about the poor state of the road leading to your school and suggesting what should be done. (About 450 words.)
-(a) | 10 | Content: tick each point you made and developed well.
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
 - Clear statement of the purpose: the bad road to the school
 - Description of the state of the road (potholes, flooding, erosion)
 - Effect on students: lateness, accidents, injuries, absenteeism
@@ -13,44 +13,11 @@
 - Suggestion: speed bumps / signs / footpath for safety
 - Offer of community or school support (e.g. clean-up, PTA)
 - A polite appeal for quick action
-(b) | 10 | Organisation: tick each feature present.
-- Writer's address at the top right
-- Date below the address
-- Recipient's title and address on the left
-- Salutation "Dear Sir," (or "Dear Madam,")
-- A title/heading stating the subject of the letter
-- An introductory paragraph stating the purpose
-- Body in clear paragraphs, one main idea each
-- A suitable conclusion repeating the appeal
-- "Yours faithfully,"
-- Signature and full name
-(c) | 20/2 | Expression: tick each quality your letter shows.
-- Formal, polite tone throughout (no slang)
-- Varied sentence structures
-- Appropriate vocabulary (e.g. dilapidated, impassable, hazard)
-- Clear linking words between paragraphs
-- Ideas are relevant to the question
-- Persuasive and convincing appeal
-- No unnecessary repetition
-- Correct use of tenses
-- Paragraphs of suitable length
-- About the required length (not far too short)
-(d) | 10 | Mechanical accuracy: tick each area where you made few or no errors.
-- Spelling errors: none or very few
-- Punctuation: full stops, commas, capital letters correct
-- Concord errors: none or very few
-- Tense errors: none or very few
-- Wrong prepositions: none or very few
-- Wrong word choice: none or very few
-- Sentence fragments or run-ons: none
-- Capitalisation of names and titles correct
-- Apostrophes used correctly
-- Handwriting/legibility good
 ! WAEC deducts half a mark for each grammatical or spelling error. Proofread for two minutes before you submit.
 
-@ eng-t02 | WAEC/NECO | Essay: informal letter
+@ eng-t02 | WAEC/NECO | Essay: informal letter | 2A essay informal
 > Write a letter to your friend in another school telling him or her about the inter-house sports competition held recently in your school.
-(a) | 10 | Content: tick each point you made and developed well.
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
 - When and where the competition took place
 - Preparations before the day (training, decoration)
 - The march past / opening ceremony and special guests
@@ -61,43 +28,10 @@
 - How the day ended
 - What you learned or enjoyed most
 - Friendly enquiry/invitation to the friend
-(b) | 10 | Organisation: tick each feature present.
-- Writer's address and date only (top right)
-- Salutation with first name, e.g. "Dear Ngozi,"
-- Friendly opening paragraph (greetings, enquiries)
-- Brief statement of the reason for writing
-- Body in paragraphs following the order of events
-- Closing paragraph with greetings to family/friends
-- "Yours sincerely," / "Your friend,"
-- First name only as signature
-- No recipient's address
-- No title/heading
-(c) | 20/2 | Expression: tick each quality your letter shows.
-- Friendly, lively tone
-- Vivid description (sights, sounds, feelings)
-- Varied sentences
-- Good vocabulary (e.g. cheered, sprinted, exhilarating)
-- Good use of linking words
-- Events in a clear order
-- Relevant to the topic throughout
-- Correct tenses (mainly past)
-- Natural direct speech, if used, is punctuated correctly
-- About the required length
-(d) | 10 | Mechanical accuracy: tick each area where you made few or no errors.
-- Spelling
-- Punctuation
-- Concord
-- Tenses
-- Prepositions
-- Word choice
-- Complete sentences
-- Capital letters
-- Apostrophes
-- Legibility
 
-@ eng-t03 | WAEC/NECO | Essay: argumentative (debate)
+@ eng-t03 | WAEC/NECO | Essay: argumentative (debate) | 2A essay debate
 > You are the first speaker in a debate on the motion: "Social media does more harm than good to students." Write your speech for or against the motion.
-(a) | 10 | Content: tick each point you made and developed well.
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
 - Clear statement of your side of the motion
 - Definition/explanation of social media
 - First strong argument with explanation and example
@@ -108,41 +42,8 @@
 - Every point relates to STUDENTS
 - Restatement of your stand
 - Convincing appeal to the judges/audience
-(b) | 10 | Organisation: tick each feature present.
-- Recognition of the audience (Chairman, judges, time-keeper, co-debaters, audience)
-- Introduction of yourself and your stand
-- Body: one argument per paragraph
-- Logical order of points (strongest first or last)
-- Smooth transitions between points
-- Conclusion summarising your points
-- "Thank you for listening."
-- No letter format (no address, no "Yours faithfully")
-- Suitable length
-- Speaker addresses the audience directly throughout
-(c) | 20/2 | Expression: tick each quality your essay shows.
-- Persuasive tone
-- Rhetorical questions used well
-- Varied sentences
-- Precise vocabulary
-- Effective linking words (firstly, moreover, however, consequently)
-- Confident, respectful language (no insults to opponents)
-- Relevance throughout
-- Correct tense use
-- Good paragraphing
-- Memorable conclusion
-(d) | 10 | Mechanical accuracy: tick each area where you made few or no errors.
-- Spelling
-- Punctuation
-- Concord
-- Tenses
-- Prepositions
-- Word choice
-- Complete sentences
-- Capital letters
-- Apostrophes
-- Legibility
 
-@ eng-t04 | WAEC/NECO | Comprehension
+@ eng-t04 | WAEC/NECO | Comprehension | 2B
 > Read the passage and answer the questions.
 > When Kemi's father lost his job at the textile factory, the family could no longer afford the bus fare to her school across the river. For weeks she walked the six kilometres before dawn, a lantern in one hand and her books wrapped in a plastic bag in the other. Her classmates, who arrived fresh in their parents' cars, laughed at the red dust that coated her sandals. Kemi said nothing. She had learnt from her mother that silence could be a kind of armour.
 > At the end of the term, the principal read out the results at the assembly. The name at the top of the list was Kemi's. The hall, which had so often echoed with laughter at her expense, fell silent. Then, slowly, the clapping began, first from the teachers and then, hesitantly, from the students who had mocked her.
@@ -170,7 +71,7 @@
 - Adjectival (relative) clause
 - It qualifies the noun "father"
 
-@ eng-t05 | WAEC/NECO | Comprehension
+@ eng-t05 | WAEC/NECO | Comprehension | 2B
 > Read the passage and answer the questions.
 > Few people realise how much water a city loses before it reaches a single tap. In many of our towns, old pipes laid decades ago crack under busy roads, and treated water seeps quietly into the soil. Engineers estimate that in some places nearly half of the water pumped never reaches a customer. Meanwhile, residents queue at boreholes or buy water from vendors at prices far higher than the public supply would cost.
 > The problem is not only technical. Illegal connections, unpaid bills and poor record-keeping starve the water boards of the money they need for repairs. As revenue falls, maintenance is postponed, leaks grow worse, and even fewer people pay — a cycle that feeds on itself.
@@ -196,7 +97,7 @@
 - Noun clause
 - Object of the verb "realise"
 
-@ eng-t06 | WAEC/NECO | Summary
+@ eng-t06 | WAEC/NECO | Summary | 2C
 > Read the passage and answer the question.
 > Reading for pleasure does far more for young people than pass the time. To begin with, it builds vocabulary naturally: a reader meets thousands of new words in context and absorbs their meanings without the drudgery of memorising lists. Regular readers also write better, because they unconsciously copy the sentence patterns of good writers.
 > Beyond language, reading strengthens concentration. In an age of short videos and constant notifications, following a long story trains the mind to stay with one idea for a long period. This patience carries over into study, where difficult topics demand sustained attention.
@@ -209,7 +110,7 @@
 - Reading is a cheap, reliable way to relax/reduce stress
 ! Each point must be a complete sentence in your own words. Examples such as "short videos" or "no electricity" are illustrations and earn nothing.
 
-@ eng-t07 | WAEC/NECO | Summary
+@ eng-t07 | WAEC/NECO | Summary | 2C
 > Read the passage and answer the question.
 > Small businesses in our markets fail for reasons that are often avoidable. Many owners mix the shop's money with their personal money, so they never know whether the business is making a profit. Others give goods on credit to friends and relatives who never pay, and the capital slowly disappears.
 > Poor location is another cause: a shop hidden in a quiet street cannot attract enough customers, however good its goods. Some traders also refuse to keep records, relying on memory, and so cannot plan for the seasons when sales are low.
@@ -221,9 +122,9 @@
 - They do not keep records, so they cannot plan
 - They fail to adapt to new trends (e.g. payment by transfer/online buying)
 
-@ eng-t08 | WAEC/NECO | Essay: article
+@ eng-t08 | WAEC/NECO | Essay: article | 2A essay article
 > Write an article for publication in a national newspaper on the topic: "Cultism in our schools: causes and solutions."
-(a) | 10 | Content: tick each point you made and developed well.
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
 - Brief explanation of what cultism is
 - Cause: peer pressure
 - Cause: poor parental care / broken homes
@@ -234,39 +135,6 @@
 - Solution: strict punishment / enforcement of laws
 - Solution: parents' involvement and good role models
 - Solution: clubs, sports and positive activities for students
-(b) | 10 | Organisation: tick each feature present.
-- A headline (title)
-- Writer's name below the title
-- Introduction that catches the reader's attention
-- Causes discussed in separate paragraphs
-- Solutions discussed in separate paragraphs
-- Logical order and flow
-- Strong conclusion / call to action
-- Writer's name/address at the end where required
-- No letter format
-- Suitable length
-(c) | 20/2 | Expression: tick each quality your essay shows.
-- Suitable tone for newspaper readers
-- Varied sentences
-- Good vocabulary
-- Clear linking words
-- Relevance throughout
-- Persuasive and informative
-- Correct tenses
-- Good paragraphs
-- No repetition
-- Effective conclusion
-(d) | 10 | Mechanical accuracy: tick each area where you made few or no errors.
-- Spelling
-- Punctuation
-- Concord
-- Tenses
-- Prepositions
-- Word choice
-- Complete sentences
-- Capital letters
-- Apostrophes
-- Legibility
 
 @ eng-t09 | WAEC/NECO | Grammar in context
 (a) | 4 | Rewrite each sentence in the passive voice: (i) The farmers harvested the maize. (ii) Someone has stolen my bag. (iii) The principal will announce the results. (iv) They are building a new hall.
@@ -280,7 +148,169 @@
 - He asked me where I lived.
 - The teacher told us to close our books.
 (c) | 4 | Supply the question tags: (i) He can swim, ___? (ii) You didn't see her, ___? (iii) Let's go, ___? (iv) I am late, ___?
-- can't he?
-- did you?
-- shall we?
-- aren't I?
+- can't he? {~can.?t he|cannot he}
+- did you? {~did you}
+- shall we? {~shall we}
+- aren't I? {~aren.?t i\b|am i not}
+
+@ eng-t10 | WAEC/NECO | Essay: speech | 2A essay speech
+> As the Senior Prefect of your school, write the speech you would deliver at the end-of-year party on the topic: "The part students can play in keeping our school peaceful."
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
+- Why peace matters: learning, safety and results {peace & learn|learning|safe|safety|result|study}
+- Obeying rules and respecting teachers and prefects {rule|obey|regulation & respect|teacher|prefect|obey}
+- Avoiding cultism, bullying and fighting {cult|cultism|bully|bullying|fight|fighting}
+- Settling quarrels through dialogue and the students' council {dialogue|settle|discuss|council|representative|discussion}
+- Avoiding rumours and careless use of social media {rumour|social media|facebook|whatsapp|gossip}
+- Tolerance of other tribes and religions {tolerance|tolerate|tribe|religion|ethnic}
+- Reporting dangers early to the authorities {report|inform & teacher|authority|principal|counsellor}
+- Protecting school property {property|furniture|building|facility|vandalism}
+! A speech opens with vocatives (The Principal, Teachers, Fellow students) and closes by thanking the listeners.
+
+@ eng-t11 | WAEC/NECO | Essay: story | 2A essay story
+> Write a story, real or imaginary, which ends with the statement: "That was the day I learnt never to judge a person by appearance."
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
+- The scene is set: when, where and who {~(one|that|last|it was|morning|evening|day|year)}
+- A person whose appearance is described {dress|dressed|wear|wore|cloth|torn|ragged|dirty|appearance|look|shabby}
+- The narrator judges the person wrongly {thought|think|assume|believe|laugh|mock|despise|judge|ignore|conclude}
+- A problem or turning point occurs {suddenly|accident|problem|trouble|lost|danger|fire|robber|faint|shock|surprise|unfortunately}
+- The person acts in an unexpected way {help|save|rescue|gave|reveal|stood|offer|introduce|turn out}
+- The truth about the person is revealed {doctor|engineer|owner|director|principal|professor|governor|millionaire|manager|commissioner|chief|judge|discover|realise}
+- The narrator's feelings: shame, regret, gratitude {ashamed|shame|regret|sorry|apologise|grateful|thank|guilt|embarrass|embarrassed}
+- The story ends with the given statement {~never to judge a person by appearance}
+! The last sentence must be the statement exactly as given. The story must lead to it naturally.
+
+@ eng-t12 | WAEC/NECO | Essay: report | 2A essay report
+> There has been an outbreak of fire in your school hostel. As the hostel prefect, write a report on the incident for the Principal.
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
+- Date, time and place of the fire {~(\d{1,2}(:|\.)?\d{0,2} ?(a\.?m|p\.?m)|o'?clock|morning|night|evening|midnight|afternoon)}
+- How the fire was discovered {discover|notice|smoke|smell|saw|scream|alarm}
+- The likely cause: electrical fault, stove or candle {cause|electric|electrical|stove|candle|spark|iron|cigarette|socket}
+- Action taken: alarm, buckets, extinguishers, fire service {extinguisher|bucket|fire service|water|sand|fire fighter|firefighter|put out}
+- Injuries and how they were treated {injure|injured|injury|burn|hospital|clinic|nurse|first aid|casualty}
+- Damage to property {destroy|destroyed|damage|burnt|property|mattress|roof|loss|lost}
+- The conduct of students and staff {student|staff|teacher|security & help|helped|calm|panic|assist|cooperate}
+- Recommendations to prevent another fire {recommend|recommendation|suggest|should|prevent|extinguisher|ban|train}
+! A report is factual: use a title, the past tense and no exaggeration, and sign it with your name and office.
+
+@ eng-t13 | WAEC/NECO | Essay: article | 2A essay article
+> Write an article for publication in a national newspaper on the topic: "The effects of the use of mobile phones on the academic work of students."
+(a) | 10 | Write the essay. Content is marked on the points below; organisation, expression and accuracy are marked as well.
+- Phones give quick access to information and e-books {information|research|internet|google|e book|online}
+- Phones help students to share notes and learn together {share|group|communicate|communication|contact|classmate}
+- Learning apps and videos make difficult topics clear {app|application|video|lesson|tutorial|youtube|dictionary|calculator}
+- Distraction: chatting and games take study time {distract|distraction|chat|chatting|game|social media|time}
+- Examination malpractice {malpractice|cheat|cheating|exam}
+- Poor spelling and writing from text language {spell|spelling|abbreviation|grammar|writing|slang}
+- Harmful content, loss of sleep or addiction {pornography|harmful|addict|addiction|sleep|immoral|cyber|bullying}
+- Suggestions: control by parents, schools and the students themselves {parent|school|control|limit|should|guide|discipline|regulate|government}
+! Give the article a title and write your full name (and address) at the end.
+
+@ eng-t14 | WAEC/NECO | Comprehension: the well | 2B
+> For as long as anyone could remember, the women of Odoma had walked four kilometres to the stream. They set out before the first cock crowed, balancing empty basins on their heads, and returned when the sun was already biting. Girls who should have been in class dozed at their desks, if they came at all. Nobody complained. It was, the elders said, how things were.
+> Then Mrs Terna came to teach Geography at the community school. She was a small woman with a loud laugh, and she had the unsettling habit of asking why. On her second Saturday she followed the women to the stream with a notebook, counting steps and basins. The following week she dug a shallow pit behind the school laboratory and invited the chief to look at it. The clay at the bottom was damp. "There is a river under your feet," she told him, "and you send your daughters to look for water."
+> The chief was not a man to be hurried. He pointed out that a company from the city had once promised a borehole, collected the people's contributions and vanished like morning dew. The villagers had been bitten, and they were shy. Mrs Terna did not argue. She asked only for ten strong young men and the use of the school's shovels, and she promised that no one would pay a kobo.
+> They dug for nineteen days. On the seventh, a side of the pit caved in and the men refused to go back until rings of concrete, moulded by the students themselves, had been lowered to hold the earth. On the fifteenth they struck rock, and some laughed openly. On the nineteenth, a boy called Ortese sent up a bucket that was too heavy to be sand. It was water, brown and cold.
+> There was dancing that night, but Mrs Terna was not in the crowd. She was in the laboratory, boiling a sample and writing down figures. The water would have to be treated, she announced next morning, and the well covered. Some grumbled that she had spoilt the feast. A year later, when cholera swept through the villages along the stream and passed Odoma by, nobody grumbled at all.
+(a) | 2 | Give two effects that the distance to the stream had on girls.
+- They were tired (dozed) in class {doze|sleep|tired|weak|slept}
+- They were often absent from school {absent|not come|miss|missed|not attend|stay away|did not go|if they came}
+(b) | 2 | Why was the chief slow to accept Mrs Terna's idea?
+- A company had earlier collected the people's money for a borehole {company|money|contribution|borehole|promise}
+- and disappeared without doing the work (they had been cheated) {disappear|vanish|cheat|deceive|run away|ran away|fail|failed|left|dupe|swindle}
+(c) | 2 | What two difficulties did the diggers meet, and how was the first solved?
+- A side of the pit collapsed (solved with concrete rings) {collapse|cave|fell|fall|ring|concrete}
+- They struck rock {rock|stone}
+(d) | 2 | What does the passage show about Mrs Terna's character? Mention two qualities.
+- She was curious / observant {curious|inquisitive|observant|question|inquiring}
+- She was determined / hard-working / persistent {determine|determined|persistent|persevere|resolute|hardworking|hard working|patient}
+- She was careful / caring / scientific {careful|caring|thorough|kind|cautious|scientific|wise|selfless|considerate}
+(e) | 2 | "… vanished like morning dew." (i) What figure of speech is this? (ii) What does it mean?
+- Simile {simile}
+- The company disappeared quickly and completely, without a trace {quick|quickly|sudden|suddenly|complete|completely|trace|disappear|never seen}
+(f) | 2 | "… who should have been in class …" (i) What grammatical name is given to this expression? (ii) What is its function?
+- Adjectival (relative) clause {adjectival clause|relative clause|adjective clause}
+- It qualifies (modifies) the noun "Girls" {qualify|qualifies|modify|modifies|describe & girl}
+(g) | 2 | Why did nobody grumble a year later?
+- Cholera attacked the other villages {cholera}
+- but Odoma was safe because its water was treated and covered {odoma|village|they & safe|spare|spared|escape|escaped|free|not affected|treat|treated|clean|passed|boiled}
+(h) | 6 | For each of these words, find another word or phrase that means the same and can replace it in the passage: (i) unsettling (ii) shallow (iii) hurried (iv) moulded (v) struck (vi) grumbled.
+- unsettling: disturbing / disquieting / troubling {disturb|disturbing|disquieting|troubling|uncomfortable|worrying|upsetting|annoying}
+- shallow: not deep {not deep|low}
+- hurried: rushed / pressed {rush|rushed|press|pressed|push|pushed|hasten|hastened}
+- moulded: shaped / cast / formed {shape|shaped|cast|form|formed|made}
+- struck: hit / came upon / reached {hit|came upon|reach|reached|encounter|encountered|met}
+- grumbled: complained / murmured {complain|complained|murmur|murmured|protest}
+! A replacement word must fit the sentence: the same tense, the same number and the same part of speech. Write only one word for each.
+
+@ eng-t15 | WAEC/NECO | Comprehension: the apprentice | 2B
+> When Danladi's father announced that he would learn a trade, the boy took it as a sentence. His results had been fair, not brilliant, and there was money for only one child at the university. His sister Zainab, who read as others breathe, was the obvious choice. So on a dusty Monday Danladi carried a small bag to the workshop of Alhaji Bature, a mender of generators, who looked at his soft hands and said nothing.
+> For three months he was allowed to touch nothing but a broom. He swept, he fetched bolts, he was sent for tea. The older apprentices called him "Professor" and hid his slippers. At night he lay on a mat that smelt of diesel and wrote long letters to Zainab which he never posted. What he did not notice was that he was learning. He knew every tool by its name and every engine by its cough.
+> One evening a hospital driver ran in, breathless. The generator at the theatre had died in the middle of an operation, and Alhaji Bature had travelled. The senior apprentices looked at one another. It was a foreign machine; if they spoilt it, who would pay? Danladi heard his own voice say that he would come. He would remember afterwards the darkness of that corridor, a nurse holding a torch over a table, and the silence in which he bent to listen. It was not the engine at all. It was a blocked fuel pipe, the sort of thing one learns by sweeping up after other people's repairs. He cleared it with a bicycle spoke. The lights came back.
+> Alhaji Bature returned the next day and heard the story from six different mouths. He sent for Danladi, looked once more at his hands, which were no longer soft, and gave him the key to the tool room.
+> Today Danladi employs eleven people, two of them engineers with degrees. He likes to say that a certificate opens the door but skill keeps you in the room. Zainab, who is a surgeon, does not argue. Hers were the hands on the other side of the nurse's torch.
+(a) | 2 | Why was Danladi sent to learn a trade and not to the university?
+- There was money for only one child {money|fund|afford|poor|finance}
+- His sister had better results {sister|zainab & better|brilliant|result|choice|clever|intelligent}
+(b) | 2 | Why did the senior apprentices refuse to go to the hospital?
+- The generator was a foreign machine {foreign|imported|strange|not familiar|unfamiliar}
+- They feared that they would have to pay if they damaged it {pay|afraid|fear|feared & spoil|spoilt|damage|damaged|pay|money}
+(c) | 3 | What had gone wrong with the generator, how did Danladi know, and how did he correct it?
+- The fuel pipe was blocked {block|blocked & pipe|fuel}
+- He listened to it / had learnt while sweeping and watching repairs {listen|listened|watch|learn|learnt|sweep|sweeping|observe|sound|experience}
+- He cleared the pipe with a bicycle spoke {spoke|clear|cleared|bicycle}
+(d) | 2 | What did the master mean by giving Danladi the key to the tool room?
+- He now trusted him {trust|trusted|confidence|reliable}
+- He recognised his skill / promoted him {skill|ability|promote|promoted|recognise|reward|competent|qualified}
+(e) | 1 | What do we learn about Zainab in the last sentence?
+- She was the surgeon operating when the lights went out {surgeon|operate|operating|operation|doctor|perform}
+(f) | 2 | "… every engine by its cough." (i) What figure of speech is this? (ii) What does it mean?
+- Personification (or metaphor) {personification|metaphor}
+- He could tell each engine by the sound that it made {sound|noise}
+(g) | 2 | "When Danladi's father announced that he would learn a trade …" (i) What grammatical name is given to this expression? (ii) What is its function?
+- Adverbial clause (of time) {adverbial clause}
+- It modifies the verb "took" {modify|modifies & took|take|verb}
+(h) | 6 | For each of these words, find another word or phrase that means the same and can replace it in the passage: (i) announced (ii) obvious (iii) fetched (iv) breathless (v) spoilt (vi) employs.
+- announced: declared / said {declare|declared|said|proclaim|proclaimed|state|stated|disclose|disclosed}
+- obvious: clear / evident {clear|evident|natural|plain|apparent}
+- fetched: brought / carried {brought|carry|carried|get|got|bring|collected}
+- breathless: panting / gasping {pant|panting|gasp|gasping|out of breath}
+- spoilt: damaged / ruined {damage|damaged|ruin|ruined|destroy|destroyed|broke}
+- employs: hires / engages {hire|hires|engage|engages|recruit|recruits}
+
+@ eng-t16 | WAEC/NECO | Summary: plastic waste | 2C
+> Every rainy season the drains of our cities choke, and every rainy season we are surprised. The culprit floats in plain sight: sachets, bottles and bags that were used for a few minutes and will outlive the people who dropped them. Plastic was once praised as a miracle, and with reason, for it is light, cheap and strong. It is these same virtues that have made it a menace.
+> The damage begins in the gutters. Water that cannot pass finds another road, usually through somebody's sitting room, and floods that used to come once in a decade now arrive yearly. In the stagnant pools that remain, mosquitoes breed, and clinics fill with malaria patients in the following weeks. Farmers have their own complaint. Bags buried in the soil stop roots and rainwater from going down, and yields shrink. Cattle and goats swallow scraps of plastic along with grass; it cannot be digested, and they die slowly with full stomachs. Those who try to solve the problem by burning their rubbish merely move it into the air, where the fumes attack the lungs of their children.
+> Is there a way out? Several countries have shown that there is. Some have placed a small tax on every plastic bag, and shoppers have rediscovered baskets. Others have gone further and banned the thinnest bags altogether. Neither step will work here unless people understand why it is needed, so campaigns in schools, markets and places of worship must come with the law, and not after it. Recycling, too, deserves more than speeches. Where collectors are paid by the kilogram for old bottles, the streets are cleaned by people who would otherwise have no income. Manufacturers, who profit from the packaging, should be made to take it back. And there must be bins, thousands of them, emptied on time; it is dishonest to fine a trader for littering in a market where no bin exists.
+> None of this is beyond us. We learnt to use plastic in one generation. We can learn to use it wisely in the next.
+(a) | 15/3 | In five sentences, one for each, summarise the harm done by plastic waste.
+- It blocks drains and causes floods {block|blocked|blocks|clog|choke & drain|gutter|flood}
+- It creates pools where mosquitoes breed and spread malaria {mosquito|malaria}
+- It lowers crop yields by damaging the soil {soil|crop|yield|farm|harvest|root}
+- It kills animals that swallow it {animal|cattle|goat|livestock}
+- Its smoke harms people's lungs when it is burnt {smoke|fume|burn|burnt|burning & lung|breath|breathing|health|air|harm|disease|pollute}
+(b) | 15/3 | In five sentences, one for each, state the solutions suggested by the writer.
+- Tax plastic bags {tax}
+- Ban the thinnest bags {ban|banned|prohibit|outlaw}
+- Educate the public {educate|education|enlighten|campaign|awareness|teach|enlightenment}
+- Pay people to collect plastic for recycling, or make manufacturers take it back {recycle|recycling|collect|collector|manufacturer|producer}
+- Provide enough bins and empty them regularly {bin}
+! Answer in complete sentences, one point in each. Do not copy whole sentences from the passage, give examples or add your own ideas.
+
+@ eng-t17 | WAEC/NECO | Summary: working students | 2C
+> It is no longer strange to find a university student who is also a tailor, a barber or a seller of phone credit. Lecturers shake their heads. Parents, who remember a time when a student's only business was books, shake theirs too. Yet the habit is spreading, and it is worth asking what these young people gain by it, and what they lose.
+> The most obvious gain is money. School charges have risen faster than the wages of parents, and a student who can pay for her own handouts and meals takes a weight off the family. But those who work speak less of money than one would expect. They say that they have learnt to plan a day, because an hour wasted is an hour that will not come back. They have met customers of every temper and discovered how to speak to them, a lesson that no lecture hall offers. Some have found out, early and cheaply, which careers they do not want. And when they graduate they do not join the long queue of job-seekers empty-handed: they have experience, and a few have firms of their own that already pay others.
+> The losses, however, are real. A body that stands behind a counter until ten at night does not wake for a lecture at eight, and attendance suffers. Assignments are copied in a hurry or not done at all. Results drop, sometimes so slowly that the student notices only when the class of degree has gone. Health pays its share, for tired people eat badly and fall ill easily. There is a quieter danger as well. A second-year student who is already earning may begin to ask what the certificate is for, and every year some walk away without it, only to regret it when the business fails.
+> The sensible path lies between the two. A few hours at the weekend will teach a student nearly everything that work can teach, and will leave the week for the thing that he or she came to the university to do.
+(a) | 15/3 | In five sentences, one for each, state what students gain from working while in school.
+- They earn money to support themselves and relieve their parents {money|income|earn|financial|support|fee|parent}
+- They learn to manage time {time|plan}
+- They learn how to deal with people {customer|people|communicate|communication|relate|deal|interact|human relation}
+- They discover the careers that do not suit them {career|profession|job & suit|want|like|discover|choose|find|know|interest}
+- They gain experience, or businesses, that help them after graduation {experience|own business|firm|employer|self employed}
+(b) | 15/3 | In five sentences, one for each, state the dangers of working while in school.
+- They miss lectures {lecture|class & miss|attend|attendance|absent|late}
+- They neglect their assignments {assignment|homework}
+- Their results become poor {result|grade|performance|degree|fail}
+- Their health suffers {health|ill|sick|illness|fall sick}
+- They may drop out of school {drop out|dropout|leave school|abandon|quit|without certificate|leave without|withdraw}
+! "One sentence for each point" means exactly that. Two points in one sentence earn the marks of one.

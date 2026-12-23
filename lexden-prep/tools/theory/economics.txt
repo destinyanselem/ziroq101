@@ -1,6 +1,6 @@
 # Economics theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
 
-@ eco-t01 | WAEC/NECO | Scarcity, choice and opportunity cost
+@ eco-t01 | WAEC/NECO | Scarcity, choice and opportunity cost | 2B
 (a) | 4 | Explain the concepts of (i) scarcity (ii) opportunity cost.
 - Scarcity: resources (means) are limited
 - relative to unlimited human wants
@@ -17,7 +17,7 @@
 - An outward shift of the curve shows economic growth
 - Growth results from more resources or better technology
 
-@ eco-t02 | WAEC/NECO | Demand
+@ eco-t02 | WAEC/NECO | Demand | 2B
 (a) | 2 | State the law of demand.
 - The higher the price, the lower the quantity demanded (and vice versa) {~(higher|rise|increase)[^.]{0,30}price.{0,60}(lower|less|fewer|fall|decrease|reduce|smaller)[^.]{0,30}(demand|bought|quantity)|(lower|fall|decrease)[^.]{0,30}price.{0,60}(higher|more|increase|rise|greater)[^.]{0,30}(demand|bought)|invers|indirectly}
 - Other things being equal (ceteris paribus) {~(all|other) (things|factors)|ceteris}
@@ -26,7 +26,7 @@
 - It is shown by a movement along the same demand curve (extension/contraction)
 - Change in demand is caused by factors other than the price of the good (income, tastes, prices of related goods)
 - It is shown by a shift of the whole demand curve (right = increase, left = decrease)
-(c) | 4 | Explain four factors that can cause the demand for a commodity to increase.
+(c) | 8/2 | Explain four factors that can cause the demand for a commodity to increase.
 - Rise in consumers' income (normal goods)
 - Rise in the price of a substitute
 - Fall in the price of a complement
@@ -34,7 +34,7 @@
 - Increase in population
 - Expectation of a future price rise
 
-@ eco-t03 | WAEC/NECO | Supply and price determination
+@ eco-t03 | WAEC/NECO | Supply and price determination | 2A
 > Qd = 120 − 3P and Qs = 2P + 20, where P is the price in naira.
 (a) | 3 | Calculate the equilibrium price and quantity.
 - 120 − 3P = 2P + 20
@@ -51,7 +51,7 @@
 - Long queues/rationing
 - Discouraged producers reduce supply
 
-@ eco-t04 | WAEC/NECO | Elasticity
+@ eco-t04 | WAEC/NECO | Elasticity | 2A
 > When the price of a commodity rose from ₦50 to ₦60, the quantity demanded fell from 400 to 300 units.
 (a) | 3 | Calculate the price elasticity of demand.
 - % change in quantity = (100/400) × 100 = 25%
@@ -71,7 +71,7 @@
 - Habit / addiction
 - Time period
 
-@ eco-t05 | WAEC/NECO | Production and costs
+@ eco-t05 | WAEC/NECO | Production and costs | 2A
 > A firm's fixed cost is ₦600. Its total variable cost for 1, 2, 3 and 4 units is ₦200, ₦360, ₦540 and ₦800.
 (a) | 4 | Calculate the total cost and the average cost of producing 4 units.
 - TC for 4 units = 600 + 800
@@ -87,13 +87,13 @@
 - but eventually each additional unit adds less to total output
 - Applies in the short run when at least one factor is fixed
 
-@ eco-t06 | WAEC/NECO | Money and banking
-(a) | 4 | Explain four functions of money.
+@ eco-t06 | WAEC/NECO | Money and banking | 2B
+(a) | 8/2 | Explain four functions of money.
 - Medium of exchange
 - Measure/unit of value
 - Store of value
 - Standard of deferred payment
-(b) | 4 | Describe four instruments the Central Bank can use to reduce money supply.
+(b) | 8/2 | Describe four instruments the Central Bank can use to reduce money supply.
 - Sell government securities (open market operations)
 - Raise the monetary policy rate (bank rate)
 - Raise the cash reserve ratio
@@ -104,12 +104,12 @@
 - Total deposits = 50,000 × 10
 - = ₦500,000
 
-@ eco-t07 | WAEC/NECO | National income
+@ eco-t07 | WAEC/NECO | National income | 2B
 (a) | 3 | Define (i) Gross Domestic Product (ii) Gross National Product (iii) per capita income.
 - GDP: total market value of all final goods and services produced within a country in a year
 - GNP: GDP plus net income from abroad
 - Per capita income: national income divided by the population
-(b) | 4 | Explain four difficulties in measuring national income in Nigeria.
+(b) | 8/2 | Explain four difficulties in measuring national income in Nigeria.
 - Double counting
 - Inadequate/unreliable statistics
 - Subsistence production not recorded
@@ -122,13 +122,13 @@
 - For economic planning and policy
 - To know the contribution of each sector
 
-@ eco-t08 | WAEC/NECO | Public finance
+@ eco-t08 | WAEC/NECO | Public finance | 2B
 (a) | 4 | Distinguish between direct and indirect taxes, giving one example of each.
 - Direct tax: levied on income or property and paid directly to government by the person taxed
 - Example: personal income tax / company income tax / PAYE
 - Indirect tax: levied on goods and services and can be shifted to consumers
 - Example: VAT / customs duty / excise duty
-(b) | 4 | Explain four canons of taxation.
+(b) | 8/2 | Explain four canons of taxation.
 - Equity: tax according to ability to pay
 - Certainty: amount, time and method of payment known
 - Convenience: collected at a convenient time and manner
@@ -140,7 +140,7 @@
 - To protect infant industries (import duties)
 - To control inflation
 
-@ eco-t09 | WAEC/NECO | International trade
+@ eco-t09 | WAEC/NECO | International trade | 2B
 (a) | 3 | Explain the principle of comparative advantage.
 - A country should specialise in producing the good
 - in which it has the lowest opportunity cost
@@ -159,7 +159,7 @@
 - Joint development of infrastructure
 - Economic integration and raised living standards
 
-@ eco-t10 | WAEC/NECO | Business organisations
+@ eco-t10 | WAEC/NECO | Business organisations | 2B
 (a) | 4 | State four advantages of a sole proprietorship.
 - Easy to set up with little capital
 - Quick decision making
@@ -176,3 +176,91 @@
 - Issue of debentures/bonds
 - Bank loans and overdrafts
 - Retained profits (ploughed-back profit)
+
+@ eco-t11 | WAEC/NECO | Data response: national income | 2A
+> The figures below, in billions of naira, are for an imaginary country in 2024. Private consumption 420; gross investment 130; government expenditure 180; exports 95; imports 75; net factor income from abroad −10; indirect taxes 30; subsidies 10; depreciation 25; population 50 million.
+(a) | 12/2 | Calculate (i) gross domestic product at market prices (ii) gross national product at market prices (iii) net national product at market prices (iv) national income (net national product at factor cost) (v) per capita income.
+- GDP = 420 + 130 + 180 + 95 − 75 {=420+130+180}
+- = ₦750 billion {#750}
+- GNP = 750 − 10 = ₦740 billion {#740}
+- NNP = 740 − 25 = ₦715 billion {#715}
+- National income = 715 − 30 + 10 = ₦695 billion {#695}
+- Per capita income = 695 billion ÷ 50 million = ₦13,900 {#13900|#13.9}
+(b) | 4 | State two uses of national income figures.
+- To measure the standard of living {standard of living|welfare}
+- To measure economic growth from year to year {growth}
+- To plan and make policy {plan|planning|policy}
+- To compare countries {compare|comparison}
+- To attract foreign aid or investment {aid|investor|foreign}
+(c) | 4 | Explain why a rise in national income may not mean a better standard of living.
+- Prices may have risen (inflation) {inflation|price}
+- Population may have grown faster than income {population}
+- The income may be unequally shared {unequal|unequally|distribution|few|rich}
+- The extra output may be of arms or capital goods, or gained with more pollution and less leisure {arm|weapon|capital good|pollution|leisure|war}
+! In a calculation, write the formula, put in the figures and give the unit. Marks are given step by step.
+
+@ eco-t12 | WAEC/NECO | Data response: production | 2A
+> A farmer works 2 hectares of land. Labour: 1, 2, 3, 4, 5, 6. Total product (bags): 8, 20, 36, 48, 55, 55.
+(a) | 12/2 | Calculate the average product for 1, 3 and 5 workers, and the marginal product of the 2nd, 3rd and 6th workers.
+- AP of 1 worker = 8 bags {#8}
+- AP of 3 workers = 36/3 = 12 bags {#12}
+- AP of 5 workers = 55/5 = 11 bags {#11}
+- MP of the 2nd worker = 20 − 8 = 12 bags {~20 ?[-−–] ?8|(2nd|second)\D{0,25}12\b}
+- MP of the 3rd worker = 36 − 20 = 16 bags {#16}
+- MP of the 6th worker = 55 − 55 = 0 {=55-55|~6th.{0,30}\b0\b|zero}
+(b) | 4 | State the law shown by the table and say after which worker it sets in.
+- The law of diminishing returns (variable proportions) {diminishing|variable proportion}
+- As more units of a variable factor are added to a fixed factor {variable & fixed}
+- the marginal product at first rises and finally falls {marginal|extra|additional & fall|decline|decrease|diminish}
+- It sets in after the third worker {third|3|3rd}
+(c) | 4 | Explain (i) which factor is fixed (ii) what happens to total product when marginal product is zero (iii) two ways by which the farmer could raise output further.
+- (i) Land is fixed {land}
+- (ii) Total product is at its maximum {maximum|highest|peak}
+- (iii) Use more land {more land|land & increase|add|acquire|more|another}
+- Use better seeds, fertiliser, machines or training {fertiliser|machine|seed|training|irrigation|technology|tractor}
+
+@ eco-t13 | WAEC/NECO | Location of industry and industrialisation | 2B
+(a) | 4 | Distinguish between location and localisation of industry.
+- Location of industry: the siting of a firm in a particular place {site|siting|place|situate|establish}
+- by considering factors such as raw materials, market and power {factor|raw material|market|power|cost}
+- Localisation of industry: the concentration of many firms of the same industry in one area {concentrate|concentration|cluster|many|several & same|one|area}
+- e.g. cement at one place; textile firms in Kano or Kaduna {example|textile|cement|oil|refinery|kano|kaduna|aba|ikeja}
+(b) | 8/2 | Explain four factors that influence the location of an industry.
+- Nearness to raw materials, to reduce the cost of carrying heavy materials {raw material}
+- Nearness to market, especially for goods that spoil or gain weight {market}
+- Power supply for running machines {power|electricity|energy}
+- Transport and communication for moving goods and workers {transport|road|communication}
+- Supply of labour {labour|worker}
+- Government policy, e.g. tax holidays or industrial estates {government}
+- Availability of capital, land or water {capital|water|land|bank}
+(c) | 8/2 | Explain four problems of industrialisation in Nigeria.
+- Inadequate capital {capital|fund|finance}
+- Poor infrastructure, especially power supply {infrastructure|power|electricity|road}
+- Shortage of skilled labour {skilled|manpower|technical}
+- Small market because of low income {market|low income|purchasing power|poverty}
+- Dependence on imported raw materials and machines {import|imported|foreign}
+- Competition from smuggled or imported goods {smuggle|dump|competition|smuggling|preference}
+- Political instability and changes in policy {political|instability|policy|insecurity|corruption}
+- Low level of technology {technology|technological}
+
+@ eco-t14 | WAEC/NECO | Agriculture, labour and unemployment | 2B
+(a) | 4 | Define (i) labour force (ii) unemployment.
+- Labour force: all persons of working age {working age|age|18|15|between}
+- who are able and willing to work, whether employed or not {able|willing|qualified|available}
+- Unemployment: a situation in which people who are able and willing to work {able|willing|qualified}
+- cannot find jobs at the existing wage rate {cannot|no job|not find|unable|without job}
+(b) | 8/2 | Explain four types of unemployment.
+- Structural: caused by changes in the pattern of demand or technology {structural|technological}
+- Seasonal: work exists only at certain times of the year, as on farms {seasonal}
+- Frictional: people are between jobs or do not know of vacancies {frictional|transitional}
+- Cyclical: caused by a fall in total demand during a depression {cyclical|mass}
+- Residual or voluntary: people cannot or will not work {residual|voluntary}
+(c) | 8/2 | Suggest four ways of reducing unemployment in West Africa.
+- Encourage industries, especially small-scale ones {industry|industrialisation|factory|small scale}
+- Improve agriculture to make it attractive to the young {agriculture|agricultural|farm|farming}
+- Change the school curriculum to teach skills {education|curriculum|skill|vocational|technical}
+- Control the growth of population {population|birth|family planning}
+- Government spending on public works {public work|road|construction|government spend}
+- Loans to people who want to be self-employed {loan|credit|self employ|entrepreneur}
+- Rural development to slow the drift to towns {rural}
+- Better job information, e.g. labour exchanges {labour exchange|job centre|information|employment agency|mobility}

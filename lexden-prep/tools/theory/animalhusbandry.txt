@@ -1,6 +1,6 @@
 # Animal Husbandry theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
 
-@ ah-t01 | WAEC/NECO | Importance and problems of livestock production
+@ ah-t01 | WAEC/NECO | Importance and problems of livestock production | 2
 (a) | 4 | State four importance of livestock to man.
 - Source of protein food (meat, milk, eggs)
 - Source of income and employment
@@ -21,7 +21,7 @@
 - Extensive: animals roam freely to find their own feed with little or no housing; low cost and low output
 - Intensive: animals are confined and fed in houses/pens; high cost and high output
 
-@ ah-t02 | WAEC/NECO | Breeds of farm animals
+@ ah-t02 | WAEC/NECO | Breeds of farm animals | 2
 (a) | 4 | Name two local breeds and two exotic breeds of cattle.
 - Local: White Fulani (Bunaji)
 - Local: N'Dama / Muturu / Red Bororo / Sokoto Gudali / Keteku
@@ -40,7 +40,7 @@
 - Local breeds have low yields; exotic breeds have high yields
 - Local breeds survive on poor feed; exotic breeds need high-quality feed
 
-@ ah-t03 | WAEC/NECO | Digestive system of ruminants and poultry
+@ ah-t03 | WAEC/NECO | Digestive system of ruminants and poultry | 2
 (a) | 4 | Name the four compartments of the ruminant stomach.
 - Rumen
 - Reticulum
@@ -58,7 +58,7 @@
 - Cloaca: common chamber for the release of faeces, urine and eggs
 ! A labelled diagram of the fowl's digestive tract earns extra credit in WAEC/NECO.
 
-@ ah-t04 | WAEC/NECO | Reproduction
+@ ah-t04 | WAEC/NECO | Reproduction | 2
 (a) | 4 | State four signs of heat in a cow.
 - Restlessness
 - Mounting other cows / standing to be mounted
@@ -77,7 +77,7 @@
 - Expected farrowing date: 23 June
 ! Show the counting of days month by month.
 
-@ ah-t05 | WAEC/NECO | Animal nutrition
+@ ah-t05 | WAEC/NECO | Animal nutrition | 2
 (a) | 4 | Name four classes of nutrients in animal feed and give one function of each.
 - Carbohydrates: supply energy
 - Proteins: growth and repair of tissues
@@ -94,7 +94,7 @@
 - Maize = 25/36 × 100 = 69.4%
 - Soybean meal = 11/36 × 100 = 30.6%
 
-@ ah-t06 | WAEC/NECO | Pasture and forage conservation
+@ ah-t06 | WAEC/NECO | Pasture and forage conservation | 2
 (a) | 4 | Name two pasture grasses and two pasture legumes.
 - Grass: Panicum maximum (guinea grass)
 - Grass: Pennisetum purpureum (elephant grass) / Andropogon gayanus / Cynodon / Brachiaria
@@ -114,7 +114,7 @@
 - Molasses or another additive may be added
 - The silo is sealed airtight and left to ferment anaerobically
 
-@ ah-t07 | WAEC/NECO | Animal health
+@ ah-t07 | WAEC/NECO | Animal health | 2
 (a) | 4 | State four signs of ill health in farm animals.
 - Dullness/inactivity
 - Loss of appetite
@@ -132,7 +132,7 @@
 - Burning (incineration)
 - Deep burial with lime
 
-@ ah-t08 | WAEC/NECO | Parasites
+@ ah-t08 | WAEC/NECO | Parasites | 2
 (a) | 4 | Name two ectoparasites and two endoparasites of farm animals.
 - Ectoparasite: tick
 - Ectoparasite: louse / mite / flea / tsetse fly
@@ -153,7 +153,7 @@
 - Burning infested pastures / clearing bushes
 - Keeping houses clean
 
-@ ah-t09 | WAEC/NECO | Poultry production
+@ ah-t09 | WAEC/NECO | Poultry production | 2
 (a) | 3 | State three conditions necessary for the incubation of chicken eggs.
 - Correct temperature (about 37.5 °C)
 - Correct relative humidity (55–60%, higher near hatching)
@@ -172,7 +172,7 @@
 - To reduce feed wastage
 - To prevent egg eating
 
-@ ah-t10 | WAEC/NECO | Management practices and records
+@ ah-t10 | WAEC/NECO | Management practices and records | 2
 (a) | 4 | State four routine management practices carried out on piglets.
 - Clipping of needle teeth
 - Iron injection
@@ -192,3 +192,87 @@
 - To assess tax
 - To monitor animal performance and health
 - To settle disputes
+
+@ ah-t11 | WAEC/NECO | Practical: feeds and feeding | 3
+> Specimen A is groundnut cake, B maize grains, C bone meal and D a sample of hay.
+(a) | 4 | Name the main nutrient supplied by each specimen.
+- A: protein {a|groundnut & protein}
+- B: carbohydrate (energy) {b|maize & carbohydrate|energy|starch}
+- C: calcium and phosphorus (minerals) {c|bone & calcium|phosphorus|mineral}
+- D: fibre (roughage) {d|hay & fibre|roughage|cellulose}
+(b) | 6 | Using Pearson's square, find how much of A (45% crude protein) and B (9% crude protein) make 200 kg of a ration with 18% crude protein.
+- Parts of B = 45 − 18 = 27 {#27}
+- Parts of A = 18 − 9 = 9 {#9}
+- Total = 36 parts {#36}
+- A = 9/36 × 200 {=9/36|=1/4|=0.25}
+- = 50 kg {#50}
+- B = 27/36 × 200 = 150 kg {#150}
+(c) | 5 | (i) State three steps in making D. (ii) State two signs of good-quality hay.
+- Cut the grass just before or at flowering {cut|mow|harvest}
+- Spread it in the sun and turn it from time to time {spread|sun|turn|dry}
+- Bale and store it in a dry, airy place {bale|store|stack}
+- Green colour / leafy {green|leaf|leafy}
+- Free of mould, dust and weeds, with a pleasant smell {mould|dust|weed|smell|dry}
+
+@ ah-t12 | WAEC/NECO | Practical: poultry equipment and eggs | 3
+> Specimen E is a drinker, F a candler, G a debeaker and H a hover (brooder heater).
+(a) | 4 | State one use of each specimen.
+- E: supplies clean water to birds {water|drink}
+- F: shows whether an egg is fertile, or cracked, by passing light through it {fertile|embryo|crack|egg|light|quality}
+- G: cuts the beak to prevent cannibalism or feed waste {beak|cannibalism|peck}
+- H: gives warmth to chicks {heat|warm|warmth|temperature}
+(b) | 6 | (i) How can the behaviour of chicks show that H is (1) too cold (2) too hot (3) just right? (ii) State three things to do before day-old chicks arrive.
+- (1) They crowd together under the heater {crowd|huddle|cluster|close together}
+- (2) They move away, pant and spread their wings {away|pant|wing}
+- (3) They spread out evenly, eating and drinking {even|evenly|spread|active|feed}
+- Clean and disinfect the house {clean|disinfect|wash|fumigate}
+- Put down dry litter {litter|wood shaving|shavings}
+- Light the heater before they come / set out feed and water {heater|heat|brooder|feed|water|stove|lamp|vaccine|24 hours}
+(c) | 5 | From 1 200 eggs set, 1 080 were fertile and 918 chicks hatched. Calculate the percentage fertility and the percentage hatchability of the fertile eggs, and give two causes of poor hatchability.
+- 1080/1200 × 100 {=1080/1200}
+- Fertility = 90% {#90}
+- Hatchability = 918/1080 × 100 = 85% {#85}
+- Wrong temperature or humidity {temperature|humidity}
+- Failure to turn the eggs / old eggs / poor feeding of the breeders {turn|old|long storage|store|nutrition|feed|disease|power|ventilation}
+
+@ ah-t13 | WAEC/NECO | Practical: parasites and health | 3
+> Specimen J is a tick, K a liver fluke, L a tapeworm and M a syringe and needle.
+(a) | 5 | (i) Which of J, K and L are endoparasites? (ii) State the part of the body where each of J, K and L is found.
+- K {k|fluke}
+- L {l|tapeworm}
+- J: on the skin (ears, udder, under the tail) {skin|ear|udder|tail|body surface}
+- K: in the liver or bile ducts {liver|bile}
+- L: in the small intestine {intestine}
+(b) | 5 | (i) Name the intermediate host of K. (ii) State two adaptations of L to its way of life. (iii) State two ways of controlling K.
+- Water snail (Limnaea) {snail|limnaea}
+- Hooks and suckers for holding on {hook|sucker}
+- Flat body to absorb food / thick cuticle against enzymes / many eggs {flat|cuticle|egg|hermaphrodite|absorb|anaerobic}
+- Drain swampy pasture / kill snails {drain|snail|molluscicide|duck}
+- Deworm the animals / fence off wet land {deworm|drug|drench|fence|avoid|rotational}
+(c) | 5 | State two uses of M and three signs of ill health in a goat.
+- Vaccination {vaccine|vaccination|vaccinate}
+- Injecting drugs / taking blood samples / artificial insemination {drug|antibiotic|inject|injection|medicine|blood sample|treat}
+- Loss of appetite {appetite|not eat|refuse}
+- Dullness, or staying apart from the others {dull|dullness|isolate|weak|inactive}
+- Rough coat / diarrhoea / high temperature / cough {coat|hair|diarrhoea|temperature|cough|discharge|fever|weight}
+
+@ ah-t14 | WAEC/NECO | Practical: management and calculation | 3
+> Specimen N is an ear tag, P a burdizzo, Q a hoof trimmer and R a milking bucket.
+(a) | 4 | State one use of each specimen.
+- N: identification of animals {identify|identification|mark|number}
+- P: bloodless castration {castrate|castration}
+- Q: cutting overgrown hooves {hoof|hooves|trim}
+- R: collecting milk {milk}
+(b) | 5 | (i) State two reasons for castrating animals. (ii) State three precautions for clean milk production.
+- To prevent unwanted mating or inbreeding {mating|breeding|inbreeding|unwanted}
+- To make them quieter / improve meat quality and fattening {docile|quiet|calm|meat|fatten|aggressive|taint|odour}
+- Wash the udder and teats {udder|teat}
+- The milker must be healthy and have clean hands {hand|milker|health|healthy}
+- Clean utensils and surroundings / healthy cows / use a strip cup {utensil|bucket|equipment|clean|strip cup|sterilise|parlour}
+(c) | 6 | A cow gave 12 litres of milk a day for 300 days. Milk sells at ₦600 a litre. Feed cost ₦1,100,000 and other costs were ₦350,000. Calculate (i) the total yield (ii) the income (iii) the profit. (iv) State two other records that a dairy farmer keeps.
+- 12 × 300 = 3 600 litres {#3600}
+- 3 600 × 600 = ₦2,160,000 {#2160000}
+- Total cost = ₦1,450,000 {#1450000}
+- Profit = ₦710,000 {#710000}
+- Breeding or calving records {breed|breeding|calving|birth|service|pedigree}
+- Health (vaccination) or feeding records {health|vaccination|disease|feed|mortality|treatment|sale}

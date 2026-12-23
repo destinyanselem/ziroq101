@@ -1,6 +1,6 @@
 # Agricultural Science theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
 
-@ agr-t01 | WAEC/NECO | Importance and problems of agriculture
+@ agr-t01 | WAEC/NECO | Importance and problems of agriculture | 2
 (a) | 4 | State four importance of agriculture to the Nigerian economy.
 - Provision of food
 - Provision of raw materials for industries
@@ -8,7 +8,7 @@
 - Source of foreign exchange
 - Source of income/revenue
 - Market for industrial goods
-(b) | 4 | Explain four problems facing agricultural development in Nigeria.
+(b) | 8/2 | Explain four problems facing agricultural development in Nigeria.
 - Inadequate credit/finance for farmers
 - Land tenure problems (fragmentation)
 - Poor storage and processing facilities
@@ -22,7 +22,7 @@
 - River Basin Development Authorities
 - Anchor Borrowers' Programme / ACGSF
 
-@ agr-t02 | WAEC/NECO | Soil
+@ agr-t02 | WAEC/NECO | Soil | 2
 (a) | 3 | State three factors of soil formation.
 - Parent rock/material
 - Climate
@@ -40,7 +40,7 @@
 - Droplets of water condense on the cooler part of the tube (or mass decreases)
 - Showing that the soil contained water
 
-@ agr-t03 | WAEC/NECO | Soil fertility and fertilisers
+@ agr-t03 | WAEC/NECO | Soil fertility and fertilisers | 2
 (a) | 3 | State one function and one deficiency symptom of nitrogen in crops.
 - Function: promotes vegetative/leafy growth; part of protein and chlorophyll
 - Deficiency: yellowing of leaves (chlorosis)
@@ -61,7 +61,7 @@
 - 30 × 100/46
 - = 65.2 kg (about 65 kg)
 
-@ agr-t04 | WAEC/NECO | Farm machinery
+@ agr-t04 | WAEC/NECO | Farm machinery | 2
 (a) | 4 | Name four tractor-coupled implements and state one use of each.
 - Plough: primary tillage / turning the soil
 - Harrow: breaking clods / secondary tillage
@@ -83,7 +83,7 @@
 - Unsuitable topography
 - Illiteracy of farmers
 
-@ agr-t05 | WAEC/NECO | Cropping systems
+@ agr-t05 | WAEC/NECO | Cropping systems | 2
 (a) | 3 | Define (i) crop rotation (ii) intercropping (iii) mixed cropping.
 - Crop rotation: growing different crops in a definite sequence on the same piece of land
 - Intercropping: growing two or more crops on the same land in definite rows/pattern
@@ -101,7 +101,7 @@
 - Prevents erosion
 - Adds organic matter on decay
 
-@ agr-t06 | WAEC/NECO | Maize production
+@ agr-t06 | WAEC/NECO | Maize production | 2
 > Describe the cultivation of maize under the following headings.
 (a) | 2 | Land preparation.
 - Clearing the land
@@ -121,7 +121,7 @@
 - Harvest when husks are dry/brown (about 90–120 days)
 - Dry and store in cribs/silos/hermetic bags, treated against weevils
 
-@ agr-t07 | WAEC/NECO | Crop pests and diseases
+@ agr-t07 | WAEC/NECO | Crop pests and diseases | 2
 (a) | 4 | Name four methods of pest control and give an example of each.
 - Cultural: crop rotation / early planting
 - Physical/mechanical: hand-picking / trapping
@@ -137,7 +137,7 @@
 - Reduce crop yield and quality
 - Make harvesting difficult
 
-@ agr-t08 | WAEC/NECO | Agricultural marketing and finance
+@ agr-t08 | WAEC/NECO | Agricultural marketing and finance | 2
 (a) | 4 | State four functions of agricultural marketing.
 - Assembling
 - Grading and standardisation
@@ -158,7 +158,7 @@
 - Personal savings / friends and relatives
 - Government schemes (ACGSF)
 
-@ agr-t09 | WAEC/NECO | Soil erosion and conservation
+@ agr-t09 | WAEC/NECO | Soil erosion and conservation | 2
 (a) | 3 | Name three types of erosion by water.
 - Splash erosion
 - Sheet erosion
@@ -178,7 +178,7 @@
 - Afforestation / windbreaks
 - Strip cropping
 
-@ agr-t10 | WAEC/NECO | Fisheries and forestry
+@ agr-t10 | WAEC/NECO | Fisheries and forestry | 2
 (a) | 4 | State four management practices in a fish pond.
 - Liming the pond
 - Fertilising to encourage plankton
@@ -197,3 +197,88 @@
 - Protection of soil against erosion
 - Habitat for wildlife
 - Regulation of climate / source of oxygen
+
+@ agr-t11 | WAEC/NECO | Practical: soil and fertilisers | 3
+> Specimen A is a sample of sandy soil, B clay soil, C N-P-K 15-15-15 fertiliser and D wood ash.
+(a) | 6 | Describe an experiment to compare the water-holding capacity of A and B.
+- Equal amounts of dry A and B are used {equal|same & amount|mass|quantity|volume|soil}
+- Each is put in a funnel plugged with cotton wool (filter paper) {funnel|cotton|filter}
+- The funnels stand in measuring cylinders {cylinder|beaker}
+- Equal volumes of water are poured on them at the same time {equal|same & water}
+- After some time the water that drained is measured {measure|read|record|volume & drain|drained|collect|time}
+- Less water drains from B, so clay holds more water {clay|b & less|more|hold|retain}
+(b) | 5 | (i) What do the figures 15-15-15 mean? (ii) How many kg of nitrogen are in four 50 kg bags of C? (iii) State one method of applying C to maize.
+- The percentages of nitrogen, phosphorus (P₂O₅) and potassium (K₂O) {percentage|percent|per cent|15% & nitrogen|N}
+- in that order in the fertiliser {phosphorus|phosphate|P & potassium|potash|K}
+- 4 × 50 = 200 kg of fertiliser {#200}
+- 15/100 × 200 = 30 kg {#30}
+- Ring, side or band placement {ring|side|band|broadcast}
+(c) | 4 | State one use of D in a garden, one way of reducing the acidity of a soil, and two signs that a soil is fertile.
+- D supplies potassium / controls insects / reduces acidity {potassium|potash|insect|pest|acidity}
+- Liming {lime|liming|ash}
+- Dark colour or much humus {dark|humus|organic}
+- Healthy, dark-green plants / many earthworms {earthworm|green|growth|luxuriant|plant}
+
+@ agr-t12 | WAEC/NECO | Practical: farm tools and machinery | 3
+> Specimen E is a hand trowel, F a pair of secateurs, G a disc plough and H a knapsack sprayer.
+(a) | 4 | State one use of each of the specimens.
+- E: transplanting seedlings with a ball of earth {trowel|e & transplant|seedling|lift|transplanting}
+- F: pruning small branches {f|secateurs|secateur & prune|pruning|cut|trim}
+- G: ploughing (turning the soil) on land with stumps or stones {g|plough|disc & turn|break|till|plough|primary}
+- H: spraying pesticides or herbicides {h|sprayer|knapsack & spray|chemical|pesticide|herbicide|insecticide|spraying}
+(b) | 6 | (i) State three maintenance practices for H after use. (ii) State three safety measures to be taken when using it.
+- Empty and wash the tank with clean water {wash|rinse|empty|clean}
+- Grease or oil the moving parts {grease|oil|lubricate}
+- Clean the nozzle / check for leaks / store in a cool dry place {nozzle|leak|store|dry place|worn}
+- Wear gloves, boots, nose mask and overall {glove|boot|mask|protective|overall|goggle}
+- Do not spray against the wind {wind}
+- Do not eat, drink or smoke while spraying; wash after {eat|smoke|drink|bath|wash hand|read label|child}
+(c) | 5 | A field measuring 200 m by 150 m is to be ploughed by a tractor that covers 0.6 hectare in an hour. Calculate (i) the area in hectares (ii) the time taken (iii) the cost at ₦15,000 per hectare.
+- 200 × 150 = 30 000 m² {#30000}
+- ÷ 10 000 {=/10000|=÷10000|#3}
+- = 3 hectares {#3}
+- Time = 3/0.6 = 5 hours {#5}
+- Cost = 3 × 15 000 = ₦45,000 {#45000}
+
+@ agr-t13 | WAEC/NECO | Practical: crops, pests and weeds | 3
+> Specimen J is a cassava cutting, K a yam sett, L a weevil-infested maize cob and M a plant of Tridax procumbens.
+(a) | 5 | (i) Name the part of the plant that J and K are. (ii) State the spacing and time for planting J. (iii) State two other crops planted by stem cuttings.
+- J is a stem (cutting) {stem}
+- K is a (stem) tuber {tuber}
+- 1 m × 1 m, at the beginning of the rains (March to October) {1|90|100|rain|march|april|may}
+- Sugar cane {sugar cane|sugarcane}
+- Sweet potato (vine) / hibiscus / cocoa {sweet potato|potato|hibiscus|pineapple|rose|cocoa}
+(b) | 6 | (i) State two kinds of damage done to L. (ii) State four ways of controlling the pest in store.
+- It bores holes in the grains {hole|bore|perforate|tunnel}
+- It lowers the quality, weight and germination of the grains {quality|weight|viability|germination|market|powder}
+- Dry the grains well before storage {dry}
+- Clean and disinfect the store {clean|disinfect|sanitation}
+- Fumigate with phostoxin or use a safe insecticide {fumigate|phostoxin|insecticide|actellic|fumigation|chemical}
+- Store in airtight containers {airtight|air tight|silo|sealed|container}
+- Plant resistant varieties / harvest early {resistant|harvest early|early harvest}
+(c) | 4 | State two features that make M a successful weed and two ways in which weeds are useful.
+- It produces many light seeds spread by wind {seed|wind}
+- It grows again from stem pieces / spreads quickly over the ground {stem|regenerate|vegetative|creep|hardy|adapt|spread}
+- Weeds protect the soil against erosion / add organic matter {erosion|cover|organic|manure|fertility|nutrient}
+- Weeds feed livestock / serve as medicine {feed|food|livestock|animal|medicine|medicinal|vegetable}
+
+@ agr-t14 | WAEC/NECO | Practical: farm animals and records | 3
+> Specimen N is layers' mash, P an egg, Q a tick and R a feeding trough.
+(a) | 5 | (i) State the main nutrient that layers need more of than broilers, and one source of it. (ii) State three signs of a good egg for incubation.
+- Calcium {calcium}
+- Oyster shell / bone meal / limestone {oyster|bone|limestone|periwinkle}
+- Medium size and normal oval shape {medium|size|shape|oval}
+- Smooth, clean shell without cracks {smooth|clean|crack}
+- Fresh: not more than about seven days old, and from a mated flock {fresh|seven days|7 days|week|fertile|mated}
+(b) | 5 | (i) Name one disease spread by Q. (ii) State two effects of Q on cattle and two methods of control.
+- Redwater fever, heartwater, or anaplasmosis {redwater|heartwater|babesiosis|anaplasmosis|fever|piroplasmosis}
+- It sucks blood, causing anaemia {blood|anaemia}
+- It irritates the skin and spoils the hide {irritate|irritation|wound|hide|skin|weight|milk}
+- Dipping or spraying with acaricide {dip|dipping|spray|acaricide}
+- Rotational grazing / hand-picking / burning pasture {rotational|hand picking|pick|burn|clear|quarantine}
+(c) | 5 | A farmer has 500 layers. They lay 380 eggs a day and eat 110 g of N each a day. Calculate (i) the percentage lay (ii) the mass of N eaten in 30 days (iii) the number of crates of 30 eggs in 30 days.
+- 380/500 × 100 {=380/500}
+- = 76% {#76}
+- 500 × 0.11 × 30 {=0.11|=110|=55}
+- = 1650 kg {#1650}
+- 380 × 30/30 = 380 crates {#380 & crate|=380×30|=11400}

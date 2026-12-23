@@ -42,7 +42,7 @@ def parse(path):
             qs.append(q)
             part = None
         elif line.startswith("> "):
-            q["stem"] = (q["stem"] + "\n" if q["stem"] else "") + line[2:].strip()
+            q["stem"] = (q["stem"] + "\n\n" if q["stem"] and len(line) > 250 else q["stem"] + "\n" if q["stem"] else "") + line[2:].strip()
         elif re.match(r"^\(\w", line):
             f = [x.strip() for x in line.split("|", 2)]
             # Marks may be written "20/2": 20 marks, 2 marks for each point ticked.
@@ -75,7 +75,7 @@ def parse(path):
             for k in p.get("keys", []):
                 if k.startswith("~"):
                     re.compile(k[1:])
-            if len(p["points"]) * p.get("each", 1) < p["marks"]:
+            if not q.get("essay") and len(p["points"]) * p.get("each", 1) < p["marks"]:
                 errors.append(f"{q['id']} {p['label']}: {p['marks']} marks but only {len(p['points'])} points")
     return qs, errors
 

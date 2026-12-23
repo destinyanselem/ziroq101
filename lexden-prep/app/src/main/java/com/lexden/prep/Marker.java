@@ -26,6 +26,7 @@ import java.util.regex.Pattern;
 final class Marker {
     static final class Point {
         boolean ok;
+        int marks;
         String why = "";
     }
 
@@ -136,13 +137,15 @@ final class Marker {
         Set<String> inQuestion = new HashSet<>();
         for (String t : tokens(normal(question))) inQuestion.add(stem(t));
         String ql = question.toLowerCase(Locale.ROOT);
-        boolean explain = Pattern.compile("\\b(explain|describe|discuss|outline)\\b").matcher(ql).find();
+        // "Explain four ..." and not a question that also asks for names or lists.
+        boolean explain = Pattern.compile("^\\W*(explain|describe|discuss|outline)\\b").matcher(ql).find()
+                && !Pattern.compile("\\b(name|state|list|mention|give)\\b|\\(ii\\)").matcher(ql).find();
         boolean naming = !explain && Pattern.compile("\\b(name|state|list|identify|mention|give|what is the name)\\b").matcher(ql).find();
         // Labels such as "Crop: ..." matter only when the question names several things and the answer uses the labels.
         Set<String> labels = new HashSet<>();
         for (String p : points) {
             String l = label(p);
-            if (l != null && mostlyIn(l, inQuestion)) labels.add(l);
+            if (l != null && contentWords(tokens(l)) > 0 && mostlyIn(l, inQuestion)) labels.add(l);
         }
         boolean usesLabels = false;
         for (String l : labels) if (labels.size() > 1 && coversAll(l, tokens(clean))) usesLabels = true;
@@ -201,7 +204,7 @@ final class Marker {
             else after = false;
         }
 
-        int got = 0;
+        int got;
         for (int i = 0; i < points.length; i++) {
             Point r = out.points[i];
             Hit best = hits[i];
@@ -217,8 +220,10 @@ final class Marker {
                 r.why = "Spelling: you wrote “" + best.misspelt + "”. A wrongly spelt technical term earns no mark.";
                 continue;
             }
-            if (explain && best.strong > 0 && !best.numeric && best.words / (double) Math.max(1, load[used[i]]) < 3) {
-                r.why = "You only named it. “Explain” and “describe” need a full statement.";
+            boolean bare = load[used[i]] > 1 ? best.words / (double) load[used[i]] < 1.6 || !SAYS.matcher(windowText.get(used[i]).toLowerCase(Locale.ROOT)).find() : best.words < 3;
+            if (explain && best.strong > 0 && !best.numeric && bare) {
+                r.marks = each / 2;
+                r.why = "You only named it" + (r.marks > 0 ? " (" + r.marks + " of " + each + " marks)" : "") + ". “Explain” and “describe” need a full statement.";
                 continue;
             }
             if (!passage.isEmpty() && lifted(clean, passage) >= 14) {
@@ -226,12 +231,23 @@ final class Marker {
                 continue;
             }
             r.ok = true;
+            r.marks = each;
             r.why = best.misspelt != null ? "Correct idea. Check the spelling of “" + best.misspelt + "”." : "Point made.";
-            got += each;
         }
+        // "Explain four ..." is marked on four answers, however many are written.
+        int[] best = new int[points.length];
+        for (int i = 0; i < points.length; i++) best[i] = out.points[i].marks;
+        Arrays.sort(best);
+        got = 0;
+        int most = Math.max(1, (marks + each - 1) / each);
+        for (int i = 0; i < Math.min(most, best.length); i++) got += best[best.length - 1 - i];
         out.marks = Math.min(marks, got);
         return out;
     }
+
+    /** Words that turn a list of names into a statement. */
+    private static final Pattern SAYS = Pattern.compile("\\b(is|are|was|were|be|has|have|had|can|could|will|would|may|does|do|did|because|since|so|when|which|that|who|it|they|by|to|not|if|"
+            + "\\w{3,}(?:es|ed))\\b");
 
     /** How one stretch of the answer compares with one point. */
     private static final class Hit {
@@ -308,7 +324,37 @@ final class Marker {
             h.score = 0.5;
             h.why = "This says the opposite of the point.";
         }
+        if (h.score >= 1 && groups.length == 2 && swapped(point, groups, window)) {
+            h.score = 0.5;
+            h.why = "The two sides are the wrong way round.";
+        }
         return h;
+    }
+
+    /** "Rigid: hard to amend; flexible: easy to amend" answered with the two sides exchanged. */
+    private static boolean swapped(String point, String[] groups, List<String> window) {
+        String[] halves = normal(point).split(";");
+        if (halves.length != 2) return false;
+        List<String> a = tokens(halves[0]), b = tokens(halves[1]);
+        if (a.isEmpty() || b.isEmpty() || stem(a.get(0)).equals(stem(b.get(0)))) return false;
+        int la = place(a.get(0), window), lb = place(b.get(0), window), ga = first(groups[0], window), gb = first(groups[1], window);
+        if (la < 0 || lb < 0 || ga < 0 || gb < 0 || Math.min(ga, gb) < Math.min(la, lb)) return false;
+        return la < lb ? gb < lb && ga > lb : ga < la && gb > la;
+    }
+
+    private static int place(String word, List<String> window) {
+        for (int i = 0; i < window.size(); i++) if (stem(window.get(i)).equals(stem(word))) return i;
+        return -1;
+    }
+
+    private static int first(String group, List<String> window) {
+        int best = -1;
+        for (String alt : group.split("\\|")) {
+            List<String> t = tokens(normal(alt.trim()));
+            int at = t.isEmpty() ? -1 : place(t.get(0), window);
+            if (at >= 0 && (best < 0 || at < best)) best = at;
+        }
+        return best;
     }
 
     // ---------- Points without a key ----------
@@ -765,7 +811,7 @@ final class Marker {
         while (m.find()) {
             String t = m.group().replaceAll("'s?$", "").replace("'s", "").replace("'", "");
             if (SPELLINGS.containsKey(t)) t = SPELLINGS.get(t);
-            for (int i = 2; i < NUMBER_WORDS.length; i++) if (t.equals(NUMBER_WORDS[i])) t = String.valueOf(i);
+            for (int i = 2; i < NUMBER_WORDS.length; i++) if (t.equals(NUMBER_WORDS[i]) || t.equals(NUMBER_WORDS[i] + "s")) t = String.valueOf(i);
             if (!t.isEmpty()) out.add(t);
         }
         return out;
@@ -774,15 +820,18 @@ final class Marker {
     /** A light stemmer: enough to join run/runs/running, erode/erosion stay apart (synonyms join those). */
     static String stem(String w) {
         if (w.length() <= 3) return w;
+        if (w.length() == 4 && w.endsWith("s") && !w.endsWith("ss") && !w.endsWith("us")) return w.substring(0, 3);
         String t = w.replace("iz", "is");
+        // The plural goes first, so that "animals" and "animal" end up the same.
+        if (t.length() >= 6 && t.endsWith("s") && !t.endsWith("ss") && !t.endsWith("us") && !t.endsWith("is") && !t.endsWith("ies")) t = t.substring(0, t.length() - 1);
         String[] ends = {"isations", "isation", "ations", "ation", "ingly", "ments", "ment", "nesses", "ness", "ities", "ity", "ings", "ing", "ies", "ied", "ers",
                 "ions", "ion", "edly", "ed", "es", "ly", "er", "al", "ic", "s", "e", "y"};
         for (String e : ends) {
-            if (t.endsWith(e) && t.length() - e.length() >= 4) {
+            if (t.endsWith(e) && t.length() - e.length() >= (e.equals("ed") || e.equals("ing") ? 3 : 4)) {
                 t = t.substring(0, t.length() - e.length());
                 if (e.equals("ing") || e.equals("ed") || e.equals("er") || e.equals("ers")) {
                     int n = t.length();
-                    if (n > 4 && t.charAt(n - 1) == t.charAt(n - 2) && "lsz".indexOf(t.charAt(n - 1)) < 0) t = t.substring(0, n - 1);
+                    if (n >= 4 && t.charAt(n - 1) == t.charAt(n - 2) && "lsz".indexOf(t.charAt(n - 1)) < 0) t = t.substring(0, n - 1);
                 }
                 break;
             }
@@ -941,6 +990,18 @@ final class Marker {
         // Five or six well-developed ideas are a full essay; nobody is expected to raise all of them.
         int full = Math.max(1, Math.min(6, points.length));
         e.content = Math.min(10, Math.round(ideas * 10f / full));
+        // Ordinary English is about half small words (the, of, is…). A list of key words is not an essay.
+        int small = 0;
+        for (String w : words) if (STOP.contains(w.toLowerCase(Locale.ROOT))) small++;
+        if (small < 0.22 * e.words) {
+            for (Point p : e.contentPoints) {
+                p.ok = false;
+                p.why = "Key words alone earn nothing.";
+            }
+            e.content = 0;
+            e.errors.add("This is a list of words, not an essay in sentences, so it cannot be marked.");
+            return e;
+        }
 
         organisation(e, type, text, low, paragraphs.size());
         expression(e, low, words, text);
@@ -953,8 +1014,18 @@ final class Marker {
             e.organisation = (int) Math.round(e.organisation * f);
             e.expression = (int) Math.round(e.expression * f);
             e.accuracy = (int) Math.round(e.accuracy * f);
-            e.expressionNotes.add(0, "Your essay has " + e.words + " words. WAEC asks for at least " + ESSAY_WORDS + ", so every heading is reduced.");
+            e.expressionNotes.add(0, "✗ Your essay has " + e.words + " words. WAEC asks for at least " + ESSAY_WORDS + ", so every heading is reduced.");
         }
+        if (ideas <= 1 && points.length > 3) {
+            e.organisation /= 2;
+            e.expression /= 2;
+            e.accuracy /= 2;
+            e.expressionNotes.add(0, "✗ The essay hardly touches the question set. An examiner gives very little for an answer that is off the topic.");
+        }
+        // Rules cannot judge style, so the estimate stops short of full marks, as examiners nearly always do.
+        e.organisation = Math.min(9, e.organisation);
+        e.expression = Math.min(16, e.expression);
+        e.accuracy = Math.min(9, e.accuracy);
         return e;
     }
 
@@ -1082,7 +1153,7 @@ final class Marker {
             {"\\b(dont|cant|wont|didnt|doesnt|isnt|wasnt|couldnt|shouldnt|wouldnt|havent|hasnt|im|ive)\\b", "missing apostrophe"},
             {"\\b(\\w+) \\1\\b(?<!that that)(?<!had had)", "word written twice"},
             {"\\ba (?=[aeio]\\w)(?!one|eu|uni|use)\\w+", "“a” should be “an”"}, {"\\ban (?=[bcdfgjklmnpqrstvwyz]\\w)\\w+", "“an” should be “a”"},
-            {"\\b(he|she|it) (have|do|are|were|go|want|need|come|make|take|say|know)\\b", "subject and verb do not agree"},
+            {"(?<!\\b(?:did|does|do|can|could|should|would|will|may|might|must|shall|let|make|makes|made|if|help|helps|and|see|saw|watch|had|wish) )\\b(he|she|it) (have|do|are|were|go|want|need|come|make|take|say|know)\\b", "subject and verb do not agree"},
             {"\\b(they|we|you) (has|does|is|was|goes|wants|needs|comes|makes)\\b", "subject and verb do not agree"},
             {"\\b(did|didn't|does|doesn't|do|don't) (not )?(went|came|saw|took|gave|made|did|said|ate|knew|saw|bought|brought)\\b", "wrong verb form after did/do"},
             {"\\b(more|most) (better|worse|easier|bigger|faster|stronger|higher)\\b", "double comparison"},

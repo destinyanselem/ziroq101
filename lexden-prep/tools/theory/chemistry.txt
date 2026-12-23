@@ -5,7 +5,7 @@
 #   - marking point
 #   ! examiner's tip (optional)
 
-@ chem-t01 | WAEC/NECO | Atomic structure and periodic table
+@ chem-t01 | WAEC/NECO | Atomic structure and periodic table | 2B
 > Element X has atomic number 17 and mass number 35.
 (a)(i) | 2 | Write the electronic configuration of X and state its group and period in the Periodic Table.
 - 2, 8, 7 (or 1s² 2s² 2p⁶ 3s² 3p⁵)
@@ -25,7 +25,7 @@
 - Nuclear charge (number of protons) increases across the period
 - Electrons are added to the same shell, so the outer electrons are pulled closer to the nucleus
 
-@ chem-t02 | WAEC/NECO | The mole and stoichiometry
+@ chem-t02 | WAEC/NECO | The mole and stoichiometry | 2B
 > [H = 1, C = 12, O = 16, Na = 23, Ca = 40; molar volume of gas at s.t.p. = 22.4 dm³]
 (a) | 2 | Define (i) the mole (ii) molar mass.
 - Mole: the amount of substance containing as many particles as there are atoms in 12 g of carbon-12 (6.02 × 10²³ particles)
@@ -43,7 +43,7 @@
 - C: 85.7/12 = 7.14; H: 14.3/1 = 14.3
 - Ratio 1 : 2, so empirical formula CH₂
 
-@ chem-t03 | WAEC/NECO | Acids, bases and salts
+@ chem-t03 | WAEC/NECO | Acids, bases and salts | 2B
 (a) | 2 | Define an acid (i) according to Arrhenius (ii) according to Brønsted–Lowry.
 - Arrhenius: a substance that produces hydrogen ions (H₃O⁺) as the only positive ions in water
 - Brønsted–Lowry: a proton (H⁺) donor
@@ -64,7 +64,7 @@
 - Absorbs water from the air and dissolves in it to form a solution
 - e.g. CaCl₂, NaOH, MgCl₂, FeCl₃ (any one)
 
-@ chem-t04 | WAEC/NECO | Electrolysis
+@ chem-t04 | WAEC/NECO | Electrolysis | 2B
 (a) | 2 | Define electrolysis and state Faraday's first law.
 - Decomposition of an electrolyte (molten or in solution) by passing electricity through it
 - The mass of substance liberated is directly proportional to the quantity of electricity passed
@@ -87,9 +87,16 @@
 - Manufacture of NaOH and Cl₂
 ! Any two.
 
-@ chem-t05 | WAEC/NECO | Rates of reaction and equilibrium
-(a) | 3 | State three factors that affect the rate of a chemical reaction and explain how one of them works using the collision theory.
-- Explanation e.g. higher temperature gives particles more kinetic energy, so more collisions have energy ≥ activation energy
+@ chem-t05 | WAEC/NECO | Rates of reaction and equilibrium | 2B
+(a)(i) | 3 | State three factors that affect the rate of a chemical reaction.
+- Temperature
+- Concentration (or pressure of a gas) {concentration|pressure}
+- Surface area of a solid {surface area|particle size|size of particle}
+- Presence of a catalyst {catalyst}
+- Light {light}
+(a)(ii) | 2 | Use the collision theory to explain how one of these factors works.
+- More particles have energy equal to or above the activation energy, or particles collide more often {activation energy|kinetic energy|more particle|frequent|often|number of collision}
+- So there are more effective collisions per second {effective|successful|fruitful|more collision|collide more|rate of collision}
 (b) | 3 | N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹. State the effect on the yield of ammonia of (i) raising the temperature (ii) raising the pressure (iii) adding a catalyst.
 - Raising temperature: yield decreases (forward reaction is exothermic)
 - Raising pressure: yield increases (fewer gas molecules on the right)
@@ -104,7 +111,7 @@
 - Reactants higher than products, with ΔH shown as negative (downward)
 - Hump labelled activation energy (Ea)
 
-@ chem-t06 | WAEC/NECO | Organic chemistry
+@ chem-t06 | WAEC/NECO | Organic chemistry | 2B
 (a) | 3 | Write the structural formula and IUPAC name of (i) the third member of the alkanol series (ii) the second member of the alkanoic acid series.
 - CH₃CH₂CH₂OH
 - Propan-1-ol
@@ -123,7 +130,7 @@
 - Breaking large hydrocarbon molecules into smaller ones using heat and/or a catalyst
 - Increases the yield of petrol/useful fuels and produces alkenes for plastics
 
-@ chem-t07 | WAEC/NECO | Redox reactions
+@ chem-t07 | WAEC/NECO | Redox reactions | 2B
 (a) | 2 | Define oxidation in terms of (i) electron transfer (ii) oxidation number.
 - Loss of electrons
 - Increase in oxidation number
@@ -139,7 +146,7 @@
 - The purple colour is decolourised (turns colourless/pale)
 - Fe²⁺ reduces MnO₄⁻ to Mn²⁺ (Fe²⁺ is oxidised to Fe³⁺)
 
-@ chem-t08 | WAEC/NECO | Water, hardness and pollution
+@ chem-t08 | WAEC/NECO | Water, hardness and pollution | 2B
 (a) | 2 | Distinguish between temporary and permanent hardness of water.
 - Temporary hardness is caused by Ca(HCO₃)₂/Mg(HCO₃)₂ and is removed by boiling
 - Permanent hardness is caused by CaSO₄/MgSO₄ (chlorides) and is not removed by boiling
@@ -156,7 +163,7 @@
 - CO₂: greenhouse effect / global warming; OR CFCs: ozone layer depletion; OR particulates/soot
 ! Pollutant plus a matching effect earns each mark.
 
-@ chem-t09 | WAEC/NECO | Metals and extraction
+@ chem-t09 | WAEC/NECO | Metals and extraction | 2B
 (a) | 3 | Describe the extraction of iron in the blast furnace, giving equations for the reduction of the ore and the removal of impurities.
 - Raw materials: haematite (Fe₂O₃), coke and limestone; hot air blown in
 - C + O₂ → CO₂; CO₂ + C → 2CO; Fe₂O₃ + 3CO → 2Fe + 3CO₂
@@ -174,7 +181,7 @@
 - Bronze: Cu and Sn — medals, statues
 - Steel: Fe and C — construction, tools
 
-@ chem-t10 | WAEC/NECO | Gases: preparation and tests
+@ chem-t10 | WAEC/NECO | Gases: preparation and tests | 2B
 (a) | 3 | Describe the laboratory preparation of oxygen from hydrogen peroxide. Include the equation, the catalyst and the method of collection.
 - 2H₂O₂ → 2H₂O + O₂
 - Manganese(IV) oxide (MnO₂) as catalyst
@@ -189,3 +196,174 @@
 (d) | 2 | Explain the fountain experiment with ammonia.
 - Ammonia is very soluble in water
 - It dissolves, lowering the pressure in the flask, so water rushes up as a fountain (turning red litmus/phenolphthalein-coloured water alkaline)
+
+@ chem-t11 | WAEC/NECO | Short-structured questions I | 2A
+(a) | 2 | Define electronegativity and state how it varies across a period.
+- The tendency of an atom to attract the shared pair of electrons in a covalent bond {attract|pull & electron}
+- It increases from left to right across a period {increase|rise|higher}
+(b) | 3 | Name the type of reaction in each case: (i) C₂H₄ + H₂ → C₂H₆ (ii) CH₄ + Cl₂ → CH₃Cl + HCl (iii) C₂H₅OH → C₂H₄ + H₂O.
+- (i) Addition (hydrogenation) {addition|hydrogenation}
+- (ii) Substitution {substitution|chlorination|halogenation}
+- (iii) Dehydration (elimination) {dehydration|elimination}
+(c) | 2 | Give one reason why the first ionization energy of sodium is lower than that of magnesium, and one why it is higher than that of potassium.
+- Magnesium has a greater nuclear charge acting on electrons in the same shell {nuclear charge|proton|nucleus|smaller}
+- Potassium has more shells, so its outer electron is farther from the nucleus and better screened {shell|shield|screen|far|distance|larger|bigger}
+(d) | 3 | State three properties of transition metals.
+- Variable oxidation states {variable oxidation|different oxidation|variable valency}
+- Coloured ions {colour|coloured}
+- Catalytic activity {catalyst|catalytic}
+- Formation of complex ions {complex}
+- High melting points and densities {high melting|high density|high boiling|dense}
+(e) | 2 | What is an isotope? Give one use of a radioactive isotope.
+- Atoms of the same element with the same atomic number but different mass numbers {same proton|same atomic number|same element & different mass|different neutron|mass number}
+- Treating cancer / dating / tracing leaks / sterilising {cancer|dating|age|tracer|leak|sterilise|medicine|power}
+(f) | 3 | Balance the half-equation MnO₄⁻ + H⁺ + e⁻ → Mn²⁺ + H₂O and state the change in the oxidation number of manganese.
+- 8H⁺ and 4H₂O {=8H+ & =4H2O}
+- 5e⁻ {=5e}
+- From +7 to +2 {~\+?7.*\+?2|7 to 2}
+(g) | 2 | State Graham's law of diffusion.
+- The rate of diffusion of a gas is inversely proportional to the square root of its density {inverse|inversely & square root}
+- at constant temperature and pressure {temperature|pressure}
+(h) | 3 | Write the names of the compounds: (i) CH₃COOC₂H₅ (ii) CH₃CH(OH)CH₃ (iii) HC≡CH.
+- (i) Ethyl ethanoate
+- (ii) Propan-2-ol {=propan-2-ol|=2-propanol}
+- (iii) Ethyne {ethyne|acetylene}
+(i) | 3 | Distinguish between a drying agent and a dehydrating agent, giving one example that acts as both.
+- A drying agent removes moisture (water mixed with a substance) {drying & moisture|water}
+- A dehydrating agent removes the elements of water (hydrogen and oxygen in the ratio 2 : 1) from a compound {element|hydrogen|chemically|combined}
+- Concentrated tetraoxosulphate(VI) acid {sulphuric|tetraoxosulphate|=H2SO4}
+(j) | 2 | State two differences between electrolytes and metallic conductors.
+- Electrolytes conduct by ions; metals conduct by free electrons {ion & electron}
+- Electrolytes are decomposed by the current; metals are not {decompose|chemical change|chemical reaction|broken}
+- Conduction in electrolytes rises with temperature; in metals it falls {temperature}
+
+@ chem-t12 | WAEC/NECO | Short-structured questions II | 2A
+(a) | 2 | State two conditions under which real gases behave most like ideal gases.
+- High temperature
+- Low pressure
+(b) | 3 | Write the electronic configurations of (i) S²⁻ (ii) Fe²⁺ (iii) Cu. [S = 16, Fe = 26, Cu = 29]
+- (i) 1s² 2s² 2p⁶ 3s² 3p⁶ {=1s22s22p63s23p6|=2,8,8}
+- (ii) 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ {=3p63d6|=[Ar]3d6}
+- (iii) 1s² 2s² 2p⁶ 3s² 3p⁶ 3d¹⁰ 4s¹ {=3d104s1|=4s13d10}
+(c) | 2 | Explain why graphite conducts electricity but diamond does not.
+- In graphite each carbon atom uses three of its electrons for bonding, so the fourth is free to move {free|mobile|delocalised & electron|graphite}
+- In diamond all four outer electrons are used in bonds {diamond & all|four|4|no free|bond}
+(d) | 3 | A gas occupies 250 cm³ at s.t.p. and has a mass of 0.72 g. Calculate its molar mass. [molar volume = 22.4 dm³]
+- Moles = 0.250/22.4 = 0.01116 {=0.25/22.4|=250/22400|#0.0112}
+- M = 0.72/0.01116 {=0.72/|=0.72×22400|=0.72×22.4}
+- = 64.5 g mol⁻¹
+(e) | 2 | State Hess's law of constant heat summation.
+- The enthalpy change of a reaction is the same whichever route is taken {same|constant|independent & route|path|step|stage}
+- provided the initial and final conditions are the same {initial & final}
+(f) | 3 | What is observed when (i) ammonia solution is added in drops, then in excess, to CuSO₄ solution (ii) chlorine is passed into KBr solution?
+- (i) A pale blue precipitate in drops {blue precipitate|blue ppt|light blue}
+- It dissolves in excess to give a deep blue solution {deep blue|dark blue}
+- (ii) The solution turns brown (reddish-brown) as bromine is set free {brown|orange|bromine}
+(g) | 2 | Give one reason why (i) aluminium does not corrode easily (ii) sodium is kept under paraffin oil.
+- (i) It is covered by a thin layer of aluminium oxide {oxide}
+- (ii) Sodium reacts vigorously with air and water {react|reactive|air|oxygen|moisture|water}
+(h) | 3 | An oxide of nitrogen contains 30.4% nitrogen and has a vapour density of 46. Determine its molecular formula. [N = 14, O = 16]
+- N : O = 30.4/14 : 69.6/16 = 2.17 : 4.35 {#2.17 & #4.35}
+- Empirical formula NO₂ {=NO2}
+- M = 92, so the molecular formula is N₂O₄ {=N2O4}
+(i) | 3 | Name (i) two allotropes of sulphur (ii) the catalyst in the Contact process.
+- Rhombic sulphur
+- Monoclinic (prismatic) sulphur {monoclinic|prismatic}
+- Vanadium(V) oxide {vanadium|=V2O5}
+(j) | 2 | State Le Chatelier's principle.
+- If a system in equilibrium is subjected to a change in concentration, temperature or pressure {equilibrium & change|temperature|pressure|constraint|disturb}
+- the equilibrium shifts to annul (reduce) the effect of the change {shift|move|position|adjust & annul|oppose|reduce|cancel|counteract|neutralise}
+
+@ chem-t13 | WAEC/NECO | Designing an experiment and gas calculations | 2B
+(a) | 5 | Describe an experiment to show that the rate of the reaction between marble and dilute hydrochloric acid depends on the size of the marble pieces.
+- Equal masses of marble chips and powdered marble are used {equal mass|same mass|equal amount|same amount|same quantity}
+- The same volume and concentration of acid at the same temperature {same volume|equal volume|same concentration}
+- The volume of gas (or loss in mass) is recorded at regular intervals {volume of gas|gas syringe|loss in mass|record|stop watch|stopwatch|time}
+- The powder gives off gas faster (its graph is steeper) {powder|powdered|small & fast|quick|steeper|higher rate}
+- Because the powder has a larger surface area {surface area}
+(b) | 6 | 5.6 g of iron filings react completely with excess dilute H₂SO₄. (i) Write the equation. (ii) Calculate the volume of hydrogen given off at 27 °C and 1 atm. [Fe = 56; molar volume at s.t.p. = 22.4 dm³]
+- Fe + H₂SO₄ → FeSO₄ + H₂
+- Moles of Fe = 5.6/56 = 0.10
+- Moles of H₂ = 0.10 (ratio 1 : 1) {~1 ?: ?1|0\.10? ?mol.*h2|h2.*0\.1|same}
+- Volume at s.t.p. = 0.10 × 22.4 = 2.24 dm³ {#2.24}
+- V₂ = 2.24 × 300/273 {=300/273|=300)/273|=2.24×300}
+- = 2.46 dm³
+(c) | 5 | A solid hydrocarbon P contains 93.75% carbon and has a relative molecular mass of 128. Find (i) its empirical formula (ii) its molecular formula. [H = 1, C = 12]
+- C: 93.75/12 = 7.81; H: 6.25/1 = 6.25 {#7.81 & #6.25}
+- Ratio 1.25 : 1 = 5 : 4 {=5:4|=1.25}
+- Empirical formula C₅H₄ {=C5H4}
+- 64n = 128, n = 2 {=64n|=128/64|#2}
+- Molecular formula C₁₀H₈ {=C10H8}
+(d) | 4 | Explain each of the following: (i) sodium chloride conducts electricity when molten but not when solid (ii) ethanol mixes with water in all proportions but hexane does not.
+- (i) In the solid the ions are held in fixed positions {fix|held|not free|cannot move|lattice}
+- When molten the ions are free to move {free|mobile & move|ion}
+- (ii) Ethanol has an –OH group and forms hydrogen bonds with water {hydrogen bond|OH|polar}
+- Hexane is non-polar and cannot form hydrogen bonds with water {hexane & non polar|cannot|no hydrogen|not}
+
+@ chem-t14 | WAEC/NECO | Practical: volumetric analysis | 3
+> A is 0.100 mol dm⁻³ HCl. B contains 14.5 g of hydrated Na₂CO₃.xH₂O in 1 dm³ of solution. 25.0 cm³ portions of B were titrated with A using methyl orange. The burette readings (final, initial, in cm³) were: rough 26.10, 0.00; first 25.40, 0.10; second 25.40, 0.00; third 25.30, 0.00. [H = 1, C = 12, O = 16, Na = 23]
+(a) | 6 | Find the average volume of A used, and name the colour change at the end point.
+- Titres 25.30, 25.40 and 25.30 cm³ {#25.3 & #25.4}
+- The rough titre is left out {~(rough|26\.1).{0,40}(not|left|ignore|omit|exclu|discard)|(not|without|ignore|exclud|discard).{0,30}rough|25\.30? ?\+ ?25\.40? ?\+ ?25\.30?}
+- Average = (25.30 + 25.40 + 25.30)/3 {=/3|=÷3|=/2}
+- = 25.33 cm³ {#25.33}
+- Methyl orange is yellow in the alkali {yellow}
+- It turns orange (pink) at the end point {orange|pink|red}
+(b) | 3 | Write the equation for the reaction and state the mole ratio of acid to base.
+- 2HCl + Na₂CO₃ → 2NaCl + H₂O + CO₂
+- Correctly balanced with a 2 before HCl and NaCl {=2HCl & =2NaCl}
+- Ratio 2 : 1 {~2 ?: ?1|2 to 1|two to one|na/nb ?= ?2|2 moles?.{0,20}1 mole}
+(c) | 9 | Calculate (i) the concentration of B in mol dm⁻³ (ii) the molar mass of the hydrated salt (iii) x.
+- CₐVₐ/C_bV_b = 2/1 used {=2/1|=2:1|=/2|=1/2|=0.5}
+- Moles of acid = 0.100 × 25.33/1000 = 0.002533 {#0.00253|=0.1×25.33|=0.100×25.33|#2.533|=0.1×25.3}
+- Moles of base in 25 cm³ = 0.001267 {#0.00127|#0.001267|=2×25}
+- Concentration of B = 0.0507 mol dm⁻³ {#0.0507}
+- Molar mass = 14.5/0.0507 {=14.5/|=14.5÷}
+- = 286 g mol⁻¹ {#286}
+- Na₂CO₃ = 106 {#106}
+- 18x = 286 − 106 = 180 {#180|=18x}
+- x = 10 {#10}
+! Give burette readings to two decimal places, and never include the rough titre in the average.
+
+@ chem-t15 | WAEC/NECO | Practical: qualitative analysis | 3
+> C is a mixture of two salts. It was shaken with water and filtered.
+(a) | 6 | The filtrate gave (1) a pale blue precipitate with a few drops of NaOH solution, insoluble in excess; (2) a pale blue precipitate with ammonia solution, which dissolved in excess to a deep blue solution; (3) a white precipitate with BaCl₂ solution, insoluble in excess dilute HCl. State the inference for each test and name the salt in the filtrate.
+- Test 1: Cu²⁺ is suspected {=Cu2+|copper & 1|suspected|may|present|copper|=Cu}
+- The precipitate in test 1 is copper(II) hydroxide {hydroxide|=Cu(OH)2}
+- Test 2: Cu²⁺ is confirmed {copper|=Cu2+|=Cu & confirm|confirmed}
+- The deep blue solution contains tetraamminecopper(II) ions {tetraammine|=Cu(NH3)4|complex}
+- Test 3: SO₄²⁻ is confirmed {=SO42-|=SO4|sulphate|tetraoxosulphate}
+- The salt is copper(II) tetraoxosulphate(VI) {=CuSO4|copper sulphate|copper tetraoxosulphate}
+(b) | 6 | The residue is white. With dilute HCl it gave a colourless gas that turned lime water milky. The solution formed gave a white precipitate with NaOH, soluble in excess, and a white precipitate with ammonia solution, also soluble in excess. State the inferences and name the residue.
+- The gas is carbon(IV) oxide {=CO2|carbon dioxide|carbon oxide}
+- CO₃²⁻ is present {=CO3|carbonate|trioxocarbonate}
+- With NaOH: Zn²⁺, Al³⁺ or Pb²⁺ is suspected {=Zn2+ & =Al3+|=Pb2+|aluminium|lead|suspected}
+- With ammonia solution: Zn²⁺ is confirmed {=Zn|zinc & confirm|confirmed}
+- The precipitate is zinc hydroxide {hydroxide|=Zn(OH)2}
+- The residue is zinc trioxocarbonate(IV) {=ZnCO3|zinc carbonate|zinc trioxocarbonate}
+(c) | 4 | Write equations for (i) the reaction of the residue with dilute HCl (ii) the action of the gas on lime water.
+- ZnCO₃ + 2HCl → ZnCl₂ + H₂O + CO₂ {=ZnCO3+2HCl}
+- Correct products and balancing in (i) {=ZnCl2+H2O+CO2|=ZnCl2+CO2+H2O}
+- Ca(OH)₂ + CO₂ → CaCO₃ + H₂O {=Ca(OH)2+CO2|=CO2+Ca(OH)2}
+- Correct products in (ii) {=CaCO3+H2O|=H2O+CaCO3}
+
+@ chem-t16 | WAEC/NECO | Practical: laboratory knowledge | 3
+(a) | 6 | State what you would observe on (i) adding a piece of blue litmus paper to moist chlorine (ii) heating copper(II) trioxonitrate(V) crystals strongly (iii) leaving iron(II) tetraoxosulphate(VI) crystals in air for some days.
+- (i) The litmus turns red
+- and is then bleached (white) {bleach|white|colourless}
+- (ii) Brown fumes are given off {brown}
+- A black residue is left {black}
+- (iii) The pale green crystals {green}
+- turn brown {brown|yellow|reddish}
+(b) | 5 | Describe how you would prepare 250 cm³ of 0.10 mol dm⁻³ sodium hydroxide solution from pellets. [NaOH = 40]
+- Mass = 0.10 × 0.250 × 40 = 1.0 g {#1}
+- Weigh the pellets quickly in a beaker or weighing bottle {weigh}
+- Dissolve in a little distilled water {dissolve & water}
+- Transfer with washings to a 250 cm³ standard (volumetric) flask {volumetric flask|standard flask}
+- Make up to the mark with distilled water and shake {mark & water|shake|mix}
+(c) | 5 | Name the apparatus used to (i) deliver exactly 25.0 cm³ of a solution (ii) measure the acid run out in a titration (iii) separate two immiscible liquids (iv) keep crystals dry. (v) State one precaution in using the one in (i).
+- (i) Pipette
+- (ii) Burette
+- (iii) Separating funnel
+- (iv) Desiccator
+- (v) Rinse it with the solution / read the bottom of the meniscus / do not blow out the last drop / avoid air bubbles {rinse|meniscus|blow|bubble|last drop}

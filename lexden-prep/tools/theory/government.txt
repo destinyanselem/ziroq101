@@ -1,0 +1,275 @@
+# Government Paper 2 (WAEC/NECO). Section A: Elements of Government. Section B: Nigeria and international relations. 15 marks each.
+
+@ gov-t01 | WAEC/NECO | Rule of law | 2A
+(a) | 3 | Define the term rule of law.
+- The supremacy of the law over everybody in the state {supreme|supremacy|above & law}
+- Government must act according to laid-down laws, not by the wish of individuals {according to law|in accordance|according|not arbitrary|arbitrarily|regular law}
+- The idea was made popular by A. V. Dicey {dicey}
+(b) | 12/2 | Explain six factors that may limit the application of the rule of law in a country.
+- State of emergency: some rights are suspended {emergency|curfew}
+- Immunity of diplomats, heads of state and judges {immunity|diplomat}
+- Special courts such as administrative tribunals or courts martial {tribunal|special court|court martial|military court}
+- Delegated legislation {delegated}
+- Preventive detention of persons thought dangerous {detention|detain}
+- Military rule: decrees that the courts cannot question {military|decree}
+- Illiteracy and ignorance of rights {illiteracy|ignorance|illiterate|ignorant}
+- Poverty: high cost of going to court {poverty|poor|cost|expensive}
+- Corruption or lack of an independent judiciary {corrupt|corruption|bribery|judiciary|judge}
+! "Explain" means: name the factor, then say how it limits the rule of law. A list alone loses about half of the marks.
+
+@ gov-t02 | WAEC/NECO | Constitutions | 2A
+(a) | 3 | What is a constitution?
+- A body of rules and principles {rule|law|principle}
+- according to which a state is governed {govern|governed|run|administer|rule state}
+- It shows the powers of the organs of government and the rights and duties of citizens {power|right|duty|organ|relationship}
+(b) | 6 | State three differences between a rigid and a flexible constitution.
+- Rigid: needs a special procedure to amend; flexible: amended like any ordinary law {special|difficult|complex|two thirds & ordinary|easy|simple}
+- Rigid constitutions are usually written; flexible ones are often unwritten {written & unwritten}
+- Rigid suits a federal state; flexible suits a unitary state {federal & unitary}
+- Rigid protects minorities and rights better; flexible can be changed for selfish ends {protect|minority|right|dictator|abuse}
+- Rigid delays needed change; flexible adapts quickly in an emergency {delay|slow & quick|emergency|adapt|fast}
+- Examples: USA or Nigeria (rigid); Britain (flexible) {nigeria|america|usa & britain|uk|new zealand}
+(c) | 6 | Give six sources of a constitution.
+- Past or colonial constitutions of the country {past constitution|colonial|previous|old constitution}
+- Constitutions of other countries {other countries|foreign}
+- Acts of parliament / statutes {act|statute|statutes}
+- Judicial precedents (court decisions) {judicial|precedent|court|case law}
+- Conventions and customs {convention|custom|tradition}
+- Historical documents such as Magna Carta {historical|magna|charter|document}
+- Works of learned writers {writer|author|scholar|textbook|intellectual}
+- Constitutional conferences / constituent assembly {conference|assembly|debate}
+
+@ gov-t03 | WAEC/NECO | The legislature and the making of a bill | 2A
+(a) | 3 | Define a bill and name two types of bill.
+- A proposed law placed before the legislature {propose|proposal|proposed|draft}
+- Public bill / money (appropriation) bill {public|money|appropriation|finance}
+- Private bill / private member's bill {private}
+(b) | 6 | Describe the stages through which a bill passes before it becomes law.
+- First reading: the title is read and the bill is introduced {first reading & title|introduce|print|read}
+- Second reading: the general principles are debated {second reading & debate|principle|merit|discuss}
+- Committee stage: it is examined clause by clause {committee & clause|detail|detailed|examine|amend}
+- Report stage: the committee reports its amendments to the house {report}
+- Third reading: final debate and vote, with only minor corrections {third reading & final|vote|error|correction|minor}
+- It goes to the second chamber, if there is one {other|second & chamber|house|senate}
+- Assent by the head of state makes it law {assent|sign|signed|signature}
+(c) | 6 | State six ways in which the legislature controls the executive.
+- Approval of the budget (power over money) {budget|appropriation|finance|money}
+- Questions to ministers {question}
+- Approval of appointments and treaties {appointment|confirm|treaty|ratify|approve}
+- Vote of no confidence (parliamentary system) {confidence}
+- Impeachment of the president {impeach|impeachment}
+- Committees that investigate the executive {investigate|investigation|committee|probe|oversight}
+- Overriding the president's veto {veto|override}
+- Rejecting or amending government bills / control of delegated legislation {reject|refuse|amend|delegated}
+
+@ gov-t04 | WAEC/NECO | Political parties and pressure groups | 2A
+(a) | 3 | Define (i) a political party (ii) a pressure group.
+- Party: an organised group of people with common views {organise|organised|group|association & same|common|similar|view|ideology|interest}
+- whose aim is to win elections and control the government {win|power|control|form government|election}
+- Pressure group: an organised group that seeks to influence government policy without trying to form the government {influence|pressure|affect}
+(b) | 4 | State four differences between them.
+- A party seeks power; a pressure group seeks only to influence decisions {power|govern|control & influence|pressure}
+- A party contests elections; a pressure group does not {contest|election|candidate}
+- A party has a wide programme; a pressure group has narrow aims {manifesto|programme|wide|broad & narrow|specific|limited}
+- Party membership is open to all; that of a pressure group is often limited to people of one trade or interest {member|membership & open|limit|limited|restricted|profession}
+- Parties are registered by the electoral body; pressure groups need not be {register|registered}
+- Pressure groups use strikes and lobbying; parties use campaigns {strike|lobby|lobbying|boycott & campaign|rally}
+(c) | 8/2 | Explain four functions of political parties.
+- They recruit and train leaders and put up candidates {candidate|recruit|leader|train}
+- They educate voters on public issues {educate|education|enlighten|awareness}
+- They form the government or the opposition {form government|opposition|criticise}
+- They bring together people of different groups (national integration) {unite|unity|integrate|integration|bring together}
+- They gather opinions and turn them into policies {opinion|aggregate|articulate|interest|policy|manifesto}
+- They link the people with the government {link|bridge|between}
+
+@ gov-t05 | WAEC/NECO | Federalism | 2A
+(a) | 3 | What is a federal system of government?
+- A system in which powers are shared by a constitution {share|divide|division|sharing & power}
+- between a central government and component units (states or regions) {central|centre|federal & state|region|unit|component}
+- Each level is independent within its own area of power {independent|autonomous|autonomy|coordinate}
+(b) | 6 | State six reasons for the adoption of federalism in Nigeria.
+- Large size of the country {size|large area|vast}
+- Many ethnic groups and languages {ethnic|language|culture|cultural|diversity|tribe}
+- Fear of domination by the minority groups {fear|domination|dominate|minority}
+- To bring government nearer to the people {near|nearer|closer|grassroots}
+- Uneven distribution of resources / economic advantage {resource|economic|market}
+- Colonial policy: regions created by the British {colonial|british|richards|region}
+- Fear of foreign attack / need for a common defence {defence|attack|security|external}
+- Quick local development {development|develop}
+(c) | 6/2 | Explain three problems of federalism in Nigeria.
+- Revenue allocation: quarrels over sharing oil money {revenue|resource control|allocation|derivation}
+- Ethnic loyalty and fear of domination {ethnic|tribal|tribalism|domination}
+- Quarrels over the powers of the centre and the states {conflict|power|centre|jurisdiction & state}
+- Creation of more states and boundary disputes {creation|boundary|state creation}
+- Federal character versus merit {federal character|quota|merit}
+- High cost of running many governments {cost|expensive|duplicate|duplication}
+- Threat of secession {secession|secede|break away|civil war}
+
+@ gov-t06 | WAEC/NECO | Elections and public opinion | 2A
+(a) | 3 | Define (i) franchise (ii) electoral commission (iii) constituency.
+- Franchise: the right to vote {right & vote}
+- Electoral commission: the body that organises elections {body|organisation|agency & election|conduct|organise}
+- Constituency: an area that elects one or more representatives {area|district|division & elect|represent|representative|represented}
+(b) | 4 | State four qualifications of a voter in Nigeria.
+- Must be a citizen of Nigeria {citizen|citizenship|nigerian}
+- Must be 18 years or older {18|eighteen}
+- Must be registered on the voters' list {register|registered|voter card|voters card}
+- Must be of sound mind / not disqualified by law {sound mind|sane|mad|insane|convict|bankrupt|disqualified}
+- Must live or work in the constituency {live|reside|resident|residence}
+(c) | 8/2 | Explain four conditions for free and fair elections.
+- An independent electoral commission {independent|impartial|unbiased & commission|body|umpire}
+- An independent judiciary to settle election petitions {judiciary|court|tribunal|petition}
+- An accurate voters' register {register|voter list|voters list}
+- Secret ballot {secret}
+- Freedom for parties to campaign {campaign|party|opposition & free|freedom|equal|allow}
+- Security for voters and officials {security|police|safe|violence|peace}
+- Counting of votes and announcement of results in the open {count|counting|result|open|announce}
+- Political education of voters {education|educate|enlighten}
+- Equal access to the media / a free press {media|press|television|radio}
+
+@ gov-t07 | WAEC/NECO | Pre-colonial political systems | 2B
+(a) | 6 | Describe the political structure of the Hausa–Fulani emirate before colonial rule.
+- The emir was at the head with wide powers (executive, legislative and judicial) {emir}
+- He ruled according to the Sharia {sharia|islamic law|islam}
+- He was helped by title holders, e.g. Waziri (chief adviser), Galadima (capital), Madawaki (army), Maaji (treasury) {waziri|galadima|madawaki|maaji|treasury|title}
+- The emirate was divided into districts under the Hakimi and villages under heads {hakimi|district|village}
+- Alkali courts gave justice {alkali}
+- Taxes such as zakat, kharaj and jangali were collected {tax|jangali|zakat|kharaj|jizya}
+- The emirates owed allegiance to Sokoto or Gwandu {sokoto|gwandu|caliphate|sultan}
+(b) | 5 | How was the power of the Alaafin of Oyo checked?
+- The Oyomesi could reject him; the Bashorun presented an empty calabash {oyomesi|bashorun|calabash|suicide}
+- He had to commit suicide when rejected {suicide|die|death|parrot egg}
+- The Ogboni society checked the Oyomesi and had to approve decisions {ogboni}
+- The Aare Ona Kakanfo and the army {aare|kakanfo|army|military}
+- The Ifa oracle, taboos and customs {ifa|oracle|taboo|custom|tradition|religion}
+- Provincial rulers (Obas and Baales) had some independence {provincial|baale|oba|province}
+(c) | 4 | State four features of the traditional political system of the Igbo.
+- Decentralised (acephalous): no single ruler {acephalous|decentralised|no king|no central|no single|no paramount}
+- Council of elders (ofo holders) {elder|ofo|okpara}
+- Village assembly (Oha) in which all adult males could speak {assembly|oha|amala|direct democracy|village meeting}
+- Age grades kept order and did public work {age grade}
+- Ozo title holders were respected {ozo|title}
+- Oracles and priests gave justice {oracle|priest|deity|arochukwu}
+
+@ gov-t08 | WAEC/NECO | Colonial administration: indirect rule | 2B
+(a) | 3 | What is indirect rule?
+- A system in which the British ruled the people {british|colonial}
+- through their own traditional rulers and institutions {traditional|chief|local|emir|native}
+- under the supervision of British officers {supervise|supervision|officer|resident|control|guide}
+(b) | 6 | Give six reasons why it was introduced in Nigeria.
+- Shortage of British staff {staff|personnel|manpower|officer|few british}
+- Lack of funds {fund|money|finance|cheap|cost|economical}
+- Its success in Uganda, India and Northern Nigeria {success|successful|india|uganda|worked}
+- An existing, well-organised system of rule in the North {exist|existing|organised|centralised|system}
+- Language problem {language|communication}
+- The large size of the territory and poor transport {size|large|vast|transport|road}
+- To preserve customs and avoid resistance {custom|culture|tradition|resistance|preserve|revolt}
+(c) | 6 | State three reasons why it succeeded in the North and three why it failed in the East.
+- North: a centralised system under emirs {central|centralised|emir}
+- North: an organised system of taxation {tax|taxation}
+- North: the people were used to obeying their rulers / Islam {obey|obedient|loyal|islam|religion|respect|sharia}
+- East: no central traditional rulers {no central|no king|decentralised|acephalous|no traditional|no chief|lack}
+- East: warrant chiefs were imposed on the people {warrant}
+- East: taxation was new; the Aba Women's Riot of 1929 {aba|riot|new tax|taxation}
+- East: early influence of Western education {western education|educate|educated}
+
+@ gov-t09 | WAEC/NECO | Constitutional development in Nigeria | 2B
+(a) | 5 | State five features of the Clifford Constitution of 1922.
+- It introduced the elective principle {elect|elective|election}
+- Four elected members: three for Lagos and one for Calabar {lagos & calabar|four}
+- A legislative council of 46 members was set up for the South {legislative council|46|council & south|southern|replace}
+- The governor made laws for the North by proclamation {proclamation|north}
+- Limited franchise: adult males with an income of £100 a year {100|male|income|franchise}
+- It led to the first political parties (NNDP, 1923) {party|nndp}
+- The executive council had no African member {executive council}
+(b) | 4 | State two merits and two weaknesses of the Richards Constitution of 1946.
+- Merit: it brought the North and South together in one legislative council {north & south|together|unity|whole country}
+- Merit: it created regional councils (regionalism) {region|regional}
+- Merit: African majority in the legislative council {african & majority|unofficial majority}
+- Weakness: Nigerians were not consulted {consult|consulted|imposed|without}
+- Weakness: it kept the limited income franchise {franchise|income|vote}
+- Weakness: it encouraged tribalism through regionalism {tribal|tribalism|ethnic|division|divide}
+- Weakness: the regional councils could not make laws {advisory|not make law|no legislative|only discuss}
+(c) | 6/2 | Explain three changes made by the Lyttelton Constitution of 1954.
+- Nigeria became a true federation {federation|federal|federalism}
+- Powers were shared into exclusive, concurrent and residual lists {exclusive|concurrent|residual|list}
+- Premiers were appointed in the regions {premier}
+- Each region had its own public service and marketing board {public service|civil service|marketing}
+- A Federal Supreme Court and regional high courts were set up {supreme court|high court|judiciary|court}
+- Lagos was made a federal territory {lagos}
+- Southern Cameroons became quasi-independent {cameroon|cameroons}
+- A Speaker presided over the federal house / direct elections were held {speaker|direct election}
+
+@ gov-t10 | WAEC/NECO | Military rule in Nigeria | 2B
+(a) | 5 | Give five reasons for military intervention in Nigerian politics.
+- Corruption among politicians {corruption|corrupt|embezzle}
+- Rigging of elections {rig|rigging|election|electoral}
+- Tribalism and nepotism {tribal|tribalism|ethnic|nepotism|ethnicity}
+- Political crises and breakdown of law and order {crisis|law and order|violence|instability|disorder}
+- Poor economic conditions {economic|economy|hardship|poverty|unemployment}
+- Personal ambition of soldiers {ambition|ambitious|greed|power}
+- Success of coups in other countries {other countries|neighbouring|coup in|contagious}
+- Census dispute of 1962–63 / Western Region crisis {census|western region}
+(b) | 5 | State five features of military government.
+- It rules by decrees and edicts {decree|edict}
+- The constitution is suspended wholly or partly {constitution|suspend}
+- No separation of powers: executive and legislative powers are joined {fusion|fuse|separation|combined|join}
+- Unitary chain of command {command|hierarchy|unitary|centralised}
+- Political parties are banned {ban|banned|party|proscribe}
+- Rights are limited / no elections {right|freedom|election|press}
+(c) | 5 | State five achievements of military rule in Nigeria.
+- Creation of states {state & create|creation}
+- Keeping the country together through the civil war {civil war|unity|united|one nigeria}
+- Setting up the NYSC in 1973 {nysc|youth service|unity school}
+- Change of the capital to Abuja {abuja|capital}
+- Local government reform of 1976 {local government}
+- Founding of ECOWAS / FESTAC / OPEC membership {ecowas|festac|opec}
+- Building of roads, refineries and universities {road|refinery|university|infrastructure|bridge}
+- Return to civil rule in 1979 and 1999 {1979|1999|civil rule|civilian|hand over|handed over}
+
+@ gov-t11 | WAEC/NECO | Nigeria's foreign policy | 2B
+(a) | 3 | What is foreign policy?
+- The plans and actions of a state {plan|action|decision|principle|strategy|guideline|programme}
+- in its relations with other states and international bodies {relation|relationship|dealing|interact|interaction}
+- to protect and promote its national interest {national interest|interest|objective}
+(b) | 4 | State four objectives of Nigeria's foreign policy.
+- Protection of national interest and sovereignty {national interest|sovereignty|independence|territorial}
+- African unity and co-operation {africa|african}
+- World peace and security {peace}
+- Ending racial discrimination and colonialism {colonialism|apartheid|racial|racism|decolonisation|discrimination}
+- Respect for international law and treaties {international law|treaty|dispute}
+- A just world economic order {economic}
+(c) | 8/2 | Explain four factors that shape Nigeria's foreign policy.
+- Economic factors: dependence on oil and foreign trade {economic|economy|oil|trade}
+- Geographical position: neighbours who are all French-speaking {geographical|location|neighbour|francophone|position}
+- Colonial history: ties with Britain and the Commonwealth {colonial|britain|british|commonwealth}
+- Population and military strength {population|military|army|strength}
+- Leadership: the personality of the head of government {leader|leadership|personality|president}
+- Membership of international bodies (UN, AU, ECOWAS, OPEC) {membership|united nations|african union|ecowas|opec|organisation}
+- Public opinion and pressure groups {public opinion|pressure group|media}
+
+@ gov-t12 | WAEC/NECO | International organisations | 2B
+(a) | 4 | State four aims of the Economic Community of West African States (ECOWAS).
+- To promote economic co-operation and integration {economic|integration|cooperation|co operation}
+- To remove customs duties (free trade area) {custom|tariff|duty|trade}
+- Free movement of persons, goods and services {free movement|movement|visa}
+- To raise the standard of living {standard of living|living}
+- A common currency / common external tariff {currency|common external}
+- Peace and security in the region {peace|security|defence}
+(b) | 5 | State five problems facing ECOWAS.
+- Members do not pay their dues {due|contribution|fund|pay|finance}
+- Political instability and coups {instability|coup|political|war}
+- Differences in currency {currency|currencies}
+- Language and colonial ties (English and French) {language|french|francophone|anglophone|colonial}
+- Similar products, so little trade among members {similar|same product|primary product|raw material}
+- Smuggling and border checks {smuggle|smuggling|border}
+- Fear of domination by Nigeria {domination|dominate|nigeria}
+- Poor transport and communication {transport|road|communication}
+(c) | 6/2 | Explain three achievements of the United Nations Organisation.
+- Peace-keeping in troubled areas (Congo, Lebanon, Liberia) {peace|peacekeeping|war|conflict|ceasefire}
+- Helping colonies to become independent {independence|colony|decolonisation|trusteeship|colonial}
+- Protection of human rights: the Universal Declaration of 1948 {human right|declaration}
+- Health and education through WHO, UNICEF and UNESCO {who|unicef|unesco|health|education|child}
+- Help for refugees and victims of disaster {refugee|disaster|relief|aid}
+- Settling disputes through the International Court of Justice {court|dispute|bakassi}
+- Control of nuclear weapons {nuclear|weapon|disarmament|arm}

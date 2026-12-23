@@ -1,6 +1,6 @@
 # Computer Studies theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
 
-@ cmp-t01 | WAEC/NECO | Computer generations and classification
+@ cmp-t01 | WAEC/NECO | Computer generations and classification | 2
 (a) | 4 | State the main electronic component used in each of the four generations of computers.
 - First generation: vacuum tubes (valves)
 - Second generation: transistors
@@ -18,7 +18,7 @@
 - Diligence (no tiredness)
 - Versatility
 
-@ cmp-t02 | WAEC/NECO | Hardware
+@ cmp-t02 | WAEC/NECO | Hardware | 2
 (a) | 4 | Give two examples each of input devices and output devices.
 - Input: keyboard / mouse
 - Input: scanner / microphone / OMR / joystick / webcam
@@ -33,7 +33,7 @@
 - Arithmetic and logic unit: performs calculations and logical comparisons {arithmetic|ALU & calculation|calculate|computation|compute|addition|mathematical|logical comparison|logical operation|compare}
 - Registers: temporarily hold data/instructions being processed {register & temporary|temporarily|fast|small memory|hold|store}
 
-@ cmp-t03 | WAEC/NECO | Number systems
+@ cmp-t03 | WAEC/NECO | Number systems | 2
 (a) | 2 | Convert 45₁₀ to binary.
 - Repeated division by 2 shown (remainders 1, 0, 1, 1, 0, 1)
 - 101101₂
@@ -47,7 +47,7 @@
 - 4 × 1024
 - 4096 bytes
 
-@ cmp-t04 | WAEC/NECO | Software
+@ cmp-t04 | WAEC/NECO | Software | 2
 (a) | 4 | Distinguish between system software and application software, giving two examples of each.
 - System software controls and manages the computer hardware
 - Examples: operating system (Windows, Linux), utility programs, translators
@@ -64,7 +64,7 @@
 - A compiler translates the whole program into machine code before execution
 - An interpreter translates and executes the program line by line
 
-@ cmp-t05 | WAEC/NECO | Algorithms and flowcharts
+@ cmp-t05 | WAEC/NECO | Algorithms and flowcharts | 2
 (a) | 2 | Define an algorithm.
 - A finite, ordered set of well-defined steps/instructions
 - for solving a problem
@@ -79,7 +79,7 @@
 - Print A, else print B
 - Stop
 
-@ cmp-t06 | WAEC/NECO | Logic gates
+@ cmp-t06 | WAEC/NECO | Logic gates | 2
 (a) | 3 | Draw the truth table for a two-input AND gate.
 - Inputs 00, 01, 10 give output 0
 - Input 11 gives output 1
@@ -92,7 +92,7 @@
 - Any other logic gate can be constructed
 - using only NAND gates or only NOR gates
 
-@ cmp-t07 | WAEC/NECO | File organisation and databases
+@ cmp-t07 | WAEC/NECO | File organisation and databases | 2
 (a) | 4 | Arrange the following in order from smallest to largest: record, character, file, field, database.
 - Character
 - Field
@@ -107,7 +107,7 @@
 - A field that uniquely identifies each record in a table
 - e.g. admission number
 
-@ cmp-t08 | WAEC/NECO | Networks and the Internet
+@ cmp-t08 | WAEC/NECO | Networks and the Internet | 2
 (a) | 4 | State four advantages of computer networks.
 - Sharing of resources (printers, files, Internet)
 - Faster communication (e-mail, messaging)
@@ -123,7 +123,7 @@
 - HyperText Transfer Protocol
 - Internet Service Provider
 
-@ cmp-t09 | WAEC/NECO | Computer security and ethics
+@ cmp-t09 | WAEC/NECO | Computer security and ethics | 2
 (a) | 2 | What is a computer virus?
 - A malicious program that replicates itself
 - and damages/corrupts data or disrupts the computer
@@ -140,7 +140,7 @@
 - Cyberbullying / spreading fake news
 - Internet fraud / phishing
 
-@ cmp-t10 | WAEC/NECO | Spreadsheets
+@ cmp-t10 | WAEC/NECO | Spreadsheets | 2
 > A spreadsheet has students' scores in Mathematics in cells C2 to C11.
 (a) | 3 | Write the formula to find (i) the total (ii) the average (iii) the highest score.
 - =SUM(C2:C11)
@@ -154,3 +154,64 @@
 - Speed and accuracy
 - Easy creation of charts
 - Easy editing, copying and storage
+
+@ cmp-t11 | WAEC/NECO | Practical: programming in BASIC | 3
+(a) | 8 | Write a BASIC program that accepts the marks of 5 students, adds them up and prints the total and the average.
+- Line numbers or clear order of statements {~\b10\b|dim|rem|let|input}
+- The total is set to zero first {~(t|s|sum|total|tot)\w* ?= ?0}
+- A loop that runs five times: FOR I = 1 TO 5 {~for \w+ ?= ?1 to 5|while}
+- INPUT of a mark inside the loop {input}
+- Adding to the running total: T = T + M {~(\w+) ?= ?\1 ?\+ ?\w+}
+- NEXT I (end of the loop) {~next|wend|loop}
+- Average = T/5 {~/ ?5}
+- PRINT the total and the average {print}
+- END {end}
+(b) | 4 | State the output of this program: 10 X = 2 : 20 WHILE X < 40 : 30 PRINT X : 40 X = X * 3 : 50 WEND : 60 PRINT "DONE"
+- 2 {~\b2\b}
+- 6 {~\b6\b}
+- 18 {~\b18\b}
+- DONE, after the loop stops at 54 (54 is not printed) {done}
+(c) | 3 | Name three types of program error and give the meaning of debugging.
+- Syntax error {syntax}
+- Logic (semantic) error {logic|logical|semantic}
+- Run-time error {run time|runtime|execution}
+- Debugging: finding and correcting errors {find|detect|locate|remove|correct & error|bug|mistake}
+
+@ cmp-t12 | WAEC/NECO | Practical: spreadsheet | 3
+> A worksheet holds student names in A2:A6 and scores in Mathematics (B), English (C) and Biology (D). Row 1 holds the headings.
+(a) | 8/2 | Write the formula or function to find (i) the total for the first student in E2 (ii) the average for the first student in F2 (iii) the highest Mathematics score (iv) the number of students who scored 50 or more in English.
+- (i) =SUM(B2:D2) {==SUM(B2:D2)|=SUM(B2:D2)|=B2+C2+D2}
+- (ii) =AVERAGE(B2:D2) {=AVERAGE(B2:D2)|=E2/3|=SUM(B2:D2)/3}
+- (iii) =MAX(B2:B6) {=MAX(B2:B6)}
+- (iv) =COUNTIF(C2:C6,">=50") {=COUNTIF(C2:C6,">=50")|=COUNTIF(C2:C6;">=50")|=COUNTIF(C2:C6,>=50)}
+(b) | 4 | Describe how to copy the formula in E2 to E3:E6 and state what E5 will then contain.
+- Click cell E2 {click|select|highlight}
+- Point to the fill handle at the corner of the cell (or copy) {fill handle|corner|plus sign|copy|ctrl}
+- Drag down to E6 (or paste into E3:E6) {drag|paste}
+- E5 contains =SUM(B5:D5) {=SUM(B5:D5)|=B5+C5+D5}
+(c) | 3 | Write a function for G2 that shows PASS when the average in F2 is 50 or more and FAIL when it is not. State the chart most suitable for comparing the students' totals.
+- IF with the condition F2>=50 {=IF(F2>=50|=IF(F2>49}
+- "PASS","FAIL" in the correct order {~pass\W+fail}
+- Bar (column) chart {bar|column}
+
+@ cmp-t13 | WAEC/NECO | Practical: database and word processing | 3
+> A table BOOKS has the fields BookID, Title, Author, Year and Price.
+(a) | 5 | (i) Which field should be the primary key? Give a reason. (ii) State a suitable data type for Title, Year and Price.
+- BookID {bookid|book id}
+- It is different for every book {unique|different|not repeat|no two|identify}
+- Title: text (short text) {text|character|string}
+- Year: number (integer) {number|integer|numeric|date}
+- Price: currency {currency|decimal|real}
+(b) | 4 | Describe how to list only the books published after 2015, in order of title.
+- Create a query on the table BOOKS {query|filter|select}
+- Add the fields to be shown {field|column|all|add|select}
+- Type the criterion >2015 under Year {=>2015|after 2015|greater than 2015}
+- Sort Title in ascending order {sort|ascending|order by|a to z & title|ascending|sort}
+(c) | 6 | A letter is to be sent to 200 parents with their names in it. Name the feature that is used, state three steps in using it and give two ways of formatting text.
+- Mail merge {mail merge}
+- Type the main letter {letter|main document|main}
+- Create or select the list of names (data source) {data source|list|recipient|address|database}
+- Insert the merge fields {field|insert}
+- Finish and merge / print {finish|complete|print|merge to|preview}
+- Bold, italic, underline {bold|italic|underline}
+- Font size, colour or alignment {font|size|colour|align|alignment|justify|centre}

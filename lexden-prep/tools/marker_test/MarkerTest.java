@@ -66,5 +66,14 @@ public class MarkerTest {
             }
         }
         System.out.printf("student answers: %d/%d exact, %d/%d within one mark%n", exact, n, near, n);
+        for (String l : Files.readAllLines(Paths.get(a[4]))) {
+            String[] c = l.split("\t", -1);
+            Marker.Essay e = marker.essay(c[2], c[3].split("\u0001"), c[4].split("\u0001", -1), c[5].replace('\u0002', '\n'));
+            String[] band = c[1].split("-");
+            boolean in = e.total() >= Integer.parseInt(band[0]) && e.total() <= Integer.parseInt(band[1]);
+            System.out.println("essay " + c[0] + ": " + e.total() + "/50, expected " + c[1] + (in ? " ok" : " OUTSIDE") + " (" + e.words + " words, content " + e.content
+                    + ", organisation " + e.organisation + ", expression " + e.expression + ", accuracy " + e.accuracy + ")");
+            if (show > 0) System.out.println("   " + e.organisationNotes + "\n   " + e.expressionNotes + "\n   " + e.errors);
+        }
     }
 }
