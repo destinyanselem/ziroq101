@@ -1,0 +1,294 @@
+# topic | level | exams (ALL or WN) | question || correct || wrong | wrong | wrong || explanation
+History of computers | easy | ALL | The earliest known counting device is the || abacus || slide rule | Pascaline | calculator || It uses beads on rods.
+History of computers | easy | ALL | Who is known as the father of the computer? || Charles Babbage || Blaise Pascal | John Napier | Bill Gates || He designed the analytical engine.
+History of computers | medium | ALL | The first computer programmer is generally regarded as || Ada Lovelace || Charles Babbage | Herman Hollerith | Alan Turing || She wrote algorithms for the analytical engine.
+History of computers | medium | ALL | Napier's bones were used for || multiplication || storing data | printing | typing || John Napier, 1617.
+History of computers | medium | ALL | The Pascaline was invented by || Blaise Pascal || Gottfried Leibniz | Charles Babbage | Joseph Jacquard || A mechanical adding machine.
+History of computers | medium | ALL | Punched cards were first used to control the patterns of a || weaving loom || calculator | printer | typewriter || Jacquard loom.
+History of computers | medium | ALL | Herman Hollerith's tabulating machine was used to process the || US census || weather data | bank accounts | school results || 1890 US census.
+History of computers | hard | ALL | ENIAC was a computer of the || first generation || second generation | third generation | fourth generation || It used vacuum tubes.
+History of computers | medium | ALL | Third-generation computers were built with || integrated circuits || vacuum tubes | transistors | microprocessors || ICs.
+History of computers | medium | ALL | Fourth-generation computers are characterised by the use of || microprocessors || vacuum tubes | magnetic drums | transistors only || VLSI chips.
+History of computers | hard | ALL | Fifth-generation computers are based mainly on || artificial intelligence || vacuum tubes | punched cards | transistors || Natural language, expert systems.
+History of computers | hard | WN | The slide rule was invented by || William Oughtred || John Napier | Blaise Pascal | Charles Babbage || Based on logarithms.
+History of computers | medium | WN | First-generation computers produced a lot of heat because they used || vacuum tubes || transistors | integrated circuits | microchips || Valves got very hot.
+Classification of computers | easy | ALL | The smallest type of computer in common use is the || microcomputer || mainframe | minicomputer | supercomputer || PCs, laptops, phones.
+Classification of computers | medium | ALL | The fastest and most powerful type of computer is the || supercomputer || mainframe | minicomputer | microcomputer || Used for weather and research.
+Classification of computers | medium | ALL | A computer that combines the features of analog and digital computers is || hybrid || micro | mainframe | super || e.g. ICU monitoring.
+Classification of computers | medium | ALL | Which of these is an example of an analog device? || speedometer || calculator | laptop | ATM || It measures continuously.
+Classification of computers | medium | ALL | A computer designed to perform only one specific task is a || special-purpose computer || general-purpose computer | mainframe | supercomputer || e.g. a washing machine controller.
+Classification of computers | hard | ALL | Large organisations such as banks use which type of computer to process many transactions? || mainframe || microcomputer | analog computer | calculator || Many users at once.
+Classification of computers | medium | WN | A laptop is an example of a || microcomputer || mainframe | supercomputer | minicomputer || Personal computer.
+Characteristics of computers | easy | ALL | The ability of a computer to work for long hours without tiredness is || diligence || accuracy | speed | versatility || No fatigue.
+Characteristics of computers | medium | ALL | "Garbage in, garbage out" means that || wrong input gives wrong output || computers make errors on their own | computers produce waste | output is always correct || Computers depend on input.
+Characteristics of computers | medium | WN | The ability of a computer to perform different kinds of tasks is || versatility || diligence | storage | accuracy || Many uses.
+Hardware | easy | ALL | The physical parts of a computer that can be touched are called || hardware || software | firmware | liveware || e.g. keyboard.
+Hardware | easy | ALL | The people who use and operate computers are called || liveware (humanware) || hardware | software | firmware || Users, programmers, operators.
+Hardware | medium | ALL | Software permanently stored in ROM is || firmware || freeware | shareware | malware || e.g. the BIOS.
+Hardware | medium | ALL | The unit that houses the motherboard, CPU and power supply is the || system unit || monitor | keyboard | printer || The casing.
+Hardware | medium | ALL | Which port is commonly used to connect a flash drive? || USB || VGA | HDMI | PS/2 || Universal Serial Bus.
+Hardware | hard | WN | The component that converts AC mains power into DC for the computer is the || power supply unit || UPS | stabiliser | modem || PSU.
+Input devices | easy | ALL | Which of these is an input device? || keyboard || monitor | printer | speaker || It enters data.
+Input devices | easy | ALL | A pointing device that controls the cursor on screen is a || mouse || printer | scanner | plotter || Point and click.
+Input devices | medium | ALL | Banks use which device to read numbers printed on cheques? || MICR || OMR | OCR | barcode reader || Magnetic ink character recognition.
+Input devices | medium | ALL | The device used in supermarkets to read product codes is a || barcode reader || light pen | joystick | plotter || Reads black-and-white stripes.
+Input devices | medium | ALL | A scanner converts || printed images and documents into digital form || sound into text | text into speech | digital into analog || Image capture.
+Input devices | medium | ALL | A device mainly used for playing computer games is a || joystick || plotter | scanner | MICR || Game controller.
+Input devices | hard | ALL | OCR software is used to || convert scanned printed text into editable text || read magnetic ink | read shaded boxes | print documents || Optical Character Recognition.
+Input devices | medium | WN | Which of these is both an input and an output device? || touch screen || keyboard | printer | microphone || Displays and accepts touch.
+Input devices | hard | WN | A light pen is used to || draw or select directly on a screen || print pictures | scan barcodes | type text || Light-sensitive pointing device.
+Output devices | easy | ALL | Which device produces a hardcopy output? || printer || monitor | speaker | projector || Printed paper.
+Output devices | medium | ALL | Output displayed on a screen is called || softcopy || hardcopy | printout | plot || It cannot be held.
+Output devices | medium | ALL | Which printer is an impact printer? || dot-matrix printer || laser printer | inkjet printer | thermal printer || Pins strike a ribbon.
+Output devices | medium | ALL | Which printer uses toner and a laser beam? || laser printer || inkjet | dot-matrix | daisy wheel || High-quality, fast.
+Output devices | hard | ALL | A device used to produce large architectural drawings and maps is a || plotter || scanner | dot-matrix printer | projector || Pens draw lines.
+Output devices | hard | WN | VDU stands for || Visual Display Unit || Video Data Unit | Visual Data Utility | Variable Display Unit || The monitor.
+Central processing unit | easy | ALL | The brain of the computer is the || CPU || monitor | keyboard | hard disk || Central Processing Unit.
+Central processing unit | medium | ALL | The part of the CPU that coordinates and controls all operations is the || control unit || ALU | register | cache || It directs the flow of data.
+Central processing unit | medium | ALL | Logical comparisons such as "greater than" are carried out by the || ALU || control unit | RAM | hard disk || Arithmetic and Logic Unit.
+Central processing unit | medium | ALL | The speed of a processor is measured in || gigahertz (GHz) || gigabytes | pixels | dots per inch || Clock speed.
+Central processing unit | hard | ALL | Small high-speed storage locations inside the CPU are || registers || RAM chips | hard disks | ports || e.g. accumulator, program counter.
+Central processing unit | hard | ALL | The cycle in which the CPU gets an instruction, decodes it and carries it out is the || fetch–decode–execute cycle || input–output cycle | boot cycle | data cycle || Machine cycle.
+Central processing unit | hard | WN | The register that holds the address of the next instruction is the || program counter || accumulator | instruction register | memory data register || Also called the instruction pointer.
+Memory | easy | ALL | RAM stands for || Random Access Memory || Read Access Memory | Rapid Action Memory | Random Active Module || Main memory.
+Memory | medium | ALL | ROM is described as non-volatile because || its content is not lost when power is off || it can be changed easily | it is very fast | it is external || Permanent.
+Memory | medium | ALL | The instructions that start up a computer are stored in || ROM (BIOS) || RAM | cache | registers || Booting firmware.
+Memory | medium | ALL | A type of ROM that can be erased using ultraviolet light is || EPROM || PROM | EEPROM | RAM || Erasable PROM.
+Memory | hard | ALL | Cache memory is used to || speed up access to frequently used data || store files permanently | back up data | connect networks || Between CPU and RAM.
+Memory | hard | WN | EEPROM can be erased || electrically || with ultraviolet light | by heating | never || Electrically Erasable PROM.
+Storage devices | easy | ALL | Which of these is a secondary storage device? || hard disk || RAM | ROM | register || Stores data permanently.
+Storage devices | medium | ALL | A CD-ROM is an example of || optical storage || magnetic storage | primary memory | cache || Read by laser.
+Storage devices | medium | ALL | Magnetic tape uses which method of access? || sequential access || direct access | random access | indexed access || Data read in order.
+Storage devices | medium | ALL | Which storage device has no moving parts? || solid-state drive || hard disk drive | floppy disk | magnetic tape || Flash memory.
+Storage devices | hard | ALL | Which has the largest storage capacity? || Blu-ray disc || CD | floppy disk | DVD single layer || Blu-ray holds about 25 GB per layer.
+Storage devices | medium | WN | The process of preparing a new disk for use by organising it into tracks and sectors is || formatting || booting | scanning | defragmenting || It also erases data.
+Data representation | easy | ALL | The smallest unit of data in a computer is a || bit || byte | nibble | word || 0 or 1.
+Data representation | easy | ALL | 1 kilobyte is equal to || 1024 bytes || 1000 bits | 100 bytes | 8 bits || 2¹⁰.
+Data representation | medium | ALL | A nibble consists of || 4 bits || 8 bits | 2 bits | 16 bits || Half a byte.
+Data representation | medium | ALL | How many bytes are in 1 megabyte? || 1,048,576 || 1,000 | 1,024 | 8,192 || 1024 × 1024.
+Data representation | medium | ALL | Which coding system can represent characters of almost all world languages? || Unicode || ASCII | BCD | EBCDIC || Up to millions of characters.
+Data representation | hard | ALL | In 8-bit ASCII the letter 'A' has the decimal code || 65 || 97 | 41 | 1 || 'a' is 97.
+Data representation | hard | WN | EBCDIC was developed by || IBM || Microsoft | Apple | Intel || Extended Binary Coded Decimal Interchange Code.
+Number systems | easy | ALL | The binary number system uses the digits || 0 and 1 || 0 to 9 | 0 to 7 | 1 and 2 || Base 2.
+Number systems | medium | ALL | Convert 1111₂ to decimal. || 15 || 16 | 14 | 4 || 8 + 4 + 2 + 1.
+Number systems | medium | ALL | Convert 25₁₀ to binary. || 11001₂ || 10011₂ | 11010₂ | 10101₂ || 16 + 8 + 1.
+Number systems | medium | ALL | The base of the hexadecimal number system is || 16 || 8 | 10 | 2 || Digits 0–9 and A–F.
+Number systems | medium | ALL | Convert 1F₁₆ to decimal. || 31 || 16 | 25 | 15 || 1 × 16 + 15.
+Number systems | hard | ALL | Convert 57₈ to decimal. || 47 || 57 | 40 | 15 || 5 × 8 + 7.
+Number systems | hard | ALL | Convert 110110₂ to octal. || 66₈ || 54₈ | 36₈ | 63₈ || 110 = 6, 110 = 6.
+Number systems | hard | ALL | Add 1011₂ and 111₂. || 10010₂ || 1110₂ | 10001₂ | 11010₂ || 11 + 7 = 18.
+Number systems | hard | ALL | Convert 255₁₀ to hexadecimal. || FF₁₆ || EE₁₆ | 100₁₆ | F0₁₆ || 15 × 16 + 15.
+Number systems | medium | WN | Each hexadecimal digit can be represented by || 4 bits || 3 bits | 8 bits | 2 bits || 16 = 2⁴.
+Number systems | hard | WN | The two's complement of 0101₂ in 4 bits is || 1011₂ || 1010₂ | 0110₂ | 1101₂ || Invert to 1010 and add 1.
+Software | easy | ALL | The set of instructions that tells a computer what to do is || software || hardware | firmware only | liveware || Programs.
+Software | medium | ALL | Microsoft Word is an example of || application software || an operating system | a utility program | a compiler || A word processor.
+Software | medium | ALL | Software designed specially for one organisation is || custom-made (tailor-made) software || packaged software | freeware | shareware || Bespoke software.
+Software | medium | ALL | A disk defragmenter is an example of || utility software || application software | an operating system | a programming language || It reorganises files on a disk.
+Software | medium | ALL | Software that can be used free of charge is || freeware || shareware | proprietary software | malware || Free to use.
+Software | hard | ALL | Software whose source code is freely available to study and modify is || open-source software || proprietary software | shareware | firmware || e.g. Linux.
+Software | hard | WN | Software that is distributed free for a trial period, after which payment is required, is || shareware || freeware | open-source | firmware || Try before you buy.
+Operating systems | easy | ALL | Which of these is an operating system? || Windows || Excel | Photoshop | Google Chrome || Microsoft Windows.
+Operating systems | medium | ALL | The operating system used by most smartphones is || Android || MS-DOS | Linux Mint | UNIX || Developed by Google.
+Operating systems | medium | ALL | An interface that uses icons, windows and menus is a || graphical user interface (GUI) || command-line interface | batch interface | text interface || Point and click.
+Operating systems | medium | ALL | MS-DOS uses a || command-line interface || graphical user interface | touch interface | voice interface || Typed commands.
+Operating systems | hard | ALL | The process of starting up a computer is || booting || formatting | logging | scanning || Cold boot or warm boot.
+Operating systems | hard | ALL | Restarting a computer that is already on is || warm booting || cold booting | shutting down | logging off || e.g. Ctrl+Alt+Del or Restart.
+Operating systems | hard | WN | An operating system that responds to input immediately, as in aircraft control, is a || real-time operating system || batch system | single-user system | time-sharing system || Immediate response.
+Programming | easy | ALL | A set of instructions written to solve a problem with a computer is a || program || flowchart | file | record || Written in a programming language.
+Programming | medium | ALL | Which of these is a high-level language? || Python || machine language | assembly language | binary code || English-like.
+Programming | medium | ALL | Assembly language uses short codes such as ADD and MOV called || mnemonics || keywords | variables | macros || Memory aids.
+Programming | medium | ALL | The program that converts assembly language into machine code is the || assembler || compiler | interpreter | editor || One-to-one translation.
+Programming | medium | ALL | A compiled program generally runs || faster than an interpreted one || slower than an interpreted one | only once | without translation || Machine code is ready.
+Programming | medium | ALL | COBOL was designed mainly for || business data processing || scientific calculations | games | artificial intelligence || COmmon Business Oriented Language.
+Programming | medium | ALL | FORTRAN was designed mainly for || scientific and engineering calculations || business records | web pages | databases || FORmula TRANslation.
+Programming | hard | ALL | The process of finding and removing errors in a program is || debugging || compiling | coding | documentation || Bugs are errors.
+Programming | hard | ALL | An error that occurs when a program attempts to divide by zero while running is a || run-time error || syntax error | logic error | compilation error || It happens during execution.
+Programming | hard | ALL | A program that gives wrong results without any error message has a || logic error || syntax error | run-time error | hardware fault || The steps are wrong.
+Programming | medium | ALL | The program written by the programmer before translation is the || source code || object code | machine code | executable || Object code is the translated version.
+Programming | hard | ALL | Which language is mainly used to create web page structure? || HTML || COBOL | FORTRAN | Assembly || HyperText Markup Language.
+Programming | hard | ALL | SQL is mainly used for || querying databases || drawing graphics | writing operating systems | sending e-mail || Structured Query Language.
+Programming | medium | ALL | BASIC stands for || Beginners' All-purpose Symbolic Instruction Code || Basic Algorithm System Instruction Code | Binary Arithmetic Symbolic Instruction Code | Beginners' Arithmetic System In Code || Designed for learners.
+Programming | medium | ALL | In BASIC, the statement used to assign a value to a variable is || LET || PRINT | INPUT | REM || e.g. LET X = 5.
+Programming | hard | ALL | What is printed by: 10 LET A = 4 : 20 LET B = A ^ 2 : 30 PRINT B ? || 16 || 8 | 6 | 42 || ^ means "to the power of".
+Programming | hard | ALL | In BASIC, the loop that repeats a fixed number of times is || FOR…NEXT || IF…THEN | GOTO | READ…DATA || e.g. FOR I = 1 TO 10.
+Programming | hard | ALL | What is the output of: FOR I = 1 TO 3 : PRINT I * 2 : NEXT I ? || 2 4 6 || 1 2 3 | 3 6 9 | 2 2 2 || I takes 1, 2, 3.
+Programming | medium | WN | The final stage of the program development cycle is || maintenance || coding | testing | design || Keeping the program working and updated.
+Programming | hard | WN | Writing explanations of how a program works for users and programmers is || documentation || debugging | compilation | coding || User and technical manuals.
+Programming | hard | WN | A named storage location whose value can change during program execution is a || variable || constant | keyword | label || Variables hold data.
+Algorithms | easy | ALL | A step-by-step procedure for solving a problem is an || algorithm || application | interpreter | operating system || Must be finite and clear.
+Algorithms | medium | ALL | Which of these is a characteristic of a good algorithm? || it must end after a finite number of steps || it must be written in BASIC | it must be long | it must be vague || Finiteness.
+Algorithms | medium | ALL | Writing an algorithm in structured English-like statements is || pseudocode || flowcharting | machine code | assembly || Between English and code.
+Algorithms | hard | ALL | The control structure that chooses between alternatives is || selection || sequence | iteration | recursion only || IF…THEN…ELSE.
+Algorithms | hard | ALL | Repeating a set of instructions is || iteration (looping) || selection | sequence | branching only || FOR, WHILE loops.
+Algorithms | hard | WN | Searching a list by checking each item one after another is || linear search || binary search | bubble sort | hashing || Sequential search.
+Algorithms | hard | WN | Binary search requires the list to be || sorted || unsorted | short | numeric only || It halves the search each time.
+Flowcharts | easy | ALL | In a flowchart, the start and stop symbol is the || oval (terminal) || diamond | rectangle | parallelogram || Rounded shape.
+Flowcharts | medium | ALL | The flowchart symbol for input or output is the || parallelogram || rectangle | diamond | circle || e.g. "Read A".
+Flowcharts | medium | ALL | A rectangle in a flowchart represents a || process || decision | terminal | connector || e.g. Sum = A + B.
+Flowcharts | medium | WN | The small circle in a flowchart is a || connector || terminal | decision | process || Joins parts of a chart.
+Logic gates | easy | ALL | The output of a NOT gate when the input is 1 is || 0 || 1 | 2 | undefined || It inverts.
+Logic gates | medium | ALL | An OR gate gives an output of 0 only when || all inputs are 0 || all inputs are 1 | one input is 1 | inputs are different || Any 1 gives 1.
+Logic gates | medium | ALL | The output of a NAND gate with inputs 1 and 1 is || 0 || 1 | 11 | 2 || NOT(1 AND 1).
+Logic gates | medium | ALL | The output of a NOR gate with inputs 0 and 0 is || 1 || 0 | 00 | 2 || NOT(0 OR 0).
+Logic gates | hard | ALL | The Boolean expression A + B represents the || OR gate || AND gate | NOT gate | XOR gate || + means OR.
+Logic gates | hard | ALL | In Boolean algebra, A · A is equal to || A || 0 | 1 | 2A || Idempotent law.
+Logic gates | hard | ALL | In Boolean algebra, A + 1 equals || 1 || A | 0 | A + 1 always || Anything OR 1 is 1.
+Logic gates | hard | WN | The output of an XOR gate with inputs 1 and 1 is || 0 || 1 | 2 | 11 || Same inputs give 0.
+Application packages | easy | ALL | Microsoft Excel is an example of a || spreadsheet package || word processor | database package | graphics package || Rows and columns.
+Application packages | medium | ALL | Microsoft Access is an example of a || database management system || spreadsheet | word processor | presentation package || DBMS.
+Application packages | medium | ALL | PowerPoint is mainly used for || presentations || calculations | databases | programming || Slides.
+Application packages | medium | ALL | CorelDRAW is an example of a || graphics package || spreadsheet | DBMS | operating system || Vector graphics.
+Application packages | medium | WN | Which of these is a desktop publishing package? || Microsoft Publisher || Microsoft Excel | Windows | Linux || Used for flyers and newsletters.
+Word processing | easy | ALL | The keyboard shortcut for copying selected text is || Ctrl + C || Ctrl + V | Ctrl + X | Ctrl + Z || V pastes, X cuts.
+Word processing | easy | ALL | The keyboard shortcut for undoing an action is || Ctrl + Z || Ctrl + Y | Ctrl + U | Ctrl + A || Ctrl+Y redoes.
+Word processing | medium | ALL | The feature that automatically moves text to the next line when a line is full is || word wrap || mail merge | justification | indentation || No need to press Enter.
+Word processing | medium | ALL | Aligning text so that both the left and right margins are straight is || justification || centring | left alignment | wrapping || Justify.
+Word processing | medium | ALL | Text that appears at the top of every page of a document is the || header || footer | footnote | margin || The footer is at the bottom.
+Word processing | hard | ALL | The feature used to replace every occurrence of a word in a document is || find and replace || spell check | thesaurus | mail merge || Ctrl+H in Word.
+Word processing | medium | WN | The shortcut Ctrl + B is used to make text || bold || blue | big | bulleted || I for italic, U for underline.
+Spreadsheets | easy | ALL | In a spreadsheet, columns are labelled with || letters || numbers | symbols | colours || Rows use numbers.
+Spreadsheets | medium | ALL | Every spreadsheet formula must begin with || = || # | @ | $ || e.g. =A1+B1.
+Spreadsheets | medium | ALL | The cell reference $B$3 is an example of || absolute reference || relative reference | mixed reference only | range || It does not change when copied.
+Spreadsheets | medium | ALL | The function that counts the number of cells containing numbers is || COUNT || SUM | MAX | AVERAGE || COUNT ignores text.
+Spreadsheets | hard | ALL | If A1 = 5 and A2 = 7, what is the result of =A1*A2-A1? || 30 || 35 | 25 | 2 || 35 − 5.
+Spreadsheets | hard | ALL | The formula =MAX(B1:B4) where B1:B4 hold 12, 45, 9, 30 returns || 45 || 9 | 96 | 4 || Largest value.
+Spreadsheets | hard | WN | A group of adjacent cells such as A1:C5 is called a || range || workbook | worksheet | label || It contains 15 cells.
+Database | easy | ALL | A collection of related data organised for easy access is a || database || spreadsheet | program | network || Managed by a DBMS.
+Database | medium | ALL | In a database table, a row is also called a || record || field | key | query || Columns are fields.
+Database | medium | ALL | A field that links one table to the primary key of another table is a || foreign key || primary key | candidate key | index || Creates relationships.
+Database | medium | ALL | A request to retrieve specific information from a database is a || query || report | form | table || e.g. SQL SELECT.
+Database | hard | ALL | The database model that stores data in tables with rows and columns is || relational || hierarchical | network | flat-file only || Most common model.
+Database | hard | ALL | The SQL keyword used to retrieve data from a table is || SELECT || INSERT | DELETE | UPDATE || SELECT … FROM … WHERE.
+Database | hard | WN | The person responsible for managing and securing an organisation's database is the || database administrator || programmer | data entry clerk | systems analyst || DBA.
+File organisation | easy | ALL | A collection of related records is a || file || field | byte | character || e.g. a student file.
+File organisation | medium | ALL | A single item of data such as "Surname" is a || field || record | file | database || A column.
+File organisation | medium | ALL | In sequential file organisation, records are arranged || in order of a key field || randomly | by size | by date of creation only || Sorted.
+File organisation | hard | ALL | Which file organisation allows any record to be accessed directly using its key? || random (direct) || serial | sequential | chronological || Address computed from the key.
+File organisation | hard | ALL | The file that holds permanent data that is updated periodically is the || master file || transaction file | backup file | temporary file || e.g. employee master file.
+File organisation | hard | WN | The file that holds day-to-day changes used to update the master file is the || transaction file || master file | reference file | archive file || Movements file.
+File organisation | hard | WN | Copying files to another medium to protect against loss is || backup || formatting | encryption | compression || Keep backups off-site.
+Data processing | easy | ALL | Processed data that is meaningful to the user is called || information || data | input | record || Data + processing = information.
+Data processing | medium | ALL | The first stage of the data processing cycle is || data collection || output | storage | processing || Gathering raw facts.
+Data processing | medium | ALL | Processing in which transactions are grouped and processed together at a later time is || batch processing || real-time processing | online processing | interactive processing || e.g. payroll.
+Data processing | medium | ALL | ATM withdrawals are an example of || real-time processing || batch processing | manual processing | offline processing || Immediate update.
+Data processing | hard | ALL | Checking that data entered is reasonable, such as an age between 0 and 120, is || validation || verification | encryption | backup || Range check.
+Data processing | hard | ALL | Entering data twice and comparing the two entries is || verification (double entry) || validation | sorting | merging || Checks transcription errors.
+Data processing | hard | WN | Arranging records in a particular order is || sorting || merging | searching | filtering || e.g. alphabetical.
+Data processing | hard | WN | Combining two sorted files into one sorted file is || merging || sorting | indexing | updating || Merge operation.
+Computer networks | easy | ALL | Two or more computers connected to share resources form a || network || database | program | file || e.g. LAN.
+Computer networks | easy | ALL | The largest network in the world is the || Internet || intranet | LAN | MAN || A network of networks.
+Computer networks | medium | ALL | A network that covers a city is a || MAN || LAN | WAN | PAN || Metropolitan Area Network.
+Computer networks | medium | ALL | The network topology in which all computers are connected to a single cable is || bus || star | ring | mesh || One backbone cable.
+Computer networks | medium | ALL | In which topology is every computer connected to every other computer? || mesh || bus | star | ring || Very reliable but costly.
+Computer networks | medium | ALL | A device that directs data packets between different networks is a || router || hub | repeater | modem only || It finds the best path.
+Computer networks | hard | ALL | The transmission medium that carries data as pulses of light is || fibre-optic cable || coaxial cable | twisted pair | radio || Very fast, no interference.
+Computer networks | hard | ALL | A private network that uses Internet technology within an organisation is an || intranet || extranet | Internet | WAN || Only for staff.
+Computer networks | hard | ALL | Bluetooth is an example of || short-range wireless communication || fibre-optic communication | satellite communication | wired LAN || Personal area networks.
+Computer networks | hard | WN | The card that allows a computer to connect to a network is the || network interface card (NIC) || graphics card | sound card | memory card || Network adapter.
+Computer networks | hard | WN | The rate at which data is transmitted over a network is measured in || bits per second || bytes per page | hertz only | pixels || e.g. Mbps.
+Internet | easy | ALL | A program used to view web pages is a || web browser || search engine | e-mail client | spreadsheet || e.g. Chrome, Firefox.
+Internet | easy | ALL | Which of these is a search engine? || Google || Windows | Excel | Linux || It finds web pages.
+Internet | medium | ALL | URL stands for || Uniform Resource Locator || Universal Resource Link | Uniform Retrieval Locator | United Resource Language || A web address.
+Internet | medium | ALL | The "s" in HTTPS indicates that the connection is || secure || slow | shared | static || Encrypted.
+Internet | medium | ALL | A company that provides Internet access to customers is a(n) || ISP || ATM | ICT | URL || Internet Service Provider.
+Internet | medium | ALL | Copying a file from the Internet to your computer is || downloading || uploading | browsing | streaming only || Uploading sends to the Internet.
+Internet | medium | ALL | In the e-mail address ada@school.edu.ng, "school.edu.ng" is the || domain name || username | protocol | password || The part after @.
+Internet | medium | ALL | The country code domain for Nigeria is || .ng || .ni | .na | .nga || e.g. www.unilag.edu.ng.
+Internet | hard | ALL | The unique numerical address assigned to each device on a network is the || IP address || URL | MAC only | domain name || Internet Protocol address.
+Internet | hard | ALL | The protocol used for transferring files over the Internet is || FTP || HTTP | SMTP | POP3 || File Transfer Protocol.
+Internet | hard | ALL | The protocol used to send e-mail is || SMTP || FTP | HTTP | IP || Simple Mail Transfer Protocol.
+Internet | hard | ALL | A website that allows users to edit content collaboratively, such as Wikipedia, is a || wiki || blog | portal | forum only || Collaborative site.
+Internet | medium | WN | Unwanted bulk e-mail messages are called || spam || cookies | malware only | attachments || Junk mail.
+Internet | hard | WN | Small files that websites store on a user's browser to remember information are || cookies || viruses | caches only | plug-ins || e.g. login sessions.
+Internet | hard | WN | Buying and selling of goods and services over the Internet is || e-commerce || e-learning | e-governance | telemedicine || e.g. online shopping.
+Internet | medium | WN | Sending a copy of an e-mail to another person openly is || CC (carbon copy) || BCC | forward | reply || BCC hides recipients.
+Computer security | easy | ALL | A program that detects and removes viruses is || antivirus software || a spreadsheet | a compiler | a browser || e.g. Windows Defender.
+Computer security | medium | ALL | A malicious program that spreads across networks without attaching to files is a || worm || Trojan horse | firewall | patch || Self-replicating.
+Computer security | medium | ALL | Software or hardware that blocks unauthorised access to a network is a || firewall || router only | modem | switch || Filters traffic.
+Computer security | medium | ALL | Malware that locks a user's files and demands payment is || ransomware || spyware | adware | freeware || Pay to unlock.
+Computer security | medium | ALL | Gaining unauthorised access to a computer system is || hacking || debugging | booting | formatting || A cybercrime.
+Computer security | hard | ALL | Converting data into a coded form so that only authorised people can read it is || encryption || compression | formatting | validation || Decryption reverses it.
+Computer security | hard | ALL | Software that secretly collects information about a user is || spyware || shareware | freeware | firmware || Privacy threat.
+Computer security | hard | ALL | A strong password should contain || a mix of letters, numbers and symbols || only your name | your date of birth | "123456" || Harder to guess.
+Computer security | hard | WN | Using fingerprints or face recognition to verify identity is || biometric authentication || encryption | phishing | firewall || Biometrics.
+Computer security | hard | WN | Two-factor authentication requires || two different types of proof of identity || two passwords of the same type | two computers | two users || e.g. password + SMS code.
+Computer ethics | easy | ALL | Copying and selling software without the owner's permission is || software piracy || freeware | open source | licensing || Illegal copying.
+Computer ethics | medium | ALL | Presenting another person's work as one's own is || plagiarism || piracy | hacking | phishing || Academic dishonesty.
+Computer ethics | medium | ALL | Using the Internet to harass or intimidate a person is || cyberbullying || cyber security | e-learning | blogging || It harms victims.
+Computer ethics | hard | ALL | The legal right that protects the creators of software from copying is || copyright || patent only | trademark | licence fee || Intellectual property.
+Computer ethics | hard | WN | The Nigerian law that deals with cybercrime is the || Cybercrimes (Prohibition, Prevention, etc.) Act 2015 || Child Rights Act 2003 | Electoral Act 2022 | Land Use Act 1978 || It punishes cyber offences.
+Computer ethics | hard | WN | Spreading false information online deliberately is || spreading fake news (misinformation) || data processing | e-commerce | blogging || It misleads the public.
+Safety | easy | ALL | A device that keeps a computer running for a short time during a power failure is a || UPS || stabiliser | modem | surge protector only || Uninterruptible Power Supply.
+Safety | medium | ALL | Computer rooms should be air-conditioned mainly to || prevent overheating of equipment || make the room smell nice | reduce noise | save power || Heat damages components.
+Safety | medium | ALL | Sitting for long hours with poor posture at a computer may cause || back pain || malaria | typhoid | fever || Ergonomics matters.
+Safety | medium | ALL | Staring at a screen for too long can cause || eye strain || stomach ache | hair loss | toothache || Take breaks.
+Safety | hard | ALL | Pain in the wrists and fingers from repeated typing is || repetitive strain injury || eye strain | migraine | arthritis only || RSI.
+Safety | hard | WN | A voltage stabiliser is used to || regulate the voltage supplied to the computer || store data | connect to the Internet | cool the computer || It protects against voltage fluctuations.
+Safety | medium | WN | Which of these is a good practice in a computer laboratory? || not eating or drinking near computers || leaving computers on all night always | pulling cables while running | touching inside the system unit || Spills cause damage.
+Graphics | easy | ALL | The smallest dot of an image on a screen is a || pixel || bit | byte | cell || Picture element.
+Graphics | medium | ALL | Images made of mathematical lines and shapes are || vector graphics || raster graphics | bitmaps | photos || Scale without blurring.
+Graphics | medium | ALL | Adobe Photoshop is mainly used for || photo editing || spreadsheets | databases | programming || Raster graphics.
+Graphics | hard | ALL | The number of pixels displayed on a screen is its || resolution || refresh rate | brightness | bandwidth || e.g. 1920 × 1080.
+Graphics | hard | WN | The file extension .jpg is used for || images || audio | spreadsheets | programs || JPEG photographs.
+Graphics | medium | WN | The file extension .mp3 is used for || audio || video | images | documents || Compressed sound.
+Emerging technologies | medium | ALL | The connection of everyday devices such as fridges and cars to the Internet is || Internet of Things || cloud computing | artificial intelligence | blockchain || IoT.
+Emerging technologies | medium | ALL | Using software and storage over the Internet instead of on one's own computer is || cloud computing || virtual reality | robotics | multimedia || e.g. Google Drive.
+Emerging technologies | hard | ALL | A computer-generated environment that a person can experience with a headset is || virtual reality || augmented reality | cloud computing | IoT || VR.
+Emerging technologies | hard | ALL | Machines programmed to perform physical tasks automatically are || robots || viruses | browsers | servers || Robotics.
+Emerging technologies | hard | WN | A shared digital ledger that records transactions securely across many computers is || blockchain || spreadsheet | intranet | cache || Used in cryptocurrencies.
+Emerging technologies | hard | WN | Overlaying digital information on the real world through a phone camera is || augmented reality || virtual reality | cloud storage | IoT || AR.
+ICT applications | easy | ALL | Banking through a mobile phone application is || mobile banking || e-learning | telemedicine | e-voting || e.g. transfers.
+ICT applications | medium | ALL | Learning through the Internet and digital tools is || e-learning || e-commerce | e-banking | e-governance || Online classes.
+ICT applications | medium | ALL | Delivering medical consultation over the Internet is || telemedicine || e-commerce | e-learning | robotics || Remote health care.
+ICT applications | medium | ALL | The use of ICT by government to deliver services to citizens is || e-governance || e-learning | e-commerce | telecommuting || e.g. online tax filing.
+ICT applications | hard | ALL | Working from home using computers and the Internet is || telecommuting || teleconferencing | telemedicine | telebanking || Remote work.
+ICT applications | hard | WN | The gap between people who have access to ICT and those who do not is || the digital divide || the generation gap | the income gap | the skills gap only || Unequal access.
+ICT applications | medium | WN | Automated teller machines (ATMs) are used mainly in || banks || hospitals | farms | schools || Cash withdrawal.
+Careers | medium | ALL | A person who writes computer programs is a || programmer || systems analyst | data entry clerk | network administrator || Codes software.
+Careers | medium | ALL | A person who studies an organisation's needs and designs computer systems to meet them is a || systems analyst || programmer | computer operator | technician || Bridges users and programmers.
+Careers | hard | ALL | The professional who installs and maintains an organisation's network is a || network administrator || web designer | database administrator | data entry clerk || Network management.
+Careers | hard | WN | The body that regulates computing professionals in Nigeria is || CPN (Computer Professionals Registration Council of Nigeria) || NITDA only | NCC | NUC || CPN registers IT professionals.
+Careers | hard | WN | The agency that develops and regulates IT policy in Nigeria is || NITDA || NDLEA | NAFDAC | FRSC || National Information Technology Development Agency.
+Hardware | medium | ALL | The component that processes graphics and video is the || graphics card (GPU) || sound card | network card | power supply || Graphics Processing Unit.
+Hardware | hard | ALL | Expansion slots on the motherboard are used to || add extra cards such as graphics or network cards || store files | cool the CPU | connect the monitor only || For upgrades.
+Hardware | hard | WN | The part of a hard disk that reads and writes data is the || read/write head || platter | spindle | sector || It floats above the platter.
+Storage devices | hard | ALL | The circular paths on a disk surface where data is recorded are || tracks || sectors | cylinders | clusters || Tracks are divided into sectors.
+Storage devices | hard | WN | Rearranging fragmented files on a hard disk so they are stored together is || defragmentation || formatting | partitioning | backup || Improves speed.
+Memory | hard | ALL | Virtual memory is || part of the hard disk used as extra RAM || a type of ROM | cache memory | a register || Slower than real RAM.
+Input devices | hard | ALL | A device that converts sound into electrical signals for the computer is a || microphone || speaker | headphone | plotter || Audio input.
+Output devices | hard | ALL | Which printer prints one complete line at a time and is very fast? || line printer || inkjet printer | daisy-wheel printer | thermal printer || Used in data centres.
+Output devices | medium | WN | A printer that uses heat on special paper, as in POS receipts, is a || thermal printer || laser printer | dot-matrix printer | plotter || Common in shops.
+Number systems | hard | ALL | Convert 101.1₂ to decimal. || 5.5 || 5.1 | 4.5 | 6.5 || 4 + 1 + 0.5.
+Number systems | hard | ALL | Convert 64₁₀ to octal. || 100₈ || 80₈ | 64₈ | 77₈ || 8².
+Number systems | medium | ALL | The largest digit in the octal system is || 7 || 8 | 9 | F || Digits 0–7.
+Number systems | hard | WN | Convert A3₁₆ to binary. || 10100011₂ || 10110011₂ | 11000011₂ | 10100101₂ || A = 1010, 3 = 0011.
+Data representation | hard | ALL | How many different values can be represented with 8 bits? || 256 || 8 | 128 | 255 || 2⁸.
+Data representation | hard | WN | In BCD, the decimal number 59 is written as || 0101 1001 || 0011 1011 | 0101 1000 | 1001 0101 || Each digit in 4 bits.
+Software | hard | ALL | A small program that fixes a bug or security hole in existing software is a || patch || virus | compiler | driver || Software update.
+Software | hard | ALL | Software that allows the operating system to communicate with a hardware device is a || device driver || utility | compiler | browser || e.g. printer driver.
+Software | medium | WN | Which of these is an example of a utility program? || file compression tool || Microsoft Word | Python | Photoshop || e.g. WinZip.
+Operating systems | medium | ALL | A small picture on the desktop representing a program or file is an || icon || cursor | window | menu || Double-click to open.
+Operating systems | hard | ALL | An operating system that allows several programs to run at the same time is || multitasking || single-tasking | batch only | real-time only || e.g. Windows.
+Operating systems | hard | WN | A folder inside another folder is a || subfolder (subdirectory) || root directory | file | drive || Hierarchical file system.
+Operating systems | hard | WN | The highest-level folder on a drive is the || root directory || subfolder | desktop | recycle bin || e.g. C:\.
+Programming | hard | ALL | Which of these is an object-oriented programming language? || Java || COBOL | FORTRAN | assembly language || Classes and objects.
+Programming | hard | WN | In BASIC, the statement INPUT X causes the computer to || wait for the user to type a value for X || print X | delete X | add 1 to X || It reads data from the keyboard.
+Programming | hard | WN | What is printed by: 10 LET X = 10 : 20 IF X > 5 THEN PRINT "BIG" ELSE PRINT "SMALL" ? || BIG || SMALL | 10 | X || 10 is greater than 5.
+Algorithms | hard | ALL | A flowchart that loops back on a decision without a way to exit forms an || infinite loop || nested loop | conditional statement | algorithm || It never ends.
+Logic gates | hard | ALL | What is the output of (A AND B) OR C when A = 1, B = 0, C = 1? || 1 || 0 | 2 | 10 || (0) OR 1 = 1.
+Logic gates | medium | WN | The logic gate with only one input is the || NOT gate || AND gate | OR gate | NAND gate || Inverter.
+Spreadsheets | hard | ALL | When the formula =A1+B1 in C1 is copied to C2, it becomes || =A2+B2 || =A1+B1 | =A1+B2 | =C1+C2 || Relative references adjust.
+Spreadsheets | hard | WN | The formula =AVERAGE(10, 20, 30) returns || 20 || 60 | 30 | 3 || 60 ÷ 3.
+Word processing | hard | ALL | Moving selected text to another place in a document involves || cut and paste || copy and paste | delete | undo || Cut removes, paste inserts.
+Word processing | hard | WN | The space between the text and the edge of the page is the || margin || indent | header | gutter only || Page setup.
+Database | hard | ALL | A database object used to enter and view data one record at a time is a || form || table | query | report || User-friendly input.
+Database | hard | WN | A formatted printout of database information is a || report || form | query | table || Summaries for printing.
+Computer networks | hard | ALL | In a ring topology, data travels || in one direction around a closed loop || through a central hub | along one straight cable | randomly || Token passing.
+Computer networks | hard | WN | A computer that provides services such as files or web pages to other computers is a || server || client | node only | terminal || Clients request, servers serve.
+Internet | hard | ALL | A personal online journal that is regularly updated is a || blog || wiki | portal | search engine || Weblog.
+Internet | hard | ALL | Watching a video online without downloading the whole file first is || streaming || uploading | compressing | caching || e.g. YouTube.
+Computer security | hard | ALL | Keeping a copy of important files on an external drive or the cloud protects against || data loss || viruses entering | power surges | hacking attempts || Backups allow recovery.
+Classification of computers | hard | ALL | A computer that is built into another device to control it, as in a microwave oven, is || an embedded computer || a mainframe | a supercomputer | a server || Embedded system.
+History of computers | hard | ALL | The transistor was invented in 1947 at || Bell Laboratories || IBM | Microsoft | Apple || By Bardeen, Brattain and Shockley.
+History of computers | hard | WN | The scientist who proposed the stored-program concept used in modern computers is || John von Neumann || Charles Babbage | Blaise Pascal | Herman Hollerith || Von Neumann architecture.
+Characteristics of computers | medium | ALL | Which of these is a limitation of computers? || they cannot think on their own || they are fast | they are accurate | they store data || They follow instructions.

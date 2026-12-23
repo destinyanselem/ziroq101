@@ -1,0 +1,306 @@
+# topic | level | exams (ALL or WN) | question || correct || wrong | wrong | wrong || explanation
+Introduction | easy | WN | Animal husbandry is the || breeding, feeding and care of farm animals || growing of crops only | study of wild animals only | processing of crops || Livestock management.
+Introduction | easy | WN | Animals that chew the cud are called || ruminants || monogastrics | rodents | poultry || Four-compartment stomach.
+Introduction | easy | WN | Which of these is a monogastric animal? || rabbit || cow | goat | sheep || Simple stomach.
+Introduction | easy | WN | Which of these animals is kept mainly for eggs? || layer || broiler | steer | barrow || Laying hen.
+Introduction | medium | WN | Animals used for work such as ploughing are kept for || draught power || meat only | wool | eggs || Work animals.
+Introduction | medium | WN | Micro-livestock includes || grasscutters, rabbits and snails || cattle and camels | horses and donkeys | sheep and goats || Small animals.
+Introduction | medium | WN | The system in which animals roam freely to find their own feed is || the extensive system || the intensive system | the battery cage system | zero grazing || Low input.
+Introduction | medium | WN | In the semi-intensive system, animals are || housed at night and allowed to graze by day || never housed | always caged | kept only in feedlots || Mixed system.
+Introduction | medium | WN | An advantage of the intensive system is || higher productivity per animal || low capital cost | less labour skill | no feed cost || Controlled conditions.
+Introduction | hard | WN | A disadvantage of the extensive system is || animals are exposed to theft, diseases and predators || high cost of housing | high labour cost | high feed cost || Little protection.
+Introduction | hard | WN | The movement of Fulani herdsmen with their cattle in search of pasture is || nomadic herding || ranching | zero grazing | feedlot system || Pastoral nomadism.
+Introduction | hard | WN | Ranching is a system in which cattle are || kept on a large fenced area of pasture || kept in cages | moved from place to place | fed only in stalls || Commercial grazing.
+Introduction | medium | WN | A major problem of livestock production in Nigeria is || high cost of feed || excess pasture all year | overproduction of meat | too many veterinarians || Feed is the main cost.
+Introduction | hard | WN | Feed cost usually accounts for about what proportion of total cost in intensive poultry production? || 60–70% || 5–10% | 20% | 95% || The largest cost.
+Breeds | easy | WN | The White Fulani is a breed of || cattle || goat | sheep | pig || Also called Bunaji.
+Breeds | medium | WN | Which cattle breed is resistant to trypanosomiasis? || Muturu || White Fulani | Friesian | Red Bororo || Trypanotolerant.
+Breeds | medium | WN | The Jersey is an exotic breed of || dairy cattle || beef cattle | goat | pig || Rich, creamy milk.
+Breeds | medium | WN | Aberdeen Angus and Hereford are || beef breeds of cattle || dairy breeds | breeds of sheep | breeds of pigs || Meat.
+Breeds | medium | WN | The Red Sokoto goat is famous for its || high-quality skin || milk | wool | meat only || Morocco leather.
+Breeds | medium | WN | Yankasa, Uda and Balami are breeds of || sheep || goats | cattle | pigs || Northern sheep.
+Breeds | medium | WN | The West African Dwarf breed occurs in || goats and sheep || cattle only | pigs | poultry || Humid south.
+Breeds | medium | WN | Duroc and Hampshire are breeds of || pigs || cattle | sheep | rabbits || Exotic pigs.
+Breeds | medium | WN | Isa Brown and Harco are strains of || layers || broilers | ducks | turkeys || Egg layers.
+Breeds | medium | WN | Arbor Acres and Ross are strains of || broilers || layers | turkeys | guinea fowls || Meat birds.
+Breeds | hard | WN | Rhode Island Red is a || dual-purpose breed of chicken || breed of duck | pure layer strain only | beef cattle || Meat and eggs.
+Breeds | hard | WN | New Zealand White and Californian are breeds of || rabbits || pigs | goats | chickens || Meat rabbits.
+Breeds | hard | WN | A characteristic of local breeds of livestock is || tolerance to heat and local diseases || very high milk yield | very fast growth | need for expensive feed || Hardy.
+Breeds | hard | WN | An exotic breed is || one brought in from another country || a native breed | a wild animal | always a crossbreed || Imported.
+Terms | easy | WN | A young cattle is a || calf || kid | lamb | piglet || Cattle young.
+Terms | easy | WN | A mature male pig used for breeding is a || boar || barrow | sow | gilt || Breeding male.
+Terms | medium | WN | A castrated male pig is a || barrow || boar | gilt | sow || Castrated.
+Terms | medium | WN | A young female cow that has not calved is a || heifer || cow | steer | bull || Not yet calved.
+Terms | medium | WN | A mature female sheep is a || ewe || doe | sow | nanny || Ram is the male.
+Terms | medium | WN | A male goat is a || buck (billy) || ram | boar | cock || Doe is the female.
+Terms | medium | WN | A young female chicken under one year is a || pullet || cockerel | capon | hen || Cockerel is young male.
+Terms | hard | WN | A castrated male chicken is a || capon || cockerel | pullet | drake || Fattens well.
+Terms | hard | WN | A male duck is a || drake || gander | cock | tom || Gander is male goose.
+Terms | hard | WN | A castrated male sheep is a || wether || ram | ewe | hogget || Castrated ram.
+Terms | hard | WN | The act of giving birth in rabbits is || kindling || kidding | farrowing | lambing || Young are kits.
+Terms | hard | WN | A group of cattle is called a || herd || flock | litter | drove only || Sheep form a flock.
+Terms | medium | WN | All the piglets born to a sow at one time are a || litter || herd | flock | clutch || Litter size.
+Digestion | medium | WN | The largest compartment of the ruminant stomach is the || rumen || reticulum | omasum | abomasum || Fermentation vat.
+Digestion | medium | WN | The compartment of the ruminant stomach with a honeycomb lining is the || reticulum || rumen | omasum | abomasum || Traps foreign bodies.
+Digestion | medium | WN | The compartment with many leaf-like folds that absorbs water is the || omasum || rumen | reticulum | abomasum || Manyplies.
+Digestion | hard | WN | The ruminant stomach compartment similar to the stomach of monogastrics is the || abomasum || rumen | reticulum | omasum || True stomach.
+Digestion | hard | WN | Cellulose digestion in the rumen produces mainly || volatile fatty acids || glucose only | amino acids only | vitamins A and D || Acetic, propionic, butyric acids.
+Digestion | hard | WN | In young calves, milk bypasses the rumen through the || oesophageal groove || caecum | crop | gizzard || Goes to the abomasum.
+Digestion | hard | WN | Hardware disease in cattle results from swallowed metal lodging in the || reticulum || omasum | abomasum | caecum || Wire, nails.
+Digestion | hard | WN | Bloat in ruminants is the || accumulation of gas in the rumen || inflammation of the udder | loss of hair | swelling of the hoof || Swollen left flank.
+Digestion | medium | WN | In poultry, food is stored and softened in the || crop || gizzard | caeca | cloaca || Before the stomach.
+Digestion | medium | WN | The glandular stomach of the fowl is the || proventriculus || gizzard | crop | caecum || Secretes enzymes.
+Digestion | medium | WN | Grit is given to poultry to help the || gizzard grind food || crop store food | caeca ferment food | intestine absorb water || Birds have no teeth.
+Digestion | hard | WN | The common opening for faeces, urine and eggs in birds is the || cloaca || caecum | crop | oviduct || Opens at the vent.
+Digestion | hard | WN | Rabbits re-eat their soft night faeces, a practice called || coprophagy (caecotrophy) || rumination | regurgitation | pica || Recovers vitamins and protein.
+Digestion | hard | WN | In rabbits and horses, cellulose is digested mainly in the || caecum || rumen | crop | gizzard || Hindgut fermenters.
+Physiology | medium | WN | The normal body temperature of cattle is about || 38.5 °C || 35 °C | 41.5 °C | 30 °C || Check with a rectal thermometer.
+Physiology | hard | WN | The normal body temperature of a chicken is about || 41 °C || 37 °C | 35 °C | 45 °C || Birds are warmer.
+Physiology | hard | WN | The hormone that stimulates milk let-down is || oxytocin || insulin | testosterone | adrenaline || Released when the udder is stimulated.
+Physiology | hard | WN | The hormone that maintains pregnancy is || progesterone || oestrogen | testosterone | oxytocin || From the corpus luteum.
+Reproduction | easy | WN | The male reproductive organ that produces sperm is the || testis || ovary | uterus | oviduct || Inside the scrotum.
+Reproduction | medium | WN | In the hen, the egg receives its shell in the || uterus (shell gland) || infundibulum | magnum | isthmus || About 20 hours.
+Reproduction | hard | WN | In the hen's oviduct, fertilisation takes place in the || infundibulum || magnum | isthmus | uterus || First part.
+Reproduction | hard | WN | The albumen (egg white) is added in the || magnum || infundibulum | uterus | vagina || Longest part.
+Reproduction | hard | WN | The shell membranes of an egg are added in the || isthmus || magnum | infundibulum | cloaca || Before the shell gland.
+Reproduction | medium | WN | The period during which a female accepts the male is || heat (oestrus) || gestation | lactation | parturition || Short period.
+Reproduction | medium | WN | The oestrous cycle of a cow lasts about || 21 days || 7 days | 17 days | 35 days || Heat every 3 weeks.
+Reproduction | hard | WN | The oestrous cycle of a ewe lasts about || 17 days || 21 days | 28 days | 10 days || Shorter than cattle.
+Reproduction | medium | WN | A sign of heat in a cow is || mounting other cows || refusing to stand | dry vulva | increased appetite || Behavioural sign.
+Reproduction | medium | WN | The gestation period of a sow is about || 114 days || 150 days | 283 days | 31 days || 3 months, 3 weeks, 3 days.
+Reproduction | medium | WN | The gestation period of a goat is about || 150 days || 114 days | 283 days | 60 days || About 5 months.
+Reproduction | medium | WN | The gestation period of a rabbit is about || 31 days || 21 days | 63 days | 114 days || About a month.
+Reproduction | hard | WN | A cow served on 10 January with a gestation of 283 days will calve in || October || July | December | March || About 9.3 months later.
+Reproduction | hard | WN | Rabbits are described as induced ovulators because || mating triggers the release of eggs || they ovulate every 21 days | they never ovulate | they ovulate only in the dry season || No regular cycle.
+Reproduction | medium | WN | The process of giving birth is || parturition || gestation | lactation | ovulation || Delivery.
+Reproduction | hard | WN | A sign that a sow is about to farrow is || milk can be squeezed from the teats || she eats more than usual | her vulva shrinks | she becomes very calm and stops moving || Also nest-building.
+Reproduction | hard | WN | The period of milk production after giving birth is || lactation || gestation | oestrus | dry period || Lactation length.
+Reproduction | hard | WN | A dairy cow is usually dried off about || 2 months before calving || 2 days before calving | 6 months after calving only | immediately after calving || Rests the udder.
+Reproduction | medium | WN | The membrane that is expelled after birth is the || placenta (afterbirth) || umbilical cord only | udder | cervix || Must be removed and buried.
+Reproduction | hard | WN | Failure of a female to conceive after repeated mating is || infertility (sterility) || abortion | dystocia | lactation || Reproductive failure.
+Reproduction | hard | WN | Difficult birth in farm animals is called || dystocia || parturition | abortion | colostrum || Needs assistance.
+Reproduction | hard | WN | Brucellosis in cattle commonly causes || abortion || bloat | lameness only | blindness || Contagious abortion.
+Nutrition | easy | WN | Feeds that are high in fibre are || roughages || concentrates | premixes | supplements || e.g. hay.
+Nutrition | medium | WN | Which of these is an energy feed? || maize || fish meal | blood meal | bone meal || Rich in starch.
+Nutrition | medium | WN | Which of these is a protein feed of animal origin? || fish meal || maize | wheat offal | cassava peel || High-quality protein.
+Nutrition | medium | WN | Bone meal and oyster shell are given to animals mainly as sources of || calcium and phosphorus || protein | energy | vitamin C || Minerals.
+Nutrition | medium | WN | Layers need extra calcium in their feed for || strong eggshells || feather growth | beak growth | flight || Shell is calcium carbonate.
+Nutrition | medium | WN | A ration that supplies all the nutrients an animal needs in the right proportions is || a balanced ration || a maintenance ration only | a roughage | a supplement only || Complete feed.
+Nutrition | hard | WN | A ration given to an animal for growth, milk or egg production is a || production ration || maintenance ration | creep ration only | starvation ration || Above maintenance.
+Nutrition | hard | WN | Feed given to piglets in an area the sow cannot reach is || creep feed || finisher | layer mash | silage || Before weaning.
+Nutrition | hard | WN | Feed additives that prevent coccidiosis are || coccidiostats || acaricides | anthelmintics | herbicides || Added to poultry feed.
+Nutrition | hard | WN | Urea can be fed to ruminants because rumen microbes || convert non-protein nitrogen into protein || digest urea into fat | store urea | excrete it unchanged || Microbial protein.
+Nutrition | hard | WN | Rickets in young animals is caused by deficiency of || vitamin D, calcium or phosphorus || vitamin C | iron | iodine || Weak bones.
+Nutrition | hard | WN | Milk fever in dairy cows is caused by a low level of blood || calcium || iron | glucose | sodium || Hypocalcaemia after calving.
+Nutrition | hard | WN | Grass tetany is caused by a deficiency of || magnesium || calcium | copper | zinc || Lush spring grass.
+Nutrition | hard | WN | Goitre in animals is caused by a deficiency of || iodine || iron | calcium | cobalt || Thyroid enlargement.
+Nutrition | hard | WN | Curled toe paralysis in chicks is caused by deficiency of || riboflavin (vitamin B₂) || vitamin A | vitamin K | vitamin C || Toes curl inward.
+Nutrition | hard | WN | Night blindness in animals is due to a lack of || vitamin A || vitamin D | vitamin E | vitamin K || Retinol.
+Nutrition | hard | WN | Using Pearson's square, maize (9% CP) and soybean meal (45% CP) for a 18% CP ration are mixed in the ratio || 27 : 9 (3 : 1) || 9 : 27 | 18 : 9 | 1 : 1 || 45 − 18 = 27; 18 − 9 = 9.
+Nutrition | hard | WN | Wheat offal and cassava peels are examples of || agro-industrial by-products used as feed || protein concentrates | mineral supplements | vitamins || Cheap feed sources.
+Nutrition | medium | WN | Clean water is important to animals because it || helps digestion and regulates body temperature || provides much energy | supplies protein | replaces all feed || Essential nutrient.
+Pasture | easy | WN | Grass and legumes grown for livestock to graze are || pasture || browse | silage | concentrate || Grazing land.
+Pasture | medium | WN | Panicum maximum is commonly called || guinea grass || elephant grass | star grass | gamba grass || Pasture grass.
+Pasture | medium | WN | Pennisetum purpureum is commonly called || elephant grass || guinea grass | spear grass | carpet grass || Tall fodder grass.
+Pasture | medium | WN | An example of a pasture legume is || Stylosanthes || Cynodon | Andropogon | Brachiaria || Stylo.
+Pasture | hard | WN | Leaves and twigs of trees and shrubs eaten by animals are || browse || hay | silage | straw || e.g. Gliricidia, Leucaena.
+Pasture | hard | WN | Leucaena leucocephala is a || browse legume tree || pasture grass | weed | cereal || Protein-rich.
+Pasture | hard | WN | The number of animals per unit area of pasture is the || stocking rate || carrying capacity | grazing pressure only | herd size || Animals per hectare.
+Pasture | hard | WN | The maximum number of animals a pasture can support without damage is its || carrying capacity || stocking rate | herd size | yield || Sustainable level.
+Pasture | hard | WN | Cutting forage and carrying it to housed animals is || zero grazing (cut-and-carry) || rotational grazing | strip grazing | deferred grazing || Animals do not graze.
+Pasture | hard | WN | Using an electric fence to allow animals to graze a narrow strip at a time is || strip grazing || zero grazing | continuous grazing | overgrazing || Intensive use.
+Pasture | medium | WN | Grass cut, dried and stored as livestock feed is || hay || silage | straw | browse || Dry season feed.
+Pasture | hard | WN | Molasses is added to silage to || provide sugar for fermentation || reduce acidity | dry the silage | kill all bacteria || Lactic acid bacteria.
+Pasture | hard | WN | Good silage has a pleasant smell and a pH of about || 4.0 || 7.0 | 9.0 | 1.0 || Acidic preservation.
+Pasture | hard | WN | Hay should be made from grass at || early flowering || seed shedding | full dormancy | seedling stage || Best nutrient content.
+Housing | medium | WN | A good livestock house in the tropics should be || well ventilated || completely airtight | sited in a valley | built facing the sun directly || Fresh air.
+Housing | medium | WN | In the tropics, poultry houses are usually oriented || east–west along their length || north–south along their length | in a circle | randomly || Reduces direct sunlight inside.
+Housing | medium | WN | Litter used on the floor of a deep litter house is usually || wood shavings or sawdust || sand | concrete | fresh grass || Absorbent.
+Housing | hard | WN | An advantage of the battery cage system is || easy collection of clean eggs || birds can scratch freely | low capital cost | birds exercise well || Intensive.
+Housing | hard | WN | A disadvantage of the deep litter system is || higher risk of coccidiosis || easy egg collection | low feed wastage | no labour needed || Contact with droppings.
+Housing | medium | WN | A rabbit hutch is raised off the ground to || protect rabbits from predators and dampness || make feeding difficult | encourage digging | keep rabbits warm only || Hygiene and safety.
+Housing | hard | WN | A footbath at the entrance of a farm house is used to || prevent the spread of diseases || cool workers | water animals | wash eggs || Disinfectant.
+Equipment | medium | WN | The equipment used for hatching eggs artificially is the || incubator || brooder | feeder | drinker || Controlled temperature and humidity.
+Equipment | medium | WN | The burdizzo is used for || bloodless castration || dehorning | ear notching | drenching || Crushes the spermatic cord.
+Equipment | medium | WN | The elastrator is used to apply || rubber rings for castration or docking || ear tags | vaccines | dewormers || Cuts off blood supply.
+Equipment | medium | WN | A drenching gun is used to || give liquid medicine by mouth || inject vaccines | trim hooves | tag ears || Deworming.
+Equipment | hard | WN | A hot iron is used on young calves for || disbudding (dehorning) || castration | milking | branding only || Destroys horn buds.
+Equipment | hard | WN | A lactometer is used to measure || the density of milk || the fat content of milk only | temperature | egg weight || Detects added water.
+Breeding | medium | WN | The mating of closely related animals is || inbreeding || crossbreeding | outcrossing | upgrading || e.g. brother and sister.
+Breeding | medium | WN | The mating of animals of different breeds is || crossbreeding || inbreeding | line breeding | close breeding || Produces crossbreds.
+Breeding | hard | WN | A disadvantage of inbreeding is || reduced vigour and fertility || hybrid vigour | increased variation | faster growth || Inbreeding depression.
+Breeding | hard | WN | Mating unrelated animals of the same breed is || outcrossing || crossbreeding | inbreeding | line breeding || Same breed, no relationship.
+Breeding | hard | WN | Line breeding is a form of || mild inbreeding to keep the traits of an outstanding ancestor || crossbreeding | upgrading | random mating || Close to one ancestor.
+Breeding | hard | WN | Mating local females with exotic males over several generations is || upgrading || inbreeding | outcrossing | line breeding || Grading up.
+Breeding | medium | WN | Removing unproductive animals from the herd is || culling || castration | weaning | docking || Improves the herd.
+Breeding | hard | WN | Selecting animals by their own appearance and performance is || mass selection || progeny testing | pedigree selection | sib testing || Individual selection.
+Breeding | hard | WN | Selecting animals based on records of their ancestors is || pedigree selection || mass selection | progeny testing | culling || Family history.
+Breeding | medium | WN | A major advantage of artificial insemination is that || one superior male can serve many females || it requires no skill | heat detection is unnecessary | it is always cheaper than natural mating in small farms || Spreads good genes.
+Breeding | hard | WN | A disadvantage of artificial insemination is || it requires skilled personnel and equipment || it spreads venereal diseases | it reduces the number of offspring | it needs many males || Technical.
+Breeding | hard | WN | Collecting semen from a bull is done with || an artificial vagina || a burdizzo | an elastrator | a drench gun || Semen collection.
+Breeding | hard | WN | Transferring embryos from a superior female into recipient females is || embryo transfer || artificial insemination | cloning by grafting | upgrading || Multiplies superior females.
+Breeding | hard | WN | The ability of a characteristic to be passed from parents to offspring is || heritability || fertility | prolificacy | vigour || Genetic.
+Health | easy | WN | A disease that spreads from one animal to another is || contagious || nutritional | non-infectious | hereditary only || Infectious.
+Health | medium | WN | A sign of good health in a farm animal is || alertness and good appetite || rough coat | discharge from eyes | isolation from others || Healthy.
+Health | medium | WN | Isolating newly bought animals for some weeks before mixing them with others is || quarantine || culling | vaccination | castration || Prevents disease spread.
+Health | medium | WN | Giving animals vaccines makes them || immune to a disease || cured of all diseases | grow faster | free of parasites || Prevention.
+Health | medium | WN | Gumboro disease is also called || infectious bursal disease || Marek's disease | fowl typhoid | coccidiosis || Affects the bursa.
+Health | medium | WN | Marek's disease of poultry is caused by a || virus || bacterium | protozoan | fungus || Vaccinate at day 1.
+Health | medium | WN | Fowl pox is caused by a || virus || bacterium | fungus | worm || Scabs on comb and wattles.
+Health | hard | WN | Fowl typhoid is caused by || Salmonella gallinarum (a bacterium) || a virus | a protozoan | a mite || Bacterial disease.
+Health | hard | WN | Bloody droppings in young chicks are a sign of || coccidiosis || Newcastle disease | fowl pox | Marek's disease || Protozoan.
+Health | hard | WN | African swine fever affects || pigs || cattle | poultry | rabbits || No vaccine available.
+Health | hard | WN | Foot-and-mouth disease is characterised by || blisters in the mouth and on the feet || bloody urine | twisted neck | soft-shelled eggs || Viral.
+Health | hard | WN | Anthrax is caused by || a bacterium || a virus | a protozoan | a fungus || Bacillus anthracis.
+Health | hard | WN | The carcass of an animal that died of anthrax should be || burnt or buried deeply without opening || opened for inspection | sold at a discount | fed to dogs || Spores spread.
+Health | hard | WN | Peste des petits ruminants (PPR) affects mainly || goats and sheep || cattle | pigs | poultry || Goat plague.
+Health | hard | WN | Contagious bovine pleuropneumonia affects the || lungs of cattle || udder of goats | feet of pigs | eyes of chickens || CBPP.
+Health | hard | WN | Tuberculosis in cattle can spread to humans through || raw milk || cooked meat | eggs | wool || Pasteurise milk.
+Health | hard | WN | Redwater (babesiosis) in cattle is transmitted by || ticks || tsetse flies | mosquitoes | snails || Protozoan disease.
+Health | hard | WN | Trypanosomiasis in cattle is transmitted by || tsetse flies || ticks | mosquitoes | lice || Sleeping sickness.
+Health | hard | WN | Ringworm in animals is caused by a || fungus || worm | virus | bacterium || Circular hairless patches.
+Health | hard | WN | Diseases that can pass from animals to humans are || zoonoses || deficiency diseases | hereditary diseases | metabolic diseases || e.g. rabies, anthrax.
+Health | medium | WN | An animal health worker who treats sick animals is a || veterinarian || agronomist | extension agent only | forester || Vet.
+Parasites | easy | WN | A parasite that lives on the outside of the host is an || ectoparasite || endoparasite | host | vector only || e.g. tick.
+Parasites | medium | WN | Lice and mites are examples of || ectoparasites || endoparasites | viruses | bacteria || External.
+Parasites | medium | WN | The tapeworm lives in the host's || intestine || skin | hair | hoof || Endoparasite.
+Parasites | medium | WN | Mange in animals is caused by || mites || ticks | worms | bacteria || Skin disease.
+Parasites | hard | WN | The liver fluke is || Fasciola hepatica || Ascaris lumbricoides | Taenia solium | Eimeria tenella || Lives in bile ducts.
+Parasites | hard | WN | Chemicals used to kill ticks and mites are || acaricides || anthelmintics | coccidiostats | antibiotics || Dipping or spraying.
+Parasites | hard | WN | Chemicals used to kill internal worms are || anthelmintics || acaricides | insecticides | fungicides || Dewormers.
+Parasites | hard | WN | Rotational grazing helps control endoparasites by || breaking the life cycle of worms on pasture || killing ticks directly | vaccinating animals | feeding concentrates || Larvae die before reinfection.
+Parasites | hard | WN | Draining swampy pastures helps control the liver fluke by || destroying the habitat of its snail host || killing tsetse flies | removing ticks | killing bacteria || Intermediate host.
+Parasites | hard | WN | A major effect of heavy worm infestation is || anaemia and weight loss || faster growth | more milk | better hide quality || Parasites feed on the host.
+Poultry production | easy | WN | Chickens raised mainly for meat are || broilers || layers | pullets | capons only || Fast-growing.
+Poultry production | medium | WN | Chicken eggs hatch after about || 21 days || 28 days | 14 days | 31 days || Incubation period.
+Poultry production | medium | WN | Duck and turkey eggs hatch after about || 28 days || 21 days | 18 days | 35 days || Longer incubation.
+Poultry production | medium | WN | The temperature for incubating chicken eggs is about || 37.5 °C || 25 °C | 45 °C | 30 °C || Close to the hen's body.
+Poultry production | medium | WN | Eggs in an incubator are turned regularly to || prevent the embryo sticking to the shell membrane || cool the eggs | clean the eggs | increase humidity || Up to day 18.
+Poultry production | hard | WN | Eggs are not turned during the last three days of incubation because || the chick is positioning to hatch || the eggs are cold | humidity is lowered | the embryo is dead || Hatching position.
+Poultry production | medium | WN | Candling is used to || detect fertile eggs and dead embryos || clean eggs | grade eggs by colour | hatch eggs || Light through the shell.
+Poultry production | medium | WN | Keeping day-old chicks warm in their first weeks is || brooding || incubation | candling | culling || Artificial heat.
+Poultry production | medium | WN | Chicks moving away from the heat source and panting show that the brooder is || too hot || too cold | just right | poorly lit || Reduce heat.
+Poultry production | hard | WN | Broilers usually reach market weight of about 2 kg in || 6–8 weeks || 18–20 weeks | 6 months | 1 year || Fast growth.
+Poultry production | hard | WN | Layers usually begin to lay eggs at about || 18–20 weeks || 6 weeks | 10 weeks | 52 weeks || Point of lay.
+Poultry production | hard | WN | The feed given to laying hens is || layer's mash || chick mash | broiler finisher | creep feed || High calcium.
+Poultry production | hard | WN | 450 eggs were collected in a day from 500 hens. The hen-day production is || 90% || 45% | 50% | 110% || 450 ÷ 500 × 100.
+Poultry production | hard | WN | A good laying hen has || a bright red comb and a moist vent || a pale shrunken comb | a dry tight vent | yellow beak and shanks always || Active layer.
+Poultry production | hard | WN | Cannibalism in poultry may be caused by || overcrowding and lack of protein || adequate space | balanced feed | low light || Stress and deficiencies.
+Poultry production | hard | WN | Laying hens usually need about how many hours of light per day for good production? || 16 hours || 6 hours | 24 hours | 2 hours || Stimulates laying.
+Poultry production | hard | WN | The natural loss of old feathers and growth of new ones in poultry is || moulting || brooding | culling | candling || Laying stops.
+Poultry production | hard | WN | A hen that sits on eggs to hatch them is || broody || moulting | culled | debeaked || Natural incubation.
+Poultry production | hard | WN | The Newcastle vaccine for day-old chicks is usually given by || the intraocular or oral route || injection into the leg only | spraying on feed only | rubbing on the comb || Eye drop.
+Poultry production | hard | WN | Guinea fowls are valued mainly for || meat and eggs and hardiness || wool | milk | draught power || Local poultry.
+Cattle production | medium | WN | Dairy cows should be milked || at regular times, usually twice a day || only once a week | at any random time | only when calves are sick || Routine.
+Cattle production | hard | WN | Before milking, the udder should be || washed and dried || greased with oil | left dirty | dipped in hot water || Hygiene.
+Cattle production | hard | WN | Stripping the first jets of milk helps to || detect mastitis || increase fat | cool the milk | feed the calf || Check for clots.
+Cattle production | hard | WN | A teat dip is used after milking to || prevent mastitis || increase milk yield | cool the cow | dry off the cow || Disinfectant.
+Cattle production | medium | WN | The first milk produced after calving is || colostrum || skimmed milk | whey | cream || Rich in antibodies.
+Cattle production | hard | WN | Colostrum is important to newborn animals because it contains || antibodies || only water | no protein | fibre || Passive immunity.
+Cattle production | hard | WN | Calves are usually weaned at about || 3–6 months || 2 weeks | 2 years | 1 week || From milk.
+Cattle production | hard | WN | A feedlot is used for || fattening cattle intensively for slaughter || breeding sheep | keeping layers | fish production || Concentrated feeding.
+Cattle production | hard | WN | Cattle are identified permanently by || branding or ear tagging || washing | spraying | deworming || Marks.
+Sheep and goats | medium | WN | Goats feed mainly by || browsing on shrubs and leaves || grazing only on short grass | rooting in soil | eating grain only || Browsers.
+Sheep and goats | medium | WN | Sheep are mainly || grazers || browsers only | rooters | carnivores || Graze close to the ground.
+Sheep and goats | hard | WN | Cutting off the tails of lambs is || docking || dehorning | crutching | castration || Cleanliness.
+Sheep and goats | hard | WN | Shearing is the removal of || wool from sheep || horns from cattle | feathers from poultry | teeth from piglets || Wool harvest.
+Sheep and goats | hard | WN | The age of sheep and goats can be estimated from their || teeth || horns only | hair colour | hoof size || Dentition.
+Sheep and goats | hard | WN | Flushing ewes means || giving them extra feed before mating || washing them | removing their wool | deworming them only || Increases ovulation.
+Pig production | medium | WN | Piglets' needle teeth are clipped to || prevent injury to the sow's teats and other piglets || help them chew | improve appearance | prevent anaemia || Sharp teeth.
+Pig production | medium | WN | Piglets are given iron injections within the first week to prevent || anaemia || rickets | coccidiosis | bloat || Iron deficiency.
+Pig production | hard | WN | Piglets are usually weaned at about || 6–8 weeks || 1 week | 6 months | 1 year || From the sow.
+Pig production | hard | WN | A sow usually gives birth to about || 8–12 piglets || 1–2 piglets | 30 piglets | 50 piglets || Litter size.
+Pig production | hard | WN | Pigs are identified by || ear notching || branding of hooves | leg rings | wing banding || Notches in the ears.
+Pig production | hard | WN | Wallowing in pigs helps them || cool their bodies || grow hair | gain weight | find food || Few sweat glands.
+Pig production | hard | WN | The pig is described as prolific because || it gives birth to many young at a time || it eats only grass | it grows slowly | it lives long || Large litters.
+Pig production | hard | WN | Pork tapeworm can be transmitted to humans through || eating undercooked infected pork || drinking milk | eating eggs | contact with wool || Taenia solium.
+Rabbit production | medium | WN | Young rabbits are called || kits (bunnies) || kids | calves | piglets || Born blind.
+Rabbit production | hard | WN | For mating, the doe should be taken to || the buck's hutch || another doe's hutch | a separate field | the buck should go to the doe || Doe is territorial.
+Rabbit production | hard | WN | A nest box is put in the rabbit doe's hutch || a few days before kindling || after weaning | on the day of mating | never || Doe pulls fur to line it.
+Rabbit production | hard | WN | Rabbits are good for meat production because they || breed quickly and convert forage efficiently || need very expensive feed | produce milk for sale | are ruminants || Fast multiplication.
+Management practices | medium | WN | Castration of male animals is done to || make them docile and improve meat quality || increase fertility | increase horn growth | prevent anaemia || Removes testes function.
+Management practices | medium | WN | Dehorning is done to || prevent injury to animals and handlers || improve milk taste | increase fertility | prevent worms || Safety.
+Management practices | medium | WN | Separating young animals from their mothers' milk is || weaning || culling | docking | flushing || Change to solid feed.
+Management practices | medium | WN | Removing the tip of the beak in poultry is || debeaking || dubbing | candling | caponising || Reduces pecking.
+Management practices | hard | WN | Trimming overgrown hooves of animals prevents || lameness || bloat | anaemia | mastitis || Foot care.
+Management practices | hard | WN | Restraining an animal for treatment can be done with a || crush || brooder | incubator | creep || Cattle restraint.
+Management practices | hard | WN | Identifying poultry is commonly done with || wing bands or leg rings || ear notching | branding | tattooing the tail || Numbered bands.
+Fish farming | easy | WN | The rearing of fish in ponds is || aquaculture (fish farming) || apiculture | heliciculture | sericulture || Pond culture.
+Fish farming | medium | WN | Young fish used to stock ponds are || fingerlings || fry only | spawn | broodstock || Small fish.
+Fish farming | medium | WN | Clarias gariepinus is commonly called || African catfish || tilapia | Heterotis | carp || Popular in Nigeria.
+Fish farming | medium | WN | A suitable soil for constructing an earthen fish pond is || clay soil || sandy soil | gravel | loose sand || Holds water.
+Fish farming | hard | WN | Fertilising a fish pond with manure encourages the growth of || plankton || weeds only | predators | parasites || Natural food.
+Fish farming | hard | WN | Fish in a pond gasping at the surface in the early morning indicates || low dissolved oxygen || too much food | high pH | clean water || Aerate the pond.
+Fish farming | hard | WN | Stocking too many fish in a pond results in || slow growth and oxygen shortage || faster growth | less feed needed | better water quality || Overstocking.
+Fish farming | hard | WN | The suitable pH range of water for fish culture is about || 6.5–8.5 || 2–4 | 10–12 | 1–3 || Near neutral.
+Fish farming | hard | WN | A net used to harvest fish by dragging it through a pond is a || seine net || cast net | gill net | hook and line || Seining.
+Fish farming | hard | WN | Growing fish and rice together is || integrated fish farming || monoculture | apiculture | mariculture || Combined system.
+Fish farming | hard | WN | Fish are preserved by smoking or drying to || reduce moisture and prevent spoilage || add water | increase bacteria | attract flies || Longer shelf life.
+Apiculture | easy | WN | The keeping of bees is || apiculture || aquaculture | heliciculture | sericulture || Beekeeping.
+Apiculture | medium | WN | In a honeybee colony, the male bees are || drones || workers | queens | larvae || Mate with the queen.
+Apiculture | medium | WN | The bees that collect nectar and build the comb are || workers || drones | queens | pupae || Sterile females.
+Apiculture | hard | WN | The special food fed to larvae that become queens is || royal jelly || propolis | beeswax | pollen only || Produced by workers.
+Apiculture | hard | WN | A sticky substance bees collect from plants to seal the hive is || propolis || royal jelly | beeswax | nectar || Bee glue.
+Apiculture | hard | WN | The Kenya top-bar hive is a type of || modern beehive || fish pond | poultry cage | rabbit hutch || Movable bars.
+Apiculture | hard | WN | Smoke is used when harvesting honey to || calm the bees || kill the bees | improve honey taste | attract more bees || Reduces stinging.
+Apiculture | hard | WN | The protective clothing used by beekeepers includes || a veil, gloves and overall || only a hat | swimming goggles | a raincoat only || Prevents stings.
+Snail farming | medium | WN | The rearing of snails is || heliciculture || apiculture | aquaculture | sericulture || Snail farming.
+Snail farming | hard | WN | The giant African land snail commonly reared in Nigeria is || Archachatina marginata || Achatina fulica only | Helix aspersa | Lymnaea || Big black snail.
+Snail farming | hard | WN | Snails need calcium in their diet for || shell formation || hair growth | egg colour | flying || Shell is calcium carbonate.
+Snail farming | hard | WN | Snail pens should be kept || cool, humid and shaded || hot and dry | in direct sun | waterlogged || Snails dehydrate easily.
+Micro-livestock | hard | WN | The grasscutter is also called || the cane rat || the rabbit | the guinea pig | the squirrel || Thryonomys swinderianus.
+Micro-livestock | hard | WN | A major reason for domesticating the grasscutter is || its meat is in high demand || it produces wool | it lays eggs | it gives milk || Bushmeat.
+Processing | medium | WN | Heating milk to kill harmful organisms without boiling it is || pasteurisation || sterilisation by burning | homogenisation | fermentation || Louis Pasteur.
+Processing | hard | WN | In the High Temperature Short Time method, milk is heated to about || 72 °C for 15 seconds || 100 °C for 30 minutes | 40 °C for 1 hour | 63 °C for 15 seconds || HTST.
+Processing | hard | WN | Breaking up fat globules in milk so that cream does not separate is || homogenisation || pasteurisation | churning | curdling || Uniform milk.
+Processing | hard | WN | Butter is made by || churning cream || boiling milk | adding rennet | smoking milk || Fat separates.
+Processing | hard | WN | The enzyme used to curdle milk in cheese making is || rennet || amylase | pepsin only | lipase || Clotting.
+Processing | hard | WN | Yoghurt is made by fermenting milk with || lactic acid bacteria || yeast only | moulds | viruses || Lactobacillus.
+Processing | hard | WN | Converting raw hides and skins into leather is || tanning || flaying | curing only | shearing || Leather.
+Processing | hard | WN | Removing the skin from a slaughtered animal is || flaying || tanning | dressing only | stunning || Skinning.
+Processing | hard | WN | Making an animal unconscious before slaughter is || stunning || bleeding | flaying | dressing || Humane slaughter.
+Processing | hard | WN | Meat preserved with salt is || cured || smoked only | canned | frozen || Salting.
+Processing | hard | WN | Kilishi is a traditional Nigerian product made from || dried spiced meat || fermented milk | smoked fish | snail meat || Northern delicacy.
+Processing | hard | WN | Eggs are graded mainly according to || size and quality || colour only | the breed of hen | the price || Grading.
+Records | medium | WN | A list of all items on a livestock farm and their values is the || inventory || balance sheet | cash book | diary || Stock-taking.
+Records | medium | WN | A record of mating dates and births is a || breeding record || feed record | sales record | inventory || Reproduction.
+Records | hard | WN | Feed conversion ratio is calculated as || feed eaten ÷ weight gained || weight gained ÷ feed eaten | feed cost × weight | weight × price || Efficiency.
+Records | hard | WN | A broiler that ate 5 kg of feed and gained 2.5 kg has an FCR of || 2.0 || 0.5 | 12.5 | 7.5 || 5 ÷ 2.5.
+Records | hard | WN | Which feed conversion ratio is the most efficient? || 1.8 || 2.5 | 3.2 | 4.0 || Lower is better.
+Records | hard | WN | A farmer sold 100 broilers at ₦4,000 each and spent ₦280,000. The profit is || ₦120,000 || ₦400,000 | ₦280,000 | ₦680,000 || 400,000 − 280,000.
+Records | hard | WN | Mortality rate in a flock of 500 birds where 25 died is || 5% || 25% | 2.5% | 20% || 25 ÷ 500 × 100.
+Records | hard | WN | A record of vaccinations and treatments is a || health record || feed record | sales record | labour record || Disease history.
+Records | hard | WN | Keeping farm records helps a farmer to || get loans and measure profit || avoid all diseases | increase rainfall | stop vaccination || Planning.
+Marketing | medium | WN | Selling livestock products directly to consumers || gives the farmer more profit per unit || always lowers income | is illegal | increases middlemen || No middleman.
+Marketing | hard | WN | A problem of marketing livestock products in Nigeria is || poor storage facilities for perishable products || too many cold rooms | low demand for meat | excess roads || Spoilage.
+Waste management | medium | WN | Poultry droppings can be used as || manure for crops || feed for humans | fuel for cars directly | building blocks || Rich in nitrogen.
+Waste management | hard | WN | Animal dung can be converted into cooking gas in a || biogas digester || incubator | silo | brooder || Methane production.
+Waste management | hard | WN | Poor disposal of animal waste can cause || pollution and disease spread || better soil only | fewer flies | cleaner water || Environmental health.
+Terms | easy | WN | A young goat is a || kid || lamb | calf | foal || Goat young.
+Terms | easy | WN | A young sheep is a || lamb || kid | calf | piglet || Sheep young.
+Terms | easy | WN | A mature female pig that has given birth is a || sow || gilt | boar | barrow || Has farrowed.
+Terms | easy | WN | A mature male cattle used for breeding is a || bull || steer | heifer | bullock || Uncastrated.
+Terms | easy | WN | A mature male chicken is a || cock || hen | pullet | capon || Rooster.
+Terms | easy | WN | A group of sheep is a || flock || herd | litter | swarm || Sheep and birds.
+Terms | easy | WN | Giving birth in cattle is || calving || lambing | kidding | farrowing || Cow gives birth.
+Terms | easy | WN | Giving birth in sheep is || lambing || calving | kidding | kindling || Ewe gives birth.
+Terms | medium | WN | Giving birth in pigs is || farrowing || kidding | calving | kindling || Sow gives birth.
+Introduction | easy | WN | Which of these products is obtained from sheep? || wool || silk | honey | feathers || Fleece.
+Introduction | easy | WN | Hides are obtained from || cattle || goats | sheep | rabbits || Goats and sheep give skins.
+Introduction | easy | WN | The meat of pigs is called || pork || beef | mutton | chevon || Beef from cattle.
+Introduction | medium | WN | The meat of sheep is called || mutton || chevon | pork | veal || Chevon is goat meat.
+Introduction | medium | WN | The meat of goats is called || chevon || mutton | veal | venison || Goat meat.
+Introduction | medium | WN | The meat of young calves is called || veal || beef | mutton | pork || Calf meat.
+Nutrition | easy | WN | The main source of energy in most livestock feeds is || carbohydrates || vitamins | minerals | water || Starch and sugars.
+Nutrition | easy | WN | Proteins in animal feed are needed mainly for || growth and repair || energy only | strong eggshells | cooling the body || Body building.
+Nutrition | medium | WN | Groundnut cake is a source of || protein || calcium only | vitamins only | fibre only || Oilseed cake.
+Health | easy | WN | The best way to prevent viral diseases in poultry is || vaccination || antibiotics | deworming | debeaking || No cure for viruses.
+Health | easy | WN | A sick animal should be || isolated from healthy ones || mixed with the herd | sold immediately at the market | left without water || Prevents spread.
+Health | medium | WN | Mastitis affects the || udder || hoof | eye | liver || Inflamed udder.
+Health | medium | WN | Coughing, sneezing and nasal discharge in poultry suggest a || respiratory disease || foot disease | skin disease only | eye injury || Breathing tract.
+Housing | easy | WN | A pen where pigs are kept is a || sty || kraal | hutch | coop || Pigsty.
+Housing | easy | WN | Rabbits are housed in a || hutch || sty | kraal | stable || Raised cage.
+Housing | medium | WN | An enclosure for keeping cattle at night in traditional systems is a || kraal || hutch | sty | coop || Corral.
+Poultry production | easy | WN | Equipment for giving water to poultry is a || drinker || feeder | brooder | incubator || Waterer.
+Poultry production | easy | WN | Equipment for holding feed for poultry is a || feeder || drinker | candler | perch || Trough or tube.
+Poultry production | medium | WN | Nest boxes are provided in a layer house for || hens to lay eggs || chicks to sleep | storing feed | brooding || Clean eggs.

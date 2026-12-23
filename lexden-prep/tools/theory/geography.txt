@@ -1,0 +1,492 @@
+# Geography theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
+
+@ geo-t01 | WAEC/NECO | The Earth and its movements | 3
+(a) | 2 | State two effects of the rotation of the Earth.
+- Day and night
+- Time difference between places on different longitudes
+- Deflection of winds and ocean currents (Coriolis force)
+- Apparent movement of the Sun from east to west
+- Daily rise and fall of tides
+(b) | 3 | State three effects of the revolution of the Earth.
+- Changes of seasons
+- Varying lengths of day and night
+- Changes in the altitude of the midday Sun
+- The leap year (every fourth year)
+- Perihelion and aphelion
+(c) | 3 | Give three proofs that the Earth is spherical.
+- Circumnavigation of the Earth
+- The ship's mast is seen before the hull as it approaches
+- Circular shadow of the Earth on the Moon during a lunar eclipse
+- Photographs from space/satellites
+- The horizon widens with increasing altitude
+- Sunrise and sunset occur at different times in different places
+(d) | 2 | When it is 12 noon at Greenwich (0°), find the local time at a town on longitude 75°W.
+- Difference = 75 × 4 minutes = 300 minutes = 5 hours
+- West is behind: 12 noon − 5 hours = 7:00 a.m.
+! Show the working: degrees × 4 minutes, then add for east and subtract for west.
+
+@ geo-t02 | WAEC/NECO | Map reading | 3C
+> A topographical map has a scale of 1:50,000.
+(a) | 2 | Convert the scale to a statement scale.
+- 1 cm represents 50,000 cm
+- 1 cm represents 0.5 km (500 m)
+(b) | 2 | A road on the map measures 12.4 cm. Calculate its length on the ground in kilometres.
+- 12.4 × 0.5 km
+- = 6.2 km
+(c) | 3 | State three methods of showing relief on topographical maps.
+- Contour lines
+- Spot heights
+- Trigonometrical stations
+- Layer tinting/colouring
+- Hill shading
+- Hachures
+(d) | 3 | Describe how contours show (i) a steep slope (ii) a gentle slope (iii) a valley.
+- Steep slope: contours are close together
+- Gentle slope: contours are far apart
+- Valley: V-shaped contours with the V pointing to higher ground (upstream)
+! Use correct terms: "closely spaced", "widely spaced", "V pointing uphill".
+
+@ geo-t03 | WAEC/NECO | Rocks | 3
+(a) | 3 | Name the three main classes of rocks.
+- Igneous rocks
+- Sedimentary rocks
+- Metamorphic rocks
+(b) | 8/2 | Describe four characteristics of sedimentary rocks.
+- They are formed in layers (stratified)
+- They may contain fossils
+- They are usually porous/permeable
+- They are formed from deposited sediments compressed together
+- They are relatively soft and easily eroded
+- They are non-crystalline {non crystalline|no crystal|not crystalline|noncrystalline|without crystal}
+(c) | 3 | Give the metamorphic rock formed from each of: limestone, shale, sandstone.
+- Limestone → marble
+- Shale/clay → slate
+- Sandstone → quartzite
+(d) | 2 | State two economic importance of rocks.
+- Building materials (granite, limestone, marble)
+- Source of minerals (tin, coal, iron ore)
+- Raw materials for cement (limestone)
+- Source of petroleum and natural gas
+- Formation of soil
+- Tourist attractions (Olumo Rock, Zuma Rock)
+
+@ geo-t04 | WAEC/NECO | Earth movements and volcanism | 3
+(a) | 4 | With the aid of a diagram, explain how a rift valley is formed.
+- Tensional forces act on the crust
+- Two parallel normal faults develop
+- The middle block sinks/subsides between the faults
+- Leaving steep sides (fault scarps) on both sides
+! A labelled diagram showing the two faults, the sunken block and arrows for tension earns marks.
+(b) | 3 | Name three features formed by intrusive volcanic activity.
+- Batholith
+- Dyke
+- Sill
+- Laccolith
+- Lopolith
+- Phacolith
+(c) | 3 | State three effects of volcanic eruptions on human activities.
+- Loss of lives and property
+- Fertile volcanic soils for agriculture
+- Tourist attraction
+- Formation of minerals/precious stones
+- Geothermal energy
+- Pollution of air by gases and ash
+
+@ geo-t05 | WAEC/NECO | Rivers | 3
+(a) | 3 | Name three processes of river erosion.
+- Hydraulic action
+- Abrasion/corrasion
+- Attrition
+- Solution/corrosion
+(b) | 8/2 | Describe four features of the youthful (upper) stage of a river.
+- Steep gradient and fast flow
+- Narrow V-shaped valley
+- Waterfalls and rapids
+- Interlocking spurs
+- Potholes
+- Vertical (down) erosion dominant
+(c) | 3 | Explain how an oxbow lake is formed.
+- Erosion on the outer bank and deposition on the inner bank enlarge a meander
+- The meander neck narrows
+- During a flood, the river cuts through the neck and takes a straight course
+- Deposition seals off the old meander loop, forming an oxbow lake
+! Three clear stages: meander grows → neck is cut → loop sealed off.
+
+@ geo-t06 | WAEC/NECO | Weather and climate | 3
+(a) | 4 | Name the instruments used for measuring: rainfall, wind speed, atmospheric pressure, relative humidity.
+- Rainfall: rain gauge
+- Wind speed: anemometer
+- Pressure: barometer
+- Relative humidity: hygrometer (wet-and-dry bulb thermometer)
+(b) | 3 | Describe how relief rainfall occurs.
+- Moist air from the sea is forced to rise over a mountain/highland
+- It cools as it rises and condenses to form clouds
+- Rain falls on the windward side
+- The air descends dry on the leeward side, creating a rain shadow
+(c) | 3 | State three factors that influence climate.
+- Latitude
+- Altitude
+- Distance from the sea (continentality)
+- Ocean currents
+- Prevailing winds
+- Relief
+- Vegetation and cloud cover
+
+@ geo-t07 | WAEC/NECO | Vegetation of the world | 3
+(a) | 8/2 | Describe four characteristics of the tropical rainforest.
+- Tall evergreen trees
+- Trees grow in layers/storeys
+- Many species of trees in a small area
+- Trees have buttress roots
+- Hardwoods (mahogany, iroko, obeche)
+- Thick undergrowth where light reaches; climbers and epiphytes
+(b) | 3 | State three ways desert plants are adapted to their environment.
+- Long roots to reach underground water
+- Thick waxy cuticles/small leaves to reduce water loss
+- Leaves reduced to spines
+- Store water in fleshy stems (succulents)
+- Short life cycle after rain
+(c) | 3 | State three economic importance of the savanna vegetation.
+- Grazing for livestock
+- Cultivation of grains (millet, sorghum, maize)
+- Game reserves and tourism
+- Source of fuelwood
+- Thatching materials
+
+@ geo-t08 | WAEC/NECO | Nigeria: relief, drainage and climate | 2B
+(a) | 2 | Name two plateaus in Nigeria.
+- Jos Plateau
+- Mambilla Plateau
+- Obudu Plateau
+- Udi Plateau
+- Adamawa Highlands
+(b) | 3 | Name three rivers that flow into the River Niger in Nigeria.
+- River Benue
+- River Kaduna
+- River Sokoto
+- River Anambra
+- River Gongola (into Benue)
+(c) | 4 | Explain two air masses that influence the climate of Nigeria.
+- Tropical maritime air mass (south-west monsoon) from the Atlantic Ocean
+- It is warm and moist and brings rain
+- Tropical continental air mass (north-east trade wind) from the Sahara
+- It is dry and dusty and brings the harmattan
+(d) | 1 | Name the boundary zone between these two air masses.
+- Inter-Tropical Discontinuity (ITD) / Inter-Tropical Convergence Zone
+
+@ geo-t09 | WAEC/NECO | Population and settlement | 2A
+(a) | 2 | A state has a population of 6,000,000 and an area of 30,000 km². Calculate its population density.
+- 6,000,000 ÷ 30,000
+- = 200 persons per km²
+(b) | 4 | State four factors that influence population distribution.
+- Climate
+- Relief
+- Soil fertility
+- Availability of water
+- Mineral resources
+- Employment/industries
+- Transport and communication
+- Security and government policy
+(c) | 4 | State four problems caused by rural–urban migration in cities.
+- Overcrowding and slums
+- Unemployment
+- Increase in crime
+- Traffic congestion
+- Pressure on social amenities
+- Pollution and poor sanitation
+
+@ geo-t10 | WAEC/NECO | Industry, transport and the environment | 2A
+(a) | 4 | State four factors that influence the location of industries.
+- Raw materials
+- Power supply
+- Labour
+- Market
+- Capital
+- Transport
+- Water supply
+- Government policy
+(b) | 3 | State three advantages of rail transport over road transport.
+- Carries bulky goods over long distances cheaply
+- Less traffic congestion
+- Safer/fewer accidents
+- Less pollution per load
+(c) | 3 | State three measures to control desertification in northern Nigeria.
+- Afforestation/shelterbelts
+- Controlled grazing
+- Irrigation and water conservation
+- Use of alternative fuels to reduce tree felling
+- Public education
+- Enforcement of environmental laws
+
+@ geo-t11 | WAEC/NECO | Agriculture in the world | 2A
+(a) | 4 | Outline four characteristics of plantation agriculture.
+- Large estates {large|estate|big|extensive}
+- One crop is grown (monoculture) {one crop|single crop|monoculture}
+- Grown mainly for export or industry {export|cash|commercial|market}
+- Large capital and scientific methods {capital|scientific|machine|modern}
+- Many paid workers {labour|worker}
+- Processing on the estate {process|factory|processing}
+(b) | 8/2 | Explain four problems of plantation agriculture in West Africa.
+- Pests and diseases spread quickly {pest|disease}
+- Fall in world prices {price}
+- Shortage of labour {labour|worker}
+- Lack of capital {capital|fund|loan|finance}
+- Soil exhaustion and erosion {soil|erosion|exhaustion|fertility}
+- Land tenure problems {land tenure|land ownership|land}
+- Poor transport {transport|road}
+(c) | 8/2 | Explain four ways of improving agriculture in tropical Africa.
+- Irrigation in dry areas {irrigation}
+- Improved seeds and livestock {seed|variety|breed}
+- Fertilisers and pest control {fertiliser|pesticide|manure}
+- Loans to farmers {loan|credit|capital|subsidy}
+- Extension services and training {extension|educate|education|train|training}
+- Land reform {land reform|tenure|consolidation}
+- Better roads, storage and marketing {road|storage|market|marketing|transport}
+- Mechanisation {machine|mechanisation|tractor}
+
+@ geo-t12 | WAEC/NECO | Population | 2A
+(a) | 4 | Define (i) population density (ii) natural increase.
+- Density: the number of people per unit area of land {number|people|person & area|square|land|km}
+- It is found by dividing total population by total area {divide|dividing|total population|/|ratio|over}
+- Natural increase: the difference between births and deaths {birth & death}
+- in a given period, not counting migration {period|year|time|migration|per thousand|1000}
+(b) | 8/2 | Explain four factors that favour dense population in parts of the world.
+- Fertile soils, as in river valleys {fertile|soil}
+- Good climate {climate|rainfall|temperature}
+- Gentle relief {relief|flat|plain|lowland|gentle}
+- Minerals and industries {mineral|industry|industries|mining}
+- Good transport and trade {transport|trade|port|route|road}
+- Historical or political factors, e.g. capital cities {historical|history|political|capital|security|administrative}
+- Water supply {water}
+(c) | 8/2 | Explain four effects of rural–urban migration.
+- Fall in farm output, because the young leave {food|farm|agricultural|output|labour}
+- Only the old and children are left in villages {old|aged|children}
+- Pressure on housing and slums in towns {housing|slum|accommodation|overcrowd|congestion}
+- Unemployment and crime in towns {unemployment|crime}
+- Traffic and pressure on services such as water and schools {traffic|service|facility|amenity|water|school|hospital}
+- Remittances help the villages / supply of labour for industry {remittance|money home|send money|industry|cheap labour|market}
+
+@ geo-t13 | WAEC/NECO | Mining and power | 2A
+(a) | 3 | State three factors that affect the mining of a mineral.
+- Size and quality of the deposit {size|quantity|quality|grade|reserve|deposit}
+- Depth / method of mining {depth|deep|overburden|geology|method}
+- Transport / nearness to market {transport|accessibility|market|location}
+- Capital, labour and technology {capital|labour|technology}
+- World demand and price {demand|price}
+(b) | 5 | Describe opencast mining and state two of its effects on the environment.
+- Used where the mineral lies near the surface {near|close|shallow & surface}
+- The overburden (soil and rock) is removed by large machines {overburden|remove|strip|machine|excavator}
+- The mineral is dug out and carried away by trucks or trains {dig|dug|scoop|truck|carry|load|extract}
+- It destroys farmland and vegetation and leaves pits {farmland|vegetation|pit|land|landscape|soil}
+- It pollutes water and air with dust {pollute|pollution|dust|noise|erosion}
+(c) | 4 | State four conditions needed for hydroelectric power.
+- A large and regular volume of water {volume|regular|constant|rainfall|water}
+- A steep fall or a narrow valley for a dam {fall|steep|narrow|valley|gorge|head}
+- Hard rock to carry the dam {rock}
+- Capital and technology {capital|technology|money}
+- Demand (market) for the power {market|demand|town|industry}
+(d) | 8/2 | Explain four problems of power supply in Nigeria.
+- Low water level in the dry season {water level|dry season|low water|drought}
+- Shortage of gas for thermal stations {gas}
+- Old or badly maintained equipment {maintenance|old|equipment|spare}
+- Vandalism of pipelines and lines {vandal|vandalism|theft|illegal}
+- Lack of funds {fund|capital|finance}
+- Weak transmission network {transmission|grid|line|network|transformer}
+- Corruption and poor management {corruption|management}
+- Demand is greater than supply {demand|population}
+
+@ geo-t14 | WAEC/NECO | Tourism and trade | 2A
+(a) | 4 | Name four tourist attractions in Africa, with the country of each.
+- Yankari Game Reserve / Olumo Rock / Obudu, Nigeria {yankari|olumo|obudu|zuma|osun|idanre|erin ijesha}
+- Pyramids of Egypt {pyramid|egypt|sphinx}
+- Victoria Falls, Zambia/Zimbabwe {victoria fall}
+- Mount Kilimanjaro or Serengeti, Tanzania {kilimanjaro|serengeti}
+- Maasai Mara, Kenya / Cape Coast Castle, Ghana / Table Mountain, South Africa / Kruger {mara|cape coast|elmina|table mountain|kruger|kakum|goree}
+(b) | 8/2 | Explain four benefits of tourism to a country.
+- Foreign exchange {foreign exchange|foreign currency|revenue|income}
+- Employment {employ|employment|job}
+- Development of roads, hotels and services {road|hotel|infrastructure}
+- Market for local crafts {craft|market|local good}
+- Cultural exchange {culture|cultural|friendship|understanding}
+- Preservation of wildlife and historical sites {preserve|preservation|conserve|conservation|wildlife}
+(c) | 8/2 | Explain four problems facing trade among West African countries.
+- Similar products {similar|same product|same good|raw material}
+- Different currencies {currency|currencies}
+- Poor transport links {transport|road|rail}
+- Tariffs and many checkpoints {tariff|checkpoint|custom|duty|border}
+- Language barrier {language}
+- Political instability {political|instability|war|insecurity}
+- Ties with former colonial masters {colonial|europe|france|britain}
+- Smuggling {smuggle|smuggling}
+
+@ geo-t15 | WAEC/NECO | Nigeria: agriculture | 2B
+(a) | 4 | Name two states of Nigeria that are important for each of (i) cocoa (ii) groundnut.
+- Ondo {ondo|osun|ogun|oyo|ekiti|cross river}
+- A second one: Osun, Ogun, Ekiti, Oyo or Cross River {~(ondo|osun|ogun|oyo|ekiti|cross river).{1,40}(ondo|osun|ogun|oyo|ekiti|cross river)}
+- Kano {kano|katsina|jigawa|kaduna|sokoto|bauchi|borno|zamfara|niger}
+- Katsina, Jigawa, Kaduna, Sokoto, Bauchi or Borno {katsina|jigawa|kaduna|sokoto|bauchi|borno|zamfara|gombe|niger|benue}
+(b) | 4 | Describe the conditions needed for growing cocoa.
+- Rainfall of 1 150 mm or more, well spread {rain|rainfall}
+- Temperature of about 21 °C to 32 °C {temperature|hot|warm}
+- Deep, well-drained fertile loam {soil|loam|drained}
+- Shade and shelter for young plants / high humidity {shade|shelter|humidity|humid}
+(c) | 4 | State four importance of cocoa to Nigeria.
+- Foreign exchange {foreign exchange|export|revenue}
+- Employment for farmers and workers {employment|job|employ}
+- Raw material for beverages, chocolate and cream {raw material|beverage|chocolate|cream|industry}
+- Income for farmers {income|farmer}
+- Development of roads and schools in cocoa areas {road|school|development|infrastructure}
+- Husks for animal feed and soap {feed|soap|husk}
+(d) | 8/2 | Explain four problems of cocoa production in Nigeria.
+- Diseases (black pod, swollen shoot) and pests (capsids) {disease|pest|black pod|swollen|capsid}
+- Old trees {old}
+- Changing world prices {price}
+- Shortage of labour as youths go to towns {labour|youth|migration}
+- Shortage of land or land fragmentation {land|fragmentation}
+- Lack of capital {capital|loan|credit|fund}
+- Poor roads and storage {road|transport|storage}
+- Neglect because of petroleum {petroleum|oil|neglect}
+
+@ geo-t16 | WAEC/NECO | Nigeria: petroleum and industry | 2B
+(a) | 4 | Name four oil-producing states of Nigeria.
+- Rivers {rivers|river}
+- Bayelsa {bayelsa}
+- Delta {delta}
+- Akwa Ibom {akwa ibom}
+- Edo / Ondo / Imo / Abia / Anambra / Lagos {edo|ondo|imo|abia|anambra|lagos}
+(b) | 8/2 | Explain four contributions of petroleum to the economy of Nigeria.
+- Main source of foreign exchange and government revenue {foreign exchange|revenue|income}
+- Employment {employ|employment|job}
+- Fuel for transport, industry and homes {fuel|power|energy|petrol|kerosene}
+- Raw materials for petrochemicals, plastics and fertiliser {raw material|petrochemical|plastic|fertiliser}
+- Development of ports, roads and towns {road|town|port|infrastructure|development}
+- Recognition abroad (OPEC) {opec|international}
+(c) | 8/2 | Explain four problems of the petroleum industry in Nigeria.
+- Oil spillage and gas flaring damage farms and fisheries {spill|spillage|pollution|flaring|environment}
+- Changing world prices {price}
+- Pipeline vandalism and theft {vandal|vandalism|theft|bunkering}
+- Unrest in the Niger Delta {unrest|militant|militancy|community|communal|kidnap|restiveness}
+- Dependence on foreign technology and companies {foreign|technology|expatriate|expert}
+- Refineries that do not work well {refinery|refineries}
+- Corruption {corruption|corrupt|mismanagement}
+- Neglect of agriculture {agriculture|neglect}
+
+@ geo-t17 | WAEC/NECO | Nigeria: transport and settlement | 2B
+(a) | 4 | Name four seaports or river ports of Nigeria.
+- Lagos (Apapa, Tin Can Island, Lekki) {lagos|apapa|tin can|lekki}
+- Port Harcourt / Onne {harcourt|onne}
+- Warri {warri|sapele|koko|burutu}
+- Calabar {calabar}
+- Lokoja / Onitsha / Baro {lokoja|onitsha|baro}
+(b) | 8/2 | Explain four problems of road transport in Nigeria.
+- Bad roads and poor maintenance {bad road|pothole|maintenance|poor road}
+- Accidents {accident}
+- Traffic congestion in towns {congestion|traffic|hold up}
+- High cost of vehicles, spare parts and fuel {cost|fuel|spare|expensive}
+- Insecurity and robbery {insecurity|robbery|robber|kidnap}
+- Heavy rains and difficult relief {rain|erosion|relief|swamp|river|bridge}
+- Too many checkpoints {checkpoint|police|extortion}
+(c) | 8/2 | Explain four reasons for the growth of a city such as Lagos or Kano.
+- Seaport or trade route {port|harbour|trade|route|trans saharan}
+- Administrative centre {administrative|administration|capital|government}
+- Industries {industry|industries|industrial}
+- Good transport links {transport|road|rail|airport}
+- Migration from rural areas {migration|migrant|rural}
+- Education and other services {education|school|university|hospital|service|social}
+- Commerce {commerce|commercial|market|bank}
+
+@ geo-t18 | WAEC/NECO | Africa: river basins and irrigation | 2B
+(a) | 4 | Name (i) four countries drained by the River Niger.
+- Guinea {guinea}
+- Mali {mali}
+- Niger {~\bniger\b}
+- Nigeria {nigeria}
+- Benin {benin}
+(b) | 8/2 | Explain four benefits of a multipurpose river basin scheme such as the Gezira, Aswan or Kainji.
+- Irrigation of farms {irrigation|farm|crop}
+- Hydroelectric power {power|electricity|hydroelectric}
+- Flood control {flood}
+- Fishing {fish|fishing}
+- Water for homes and industry {domestic|industrial|home|drinking|water supply}
+- Navigation {navigation|transport|boat}
+- Tourism and employment {tourism|tourist|employment|job}
+(c) | 8/2 | Explain four problems of such schemes.
+- High cost {cost|capital|expensive|debt}
+- People are moved from their homes {resettle|resettlement|displace|displaced|move|home}
+- Silting of the lake {silt|silting|sediment}
+- Water-borne diseases such as bilharzia {disease|bilharzia|malaria}
+- Salinity of irrigated soils {salinity|salt|salinisation}
+- Loss of farmland and historical sites {farmland|land lost|historical|submerge|flooded land}
+- Water weeds / quarrels over water {weed|hyacinth|quarrel|conflict|dispute}
+
+@ geo-t19 | WAEC/NECO | Africa: climate and vegetation | 2B
+(a) | 4 | State four characteristics of the tropical continental (savanna) climate.
+- High temperature all year {high temperature|hot}
+- Wet summer {wet|rain & summer|season}
+- Dry winter {dry & winter|season}
+- Moderate rainfall of about 500 to 1 200 mm {moderate|500|1000|1200|250}
+- Fairly large annual range of temperature {range}
+- Dry harmattan (trade) winds {harmattan|trade wind}
+(b) | 8/2 | Explain four factors that affect the climate of Africa.
+- Latitude (distance from the equator) {latitude|equator}
+- Altitude: temperature falls with height {altitude|height|relief}
+- Distance from the sea {sea|continentality}
+- Ocean currents, such as the cold Benguela and Canaries {current}
+- Planetary winds and air masses {wind|air mass}
+- Movement of the inter-tropical convergence zone {itcz|itd|inter tropical|convergence|apparent movement}
+- Vegetation {vegetation}
+(c) | 8/2 | Explain four human activities that damage the savanna and forest of Africa.
+- Bush burning {burn|burning|fire}
+- Overgrazing {overgraze|overgrazing|graze|grazing}
+- Felling of trees for timber and fuel {fell|felling|lumber|lumbering|timber|firewood|fuel wood|cut|deforestation}
+- Shifting cultivation and farming on marginal land {cultivation|farming|farm}
+- Mining and building of roads and towns {mining|road|construction|building|urbanisation}
+- Poaching of animals {poach|poaching|hunting}
+
+@ geo-t20 | WAEC/NECO | Map reading: compulsory question | 3C
+> A topographical map is drawn on a scale of 1 : 50 000. The contour interval is 25 m. A school stands on the 150 m contour at grid reference 324516. A hill top of 475 m lies 9.0 cm due north-east of the school, and a road joins the school to a market over a distance of 14.6 cm on the map.
+(a) | 6/2 | Calculate the actual length of the road in kilometres.
+- 1 cm on the map represents 50 000 cm, which is 0.5 km {#0.5|#50000|=1/2}
+- 14.6 × 0.5 {=14.6×0.5|=14.6×50000|=14.6/2|#730000}
+- = 7.3 km {#7.3}
+(b) | 8/2 | Calculate the average gradient from the school to the hill top.
+- Vertical interval = 475 − 150 = 325 m {#325}
+- Horizontal equivalent = 9.0 × 500 = 4 500 m {#4500|#4.5}
+- 325/4500 {=325/4500|=325÷4500|=325:4500|=4500/325}
+- = 1 in 13.8 (about 1 in 14) {~1 ?(in|:|/) ?1[34]|#13.8|#0.0722}
+(c) | 5 | State five ways in which relief can be shown on a topographical map.
+- Contours {contour}
+- Spot heights {spot height}
+- Trigonometrical stations {trigonometrical|trig}
+- Layer tinting {layer|tint|colour}
+- Hachures {hachure}
+- Hill shading {shading|shade}
+- Form lines / bench marks {form line|bench mark|benchmark}
+(d) | 6 | (i) Describe the slope where contours are close together, and where they are far apart. (ii) What do V-shaped contours pointing uphill show? (iii) Give the bearing of the hill top from the school and that of the school from the hill top. (iv) What does the last figure in the easting 324 stand for?
+- Close together: steep slope {close & steep}
+- Far apart: gentle slope {gentle}
+- A valley {valley}
+- 045° {#45}
+- 225° {#225}
+- Four-tenths of the grid square to the east of line 32 {tenth|4/10|0.4}
+
+@ geo-t21 | WAEC/NECO | Weather instruments and data | 3
+> Mean temperatures (°C) and rainfall (mm) at a station, January to December. Temperature: 25, 27, 30, 32, 31, 28, 26, 25, 26, 28, 27, 25. Rainfall: 0, 0, 5, 20, 70, 130, 210, 260, 140, 25, 0, 0.
+(a) | 6 | Calculate (i) the annual range of temperature (ii) the total annual rainfall (iii) the mean annual temperature.
+- 32 − 25 {=32-25}
+- = 7 °C {#7}
+- Sum of the monthly rainfalls {=70+130|=0+0+5|=5+20|=added|=sum}
+- = 860 mm {#860}
+- 330/12 {=330/12|=330÷12|#330}
+- = 27.5 °C {#27.5}
+(b) | 4 | Name the climate of the station and give three reasons for your answer.
+- Tropical continental (savanna / Sudan) climate, in the northern hemisphere {tropical continental|savanna|sudan}
+- High temperatures throughout the year {high|hot & temperature|year}
+- Rain falls mainly in summer (May to September) {summer|wet season|may|june|august}
+- A long dry season, October to April {dry}
+(c) | 5 | Describe a Stevenson screen, and name two instruments kept in it.
+- A white wooden box {white|wooden|wood|box}
+- with louvred sides so that air passes freely {louvre|louvred|slat|air}
+- standing about 1.2 m above the ground, on grass {1.2|121|above|stand|leg|high|raised}
+- Maximum and minimum thermometers {maximum|minimum|six}
+- Wet- and dry-bulb thermometers (hygrometer) {hygrometer|wet|bulb}

@@ -1,0 +1,442 @@
+# Biology theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
+
+@ bio-t01 | WAEC/NECO | Cell structure and cell processes | 2A
+(a) | 4 | State four differences between a plant cell and an animal cell.
+- Plant cell has a cellulose cell wall; animal cell has none
+- Plant cell has chloroplasts; animal cell has none
+- Plant cell has a large permanent central vacuole; animal cell has small temporary vacuoles or none
+- Plant cell stores starch; animal cell stores glycogen
+- Animal cell has centrioles; most plant cells do not
+- Plant cell has a regular shape; animal cell is irregular
+! Each difference must compare BOTH cells. "Plant cell has a cell wall" alone earns no mark.
+(b) | 2 | Define osmosis.
+- Movement of water molecules from a region of high water concentration (dilute solution) to a region of low water concentration (concentrated solution)
+- Through a selectively (semi-) permeable membrane
+(c) | 4 | Describe what happens to a red blood cell and to a plant cell placed separately in distilled water.
+- Red blood cell: water enters by osmosis
+- The red blood cell swells and bursts (haemolysis) because it has no cell wall
+- Plant cell: water enters by osmosis and the vacuole swells
+- The plant cell becomes turgid but does not burst because the cell wall resists
+(d) | 2 | State two functions of the cell membrane.
+- Controls the movement of substances into and out of the cell (selectively permeable) {control|regulate|allow|selective|semi permeable|partially permeable & enter|leave|pass|movement|in out|into|permeable}
+- Holds the cell contents together / encloses the cytoplasm {hold|enclose|surround|keep|contain|cover & content|cytoplasm|organelle|cell}
+- Receives signals / allows cell recognition
+
+@ bio-t02 | WAEC/NECO | Photosynthesis | 2A
+(a) | 2 | Write a balanced chemical equation for photosynthesis.
+- 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂
+- Light energy and chlorophyll shown as conditions
+(b) | 4 | Describe an experiment to show that light is necessary for photosynthesis.
+- Destarch a potted plant by keeping it in darkness for 48 hours
+- Cover part of a leaf on both sides with black paper/foil and expose the plant to sunlight for some hours
+- Remove the leaf, boil in water, then in alcohol (to remove chlorophyll), rinse in warm water, then add iodine solution
+- The covered part stays brown (no starch) while the exposed part turns blue-black, showing light is needed
+(c) | 3 | State three ways in which the leaf is adapted for photosynthesis.
+- Broad, flat lamina gives a large surface area to absorb light
+- Thin, so CO₂ diffuses a short distance to the cells
+- Many chloroplasts in palisade cells near the upper surface
+- Stomata allow exchange of CO₂ and O₂
+- Veins (xylem brings water; phloem removes food)
+(d) | 3 | Name three external factors that affect the rate of photosynthesis.
+- Light intensity
+- Carbon(IV) oxide concentration
+- Temperature
+- Availability of water
+
+@ bio-t03 | WAEC/NECO | Nutrition and digestion | 2A
+(a) | 3 | Describe how you would test a food sample for (i) starch (ii) reducing sugar (iii) protein.
+- Starch: add iodine solution — blue-black colour
+- Reducing sugar: add Benedict's (or Fehling's) solution and heat — brick-red/orange precipitate
+- Protein: add sodium hydroxide then a few drops of copper(II) sulphate (Biuret) — purple/violet colour
+(b) | 4 | Describe the digestion of protein in man.
+- In the stomach, pepsin (in acidic medium from HCl) breaks proteins into peptides/polypeptides
+- Rennin clots milk protein (caseinogen) in infants
+- In the duodenum, trypsin from the pancreas continues breaking proteins/peptides into smaller peptides
+- In the ileum, peptidases (erepsin) change peptides into amino acids
+(c) | 3 | State three ways in which the ileum is adapted for absorption.
+- It is very long, giving more time and area for absorption
+- It has numerous villi (and microvilli) that increase the surface area
+- Villi have thin (one-cell-thick) epithelium
+- Each villus has a dense capillary network and a lacteal
+(d) | 2 | Name the disease caused by deficiency of (i) vitamin D (ii) iodine.
+- Vitamin D: rickets
+- Iodine: goitre
+
+@ bio-t04 | WAEC/NECO | Transport in mammals | 2A
+(a) | 4 | Make a list of four differences between arteries and veins.
+- Arteries carry blood away from the heart; veins carry blood to the heart
+- Arteries have thick muscular elastic walls; veins have thin walls
+- Arteries have no valves (except at the base of aorta and pulmonary artery); veins have valves
+- Blood in arteries is under high pressure; in veins under low pressure
+- Arteries have a narrow lumen; veins a wide lumen
+- Arteries (except pulmonary) carry oxygenated blood; veins (except pulmonary) carry deoxygenated blood
+(b) | 2 | Explain why the wall of the left ventricle is thicker than that of the right ventricle.
+- The left ventricle pumps blood to all parts of the body (systemic circulation)
+- It needs to produce a much higher pressure than the right ventricle, which pumps only to the lungs
+(c) | 3 | State three functions of blood.
+- Transports oxygen (as oxyhaemoglobin) from lungs to tissues {oxygen|oxyhaemoglobin}
+- Transports digested food, hormones and waste (CO₂, urea)
+- Defends the body against disease (white cells, antibodies)
+- Clots to prevent loss of blood and entry of germs {clot}
+- Distributes heat / regulates temperature
+(d) | 3 | Explain why a person of blood group O is called a universal donor.
+- Group O red cells carry no A or B antigens
+- So the recipient's antibodies (anti-a/anti-b) have nothing to react with
+- The donated cells are not agglutinated in any ABO recipient
+
+@ bio-t05 | WAEC/NECO | Respiration | 2A
+(a) | 3 | Distinguish between aerobic and anaerobic respiration under three headings.
+- Oxygen: aerobic uses oxygen; anaerobic does not
+- Products: aerobic gives CO₂ and water; anaerobic gives lactic acid (animals) or ethanol and CO₂ (yeast/plants)
+- Energy: aerobic releases much energy (38 ATP); anaerobic releases little (2 ATP)
+- Site: aerobic in cytoplasm and mitochondria; anaerobic in the cytoplasm only
+(b) | 4 | Describe the mechanism of inspiration in man.
+- External intercostal muscles contract, raising the ribs upwards and outwards
+- Diaphragm muscles contract and the diaphragm flattens
+- Volume of the thoracic cavity increases and the pressure inside falls
+- Air from outside (higher pressure) rushes into the lungs
+(c) | 3 | State three features of the alveoli that make them efficient for gaseous exchange.
+- Very large number, giving a large surface area
+- Thin walls (one cell thick) — short diffusion distance
+- Moist lining so gases dissolve
+- Rich blood supply (capillary network) keeps a steep concentration gradient
+(d) | 2 | What is oxygen debt?
+- Extra oxygen needed after vigorous exercise
+- To oxidise the lactic acid that accumulated during anaerobic respiration in the muscles
+
+@ bio-t06 | WAEC/NECO | Excretion and homeostasis | 2A
+(a) | 3 | Name the excretory organ in each of the following: (i) earthworm (ii) insect (iii) flatworm.
+- Earthworm: nephridia
+- Insect: Malpighian tubules
+- Flatworm: flame cells
+(b) | 4 | Describe how urine is formed in the nephron.
+- Blood enters the glomerulus at high pressure (afferent arteriole wider than efferent)
+- Ultrafiltration: water, glucose, salts and urea pass into Bowman's capsule; blood cells and proteins remain
+- Selective reabsorption: all glucose, amino acids, some salts and much water are reabsorbed in the tubules
+- Remaining water is reabsorbed under the control of ADH; the remaining fluid (urine) passes down the collecting duct to the ureter
+(c) | 3 | Explain how the skin helps to regulate body temperature on a hot day.
+- Sweat glands produce more sweat
+- Evaporation of sweat removes latent heat from the body, cooling it
+- Arterioles in the skin dilate (vasodilation), so more blood flows near the surface and loses heat by radiation
+(d) | 2 | State the function of the hormone ADH and the gland that produces it.
+- Increases reabsorption of water by the kidney tubules / collecting duct (less urine)
+- Produced by the pituitary gland (posterior lobe)
+
+@ bio-t07 | WAEC/NECO | Reproduction in flowering plants | 2A
+(a) | 4 | State four differences between insect-pollinated and wind-pollinated flowers.
+- Insect: large, brightly coloured petals; wind: small, dull or no petals
+- Insect: scented with nectar; wind: no scent or nectar
+- Insect: few, heavy, sticky pollen; wind: much light, dry, smooth pollen
+- Insect: stigma small, sticky, inside the flower; wind: large feathery stigma hanging outside
+- Insect: anthers firmly fixed inside; wind: anthers loosely attached on long filaments hanging out
+(b) | 3 | State what each of the following becomes after fertilisation: (i) ovule (ii) ovary (iii) ovary wall.
+- Ovule → seed
+- Ovary → fruit
+- Ovary wall → pericarp (fruit wall)
+(c) | 3 | State three conditions necessary for germination of a seed.
+- Water (moisture)
+- Oxygen (air)
+- Suitable (warm) temperature
+- A viable embryo
+(d) | 2 | Name two agents of seed and fruit dispersal and give one example of a fruit dispersed by each.
+- Wind — e.g. Tridax, Combretum, cotton (winged or hairy)
+- Animals — e.g. mango, guava, Desmodium/Bidens (fleshy or hooked)
+- Water — coconut
+- Explosive mechanism — beans, Crotalaria, balsam
+
+@ bio-t08 | WAEC/NECO | Genetics | 2A
+> In man, the allele for normal haemoglobin (A) is dominant over the allele for sickle-cell haemoglobin (S).
+(a) | 2 | Define (i) allele (ii) genotype.
+- Allele: an alternative form of a gene at the same locus on a pair of chromosomes
+- Genotype: the genetic make-up (set of alleles) of an organism
+(b) | 4 | A man and his wife are both carriers (AS). Use a genetic diagram to show the possible genotypes of their children.
+- Parents' genotypes AS × AS shown
+- Gametes A, S and A, S shown
+- Offspring AA, AS, AS, SS
+- Genotypic ratio 1 AA : 2 AS : 1 SS
+(c) | 2 | What is the probability that a child of this couple will have sickle-cell anaemia?
+- SS is 1 out of 4
+- Probability = 1/4 (25%)
+(d) | 2 | Explain why sex-linked conditions such as haemophilia are commoner in males.
+- The gene is carried on the X chromosome
+- Males have only one X (XY), so a single recessive allele shows; females need two copies
+(e) | 2 | Give two applications of genetics.
+- Genetic counselling before marriage (e.g. sickle cell)
+- Paternity tests / blood transfusion matching
+- Improving crops and livestock by breeding
+- Forensic DNA fingerprinting
+
+@ bio-t09 | WAEC/NECO | Ecology | 2A
+(a) | 2 | Define (i) ecosystem (ii) niche.
+- Ecosystem: a community of organisms interacting with one another and with their non-living environment
+- Niche: the role/position of an organism in its habitat (what it feeds on and how it lives)
+(b) | 3 | Construct a food chain of four organisms from a grassland and label the trophic levels.
+- Producer, e.g. grass
+- Primary consumer and secondary consumer, e.g. grasshopper → toad/lizard
+- Tertiary consumer, e.g. snake/hawk, with arrows pointing towards the feeder
+(c) | 4 | Describe the role of bacteria in the nitrogen cycle.
+- Nitrogen-fixing bacteria (Rhizobium in root nodules, Azotobacter in soil) convert atmospheric nitrogen into nitrogen compounds
+- Putrefying bacteria/decomposers break down dead organisms and wastes to ammonia/ammonium compounds
+- Nitrifying bacteria: Nitrosomonas converts ammonium to nitrites; Nitrobacter converts nitrites to nitrates
+- Denitrifying bacteria (e.g. Pseudomonas) convert nitrates back to free nitrogen
+(d) | 3 | Name the instrument used to measure each of the following: (i) relative humidity (ii) wind speed (iii) rainfall.
+- Hygrometer (wet-and-dry bulb thermometer)
+- Anemometer
+- Rain gauge
+
+@ bio-t10 | WAEC/NECO | Diseases and health | 2A
+(a) | 4 | For malaria, state (i) the causative organism (ii) the vector (iii) two symptoms.
+- Plasmodium (a protozoan)
+- Female Anopheles mosquito
+- Fever / high temperature with chills and sweating
+- Headache, joint pains, vomiting, loss of appetite, anaemia
+(b) | 3 | State three ways of controlling mosquitoes.
+- Drain or cover stagnant water / clear gutters
+- Spray insecticides / use treated nets
+- Pour oil or kerosene on water surfaces to kill larvae
+- Biological control, e.g. keeping fish (Tilapia/Gambusia) that eat larvae
+- Clear bushes around homes
+(c) | 3 | Name the causative organism of each of the following: (i) cholera (ii) ringworm (iii) measles.
+- Cholera: a bacterium (Vibrio cholerae)
+- Ringworm: a fungus
+- Measles: a virus
+(d) | 2 | Distinguish between active and passive immunity.
+- Active immunity: the body produces its own antibodies (after infection or vaccination)
+- Passive immunity: ready-made antibodies are received from outside (from mother or by injection of antiserum)
+
+@ bio-t11 | WAEC/NECO | Transport, experiment and data: long question | 2A
+(a) | 6 | Describe an experiment to show that transpiration takes place in a leafy shoot.
+- A well-watered potted plant is used {potted plant|plant in pot|leafy shoot|plant}
+- The pot and soil are covered with polythene (rubber) sheet so that no water evaporates from them {cover|tie|wrap & pot|soil|polythene|nylon}
+- The plant is placed under a dry bell jar {bell jar|glass jar|transparent}
+- A control without the plant (or with leaves removed) is set up {control|another set up|second set|without plant}
+- After some hours drops of liquid are seen inside the jar with the plant {drop|droplet|liquid|moisture|mist & jar|inside|glass|wall}
+- The liquid turns white anhydrous copper(II) tetraoxosulphate(VI) blue, showing that it is water {copper|cobalt}
+(b) | 4 | State four factors that increase the rate of transpiration, and explain one of them.
+- High temperature {temperature|heat|hot}
+- Low humidity (dry air) {humidity|dry air|dry}
+- Wind {wind|air movement|air current}
+- Bright light, which opens the stomata {light|sunlight|stomata}
+- Explanation, e.g. wind removes the moist air near the leaf, so water diffuses out faster {diffuse|diffusion|evaporate|evaporation|gradient|moist air|open}
+(c) | 6 | (i) What is translocation? (ii) Name two substances that are translocated. (iii) State three importance of transport to a plant.
+- (i) The movement of manufactured food from the leaves to other parts of the plant through the phloem {movement|transport|carry|conduct & food|manufactured|sugar|organic}
+- (ii) Sugar (sucrose) {sugar|sucrose|glucose|carbohydrate}
+- Amino acids {amino|protein}
+- (iii) Water reaches the leaves for photosynthesis {water & photosynthesis|leaf}
+- Food reaches growing and storage parts {food & growing|storage|store|root|fruit|respiration}
+- Hormones or mineral salts are distributed {hormone|auxin|mineral}
+- Waste products are removed {waste}
+(d) | 4 | Ring-barking is the removal of a ring of bark from a stem. Explain why (i) the stem swells above the ring (ii) the tree finally dies.
+- (i) The phloem is removed with the bark {phloem}
+- Food moving down gathers above the ring {food|sugar & gather|accumulate|collect|above|stop|cannot}
+- (ii) The roots receive no food {root & no food|starve|without food|not receive|lack|cannot get}
+- They die and can no longer absorb water and mineral salts {absorb|absorption|water|mineral & die|dead|no longer|cannot|stop}
+
+@ bio-t12 | WAEC/NECO | Coordination and homeostasis: long question | 2A
+(a) | 6 | Name three parts of the human brain and state one function of each.
+- Cerebrum {cerebrum}
+- Thinking, memory, speech, voluntary action {memory|think|intelligence|speech|voluntary|reason|learn}
+- Cerebellum {cerebellum}
+- Balance and coordination of muscles {balance|posture|coordinate|coordination|equilibrium}
+- Medulla oblongata {medulla}
+- Controls heartbeat, breathing and other involuntary actions {heart|heartbeat|breath|breathing|involuntary|swallow}
+- Hypothalamus {hypothalamus}
+- Regulates temperature, hunger and water balance {temperature|hunger|thirst|sleep}
+! Spelling counts here. "Cerebelum" and "Hypothallamus" earned no mark in past examiners' reports.
+(b) | 5 | Describe the path of a reflex action when a hand touches a hot object.
+- Receptors in the skin are stimulated {receptor|sense organ|skin}
+- An impulse travels along the sensory neurone to the spinal cord {sensory}
+- It passes through the relay (association) neurone in the spinal cord {relay|intermediate|association|connector}
+- The motor neurone carries it to the muscle {motor}
+- The muscle (effector) contracts and the hand is withdrawn {contract|effector|withdraw|remove|pull|move & hand|muscle}
+(c) | 5 | (i) What is homeostasis? (ii) Explain how the body brings the level of blood glucose back to normal after a heavy meal.
+- The maintenance of a constant internal environment {constant|steady|stable & internal|inside}
+- The pancreas detects the rise in glucose {pancreas}
+- It secretes insulin {insulin}
+- The liver changes the extra glucose to glycogen {glycogen}
+- Body cells take in and use more glucose, so the level falls {cell & use|absorb|take|respiration|level|fall|normal}
+(d) | 4 | State two differences between nervous and hormonal coordination, and one effect each of too little thyroxine in a child and in an adult.
+- Nervous messages are electrical impulses; hormones are chemicals {electrical|impulse & chemical}
+- Nervous: fast and short-lived; hormonal: slow and long-lasting {fast|quick|rapid & slow|long}
+- Nervous messages travel along neurones; hormones travel in the blood {neurone|nerve & blood}
+- Child: cretinism (poor mental and physical growth) {cretinism|cretin|stunted|retard|growth}
+- Adult: myxoedema (overweight, sluggish) {myxoedema|sluggish|weight|goitre|slow}
+
+@ bio-t13 | WAEC/NECO | Compulsory question: ecology, evolution and health | 2C
+> A student counted organisms in a freshwater pond: Spirogyra (very many), mosquito larvae 260, tadpoles 84, small fish 22, kingfisher 1.
+(a) | 6 | (i) Name the producer. (ii) Construct one food chain of four organisms from the pond. (iii) Name the pyramid that the numbers form. (iv) State two ways in which energy is lost between feeding levels.
+- (i) Spirogyra {spirogyra}
+- (ii) Begins with Spirogyra → tadpole (or mosquito larva) {spirogyra & tadpole|larva|larvae}
+- → small fish → kingfisher {fish & kingfisher}
+- (iii) Pyramid of numbers {pyramid of number}
+- (iv) Heat from respiration {respiration|heat|movement|activity}
+- Faeces and other waste; parts not eaten {faeces|waste|excretion|egestion|not eaten|uneaten|dead}
+! Write Spirogyra correctly: "Spyrogyra" earned no mark in past examiners' reports.
+(b) | 5 | (i) Name two instruments that would be used to sample the pond, with the use of each. (ii) State three adaptations of a fish to life in water.
+- Plankton (sweep) net: to catch small organisms {net}
+- Secchi disc: to measure how clear the water is / hydrometer: density / thermometer: temperature {secchi|hydrometer|thermometer|turbidity|hydro|ph meter|flow meter}
+- Streamlined body for easy movement {streamline|streamlined|torpedo}
+- Gills for gaseous exchange {gill}
+- Fins for swimming and balance {fin}
+- Swim bladder for buoyancy; lateral line for sensing vibrations {bladder|lateral line|scale|mucus|slimy}
+(c) | 6 | (i) State three pieces of evidence for evolution. (ii) Explain Darwin's theory of natural selection.
+- Fossil records {fossil}
+- Comparative anatomy (homologous organs) {anatomy|homologous|structure}
+- Embryology / biochemistry / geographical distribution {embryo|embryology|biochemistry|DNA|geographical|distribution|vestigial}
+- Organisms produce more young than can survive, so there is a struggle for existence {struggle|compete|competition|more offspring|overproduction|many young}
+- There are variations among the offspring {variation|vary|differ}
+- Those with useful variations survive and pass them on {survive|fittest|adapt|suitable & reproduce|pass|offspring|inherit}
+(d) | 7 | Copy and complete in words, for (i) cholera (ii) tuberculosis: the causative organism, one way it spreads and one method of control. (iii) State why antibiotics cannot cure influenza.
+- Cholera: the bacterium Vibrio cholerae {vibrio|bacterium|bacteria}
+- Cholera spreads through contaminated water or food {contaminate|dirty|infected|unclean & water|food}
+- Control of cholera: boil water, dispose of sewage properly, wash hands {boil|sewage|toilet|wash|hygiene|sanitation|clean water|vaccine|vaccination}
+- Tuberculosis: Mycobacterium tuberculosis (a bacterium) {mycobacterium|bacterium|bacteria}
+- Tuberculosis spreads through droplets in the air, or infected milk {droplet|air|cough|sneeze|milk}
+- Control of tuberculosis: BCG vaccine, avoid overcrowding, isolate and treat patients, pasteurise milk {bcg|vaccine|vaccination|immunise|ventilation|overcrowd|isolate|pasteurise|treat}
+- Influenza is caused by a virus, and antibiotics act only on bacteria {virus|viral}
+(e) | 6 | (i) State two causes and two effects of water pollution. (ii) State two ways of conserving forest resources.
+- Discharge of untreated sewage {sewage|refuse|waste}
+- Oil spillage / industrial effluent / fertilisers washed from farms {oil|industrial|factory|chemical|fertiliser|pesticide|detergent}
+- Death of aquatic organisms {death|die|kill & aquatic|fish|organism}
+- Spread of water-borne diseases / shortage of clean water {disease|cholera|typhoid|dysentery|unfit|drinking}
+- Afforestation (planting trees) {afforestation|reforestation|plant tree|planting}
+- Laws against bush burning and illegal felling; forest reserves; selective felling {law|legislation|reserve|selective|bush burning|education|control}
+
+@ bio-t14 | WAEC/NECO | Compulsory question: cells, genetics and plants | 2C
+(a) | 7 | (i) Name the organelle that carries out each function: respiration; making proteins; photosynthesis; controlling the cell. (ii) State three differences between mitosis and meiosis.
+- Respiration: mitochondrion {mitochondrion|mitochondria}
+- Making proteins: ribosome {ribosome}
+- Photosynthesis: chloroplast {chloroplast}
+- Controlling the cell: nucleus {nucleus}
+- Mitosis forms two daughter cells; meiosis forms four {two|2 & four|4}
+- In mitosis the chromosome number stays the same; in meiosis it is halved {same|diploid|constant & half|halved|haploid}
+- Mitosis occurs in body cells; meiosis occurs in reproductive cells {body|somatic & reproductive|sex|gonad|gamete|testes|ovary}
+- No crossing over in mitosis; crossing over in meiosis {crossing over|variation|identical}
+(b) | 8 | In maize, purple grain (P) is dominant to white grain (p). A heterozygous purple plant is crossed with a white one. (i) Give the genotypes of the parents and of their gametes. (ii) Work out the expected ratio of the offspring. (iii) If 480 grains are formed, how many should be white? (iv) What is this type of cross called and what is it used for?
+- Parents: Pp and pp {=Pp & =pp}
+- Gametes: P and p from one {~\bp\b ?(and|,|&) ?\bp\b}
+- p only from the other {~(only|all|both)\W{0,3}\bp\b|\bp\b only|\bp\b ?(and|,|&) ?\bp\b.*\bp\b ?(and|,|&) ?\bp\b}
+- Offspring genotypes Pp and pp {=Pp}
+- Ratio 1 purple : 1 white {~1( \w+)? ?: ?1|50 ?%|half|1 to 1|equal}
+- 480/2 = 240 white {#240}
+- It is a test cross (backcross) {test cross|back cross|backcross}
+- It shows whether a plant with the dominant character is homozygous or heterozygous {homozygous|heterozygous|genotype|pure}
+(c) | 8 | A boy pulled up a seedling of bean and one of maize. (i) State four external differences he would see between them as adult plants. (ii) State two differences between their stems in section. (iii) State two differences between epigeal and hypogeal germination.
+- Bean has a tap root; maize has fibrous roots {tap root & fibrous}
+- Bean leaves have net veins; maize leaves have parallel veins {net|network|reticulate & parallel}
+- Bean leaves are broad with a stalk; maize leaves are long and narrow with a sheath {broad & narrow|long|sheath}
+- Bean flowers have parts in fives; those of maize are in threes {five|four & three}
+- Bean seeds have two cotyledons; maize has one {two & one}
+- Bundles in a ring in the bean stem; scattered in maize {ring|circle & scatter|scattered}
+- Cambium present in bean; absent in maize {cambium}
+- Epigeal: cotyledons are carried above the ground; hypogeal: they stay below {above & below|under|remain}
+- Epigeal: the hypocotyl grows fast; hypogeal: the epicotyl grows fast {hypocotyl & epicotyl}
+(d) | 7 | (i) State three characteristics of enzymes. (ii) Explain why a cut yam placed in strong salt solution becomes soft. (iii) Name two plant hormones.
+- Enzymes are proteins {protein}
+- They are specific in action {specific}
+- They work best at a certain temperature and pH {temperature|ph|optimum}
+- They are not used up / are destroyed by high temperature {used up|unchanged|reuse|reversible|denature|catalyst|small amount}
+- The salt solution is more concentrated than the cell sap {concentrated|hypertonic|higher concentration|strong}
+- Water leaves the cells by osmosis, and they become flaccid (plasmolysed) {osmosis|water leave|water lost|flaccid|plasmolysed|plasmolysis}
+- Auxin {auxin}
+- Gibberellin / cytokinin / ethylene {gibberellin|cytokinin|ethylene|ethene|abscisic}
+
+@ bio-t15 | WAEC/NECO | Practical: food tests and specimens A–C | 3
+> Specimen A is a grasshopper, B a spider and C a millipede. Solution D was made from a food sample.
+(a) | 8 | (i) State the class of A, B and C. (ii) State three observable differences between A and B. (iii) State two observable features common to A and C.
+- A: Insecta {insecta|insect}
+- B: Arachnida {arachnida|arachnid}
+- C: Diplopoda (Myriapoda) {diplopoda|myriapoda}
+- A has three pairs of legs; B has four pairs {three|3|six|6 & four|4|eight|8}
+- A has wings; B has none {wing}
+- A has antennae; B has none {antenna|antennae|feeler}
+- A has three body divisions; B has two {three|3 & two|2 & body|division|part}
+- Both A and C have jointed legs {jointed}
+- Both have segmented bodies, antennae and an exoskeleton {segment|segmented|antenna|exoskeleton|cuticle}
+(b) | 9 | Solution D gave the following. State the inference from each test and describe how each of the first two was done. Test 1 with iodine: brown colour remained. Test 2 with Benedict's solution: brick-red precipitate. Test 3 with Millon's reagent: brick-red colour.
+- Test 1: starch is absent {starch & absent|not present|no}
+- A few drops of iodine solution are added to D {drop|add & iodine}
+- Test 2: reducing sugar is present {reducing sugar|glucose|simple sugar}
+- Benedict's solution is added to D {add|mix|equal|volume & benedict}
+- The mixture is warmed (boiled in a water bath) {boil|warm|heat|water bath}
+- The colour changes through green and yellow to brick red {green|yellow|orange|blue}
+- Test 3: protein is present {protein}
+- The mixture in the Millon's test is heated {heat|warm|boil}
+- D could come from a food such as beans or milk {bean|milk|egg|groundnut|soya|fish|meat}
+! "Reducing sugar present" is the inference. "Sugar" alone is not enough.
+(c) | 8 | (i) How is A of economic importance? (ii) Name the habitat of C. (iii) State four rules for a good biological drawing.
+- A destroys crops {crop|plant|pest|leaves|farm}
+- A is food for man or other animals {food|eat|eaten|protein}
+- C lives in damp places under leaves, logs or stones {damp|moist|under|leaf litter|log|stone|soil}
+- C feeds on dead leaves and enriches the soil {dead|decay|decaying|humus|enrich}
+- The drawing must have a title {title|heading}
+- Magnification must be stated {magnification}
+- Clear continuous outlines, no shading {outline|line|no shading|not shade|shading|smooth|continuous}
+- Labels in horizontal lines that do not cross / drawn with a ruler {label|guideline|guide line|horizontal|ruler|cross}
+
+@ bio-t16 | WAEC/NECO | Practical: osmosis experiment | 3
+> Three equal cylinders of yam, each 60 mm long, were placed for two hours in E (distilled water), F (0.3 mol dm⁻³ sugar solution) and G (1.0 mol dm⁻³ sugar solution). Their final lengths were 64 mm, 60 mm and 54 mm.
+(a) | 6/2 | Calculate the percentage change in length of each cylinder.
+- E: 4/60 × 100 = +6.7% {#6.67|#6.7}
+- F: 0% {~\b0 ?%|zero|no change|= ?0}
+- G: −6/60 × 100 = −10% {~10 ?%|10 per ?cent}
+(b) | 9 | Explain the result in E, F and G, using the terms hypotonic, isotonic and hypertonic.
+- E is hypotonic to the cell sap {hypotonic|dilute}
+- Water entered the cells by osmosis {enter|into|absorb|take & osmosis|water}
+- The cells became turgid, so the cylinder became longer {turgid|swell|longer|increase}
+- F is isotonic to the cell sap {isotonic|same concentration|equal concentration}
+- There was no net movement of water {no net|no movement|equal|same amount|balance}
+- So the length did not change {same|no change|not change|remain|constant}
+- G is hypertonic to the cell sap {hypertonic|more concentrated}
+- Water left the cells by osmosis {left|leave|out|lost|lose & water}
+- The cells became flaccid (plasmolysed), so the cylinder became shorter {flaccid|plasmolysed|plasmolysis|shrink|shorter|decrease}
+(c) | 5 | State three precautions taken in the experiment, and two processes in living things that depend on osmosis.
+- Cylinders of equal size from the same yam {same yam|equal|same size|same length}
+- Same volume of solution, and all the cylinders covered by it {same volume|equal volume|cover|immerse}
+- Same time and temperature {same time|same temperature|equal time}
+- Blot the cylinders dry before measuring / measure accurately {blot|dry|dab|accurate}
+- Absorption of water by root hairs {root}
+- Opening and closing of stomata / reabsorption of water in the kidney or large intestine / support in young plants {stomata|kidney|intestine|colon|support|turgidity|turgor}
+(d) | 5 | How would the result in E differ if boiled yam were used? Give a reason, and state what a control is for.
+- There would be no change (or very little) in length {no change|not change|remain|same|no increase}
+- Boiling kills the cells {kill|dead|die|destroy}
+- The cell membranes are no longer selectively permeable {membrane|permeable}
+- A control is a set-up without the factor being tested {without|same condition|similar|except|compare|comparison}
+- It shows that the result is due to that factor {due|because of|result|factor|caused|confirm|sure}
+
+@ bio-t17 | WAEC/NECO | Practical: bones, flowers and fruits | 3
+> Specimen H is a thoracic vertebra, J a hibiscus flower, K a maize flower (male and female), L a mango and M a dry pod of okra.
+(a) | 10 | (i) State three observable features by which H is recognised. (ii) State the function of the neural canal and of the long neural spine. (iii) State the number of thoracic vertebrae in man and the name of the bones attached to them. (iv) Which two vertebrae allow nodding and turning of the head, and which part of one of them is a peg?
+- Long neural spine that points backwards {long & spine}
+- Facets (or demifacets) for the ribs {facet|demifacet}
+- Short transverse processes {transverse & short}
+- Large centrum / neural canal {centrum|neural canal}
+- Neural canal: passage of the spinal cord {spinal cord}
+- Neural spine: attachment of back muscles {muscle}
+- Twelve {#12|twelve}
+- Ribs {rib}
+- Atlas {atlas}
+- Axis {axis}
+- Odontoid process {odontoid}
+(b) | 12 | (i) State four differences between J and K that show how each is pollinated. (ii) What agent pollinates each? (iii) Name the male and female parts of a flower and state what becomes of the ovary, ovule and petals after fertilization.
+- J has large bright petals; K has small dull ones or none {bright|colour|large & dull|small|no petal|none}
+- J has scent or nectar; K has none {nectar|scent}
+- J has sticky heavy pollen; K has light smooth pollen in large amounts {sticky|heavy|rough|few & light|smooth|many|large}
+- J has a short sticky stigma inside the flower; K has long feathery stigmas {stigma & feathery|long|hairy|silky}
+- J has its anthers inside the petals; those of K hang outside {hang|outside|expose|protrude|dangle}
+- J: insects {insect|bee|butterfly}
+- K: wind {wind}
+- Male part: stamen (androecium) {stamen|androecium|anther}
+- Female part: pistil or carpel (gynoecium) {pistil|carpel|gynoecium}
+- Ovary becomes the fruit {ovary & fruit}
+- Ovule becomes the seed {ovule & seed}
+- Petals wither and fall {petal & fall|wither|dry|drop}
+(c) | 8 | (i) Name the type of fruit L and M are. (ii) State how each is dispersed, with one feature that helps. (iii) Differentiate between a fruit and a seed.
+- L: drupe {drupe}
+- M: capsule {capsule}
+- L: by animals (man) {animal|man|human}
+- because it is juicy, sweet and brightly coloured {juicy|sweet|fleshy|succulent|edible|colour}
+- M: by explosive mechanism (splitting) {explosive|split|splitting|mechanical|dehiscence|dehiscent}
+- because it dries and splits along lines of weakness {dry|dries|line|weakness|suture}
+- A fruit develops from the ovary and has two scars; {fruit & two scar|ovary}
+- a seed develops from the ovule and has one scar (hilum) {seed & one scar|ovule|hilum}

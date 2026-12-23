@@ -1,0 +1,178 @@
+# Geography lessons (WAEC/NECO/JAMB syllabus). Format: see tools/build_lessons.py
+
+@ geo-01 | The Earth in the solar system | The Earth; Solar system; Earth movements | SS1
+= The Earth is one of eight planets moving round the Sun. Its spinning gives us day and night; its journey round the Sun gives us seasons and the year.
+KEY: Rotation: the Earth spins on its axis from west to east once in 24 hours, causing day and night, the apparent movement of the Sun, time differences and deflection of winds and ocean currents (Coriolis force). Revolution: the Earth moves round the Sun in 365¼ days, causing seasons, changes in the length of day and night, and the leap year.
+PIC: The Earth is a spinning top that is also running laps round a lamp. The spin makes day and night; the laps make the year.
+LIST: Planets from the Sun: Mercury ; Venus ; Earth ; Mars ; Jupiter (largest) ; Saturn ; Uranus ; Neptune
+TEXT: Shape of the Earth: an oblate spheroid (slightly flattened at the poles). Evidence: circumnavigation, ship's mast seen first on the horizon, circular shadow on the Moon during a lunar eclipse, satellite photographs, the horizon widens as you go higher.
+TEXT: Equinoxes (21 March and 23 September): the overhead Sun is at the Equator and day equals night everywhere. Solstices: 21 June (Sun overhead at the Tropic of Cancer, 23½°N — longest day in the northern hemisphere) and 22 December (Tropic of Capricorn, 23½°S).
+TIP: "My Very Educated Mother Just Served Us Noodles" — the order of the planets.
+TRAP: Day and night are caused by ROTATION, not revolution. Seasons are caused by revolution together with the tilt of the axis (23½°).
+CHECK: Day and night are caused by the Earth's: || rotation || revolution | tilt alone | orbit round the Moon || Spinning on its axis.
+CHECK: On 21 June, the overhead Sun is at the: || Tropic of Cancer || Equator | Tropic of Capricorn | Arctic Circle || Summer solstice in the north.
+CHECK: The largest planet is: || Jupiter || Saturn | Earth | Neptune || A gas giant.
+
+@ geo-02 | Latitude, longitude and time | Latitude and longitude; Local time | SS1
+= Latitude and longitude are the address lines of the Earth. Longitude also tells the time: every 15° is one hour.
+KEY: Latitude: angular distance north or south of the Equator (0°); lines are parallels. Longitude: angular distance east or west of the Greenwich (Prime) Meridian (0°); lines are meridians that meet at the poles.
+PIC: The globe is a sheet of graph paper wrapped round a ball: latitude is the "how far up" line, longitude the "how far across" line.
+LIST: Important latitudes: Equator 0° ; Tropic of Cancer 23½°N ; Tropic of Capricorn 23½°S ; Arctic Circle 66½°N ; Antarctic Circle 66½°S
+TEXT: The Earth turns 360° in 24 hours, so 15° = 1 hour and 1° = 4 minutes. Places EAST of Greenwich are AHEAD in time (gain); places WEST are BEHIND (lose). The International Date Line follows roughly 180°: a traveller crossing it eastward (Asia to America) repeats a day; crossing westward (America to Asia) skips a day.
+EX: Worked example: finding local time || It is 12 noon at Greenwich (0°). What is the time at a town on 45°E?\nDifference = 45° × 4 min = 180 min = 3 hours.\nEast is ahead: 12 noon + 3 h = 3:00 p.m.
+EX: Worked example: finding longitude || The time at town X is 8:00 a.m. when it is noon at Greenwich. Find the longitude of X.\nX is 4 hours behind → west.\n4 h × 15° = 60°. X is on longitude 60°W.
+TIP: "East — Gain — Add; West — Lose — Subtract" (EGA, WLS).
+TRAP: 1° of longitude = 4 MINUTES of time, not 4 hours. 1 hour = 15°.
+CHECK: When it is 12 noon at Greenwich, the time at 30°W is: || 10:00 a.m. || 2:00 p.m. | 11:30 a.m. | 12:30 p.m. || 30 × 4 = 120 min behind.
+CHECK: The Tropic of Capricorn is on latitude: || 23½°S || 23½°N | 66½°S | 0° || Southern tropic.
+CHECK: One degree of longitude equals how many minutes of time? || 4 minutes || 15 minutes | 1 minute | 60 minutes || 24 × 60 ÷ 360.
+
+@ geo-03 | Map reading: scale, distance and direction | Map reading; Scale; Direction and bearing | SS1
+= A map is a reduced picture of the Earth's surface. Scale tells how much it was reduced; direction and bearing tell which way to go.
+KEY: Scale is the ratio of map distance to ground distance. Three ways to show it: statement (1 cm represents 1 km), representative fraction (1:100,000 or 1/100,000), and linear (line) scale.
+PIC: A map is a photograph of the land taken from a very tall ladder: the taller the ladder, the smaller the scale.
+LIST: Conversions to remember: 1 km = 100,000 cm ; 1:50,000 means 1 cm on the map = 50,000 cm = 0.5 km on the ground ; area on the ground = (scale distance)² ; A large scale (1:10,000) shows a small area in great detail ; a small scale (1:1,000,000) shows a large area with little detail
+TEXT: Direction: the 16 points of the compass (N, NNE, NE, ENE, E …). Bearing: an angle measured clockwise from north, written as three digits (e.g. 045°). The back bearing is the bearing ± 180°.
+EX: Worked example: scale || On a map of scale 1:50,000, a road measures 8 cm. Find the ground distance.\n8 × 50,000 = 400,000 cm = 4 km.
+EX: Worked example: area || A farm measures 2 cm × 3 cm on a 1:50,000 map. Find its area on the ground.\n1 cm = 0.5 km, so 2 cm = 1 km and 3 cm = 1.5 km.\nArea = 1 × 1.5 = 1.5 km².
+TIP: To change a statement scale to RF, convert both sides to centimetres: 1 cm to 2 km → 1:200,000.
+TRAP: Bearing is measured CLOCKWISE from NORTH. The back bearing of 070° is 250°, not 110°.
+CHECK: A scale of 1:100,000 means 1 cm represents: || 1 km || 10 km | 100 m | 100 km || 100,000 cm = 1 km.
+CHECK: The bearing of due east is: || 090° || 180° | 270° | 045° || Clockwise from north.
+CHECK: The back bearing of 060° is: || 240° || 120° | 300° | 160° || Add 180°.
+
+@ geo-04 | Relief on maps: contours and grid references | Contours; Relief features; Grid reference; Cross-sections | SS2
+= Contours are lines joining places of equal height. Their spacing and shape show hills, valleys and slopes on a flat sheet of paper.
+KEY: Close contours = steep slope; widely spaced = gentle slope. A concave slope has close contours at the top; a convex slope has close contours at the bottom. Other methods of showing relief: spot heights, trigonometrical stations, layer tinting, hill shading, hachures, form lines.
+PIC: Slice a hill like a loaf of bread at every 50 m and look down from above: each slice's edge is a contour line.
+LIST: Relief features: conical hill (closed circular contours rising inward) ; ridge (long narrow highland) ; spur (V-shaped contours pointing DOWNHILL) ; valley (V-shaped contours pointing UPHILL) ; col (a saddle between two hills) ; plateau (high flat land with steep edges) ; escarpment (one steep slope and one gentle slope)
+TEXT: Grid reference: read EASTINGS first (along the bottom — "along the corridor"), then NORTHINGS ("up the stairs"). A four-figure reference names a square; a six-figure reference names a point (tenths of the square). Intervisibility: two points are intervisible if no higher ground lies between them, checked with a cross-section.
+EX: Worked example: gradient || Two points are 2 km apart on the ground and differ in height by 200 m. Find the gradient.\nGradient = vertical interval ÷ horizontal equivalent = 200 m ÷ 2,000 m = 1/10 (1 in 10).
+TIP: Rivers flow in valleys, and the V of the contours points UPSTREAM.
+TRAP: Eastings before northings — "along the corridor, then up the stairs".
+CHECK: Closely spaced contours indicate: || a steep slope || a gentle slope | a flat plain | a valley floor only || Height changes quickly.
+CHECK: In a grid reference, which is read first? || eastings || northings | spot height | bearing || Along, then up.
+CHECK: The gradient between two points 1 km apart with a height difference of 100 m is: || 1 in 10 || 1 in 100 | 10 in 1 | 1 in 1,000 || 100 ÷ 1,000.
+
+@ geo-05 | Rocks and the structure of the Earth | Rocks; Structure of the Earth | SS1
+= The Earth is layered like an egg, and its outer shell is made of rocks of three families: igneous, sedimentary and metamorphic.
+KEY: Structure: crust (sial — silica and aluminium; sima — silica and magnesium), mantle, outer core and inner core (nife — nickel and iron). The crust is thinnest under the oceans.
+PIC: The Earth is a boiled egg: the shell is the crust, the white is the mantle, the yolk is the core.
+LIST: Igneous rocks (from cooled magma): granite (intrusive, coarse) ; basalt (extrusive, fine) ; Sedimentary rocks (layers deposited and compressed): sandstone ; limestone ; shale ; coal ; Metamorphic rocks (changed by heat and pressure): marble (from limestone) ; slate (from shale) ; quartzite (from sandstone) ; gneiss (from granite)
+TEXT: Sedimentary rocks contain fossils and are found in layers (strata). They hold coal, petroleum and limestone. Nigeria: Basement Complex rocks (igneous and metamorphic) cover about half the country; younger granites form the Jos Plateau; sedimentary rocks cover the Niger Delta, Sokoto and Chad basins.
+TIP: Metamorphic pairs: "Lime becomes Marble, Shale becomes Slate".
+TRAP: Coal and petroleum are found in SEDIMENTARY rocks, not igneous rocks.
+CHECK: Marble is formed from: || limestone || granite | sandstone | shale || Metamorphism.
+CHECK: A rock that may contain fossils is: || sedimentary rock || igneous rock | metamorphic rock always | magma || Formed in layers.
+CHECK: The innermost layer of the Earth is the: || inner core || mantle | crust | sima || Made of nickel and iron.
+
+@ geo-06 | Earth movements and volcanism | Folding; Faulting; Volcanism; Earthquakes | SS2
+= Forces inside the Earth squeeze, stretch and crack the crust, building mountains, rift valleys and volcanoes.
+KEY: Compressional forces cause folding (anticlines are up-folds, synclines are down-folds) and fold mountains (Alps, Andes, Himalayas, Atlas). Tensional forces cause faulting: rift valleys (East African Rift Valley) and block mountains (horsts, e.g. Ruwenzori, Vosges).
+PIC: Push a rug against a wall and it folds up — that is compression. Pull a cracker apart and it breaks — that is tension.
+LIST: Volcanic features: intrusive — batholith ; dyke (vertical) ; sill (horizontal) ; laccolith ; Extrusive — volcanic cone ; crater ; caldera ; lava plateau ; geyser ; hot spring ; Volcanoes: active (Mt Cameroon) ; dormant (Kilimanjaro) ; extinct
+TEXT: Earthquakes are sudden vibrations of the crust. The point of origin underground is the focus; the point directly above on the surface is the epicentre. They are measured with a seismograph; magnitude on the Richter scale. Plate tectonics explains most earthquakes, volcanoes and fold mountains.
+TIP: Rift valley = land sinks between two faults; horst = land rises between two faults.
+TRAP: The EPICENTRE is on the surface; the FOCUS is underground.
+CHECK: Fold mountains are formed mainly by: || compressional forces || tensional forces | erosion | deposition || Squeezing.
+CHECK: The East African Rift Valley was formed by: || faulting || folding | volcanic eruption only | glaciation || Tension.
+CHECK: An example of an active volcano in West Africa is: || Mount Cameroon || Kilimanjaro | Mount Kenya | Jos Plateau || It erupted in 2000.
+
+@ geo-07 | Weathering, rivers and landforms | Weathering; Rivers; Landforms; Coastal landforms | SS2
+= Weathering breaks rocks in place; rivers, wind, waves and ice carry the pieces away and shape the land.
+KEY: A river has three stages: youthful (upper — steep, V-shaped valley, waterfalls, rapids, interlocking spurs, potholes), mature (middle — meanders, wider valley) and old (lower — floodplain, levees, oxbow lakes, braided channels, delta).
+PIC: A river is a person's life: a fast, noisy youth cutting downward, a busy adult winding sideways, and a slow old age that drops what it carries.
+LIST: River processes: erosion (hydraulic action, abrasion/corrasion, attrition, solution) ; transportation (traction, saltation, suspension, solution) ; deposition (when speed falls)
+TEXT: A delta forms where a river carrying much load enters a calm sea with weak currents, e.g. the Niger Delta (arcuate) and the Nile Delta. Coastal landforms: cliffs, caves, arches, stacks (erosion); beaches, spits, bars, lagoons (deposition — e.g. Lagos Lagoon). Desert landforms (wind): sand dunes (barchans), mushroom rocks, inselbergs, wadis.
+TIP: Oxbow lakes form when a meander neck is cut through during a flood.
+TRAP: Waterfalls are features of the YOUTHFUL stage; oxbow lakes and deltas belong to the OLD stage.
+CHECK: An oxbow lake is formed in the: || old (lower) stage of a river || youthful stage | source of the river | mountain stage || From a cut-off meander.
+CHECK: The wearing down of rocks by load rubbing against the riverbed is: || abrasion (corrasion) || attrition | solution | saltation || Sandpaper effect.
+CHECK: A crescent-shaped sand dune is a: || barchan || seif | wadi | inselberg || Formed by wind.
+
+@ geo-08 | Weather and climate | Weather; Climate; Weather instruments | SS1
+= Weather is the state of the air today; climate is the average weather of a place over about 35 years.
+KEY: Elements of weather and their instruments: temperature (thermometer; Six's maximum-minimum thermometer), rainfall (rain gauge), pressure (barometer), humidity (hygrometer / wet-and-dry bulb), wind direction (wind vane), wind speed (anemometer), sunshine (Campbell–Stokes sunshine recorder).
+PIC: Weather is your mood today; climate is your personality over the years.
+LIST: Factors affecting climate: latitude ; altitude (temperature falls about 6.5 °C per 1,000 m) ; distance from the sea (continentality) ; ocean currents ; prevailing winds ; relief ; cloud cover and vegetation
+TEXT: Types of rainfall: convectional (heated air rises — common in the tropics, afternoon thunderstorms), relief/orographic (moist air forced over mountains; the leeward side is a rain shadow), and frontal/cyclonic (warm air rises over cold air — temperate regions). Lines on maps: isotherms (equal temperature), isobars (pressure), isohyets (rainfall).
+EX: Worked example: temperature range || The hottest month has 32 °C and the coldest 24 °C.\nAnnual range = 32 − 24 = 8 °C.
+TIP: The Stevenson screen is a white, louvred wooden box that holds thermometers in the shade.
+TRAP: Isohyets join places of equal RAINFALL; isobars join equal PRESSURE.
+CHECK: The instrument for measuring relative humidity is the: || hygrometer || anemometer | barometer | rain gauge || Wet and dry bulb.
+CHECK: Rainfall caused by moist air forced over a mountain is: || relief rainfall || convectional rainfall | frontal rainfall | cyclonic rainfall || Orographic.
+CHECK: Lines joining places of equal pressure are: || isobars || isotherms | isohyets | contours || Pressure maps.
+
+@ geo-09 | Climatic regions and vegetation of the world | Climate types; Vegetation; Biomes | SS2
+= Each climate belt grows its own natural vegetation, from dense rainforest at the Equator to tundra near the poles.
+KEY: Equatorial climate (0–5°N/S): hot all year (about 27 °C), heavy rain throughout, small temperature range → tropical rainforest (tall evergreen trees in layers, hardwoods like mahogany, iroko). Tropical continental (savanna): distinct wet and dry seasons → grassland with scattered trees (baobab, acacia).
+PIC: Walking from the Equator to the Sahara is like turning down a tap: rain drops, trees shrink and grass takes over until only scrub and sand remain.
+LIST: Other regions: hot desert — very dry, high daily range (Sahara, Kalahari) ; Mediterranean — hot dry summer, mild wet winter (olives, vines) ; temperate grassland (prairies, pampas, steppes) ; cool temperate — coniferous forest (taiga) ; tundra — mosses and lichens ; monsoon (South Asia)
+TEXT: Desert plants (xerophytes) have long roots, thick waxy leaves or spines, and store water (cactus). Mangrove swamp forest grows in salty coastal swamps (stilt roots), e.g. the Niger Delta.
+TIP: The nearer the Equator, the taller the trees and the smaller the temperature range.
+TRAP: Hot deserts have a LARGE daily (diurnal) range of temperature, because clear skies let heat escape at night.
+CHECK: A vegetation type with tall evergreen trees in layers is the: || tropical rainforest || savanna | steppe | tundra || Equatorial climate.
+CHECK: Hot dry summers and mild wet winters describe the: || Mediterranean climate || equatorial climate | savanna climate | tundra climate || 30°–40° on western coasts.
+CHECK: Plants adapted to very dry conditions are: || xerophytes || hydrophytes | mesophytes | epiphytes || e.g. cactus.
+
+@ geo-10 | Geography of Nigeria: relief, climate and vegetation | Nigeria; Relief of Nigeria; Climate of Nigeria; Vegetation of Nigeria | SS2
+= Nigeria stretches from the mangrove coast to the dry Sahel, with high plateaus in the middle and east, and rivers Niger and Benue forming a Y across it.
+KEY: Location: about latitudes 4°N–14°N and longitudes 3°E–15°E; area about 923,768 km². Neighbours: Benin (west), Niger (north), Chad (north-east), Cameroon (east); the Atlantic (Gulf of Guinea) to the south.
+PIC: The Niger and Benue rivers draw a big "Y" on the map of Nigeria, meeting at Lokoja.
+LIST: Highlands: Jos Plateau ; Mambilla Plateau (Chappal Waddi, highest point) ; Obudu Plateau ; Udi Plateau ; Adamawa Highlands ; Lowlands: Niger Delta ; Sokoto Plains ; Chad Basin ; coastal lowlands
+TEXT: Climate: tropical with wet and dry seasons controlled by two air masses — the moist south-west monsoon (tropical maritime) from the Atlantic and the dry dusty north-east trade wind (harmattan, tropical continental) from the Sahara. Rainfall decreases northward; the wet season is longer in the south.
+TEXT: Vegetation belts from south to north: mangrove swamp, freshwater swamp, tropical rainforest, Guinea savanna, Sudan savanna, Sahel savanna; montane vegetation on Jos, Mambilla and Obudu plateaus.
+TIP: Rain comes from the SOUTH-WEST (sea); dust comes from the NORTH-EAST (desert).
+TRAP: The harmattan is DRY and dusty and blows from the north-east, from December to February.
+CHECK: The Rivers Niger and Benue meet at: || Lokoja || Onitsha | Jebba | Makurdi || Confluence town in Kogi State.
+CHECK: The highest point in Nigeria is on the: || Mambilla Plateau (Chappal Waddi) || Jos Plateau | Obudu Plateau | Udi Plateau || About 2,419 m.
+CHECK: The wind that brings rain to Nigeria is the: || south-west monsoon (tropical maritime) || north-east trade wind | harmattan | sirocco || Moist air from the Atlantic.
+
+@ geo-11 | Population and settlement | Population; Migration; Settlement | SS2
+= Geographers count people, ask where and why they live, and study the villages and cities they build.
+KEY: Population growth = births − deaths ± migration. Birth rate and death rate are per 1,000 people per year. Population density = population ÷ land area.
+PIC: A population pyramid is a photograph of a country's age groups: a wide base means many children (fast growth), a narrow base means few.
+LIST: Factors affecting population distribution: climate ; relief ; soil fertility ; water supply ; minerals ; industry and jobs ; transport ; government policy ; history and security ; Causes of rural–urban migration: jobs ; social amenities ; education ; better income ; escape from conflict
+TEXT: Settlements: rural (villages, hamlets — farming, fishing) and urban (towns and cities — services, industry, trade). Patterns: nucleated (clustered around a water point or road junction), dispersed (scattered), linear (along a road, river or coast). Site factors: water supply, defence, dry ground, route centres, fertile soil.
+EX: Worked example: population density || A state has 4,000,000 people and an area of 20,000 km².\nDensity = 4,000,000 ÷ 20,000 = 200 persons per km².
+TIP: Overpopulation means too many people for the resources available, not simply "many people".
+TRAP: Population density is people per unit AREA, not people per house.
+CHECK: Population density is calculated as: || population ÷ area || area ÷ population | births − deaths | population × area || Persons per km².
+CHECK: A settlement stretched along a road is: || linear || nucleated | dispersed | isolated || Ribbon settlement.
+CHECK: A population pyramid with a broad base shows: || a high birth rate || a high death rate of children only | an ageing population | low fertility || Many young people.
+
+@ geo-12 | Economic geography: resources, industry, transport and trade | Natural resources; Minerals; Industry; Transport; Trade | SS3
+= Economic geography studies how people use land, minerals, rivers and forests to make goods, and how those goods move.
+KEY: Minerals of Nigeria: petroleum and natural gas (Niger Delta), coal (Enugu), tin and columbite (Jos Plateau), limestone (Ewekoro, Nkalagu, Sokoto), iron ore (Itakpe), lead and zinc (Abakaliki), gold (Ilesha, Zamfara), bitumen (Ondo).
+PIC: Industry is a cooking pot: raw materials, power, labour, market, capital and transport are the ingredients; if one is missing, the meal fails.
+LIST: Factors of industrial location: raw materials ; power ; labour ; market ; transport ; capital ; water supply ; government policy ; Modes of transport: road ; rail ; water (inland and ocean) ; air ; pipeline
+TEXT: Hydroelectric power in Nigeria: Kainji, Jebba and Shiroro dams on the Niger and Kaduna rivers. Trade: Nigeria exports mainly crude oil (over 80% of export earnings), cocoa, cashew, sesame; imports machinery, chemicals, refined products and food. ECOWAS promotes trade in West Africa.
+TIP: Heavy, bulky goods over long distances go best by water or rail; perishable valuable goods by air.
+TRAP: Pipelines carry oil and gas cheaply but can carry only liquids and gases, in one direction.
+CHECK: Coal is mined mainly at: || Enugu || Jos | Abakaliki | Itakpe || Coal City.
+CHECK: Tin is mined on the: || Jos Plateau || Mambilla Plateau | Niger Delta | Sokoto Plains || With columbite.
+CHECK: Kainji Dam is on the River: || Niger || Benue | Kaduna | Ogun || Hydroelectric power.
+
+@ geo-13 | Regional geography of Africa | Africa; River basins; ECOWAS | SS3
+= Africa is the second-largest continent. Its rivers, deserts and resources shape where its people live and work.
+KEY: Major rivers: Nile (longest in the world, Aswan High Dam, Lake Nasser), Congo (Zaire; largest volume in Africa, Inga Dam), Niger (Kainji Dam), Volta (Akosombo Dam, Lake Volta — Ghana), Zambezi (Kariba and Cahora Bassa Dams, Victoria Falls), Orange.
+PIC: Africa is a plateau with a raised rim: rivers tumble off its edges in waterfalls and rapids, which helps hydroelectricity but blocks navigation.
+LIST: Major deserts: Sahara (largest hot desert) ; Kalahari ; Namib ; Major lakes: Victoria (largest) ; Tanganyika (deepest) ; Chad ; Malawi ; Highest mountain: Kilimanjaro (Tanzania)
+TEXT: Economic activities: cocoa in Ghana and Côte d'Ivoire, copper in the Zambian Copperbelt and DR Congo, gold and diamonds in South Africa and Botswana, petroleum in Nigeria, Libya, Algeria and Angola, tea and coffee in Kenya. The Gezira irrigation scheme in Sudan grows cotton between the Blue and White Niles.
+TIP: Lake Volta, formed by the Akosombo Dam, is one of the largest man-made lakes in the world.
+TRAP: The Nile is the LONGEST river; the Congo carries the MOST water.
+CHECK: The Akosombo Dam is on the River: || Volta || Niger | Nile | Zambezi || Ghana.
+CHECK: The largest lake in Africa is Lake: || Victoria || Tanganyika | Chad | Malawi || Shared by Uganda, Kenya, Tanzania.
+CHECK: The Gezira scheme in Sudan mainly produces: || cotton || cocoa | rubber | tea || Irrigated between the two Niles.
+
+@ geo-14 | Environment, hazards and GIS | Environmental hazards; Environmental conservation; GIS | SS3
+= People change the environment, and nature sometimes strikes back. Geography also uses computers to map and manage these changes.
+KEY: Environmental problems: soil erosion (gully erosion in Anambra and Imo), desertification (northern Nigeria), deforestation, flooding, oil pollution (Niger Delta), air pollution, drought, overgrazing.
+PIC: The environment is a bank account: cutting trees and polluting rivers are withdrawals; planting trees and conservation are deposits.
+LIST: Conservation measures: afforestation and shelterbelts ; contour ploughing and terracing ; proper waste disposal ; laws and enforcement ; public education ; controlled grazing ; use of alternative energy
+TEXT: GIS (Geographic Information System) is a computer system for capturing, storing, analysing and displaying data linked to locations. Components: hardware, software, data, people and methods. Uses: urban planning, disaster management, mapping disease spread, resource management. Remote sensing collects data with satellites and aerial photographs; GPS gives exact positions.
+TIP: GIS data is either vector (points, lines, polygons) or raster (grid cells like pixels).
+TRAP: Desertification is the spread of desert-like conditions into semi-arid land, mainly through overgrazing, deforestation and drought — not only through lack of rain.
+CHECK: The spread of desert conditions into the Sahel is: || desertification || deforestation | afforestation | erosion only || A hazard in northern Nigeria.
+CHECK: Planting rows of trees to stop desert winds is called: || shelterbelt (afforestation) || terracing | mulching | irrigation || Great Green Wall.
+CHECK: A computer system that stores and analyses location data is: || GIS || GPS only | radar | a barometer || Geographic Information System.

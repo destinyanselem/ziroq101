@@ -1,0 +1,250 @@
+# Civic Education theory questions in the WAEC/NECO Paper 2 style. Format: see chemistry.txt
+
+@ civ-t01 | WAEC/NECO | Values | 2A
+(a) | 2 | What are values?
+- Ideals, beliefs or standards that a society considers worthy/desirable
+- They guide the behaviour/conduct of people
+(b) | 8/2 | Explain four ways in which honesty can promote national development.
+- Reduces corruption, so public funds are used for development
+- Builds trust between government and citizens
+- Attracts investors because business dealings are reliable
+- Improves the country's image abroad
+- Reduces crime and examination malpractice, producing competent workers
+(c) | 4 | Identify four agents through which values are learned.
+- Family
+- School
+- Religious institutions
+- Peer group
+- Mass media
+- Community/traditional institutions
+
+@ civ-t02 | WAEC/NECO | Citizenship | 2A
+(a) | 3 | State three ways of acquiring Nigerian citizenship.
+- By birth
+- By registration
+- By naturalisation
+(b) | 4 | Highlight four duties of a citizen to the state.
+- Obeying the laws of the land
+- Paying taxes
+- Voting during elections
+- Defending the country
+- Respecting national symbols
+- Protecting public property / reporting crimes
+(c) | 3 | State three ways a person can lose Nigerian citizenship.
+- Renunciation (voluntarily giving it up)
+- Deprivation by the President for a citizen by registration/naturalisation (e.g. disloyalty, serious crime within a period)
+- Acquiring another country's citizenship when not a citizen by birth
+
+@ civ-t03 | WAEC/NECO | Human rights | 2A
+(a) | 2 | What are human rights?
+- Basic rights and freedoms to which every human being is entitled
+- by virtue of being human (protected by law)
+(b) | 4 | State four characteristics of human rights.
+- Universal (apply to all people)
+- Inalienable (cannot be taken away arbitrarily)
+- Limited (subject to law and the rights of others)
+- Justiciable/enforceable in court
+- Indivisible and interdependent
+(c) | 4 | Mention four institutions that protect human rights in Nigeria.
+- The courts (judiciary)
+- National Human Rights Commission
+- Legal Aid Council
+- The press/mass media
+- Civil society organisations / NGOs (e.g. Amnesty International)
+- The Nigerian Bar Association
+
+@ civ-t04 | WAEC/NECO | Rule of law | 2C
+(a) | 3 | State the three principles of the rule of law.
+- Supremacy of the law
+- Equality before the law
+- Protection of fundamental rights (impartial justice)
+(b) | 8/2 | Explain four factors that limit the application of the rule of law in Nigeria.
+- Immunity clause for certain office holders
+- Diplomatic immunity
+- State of emergency
+- Delegated legislation
+- Poverty and illiteracy (people cannot seek justice)
+- Corruption / executive lawlessness
+(c) | 3 | State three benefits of the rule of law to a society.
+- Protects citizens' rights and freedoms
+- Prevents arbitrary use of power
+- Promotes peace, order and stability
+- Encourages investment
+
+@ civ-t05 | WAEC/NECO | Drug abuse | 2B
+(a) | 2 | What is drug abuse?
+- The use of drugs without a doctor's prescription / in excess
+- or for non-medical purposes {non medical|not medical|without medical|abuse of purpose|wrong purpose|pleasure|not prescribed|reason other|than medical}
+(b) | 4 | State four causes of drug abuse among youths.
+- Peer pressure
+- Curiosity
+- Frustration/depression
+- Broken homes / poor parental care
+- Easy availability of drugs
+(c) | 8/2 | Explain four effects of drug abuse on the individual and society.
+- Addiction and damage to health (liver, brain, mental illness)
+- Crime and violence
+- School dropout and poor performance
+- Accidents
+- Loss of manpower to the nation
+(d) | 2 | Name two government agencies that control drugs in Nigeria.
+- NDLEA
+- NAFDAC
+
+@ civ-t06 | WAEC/NECO | Popular participation | 2C
+(a) | 2 | What is popular participation?
+- Active involvement of citizens in the political process
+- e.g. voting, contesting, joining parties, debating public issues
+(b) | 4 | Highlight four causes of political apathy in Nigeria.
+- Electoral malpractices/rigging
+- Political violence and insecurity
+- Unfulfilled promises by politicians/bad governance
+- Poverty and illiteracy
+- Lack of trust in INEC/government
+(c) | 4 | Suggest four ways of encouraging citizens to participate in elections.
+- Free and fair elections
+- Voter education/enlightenment
+- Adequate security during elections
+- Good governance by leaders
+- Punishment of electoral offenders
+
+@ civ-t07 | WAEC/NECO | Human trafficking | 2B
+(a) | 2 | Define human trafficking.
+- Recruitment, transport or harbouring of people by force, fraud or deception
+- for the purpose of exploitation (forced labour, prostitution, slavery)
+(b) | 4 | State four causes of human trafficking in Nigeria.
+- Poverty
+- Unemployment
+- Ignorance/illiteracy
+- Greed / desire for quick wealth
+- Large family size / broken homes
+- Weak law enforcement / porous borders
+(c) | 4 | Suggest four ways of preventing human trafficking.
+- Public enlightenment campaigns
+- Job creation / poverty reduction
+- Strict enforcement of anti-trafficking laws (NAPTIP)
+- Border security
+- Parents monitoring their children / avoiding suspicious offers
+
+@ civ-t08 | WAEC/NECO | Cultism | 2B
+(a) | 2 | What is cultism?
+- Membership/activities of a secret society
+- whose aims, membership and activities are hidden, often violent
+(b) | 4 | State four reasons why students join secret cults.
+- Peer pressure
+- Desire for protection
+- Desire for power/recognition
+- Poor parental upbringing
+- Drug abuse
+(c) | 4 | Suggest four ways of curbing cultism in schools.
+- Guidance and counselling
+- Strict sanctions/expulsion and prosecution
+- Parental supervision
+- Encouraging positive clubs and sports
+- Moral and religious education
+
+@ civ-t09 | WAEC/NECO | National symbols and unity | 2A
+(a) | 4 | Mention four national symbols of Nigeria.
+- National flag
+- Coat of arms
+- National anthem
+- National pledge
+- National motto / currency / national flower
+(b) | 3 | State what each of the following represents on the Nigerian coat of arms: (i) the eagle (ii) the two horses (iii) the white "Y".
+- Eagle: strength
+- Horses: dignity
+- White Y: the rivers Niger and Benue
+(c) | 8/2 | Explain four ways in which national unity can be promoted in Nigeria.
+- NYSC scheme
+- Unity schools
+- Federal character principle in appointments
+- Inter-ethnic marriage and sports/festivals
+- Equitable distribution of resources
+- Religious tolerance
+
+@ civ-t10 | WAEC/NECO | Public service | 2C
+(a) | 2 | What is the civil service?
+- The body of permanent officials employed in government ministries and departments
+- who advise government and implement its policies
+(b) | 4 | State four characteristics of the civil service.
+- Permanence
+- Neutrality/political impartiality
+- Anonymity
+- Appointment and promotion on merit
+- Hierarchy
+(c) | 4 | Identify four problems of the public service in Nigeria.
+- Corruption
+- Red tape (bureaucratic delay)
+- Political interference
+- Poor remuneration
+- Nepotism / tribalism in appointments
+
+@ civ-t11 | WAEC/NECO | HIV/AIDS | 2B
+(a) | 2 | State the full meaning of (i) HIV (ii) AIDS.
+- HIV: Human Immunodeficiency Virus {human & virus}
+- AIDS: Acquired Immune Deficiency Syndrome {acquired & syndrome}
+(b) | 5 | State five ways by which HIV can be contracted.
+- Unprotected sex with an infected person {sex|sexual|intercourse}
+- Transfusion of infected blood {transfusion|infected blood|blood}
+- Sharing sharp objects such as needles and razor blades {needle|sharp|razor|blade|syringe|clipper}
+- From an infected mother to her child during pregnancy or birth {mother|pregnancy|birth}
+- Breastfeeding by an infected mother {breast|breastfeeding}
+- Use of unsterilised instruments in hospitals or for tribal marks {unsterilised|instrument|tattoo|tribal mark|circumcision}
+(c) | 4 | Highlight four effects of HIV/AIDS on the individual and the nation.
+- Loss of weight and frequent illness, leading to death {weight|death|illness|ill|sick|die}
+- Stigma and rejection {stigma|reject|rejection|discrimination|isolation|shame}
+- Loss of workers and lower output {worker|workforce|manpower|productivity|output|economy|labour}
+- More orphans {orphan}
+- High spending on treatment {treatment|cost|expenditure|spend|drug|hospital|money}
+- Reduced life expectancy {life expectancy|lifespan|population}
+(d) | 4 | State four ways of preventing the spread of HIV.
+- Abstinence {abstain|abstinence}
+- Faithfulness to one uninfected partner {faithful|faithfulness|one partner|fidelity}
+- Correct use of condoms {condom}
+- Screening blood before transfusion {screen|screened|test|tested & blood}
+- Not sharing sharp objects / sterilising instruments {not share|avoid sharing|sterilise|own|sharp}
+- Public enlightenment / testing before marriage {enlighten|awareness|campaign|education|testing|counselling}
+
+@ civ-t12 | WAEC/NECO | Youth empowerment | 2B
+(a) | 3 | What is youth empowerment?
+- Giving young people skills, education and resources {skill|education|training|resource|knowledge|tool}
+- so that they can support themselves and take decisions {support|self reliant|self employed|independent|decision|livelihood|living}
+- and contribute to the development of society {society|community|nation|develop|contribute}
+(b) | 4 | Mention four skills that empower the youth.
+- Manipulative (vocational) skills: tailoring, carpentry, welding {manipulative|vocational|tailoring|carpentry|sewing|welding|craft|hairdressing}
+- Computer (ICT) skills {computer|ict|digital|programming}
+- Communication skills {communication|speaking}
+- Leadership skills {leadership}
+- Financial and business skills {financial|business|entrepreneur|marketing|management}
+- Life skills: decision making, self-control {life skill|decision|negotiation|assertive|self control|interpersonal}
+- Agricultural skills {farming|agricultural|agriculture|fishery|poultry}
+(c) | 8/2 | Explain four benefits of youth empowerment to Nigeria.
+- It reduces unemployment and poverty {unemployment|poverty|job|employ}
+- It reduces crime, cultism and violence {crime|cultism|violence|restive|restiveness|vice}
+- It raises national output and income {output|economy|economic|income|productivity|gdp}
+- It prepares future leaders {leader|leadership}
+- It slows the drift to towns and abroad {migration|brain drain|drift|urban}
+- It gives young people self-respect {esteem|respect|confidence|dignity}
+
+@ civ-t13 | WAEC/NECO | Democracy and elections | 2C
+(a) | 3 | Define democracy and distinguish between direct and representative democracy.
+- Government of the people, by the people and for the people {people}
+- Direct: all citizens take part in decisions {direct & all|every|assemble|themselves|citizen}
+- Representative: citizens elect people to act for them {elect|elected|choose|chosen|behalf|act for|vote}
+(b) | 4 | State four pillars (features) of democracy.
+- Rule of law {rule of law}
+- Free and fair elections {election}
+- Independent judiciary {judiciary|court}
+- Free press {press|media}
+- Respect for human rights {human right|right}
+- Separation of powers {separation}
+- Majority rule with minority rights {majority|minority}
+- More than one political party {political party|multi party|party|opposition}
+(c) | 8/2 | Explain four ways of ensuring credible elections in Nigeria.
+- An independent electoral body {independent|inec|electoral body|electoral commission|impartial}
+- Voter education against selling votes {educate|education|enlighten|sell}
+- Use of technology for accreditation and sending results {technology|electronic|bvas|card reader|accreditation}
+- Punishment of offenders {punish|punishment|prosecute|jail|law}
+- Enough security that is not partisan {security|police}
+- Open counting at polling units with party agents and observers {count|counting|agent|observer|transparent|open}
+- Quick and fair hearing of petitions {petition|tribunal|court|judiciary}

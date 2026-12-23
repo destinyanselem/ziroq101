@@ -1,0 +1,208 @@
+# Biology lessons (WAEC/NECO/JAMB syllabus). Format: see tools/build_lessons.py
+
+@ bio-01 | Living things and the cell | Living things; Cell biology | SS1
+= All living things share seven life processes, and all of them are built from cells — the smallest unit that can carry out life.
+KEY: Characteristics of life (MRS GREN): Movement, Respiration, Sensitivity (irritability), Growth, Reproduction, Excretion, Nutrition. The cell is the basic unit of structure and function of life.
+PIC: A cell is like a small factory: the nucleus is the manager's office (holds the instructions), mitochondria are the power station, ribosomes are the assembly lines, the cell membrane is the gate with security.
+LIST: Nucleus: controls the cell, holds chromosomes (DNA) ; Cytoplasm: jelly where most reactions happen ; Cell membrane: controls what enters and leaves (selectively permeable) ; Mitochondrion: aerobic respiration, releases energy ; Ribosome: makes proteins ; Chloroplast (plants): photosynthesis ; Cell wall (plants): cellulose, gives shape and support ; Large central vacuole (plants): stores cell sap, keeps the cell firm
+TEXT: Plant cells have a cellulose cell wall, chloroplasts and a large permanent vacuole; animal cells have none of these but have centrioles and store glycogen instead of starch. Prokaryotes (bacteria, blue-green algae) have no true nucleus and no membrane-bound organelles; eukaryotes do.
+TEXT: Levels of organisation: cell → tissue (similar cells doing one job, e.g. xylem, muscle) → organ (e.g. leaf, heart) → system (e.g. digestive system) → organism. Unicellular organisms such as Amoeba, Paramecium and Euglena do everything in one cell.
+EX: Worked example: plant or animal cell? || A cell has a nucleus, mitochondria, a cell wall and chloroplasts.\nCell wall + chloroplasts → it is a plant cell (from a green part such as a leaf).
+TIP: "Plants have 3 extras: Wall, Chloroplast, big Vacuole — W.C.V."
+TRAP: Plant cells DO have a cell membrane — it lies just inside the cell wall. The wall is fully permeable; the membrane is selectively permeable.
+CHECK: The organelle where aerobic respiration takes place is the: || mitochondrion || ribosome | nucleus | Golgi body || Mitochondria release energy from food.
+CHECK: Which structure is found in plant cells but NOT in animal cells? || cell wall || cell membrane | nucleus | mitochondrion || Animal cells have no cellulose wall.
+CHECK: A group of similar cells performing the same function is a(n): || tissue || organ | system | organism || Cell → tissue → organ → system.
+
+@ bio-02 | Diffusion, osmosis and active transport | Cell processes | SS1
+= Substances move in and out of cells three ways: diffusion and osmosis go "downhill" for free; active transport goes "uphill" and costs energy.
+KEY: Diffusion: movement of particles from a region of higher to lower concentration. Osmosis: movement of WATER molecules from a dilute solution (high water potential) to a concentrated one (low water potential) through a selectively permeable membrane. Active transport: movement against a concentration gradient using energy (ATP) from respiration.
+PIC: Diffusion is like perfume spreading through a room. Osmosis is like water "chasing" sugar across a sieve that lets water through but not sugar.
+TEXT: Hypotonic solution: more dilute than the cell — water enters. Animal cells (e.g. red blood cells) burst (haemolysis); plant cells become firm or turgid because the wall stops bursting. Hypertonic solution: more concentrated — water leaves. Red cells shrink (crenation); plant cells become flaccid and the membrane pulls away from the wall (plasmolysis). Isotonic: no net movement.
+LIST: Diffusion examples: O₂ and CO₂ exchange in the alveoli and leaves, absorption of some digested food ; Osmosis examples: water absorption by root hairs, turgor that supports herbaceous plants, opening of stomata ; Active transport examples: mineral salts into root hairs, glucose reabsorption in the kidney, sodium–potassium pump in nerves
+TEXT: Rate of diffusion increases with a steeper concentration gradient, a larger surface area, a thinner membrane and a higher temperature.
+EX: Worked example: potato strips || Potato strips are placed in distilled water and in 20% salt solution for an hour.\nIn water: strips gain mass and become firm (water enters by osmosis).\nIn salt: strips lose mass and become soft (water leaves; cells plasmolyse).
+TIP: "Water goes where the salt (solute) is."
+TRAP: Osmosis is about the movement of WATER, not of the solute. And active transport needs living cells that are respiring.
+CHECK: A red blood cell placed in distilled water will: || swell and burst || shrink | remain unchanged | become plasmolysed || Water enters by osmosis; there is no wall to stop it.
+CHECK: Uptake of mineral salts against a concentration gradient by root hairs is: || active transport || osmosis | diffusion | transpiration || It uses energy.
+CHECK: Plasmolysis occurs when a plant cell is placed in a: || hypertonic solution || hypotonic solution | isotonic solution | distilled water || Water leaves the cell.
+
+@ bio-03 | Classification of living things | Classification | SS1
+= Biologists sort the millions of living things into groups by shared features, and give each one a two-part scientific name.
+KEY: Hierarchy: Kingdom → Phylum (Division in plants) → Class → Order → Family → Genus → Species. Binomial nomenclature (Linnaeus): Genus + species, e.g. Homo sapiens — genus with a capital letter, both words italicised or underlined.
+PIC: Classification is like an address: Country → State → LGA → Town → Street → House → Person.
+TIP: "King Philip Came Over For Good Soup" = Kingdom, Phylum, Class, Order, Family, Genus, Species.
+LIST: Monera (Prokaryotae): bacteria, blue-green algae — no true nucleus ; Protista: Amoeba, Paramecium, Euglena, Plasmodium — single-celled eukaryotes ; Fungi: mushroom, Rhizopus (bread mould), yeast — no chlorophyll, cell wall of chitin, feed saprophytically ; Plantae: algae (Spirogyra), mosses (bryophytes), ferns (pteridophytes), gymnosperms (naked seeds, e.g. pine), angiosperms (flowering plants) ; Animalia: invertebrates and vertebrates
+TEXT: Animals: Coelenterates (Hydra — tentacles, two cell layers); flatworms (tapeworm, liver fluke); roundworms (Ascaris); annelids (earthworm — segmented); arthropods (jointed legs, exoskeleton: insects 6 legs/3 body parts, arachnids 8 legs/2 parts, crustaceans, myriapods); molluscs (snail — soft body, shell). Vertebrates: fish, amphibians, reptiles, birds, mammals.
+TEXT: Angiosperms are monocots (one cotyledon, parallel veins, fibrous roots, flower parts in 3s — maize, grasses, palms) or dicots (two cotyledons, net veins, tap root, parts in 4s or 5s — beans, hibiscus, mango).
+TEXT: Viruses are not placed in any kingdom: they are not cells, they have DNA or RNA in a protein coat, and they reproduce only inside living cells.
+TRAP: The species name is never written alone with a capital letter: Homo sapiens, not Homo Sapiens.
+CHECK: The correct way to write the scientific name of man is: || Homo sapiens || homo sapiens | Homo Sapiens | HOMO SAPIENS || Genus capitalised, species small, both italicised.
+CHECK: An organism with 8 jointed legs and two body parts belongs to the: || Arachnida || Insecta | Crustacea | Myriapoda || Spiders and scorpions are arachnids.
+CHECK: Which organism has parallel leaf veins and fibrous roots? || maize || bean | hibiscus | mango || Monocot features.
+
+@ bio-04 | Photosynthesis and plant nutrition | Photosynthesis; Plant physiology | SS1
+= Green plants make their own food: they use light energy, trapped by chlorophyll, to turn carbon(IV) oxide and water into glucose, giving off oxygen.
+KEY: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ (in light, with chlorophyll). Light stage (in the grana): water is split (photolysis), O₂ is released, ATP and NADPH are made. Dark stage (in the stroma, Calvin cycle): CO₂ is fixed into glucose using that ATP and NADPH.
+PIC: A leaf is a solar-powered kitchen: sunlight is the cooking gas, CO₂ and water are the ingredients, chlorophyll is the cook, glucose is the meal and oxygen is the smoke.
+TEXT: Leaf adaptations: broad, thin lamina (large area, short diffusion path); palisade cells packed with chloroplasts near the upper surface; spongy mesophyll with air spaces; stomata (mostly on the lower surface) for gas exchange; veins (xylem brings water, phloem takes food away).
+LIST: Limiting factors: light intensity, CO₂ concentration, temperature (enzymes) ; Starch test on a leaf: boil in water (kill cells), boil in alcohol (remove chlorophyll), dip in warm water (soften), add iodine — blue-black = starch ; Destarch a plant by keeping it in the dark for 48 hours before an experiment
+TEXT: Mineral nutrition: macronutrients N (proteins, chlorophyll — lack causes yellowing/chlorosis and poor growth), P (ATP, roots — poor root growth), K (enzymes, flowering — leaf margins scorched), Mg (centre of chlorophyll — chlorosis), Ca (cell walls), S. Micronutrients: Fe, Mn, Cu, Zn, B, Mo.
+EX: Worked example: what does this experiment show? || A destarched leaf is partly covered with black paper, left in sunlight, then tested with iodine.\nThe covered part stays brown; the uncovered part turns blue-black. Light is necessary for photosynthesis.
+TIP: Soda lime or KOH absorbs CO₂ — use it to show that CO₂ is needed.
+TRAP: The OXYGEN given off comes from WATER, not from CO₂ (proved with the isotope ¹⁸O).
+CHECK: The gas released during photosynthesis comes from: || water || carbon(IV) oxide | glucose | chlorophyll || Photolysis of water releases O₂.
+CHECK: Before testing a leaf for starch, it is boiled in alcohol to: || remove chlorophyll || kill the cells | soften it | add starch || The leaf becomes pale so the iodine colour can be seen.
+CHECK: Yellowing of leaves (chlorosis) can result from a deficiency of: || magnesium || calcium | phosphorus | boron || Mg is part of the chlorophyll molecule.
+
+@ bio-05 | Food, food tests and digestion | Nutrition; Food tests; Digestion | SS1
+= We eat food for energy, growth and repair. Digestion breaks big insoluble food molecules into small soluble ones that can be absorbed into the blood.
+KEY: Classes of food: carbohydrates (energy), proteins (growth, repair), fats/oils (energy, insulation), vitamins, mineral salts, water and roughage. Digestion is done by enzymes: amylase (starch → maltose), protease such as pepsin and trypsin (protein → peptides → amino acids), lipase (fats → fatty acids + glycerol).
+PIC: Digestion is like cutting a long chain of beads (starch) into single beads (glucose) so they can pass through the holes of a net (the gut wall).
+LIST: Iodine solution: starch → blue-black ; Benedict's or Fehling's solution, heat: reducing sugar → brick-red ; Biuret test (NaOH + CuSO₄): protein → purple/violet ; Sudan III: oil → red layer; or a translucent grease spot on paper ; DCPIP: vitamin C decolourises it
+TEXT: Path of food: mouth (teeth chew; salivary amylase; pH about 7) → oesophagus (peristalsis) → stomach (HCl kills germs and gives pH 2; pepsin digests protein; rennin clots milk) → duodenum (bile from the liver emulsifies fats; pancreatic juice: amylase, trypsin, lipase) → ileum (final digestion and absorption through villi) → colon (water absorbed) → rectum → anus (egestion).
+TEXT: Villi increase the surface area for absorption. Each villus has thin walls, a capillary network that takes glucose and amino acids to the liver through the hepatic portal vein, and a lacteal that absorbs fatty acids and glycerol into the lymph.
+LIST: Deficiency diseases: vitamin A — night blindness ; vitamin B1 — beriberi ; vitamin C — scurvy (bleeding gums) ; vitamin D — rickets ; iron — anaemia ; iodine — goitre ; protein — kwashiorkor
+TIP: Bile has NO enzymes — it emulsifies fats into small droplets (bigger surface area for lipase).
+TRAP: Teeth types: incisors cut, canines tear, premolars and molars grind. Cows and sheep have no upper incisors (a horny dental pad instead) and a gap called the diastema.
+CHECK: The reagent used to test for reducing sugars is: || Benedict's solution || iodine solution | Biuret reagent | Sudan III || A brick-red precipitate forms on heating.
+CHECK: Most digested food is absorbed in the: || ileum || stomach | colon | oesophagus || Villi in the ileum give a large surface area.
+CHECK: Scurvy is caused by lack of vitamin: || C || A | D | B1 || Vitamin C keeps gums and skin healthy.
+
+@ bio-06 | Transport in animals and plants | Circulation; Blood; Blood groups | SS2
+= Big organisms need a delivery service. In mammals the heart pumps blood round two circuits; in plants water travels up in the xylem and food moves in the phloem.
+KEY: Double circulation: pulmonary (heart → lungs → heart) and systemic (heart → body → heart). The right side of the heart pumps deoxygenated blood to the lungs; the left side pumps oxygenated blood to the body, so the left ventricle wall is the thickest.
+PIC: The heart is two pumps side by side: the right pump sends blood on a short trip to the lungs; the left pump sends it on a long trip round the whole body.
+LIST: Arteries: carry blood away from the heart, thick elastic walls, high pressure, no valves (except at the base) ; Veins: carry blood to the heart, thin walls, valves, low pressure ; Capillaries: one cell thick — exchange of materials ; Pulmonary artery carries DEOXYGENATED blood; pulmonary vein carries OXYGENATED blood
+TEXT: Blood: plasma (water carrying food, CO₂, hormones, urea); red cells (haemoglobin carries O₂; no nucleus; biconcave); white cells (phagocytes engulf germs, lymphocytes make antibodies); platelets (clotting: thrombokinase → prothrombin to thrombin → fibrinogen to fibrin).
+TEXT: Blood groups (ABO): A has antigen A and anti-b; B has antigen B and anti-a; AB has both antigens and no antibodies — universal recipient; O has no antigens and both antibodies — universal donor. Rhesus factor: a Rh-negative mother carrying a Rh-positive baby may make antibodies that harm a later Rh-positive baby.
+TEXT: Plants: water enters root hairs by osmosis and moves up the xylem by transpiration pull (cohesion and adhesion) and root pressure. Transpiration is faster in high temperature, low humidity, wind and bright light. The phloem carries sugar and amino acids both up and down (translocation).
+TIP: "Arteries go Away from the heart."
+TRAP: Not all arteries carry oxygenated blood — the pulmonary artery does not.
+CHECK: Which blood vessel carries oxygenated blood to the heart? || pulmonary vein || pulmonary artery | aorta | vena cava || It brings blood from the lungs to the left atrium.
+CHECK: A person of blood group O can donate blood to: || all the ABO groups || group O only | group AB only | groups A and B only || Group O has no A or B antigens.
+CHECK: Water moves up the stem mainly through the: || xylem || phloem | cortex | pith || Xylem vessels carry water and mineral salts.
+
+@ bio-07 | Respiration | Respiration | SS2
+= Respiration is the burning of food inside cells to release energy. It is NOT the same as breathing, which only moves air in and out.
+KEY: Aerobic: C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (38 ATP per glucose; glycolysis in the cytoplasm, Krebs cycle and electron transport in the mitochondria). Anaerobic in muscles: glucose → lactic acid + little energy (2 ATP). Anaerobic in yeast (fermentation): glucose → ethanol + CO₂ + energy.
+PIC: Aerobic respiration is a big gas cooker burning fuel fully; anaerobic is a candle — it burns the fuel only partly, giving little energy and leftover waste.
+TEXT: Respiratory quotient RQ = CO₂ given out ÷ O₂ taken in: carbohydrate 1.0, protein about 0.9, fat about 0.7.
+TEXT: Breathing in man: inspiration — intercostal muscles contract, ribs move up and out, diaphragm contracts and flattens, chest volume increases, pressure falls, air rushes in. Expiration is the reverse. Gas exchange happens in the alveoli, which are thin, moist, many (large surface area) and surrounded by capillaries.
+LIST: Respiratory surfaces: Amoeba — cell membrane ; insects — tracheae and spiracles ; fish — gills ; frog — skin, mouth lining and lungs ; mammals — alveoli of the lungs ; plants — stomata and lenticels
+TEXT: Oxygen debt: after hard exercise you keep panting to supply oxygen that breaks down the lactic acid that built up in the muscles.
+TIP: Lime water turns milky with CO₂ — used to show that germinating seeds or exhaled air give out CO₂.
+TRAP: Plants respire ALL the time, day and night; photosynthesis only happens in light.
+CHECK: The end products of anaerobic respiration in yeast are: || ethanol and carbon(IV) oxide || lactic acid only | water and carbon(IV) oxide | lactic acid and water || This is alcoholic fermentation.
+CHECK: The respiratory quotient of carbohydrate is: || 1.0 || 0.7 | 0.9 | 1.5 || 6CO₂ ÷ 6O₂ = 1.
+CHECK: During inspiration the diaphragm: || contracts and flattens || relaxes and becomes dome-shaped | moves upwards | does not move || This enlarges the chest cavity.
+
+@ bio-08 | Excretion and homeostasis | Excretion | SS2
+= Excretion removes the waste products of metabolism. The kidneys also keep the water and salt level of the blood steady — that is homeostasis.
+KEY: Excretory organs: kidneys (urea, excess water and salts), lungs (CO₂, water vapour), skin (sweat: water, salts, a little urea), liver (bile pigments; it makes urea by deamination of excess amino acids).
+PIC: The kidney is a sieve plus a recycling bin: it filters out almost everything small, then takes back everything useful.
+TEXT: The nephron: (1) ultrafiltration — blood at high pressure in the glomerulus forces water, glucose, salts and urea into Bowman's capsule (blood cells and proteins stay in the blood); (2) selective reabsorption — all the glucose and much of the water and salts are taken back in the proximal tubule; (3) water reabsorption in the loop of Henle and collecting duct is controlled by ADH from the pituitary gland.
+LIST: Excretion in other organisms: Amoeba — contractile vacuole and diffusion ; flatworms — flame cells ; earthworm — nephridia ; insects — Malpighian tubules ; plants — leaves fall, stomata release O₂ and CO₂, waste stored in bark
+TEXT: Homeostasis is keeping the internal environment constant. Body temperature (about 36.9 °C): when hot, we sweat and skin arterioles widen (vasodilation); when cold, we shiver, arterioles narrow (vasoconstriction) and hair stands up. Blood sugar: insulin lowers it (glucose → glycogen in the liver); glucagon raises it.
+TIP: More ADH = less urine (more water is kept).
+TRAP: Egestion of faeces is NOT excretion — faeces are mostly undigested food that never entered the cells.
+CHECK: Urea is formed in the: || liver || kidney | bladder | skin || Deamination of excess amino acids happens in the liver.
+CHECK: Glucose is normally absent from urine because it is: || reabsorbed in the kidney tubules || not filtered at all | used up by the kidney | changed to urea || All the filtered glucose is reabsorbed.
+CHECK: The excretory structure of insects is the: || Malpighian tubule || nephridium | flame cell | contractile vacuole || Malpighian tubules empty into the gut.
+
+@ bio-09 | Support and movement | Skeleton | SS2
+= The skeleton holds the body up, protects soft organs and works with muscles to move us. Muscles can only pull, so they work in pairs.
+KEY: Types of skeleton: hydrostatic (earthworm — fluid under pressure), exoskeleton (arthropods — chitin, must moult), endoskeleton (vertebrates — bone and cartilage). Axial skeleton: skull, vertebral column, ribs, sternum. Appendicular: limbs and girdles.
+PIC: Muscles are like ropes pulling a gate: one rope opens it, another closes it. Biceps pulls the forearm up (flexor); triceps pulls it straight (extensor) — antagonistic muscles.
+LIST: Cervical vertebrae: neck; atlas carries the skull ("yes" nod), axis has the odontoid process ("no" shake) ; Thoracic: long spines, articulate with the ribs ; Lumbar: large, thick centrum, carry body weight ; Sacral: fused to form the sacrum, joined to the pelvic girdle ; Caudal (coccygeal): tail
+TEXT: Joints: immovable (sutures of the skull); slightly movable (between vertebrae); freely movable synovial joints — ball-and-socket (shoulder, hip: movement in all planes), hinge (knee, elbow: one plane), pivot (atlas/axis), gliding (wrist). Ligaments join bone to bone; tendons join muscle to bone. Synovial fluid lubricates, cartilage cushions.
+TEXT: Plants are supported by turgor in parenchyma, collenchyma (thickened corners) and sclerenchyma and xylem (lignin).
+TIP: "Tendon to Tissue (muscle), Ligament Links bones."
+TRAP: When the biceps contracts the triceps RELAXES — both are never contracting at the same time to bend the arm.
+CHECK: The joint at the shoulder is a: || ball-and-socket joint || hinge joint | pivot joint | gliding joint || It allows movement in all directions.
+CHECK: Muscles are attached to bones by: || tendons || ligaments | cartilage | synovial membrane || Tendons are inelastic.
+CHECK: The vertebrae that carry the most body weight are the: || lumbar vertebrae || cervical vertebrae | thoracic vertebrae | caudal vertebrae || They have the largest centra.
+
+@ bio-10 | Coordination: nerves, hormones and senses | Coordination | SS2
+= The body has two messaging systems: nerves (fast electrical messages, like a phone call) and hormones (slow chemical messages in the blood, like a letter).
+KEY: Central nervous system = brain + spinal cord. Neurones: sensory (receptor → CNS), relay/intermediate (in CNS), motor (CNS → effector). Reflex arc: stimulus → receptor → sensory neurone → spinal cord (relay) → motor neurone → effector → response.
+PIC: A reflex is like a security guard who acts first and tells the boss (brain) later — you pull your hand from a hot pot before you feel the pain.
+LIST: Cerebrum: thinking, memory, voluntary actions, senses ; Cerebellum: balance and muscle coordination ; Medulla oblongata: breathing, heartbeat, coughing, sneezing ; Hypothalamus: temperature, thirst, controls the pituitary
+LIST: Pituitary (master gland): growth hormone, ADH, FSH, LH ; Thyroid: thyroxine (metabolism; lack in children — cretinism; iodine lack — goitre) ; Adrenal: adrenaline (fight or flight) ; Pancreas (islets of Langerhans): insulin and glucagon ; Ovary: oestrogen, progesterone ; Testis: testosterone
+TEXT: The eye: cornea and lens focus light on the retina (rods for dim light, cones for colour); iris controls pupil size. Accommodation: for near objects the ciliary muscles contract, suspensory ligaments slacken and the lens becomes fatter. Short sight (myopia) is corrected with a concave lens; long sight (hypermetropia) with a convex lens. The ear: the cochlea detects sound; the semicircular canals detect balance.
+TEXT: Plants respond with hormones (auxins): phototropism (shoot grows towards light — auxin collects on the shaded side and makes those cells grow longer), geotropism (roots grow down), hydrotropism, thigmotropism (tendrils).
+TIP: Shoots are positively phototropic and negatively geotropic; roots are the opposite.
+TRAP: The blind spot has no rods or cones; the fovea (yellow spot) has the most cones and gives the sharpest vision.
+CHECK: The part of the brain that controls balance is the: || cerebellum || cerebrum | medulla oblongata | hypothalamus || It coordinates muscles.
+CHECK: Short-sightedness is corrected with a: || concave (diverging) lens || convex lens | cylindrical lens | plane glass || It spreads rays so they focus further back.
+CHECK: The hormone that lowers blood glucose is: || insulin || glucagon | adrenaline | thyroxine || Insulin makes the liver store glucose as glycogen.
+
+@ bio-11 | Reproduction in plants and humans | Reproduction; Reproduction in plants; Reproduction in humans | SS2
+= Asexual reproduction makes identical copies from one parent; sexual reproduction joins two gametes, so the offspring vary.
+KEY: Flower parts: sepals (calyx — protect the bud), petals (corolla — attract insects), stamens (androecium: anther + filament, make pollen), carpels (gynoecium: stigma, style, ovary with ovules). Pollination = transfer of pollen from anther to stigma; fertilisation = fusion of male and female gametes.
+PIC: Pollination is delivering the letter to the house (stigma); fertilisation is the letter being opened and read inside (ovule).
+LIST: Insect-pollinated flowers: large, bright, scented, nectar, sticky pollen, stigma inside the flower ; Wind-pollinated: small, dull, no scent, light dry pollen in large amounts, feathery stigmas hanging outside (grasses, maize)
+TEXT: After fertilisation the ovule becomes the seed, the ovary becomes the fruit, the ovary wall the pericarp. Dispersal: animals (fleshy or hooked fruits), wind (winged or hairy), water (coconut — fibrous mesocarp), explosive (bean, balsam pods). Germination needs water, oxygen and warmth; epigeal (cotyledons above the ground — bean) or hypogeal (below — maize).
+TEXT: Asexual methods: binary fission (Amoeba), budding (yeast, Hydra), spores (Rhizopus, ferns), vegetative propagation (stem tubers — Irish potato; root tubers — sweet potato; rhizome — ginger; corm — cocoyam; bulb — onion; suckers — banana; stem cuttings — cassava).
+TEXT: Human: the testes make sperm and testosterone; the ovaries release an ovum each month. Menstrual cycle (about 28 days): menstruation days 1–5; FSH makes a follicle grow; oestrogen thickens the uterus lining; LH triggers ovulation about day 14; the corpus luteum makes progesterone to keep the lining. Fertilisation happens in the oviduct (fallopian tube); the zygote implants in the uterus; the placenta exchanges food, O₂ and wastes without mixing the two bloods.
+TIP: "Ovary → Fruit, Ovule → Seed."
+TRAP: Fertilisation in humans happens in the oviduct (fallopian tube), not in the uterus.
+CHECK: After fertilisation, the ovary develops into the: || fruit || seed | pericarp only | endosperm || The ovules become seeds.
+CHECK: Cassava is commonly propagated by: || stem cuttings || seeds | bulbs | rhizomes || A vegetative method.
+CHECK: In humans, fertilisation normally takes place in the: || oviduct || uterus | vagina | ovary || The zygote then moves to the uterus.
+
+@ bio-12 | Genetics and variation | Genetics | SS3
+= Characteristics are passed on by genes on chromosomes. Each parent gives one copy of every gene, so you can predict children's traits with a cross.
+KEY: Gene: a unit of inheritance (a section of DNA). Alleles: different forms of a gene (T and t). Dominant allele shows whenever present; recessive shows only when both copies are recessive. Genotype: the alleles (TT, Tt, tt); phenotype: the appearance (tall, short). Homozygous: TT or tt; heterozygous: Tt.
+PIC: Genes are recipes; alleles are two versions of the same recipe, one from mum and one from dad. If one version is "dominant", that is the dish you taste.
+EX: Worked example: monohybrid cross || Cross Tt × Tt.\nGametes: T, t from each.\nOffspring: TT, Tt, Tt, tt → genotypic ratio 1 : 2 : 1, phenotypic ratio 3 tall : 1 short.
+EX: Worked example: sickle cell || Parents are both carriers, AS × AS.\nChildren: AA, AS, AS, SS → 1 in 4 (25%) chance of SS (sickle cell disease) per child.
+TEXT: Sex determination: females XX, males XY. The father decides the sex of the child, with a 50% chance of each. Sex-linked traits (on the X): haemophilia and colour blindness are commoner in males because they have only one X.
+TEXT: DNA is a double helix with bases A–T and G–C. Variation is continuous (height, weight — a range) or discontinuous (blood group, tongue rolling — clear groups). Causes: crossing over and independent assortment in meiosis, random fertilisation, mutation and the environment. Mendel's first law: segregation; second law: independent assortment.
+TIP: Use a Punnett square for every cross — draw gametes on the top and side, then fill the boxes.
+TRAP: A 1 in 4 chance applies to EACH child separately — it does not mean that one of every four children must be affected.
+CHECK: The genotypic ratio of a cross between two heterozygous tall plants (Tt × Tt) is: || 1 : 2 : 1 || 3 : 1 | 1 : 1 | 9 : 3 : 3 : 1 || TT : Tt : tt.
+CHECK: An example of discontinuous variation is: || blood group || height | weight | skin colour || There are only clear categories.
+CHECK: Two parents with genotype AS have a child. The probability that the child is SS is: || 1/4 || 1/2 | 3/4 | 0 || AA, AS, AS, SS.
+
+@ bio-13 | Evolution and adaptation | Evolution; Adaptation | SS3
+= Living things have changed slowly over millions of years. Those best suited to their surroundings survive and pass on their genes — natural selection.
+KEY: Darwin: organisms produce more young than can survive; there is variation; there is a struggle for existence; the fittest survive (natural selection) and pass on their features. Lamarck: use and disuse, and inheritance of acquired characteristics (now rejected).
+PIC: Natural selection is like a strict school filter: only students with the right "features" pass to the next class, and the next class is full of their traits.
+LIST: Evidence for evolution: fossil records ; comparative anatomy (homologous organs such as the pentadactyl limb) ; comparative embryology ; geographical distribution ; molecular biology (DNA similarities) ; observed change, e.g. the peppered moth and resistance of bacteria to antibiotics
+TEXT: Homologous structures have the same origin but different functions (arm of man, wing of bat, flipper of whale). Analogous structures do the same job but have different origins (wing of an insect and a bird).
+TEXT: Adaptations: desert plants (xerophytes such as cactus) — leaves as spines, thick cuticle, sunken stomata, water-storage tissue. Water plants (hydrophytes) — air spaces for floating, thin or no cuticle. Animals: camouflage, mimicry, countershading; fish streamlined bodies; birds hollow bones.
+TIP: Darwin = Natural selection; Lamarck = Use and disuse (giraffe stretching its neck).
+TRAP: Acquired characteristics (muscles from gym, a scar) are NOT inherited — only genes are.
+CHECK: The theory of use and disuse was proposed by: || Lamarck || Darwin | Mendel | Wallace || Lamarck's ideas are now rejected.
+CHECK: The wing of a bat and the arm of a man are: || homologous structures || analogous structures | vestigial structures | rudimentary organs || Same basic pentadactyl plan.
+CHECK: Sunken stomata are an adaptation of: || xerophytes || hydrophytes | mesophytes | epiphytes || They cut water loss.
+
+@ bio-14 | Ecology: ecosystems and energy flow | Ecology | SS1
+= An ecosystem is the living things in a place plus their surroundings, all working together. Energy flows through it in one direction; nutrients cycle round and round.
+KEY: Food chain: producer → primary consumer (herbivore) → secondary consumer → tertiary consumer, e.g. grass → grasshopper → lizard → hawk. Only about 10% of the energy passes to the next level, so chains are short and pyramids of energy are always upright.
+PIC: Energy in a food chain is like a gossip passed on: at each step most of it is lost (as heat in respiration), and only a little reaches the end.
+LIST: Abiotic factors: temperature, rainfall, light, humidity, wind, pH, soil (edaphic) ; Biotic factors: predators, parasites, competitors, decomposers ; Instruments: rain gauge (rainfall), wind vane (direction), anemometer (wind speed), hygrometer (humidity), Secchi disc (water transparency), pH meter or indicator
+TEXT: Relationships: parasitism (one gains, one is harmed — tapeworm in man, dodder on plants); commensalism (one gains, other unaffected — remora on shark); mutualism/symbiosis (both gain — Rhizobium in legume root nodules, lichen = alga + fungus); predation; competition.
+TEXT: Carbon cycle: CO₂ removed by photosynthesis; returned by respiration, decay and burning. Nitrogen cycle: nitrogen fixation (Rhizobium, Azotobacter, lightning) → ammonium → nitrification (Nitrosomonas makes nitrite; Nitrobacter makes nitrate) → plants absorb nitrates; denitrifying bacteria (Pseudomonas) return N₂ to the air.
+TEXT: Population is studied with a quadrat (plants, slow animals) and capture–recapture (moving animals): N = (first catch × second catch) ÷ number marked in the second catch. Nigerian biomes: tropical rainforest (south), Guinea savanna, Sudan savanna, Sahel savanna (north), mangrove swamp (coast).
+EX: Worked example: capture–recapture || 40 grasshoppers are marked and released. Later 50 are caught; 10 are marked.\nN = 40 × 50 ÷ 10 = 200 grasshoppers.
+TIP: Arrows in a food chain point to the EATER — they show the direction of energy flow.
+TRAP: Nitrifying bacteria (Nitrosomonas, Nitrobacter) are different from nitrogen-fixing ones (Rhizobium).
+CHECK: Bacteria that convert ammonium compounds to nitrites are: || Nitrosomonas || Nitrobacter | Rhizobium | Pseudomonas || Nitrobacter then makes nitrate.
+CHECK: The relationship between Rhizobium and leguminous plants is: || mutualism || parasitism | commensalism | predation || The bacteria get food; the plant gets nitrogen.
+CHECK: The instrument used to measure relative humidity is the: || hygrometer || anemometer | rain gauge | barometer || Also called a wet-and-dry bulb thermometer.
+
+@ bio-15 | Diseases, immunity and public health | Diseases; Immunity | SS2
+= Many diseases are caused by microorganisms carried by vectors, food, water or air. Knowing the cause and the carrier tells you how to prevent it.
+KEY: Malaria: caused by Plasmodium, carried by the female Anopheles mosquito. Prevention: insecticide-treated nets, draining stagnant water, spraying, prophylactic drugs. Immunity: the body makes antibodies against antigens; vaccines train the immune system safely.
+PIC: A vaccine is like showing the police (white cells) a photograph of a criminal before he arrives, so they recognise and catch him fast.
+LIST: Cholera — bacterium Vibrio cholerae, contaminated water and food ; Tuberculosis — bacterium, air droplets ; Typhoid — Salmonella typhi, contaminated food and water ; Measles, polio, HIV/AIDS, COVID-19 — viruses ; Ringworm, athlete's foot — fungi ; Sleeping sickness (trypanosomiasis) — Trypanosoma, tsetse fly ; River blindness (onchocerciasis) — worm, blackfly (Simulium) ; Guinea worm — drinking water with Cyclops ; Bilharzia — Schistosoma, water snails
+TEXT: Types of immunity: natural active (after having the disease), artificial active (vaccination), natural passive (antibodies from mother through the placenta and breast milk), artificial passive (injection of ready-made antibodies or antiserum, e.g. anti-tetanus serum).
+TEXT: Public health: safe water supply (boiling, chlorination, filtration), proper refuse and sewage disposal, food hygiene, immunisation (BCG for TB, OPV for polio), health education.
+TIP: Housefly spreads cholera, typhoid and dysentery mechanically on its legs and mouthparts.
+TRAP: Antibiotics kill bacteria but NOT viruses.
+CHECK: The vector of malaria is the female: || Anopheles mosquito || Culex mosquito | Aedes mosquito | tsetse fly || Plasmodium develops in Anopheles.
+CHECK: Immunity acquired by vaccination is: || artificial active || natural active | natural passive | artificial passive || The body makes its own antibodies.
+CHECK: Tuberculosis is caused by a: || bacterium || virus | fungus | protozoan || Mycobacterium tuberculosis.
