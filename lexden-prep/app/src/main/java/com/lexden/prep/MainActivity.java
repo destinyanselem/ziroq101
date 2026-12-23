@@ -191,6 +191,8 @@ public class MainActivity extends Activity {
 
     private void buildHome(LinearLayout body) {
         body.addView(cbtCard(), ui.full(4));
+        body.addView(featureCard("📝", "WAEC / NECO full exam", "Paper 1 objective, Paper 2 theory with sections, Paper 3 practical. "
+                + "Type your answers and the app marks them", v -> startActivity(new Intent(this, ExamActivity.class))), ui.full(10));
         LinearLayout learnRow = ui.row();
         learnRow.setGravity(android.view.Gravity.TOP);
         learnRow.addView(featureCard("📖", "Study", "Lessons made simple, quick checks and reviews",
@@ -268,10 +270,6 @@ public class MainActivity extends Activity {
         LinearLayout top = ui.row();
         top.addView(ui.bold("CBT Mock", 19, Ui.WHITE),
                 new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
-        TextView tag = ui.bold("NEW", 11, 0xFF14213D);
-        tag.setPadding(ui.dp(8), ui.dp(2), ui.dp(8), ui.dp(2));
-        tag.setBackground(ui.round(Ui.ACCENT, 10));
-        top.addView(tag);
         card.addView(top);
         card.addView(ui.text("Sit a timed computer-based test like the real UTME: Use of English plus three "
                 + "subjects, 180 questions in 2 hours, with subject tabs, a question grid and a calculator. "
@@ -329,11 +327,15 @@ public class MainActivity extends Activity {
     private void chooseMode(final String subjectId, String name) {
         String[] items = {
                 "Practice — timed test (" + store.timerMinutes() + " min, up to " + store.questionCount() + " questions), scored at the end",
-                "Study — untimed, see the answer and explanation after each question"
+                "Study — untimed, see the answer and explanation after each question",
+                "Theory (WAEC/NECO) — type an answer and the app marks it"
         };
         ui.dialog()
                 .setTitle(name + " · " + store.exam() + " · " + Questions.levelName(store.level()))
-                .setItems(items, (d, which) -> startQuiz(subjectId, which == 0 ? "practice" : "study"))
+                .setItems(items, (d, which) -> {
+                    if (which == 2) startActivity(TheoryActivity.intent(this, subjectId));
+                    else startQuiz(subjectId, which == 0 ? "practice" : "study");
+                })
                 .setNegativeButton("Cancel", null)
                 .show();
     }
@@ -722,7 +724,7 @@ public class MainActivity extends Activity {
         body.addView(ui.heading("Average per subject (timed tests)"), ui.full(20));
         LinearLayout avgPanel = ui.panel();
         if (avgs.isEmpty()) {
-            avgPanel.addView(ui.text("Averages come from timed tests: Practice mode and the CBT Mock. Take one to see them.", 14, ui.muted));
+            avgPanel.addView(ui.text("Averages come from timed tests: Practice mode, the CBT Mock and full exams. Take one to see them.", 14, ui.muted));
         }
         List<String> weak = new ArrayList<>();
         boolean first = true;
@@ -799,6 +801,7 @@ public class MainActivity extends Activity {
             case "practice": return "Practice";
             case "cbt": return "CBT";
             case "utme": return "UTME mock";
+            case "exam": return "Full exam";
             default: return "Study";
         }
     }
@@ -1124,6 +1127,10 @@ public class MainActivity extends Activity {
                 + "material written for this app in the style of JAMB, WAEC and NECO questions, based on the Nigerian "
                 + "secondary school syllabus. They are NOT official past questions, and this app is not affiliated "
                 + "with or endorsed by JAMB, WAEC or NECO.", 14, ui.muted), ui.full(6));
+        note.addView(ui.text("Full WAEC/NECO exams follow the papers, sections, times and marks in published copies of the WAEC syllabuses. "
+                + "Typed answers are marked on this phone by rules, against marking schemes written for this app. The result is a guide, "
+                + "not an official mark, and essay marks are estimates.", 14, ui.muted), ui.full(8));
+        note.addView(ui.text("Spelling uses the SCOWL word lists, copyright 2000–2011 Kevin Atkinson.", 13, ui.muted), ui.full(8));
         note.addView(ui.text("The UTME mock follows the usual layout: Use of English (60 questions) and three other "
                 + "subjects (40 each) in 2 hours, each subject scored out of 100. WAEC and NECO objective tests use "
                 + "about 50 questions in an hour; real papers vary by subject. Every question is rated Easy, Medium "

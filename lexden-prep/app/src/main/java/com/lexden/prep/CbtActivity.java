@@ -30,6 +30,8 @@ import java.util.Locale;
 public class CbtActivity extends Activity {
     static final String KIND_UTME = "utme";
     static final String KIND_CBT = "cbt";
+    /** An objective paper inside a full WAEC/NECO exam: the script goes back to ExamActivity. */
+    static final String KIND_PAPER = "paper";
     /** The UTME mock is always a JAMB paper. */
     static final String JAMB = "JAMB";
     private static final String[] LETTERS = {"A", "B", "C", "D"};
@@ -80,6 +82,15 @@ public class CbtActivity extends Activity {
         return i;
     }
 
+    /** An objective paper with chosen questions. With answers given, opens the marked paper for review. */
+    static Intent paper(Activity from, String exam, String title, String subject, String[] ids, int minutes, String[] answers) {
+        Intent i = intent(from, KIND_PAPER, exam, Questions.MIXED, new String[]{subject}, new int[]{ids.length}, minutes);
+        i.putExtra("title", title);
+        i.putExtra("ids", ids);
+        i.putExtra("answers", answers);
+        return i;
+    }
+
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
@@ -104,7 +115,7 @@ public class CbtActivity extends Activity {
                 s.subject = Questions.findSubject(bank, ids[i]);
                 s.id = ids[i];
                 s.name = s.subject.getString("name");
-                String[] savedIds = state == null ? null : state.getStringArray("ids" + i);
+                String[] savedIds = state == null ? in.getStringArrayExtra("ids") : state.getStringArray("ids" + i);
                 s.qs = savedIds != null ? Questions.byIds(s.subject, savedIds)
                         : Questions.pickGrouped(s.subject, exam, counts[i], level);
                 if (s.qs.isEmpty()) {
@@ -112,7 +123,7 @@ public class CbtActivity extends Activity {
                     finish();
                     return;
                 }
-                String[] ans = state == null ? null : state.getStringArray("ans" + i);
+                String[] ans = state == null ? in.getStringArrayExtra("answers") : state.getStringArray("ans" + i);
                 s.ans = ans != null && ans.length == s.qs.size() ? ans : new String[s.qs.size()];
                 sections.add(s);
             }
@@ -139,6 +150,7 @@ public class CbtActivity extends Activity {
             startedAt = SystemClock.elapsedRealtime();
         }
 
+        if (in.getStringArrayExtra("answers") != null) finished = saved = true;
         if (finished) {
             showResult();
             return;
@@ -193,7 +205,8 @@ public class CbtActivity extends Activity {
         }
         ui.dialog()
                 .setTitle("Leave this test?")
-                .setMessage("Your answers will not be saved and the test will end.")
+                .setMessage(paper() ? "Your answers in this paper will not be saved. You can start it again from the exam page."
+                        : "Your answers will not be saved and the test will end.")
                 .setPositiveButton("Leave", (d, w) -> finish())
                 .setNegativeButton("Stay", null)
                 .show();
@@ -218,7 +231,12 @@ public class CbtActivity extends Activity {
     /** "UTME mock", "JAMB CBT", "WAEC objective" or "NECO objective". */
     private String title() {
         if (utme()) return "UTME mock";
+        if (paper()) return getIntent().getStringExtra("title");
         return JAMB.equals(exam) ? "JAMB CBT" : exam + " objective";
+    }
+
+    private boolean paper() {
+        return KIND_PAPER.equals(kind);
     }
 
     private boolean utme() {
@@ -571,6 +589,15 @@ public class CbtActivity extends Activity {
         timeUp = expired;
         if (timer != null) timer.cancel();
         usedMs = expired ? limitMs : Math.min(SystemClock.elapsedRealtime() - startedAt, limitMs);
+        if (paper()) {
+            Intent back = new Intent();
+            back.putExtra("answers", sections.get(0).ans);
+            back.putExtra("score", tally(sections.get(0))[0]);
+            back.putExtra("used", usedMs);
+            setResult(RESULT_OK, back);
+            finish();
+            return;
+        }
         if (!saved) {
             try {
                 JSONObject a = new JSONObject();
@@ -649,7 +676,7 @@ public class CbtActivity extends Activity {
         String used = Ui.clock(usedMs) + " of " + Ui.clock(limitMs) + (timeUp ? " (time ran out)" : "");
         TextView time = ui.text("Time used: " + used, 13, 0xFFC9D6F2);
         time.setGravity(Gravity.CENTER);
-        head.addView(time, ui.wrapCenter(6));
+        if (!paper()) head.addView(time, ui.wrapCenter(6));
         page.addView(head);
 
         LinearLayout body = ui.column();
@@ -676,8 +703,12 @@ public class CbtActivity extends Activity {
         body.addView(scores, ui.full(8));
 
         LinearLayout actions = ui.row();
-        actions.addView(ui.outlineButton("New test", v -> retry()), ui.weight(3));
-        actions.addView(ui.button("Back to home", Ui.BRAND, Ui.WHITE, v -> open("home")), ui.weight(3));
+        if (paper()) {
+            actions.addView(ui.button("Back to my exam result", Ui.BRAND, Ui.WHITE, v -> finish()), ui.weight(3));
+        } else {
+            actions.addView(ui.outlineButton("New test", v -> retry()), ui.weight(3));
+            actions.addView(ui.button("Back to home", Ui.BRAND, Ui.WHITE, v -> open("home")), ui.weight(3));
+        }
         body.addView(actions, ui.full(12));
 
         LinearLayout reviewHead = ui.row();

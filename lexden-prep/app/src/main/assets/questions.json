@@ -7053,6 +7053,526 @@
      "explanation": "As a verb it is reCORD; as a noun it is REcord.",
      "difficulty": "hard",
      "rated": 1
+    },
+    {
+     "id": "eng-348",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: vowels",
+     "q": "Choose the word that has the same vowel sound as the one in 'pool'.",
+     "options": {
+      "A": "blood",
+      "B": "soup",
+      "C": "cook",
+      "D": "foot"
+     },
+     "answer": "B",
+     "explanation": "'Pool' and 'soup' have the long /uː/. 'Foot' and 'cook' have the short /ʊ/; 'blood' has /ʌ/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-349",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: vowels",
+     "q": "Choose the word that has the same vowel sound as the one in 'bit'.",
+     "options": {
+      "A": "machine",
+      "B": "women",
+      "C": "people",
+      "D": "key"
+     },
+     "answer": "B",
+     "explanation": "The first vowel of 'women' is /ɪ/, as in 'bit'. The other three have /iː/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-350",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: vowels",
+     "q": "Choose the word that has the same vowel sound as the one in 'pot'.",
+     "options": {
+      "A": "cough",
+      "B": "post",
+      "C": "come",
+      "D": "bought"
+     },
+     "answer": "A",
+     "explanation": "'Cough' has /ɒ/. 'Post' has /əʊ/, 'bought' /ɔː/ and 'come' /ʌ/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-351",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: vowels",
+     "q": "Choose the word that has the same vowel sound as the one in 'now'.",
+     "options": {
+      "A": "tough",
+      "B": "low",
+      "C": "though",
+      "D": "plough"
+     },
+     "answer": "D",
+     "explanation": "'Plough' has /aʊ/, as in 'now'. 'Though' and 'low' have /əʊ/ and 'tough' has /ʌ/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-352",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: vowels",
+     "q": "Choose the word that has the same vowel sound as the one in 'near'.",
+     "options": {
+      "A": "there",
+      "B": "earn",
+      "C": "fierce",
+      "D": "pear"
+     },
+     "answer": "C",
+     "explanation": "'Near' and 'fierce' have /ɪə/. 'Pear' and 'there' have /eə/ and 'earn' has /ɜː/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-353",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: vowels",
+     "q": "Choose the word that has the same vowel sound as the one in 'pen'.",
+     "options": {
+      "A": "field",
+      "B": "fiend",
+      "C": "friend",
+      "D": "pain"
+     },
+     "answer": "C",
+     "explanation": "'Friend' has /e/. 'Pain' has /eɪ/; 'field' and 'fiend' have /iː/.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "eng-354",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: vowels",
+     "q": "Choose the word that has the same vowel sound as the one in 'bite'.",
+     "options": {
+      "A": "eight",
+      "B": "aisle",
+      "C": "plaid",
+      "D": "bit"
+     },
+     "answer": "B",
+     "explanation": "The 's' in 'aisle' is silent and the word sounds like 'I'll', with /aɪ/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-355",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "Which word contains the sound /f/?",
+     "options": {
+      "A": "dough",
+      "B": "tough",
+      "C": "plough",
+      "D": "though"
+     },
+     "answer": "B",
+     "explanation": "'Gh' is /f/ in 'tough' and silent in the others.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-356",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "Which word contains the sound /z/?",
+     "options": {
+      "A": "basic",
+      "B": "cease",
+      "C": "dessert",
+      "D": "loose"
+     },
+     "answer": "C",
+     "explanation": "'Dessert' has /z/ in the middle. 'Cease' and 'loose' end in /s/, and 'basic' has /s/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-357",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "In which word is the letter 't' silent?",
+     "options": {
+      "A": "plaster",
+      "B": "castle",
+      "C": "canteen",
+      "D": "master"
+     },
+     "answer": "B",
+     "explanation": "We say /ˈkɑːsl/. The 't' is sounded in the others.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-358",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "Which word begins with the sound /j/?",
+     "options": {
+      "A": "umbrella",
+      "B": "uncle",
+      "C": "university",
+      "D": "hour"
+     },
+     "answer": "C",
+     "explanation": "'University' begins with /juː/, which is why we say 'a university'.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-359",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "Which word begins with the sound /w/?",
+     "options": {
+      "A": "whole",
+      "B": "one",
+      "C": "who",
+      "D": "write"
+     },
+     "answer": "B",
+     "explanation": "'One' is /wʌn/. 'Who' and 'whole' begin with /h/, and 'write' with /r/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-360",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "In which word is the final '-ed' pronounced /ɪd/?",
+     "options": {
+      "A": "wanted",
+      "B": "called",
+      "C": "danced",
+      "D": "cooked"
+     },
+     "answer": "A",
+     "explanation": "After /t/ or /d/ the ending is /ɪd/: want-ed.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "eng-361",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "In which word is the final 's' pronounced /z/?",
+     "options": {
+      "A": "cups",
+      "B": "cliffs",
+      "C": "books",
+      "D": "bags"
+     },
+     "answer": "D",
+     "explanation": "After a voiced sound such as /g/ the ending is /z/. After /k/, /p/ and /f/ it is /s/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-362",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "Which word does NOT contain the sound /k/?",
+     "options": {
+      "A": "queue",
+      "B": "quay",
+      "C": "cease",
+      "D": "ache"
+     },
+     "answer": "C",
+     "explanation": "'Cease' is /siːs/. 'Ache' is /eɪk/, 'queue' /kjuː/ and 'quay' /kiː/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-363",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: consonants",
+     "q": "Which word contains the sound /dʒ/?",
+     "options": {
+      "A": "soldier",
+      "B": "target",
+      "C": "gear",
+      "D": "garden"
+     },
+     "answer": "A",
+     "explanation": "'Soldier' is /ˈsəʊldʒə/. The 'g' in the others is /g/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-364",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: rhymes",
+     "q": "Choose the word that rhymes with 'bough'.",
+     "options": {
+      "A": "cow",
+      "B": "dough",
+      "C": "cough",
+      "D": "rough"
+     },
+     "answer": "A",
+     "explanation": "'Bough' is /baʊ/, like 'cow'.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-365",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: rhymes",
+     "q": "Choose the word that rhymes with 'heard'.",
+     "options": {
+      "A": "bird",
+      "B": "hard",
+      "C": "beard",
+      "D": "feared"
+     },
+     "answer": "A",
+     "explanation": "'Heard' is /hɜːd/. 'Beard' and 'feared' have /ɪə/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-366",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: rhymes",
+     "q": "Choose the word that rhymes with 'comb'.",
+     "options": {
+      "A": "bomb",
+      "B": "home",
+      "C": "tomb",
+      "D": "come"
+     },
+     "answer": "B",
+     "explanation": "The 'b' is silent and the vowel is /əʊ/: /kəʊm/.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-367",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: rhymes",
+     "q": "Choose the word that rhymes with 'quay'.",
+     "options": {
+      "A": "way",
+      "B": "day",
+      "C": "tea",
+      "D": "why"
+     },
+     "answer": "C",
+     "explanation": "'Quay' is pronounced like 'key'.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-368",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: stress",
+     "q": "Which word is stressed on the first syllable?",
+     "options": {
+      "A": "determine",
+      "B": "remember",
+      "C": "character",
+      "D": "develop"
+     },
+     "answer": "C",
+     "explanation": "CHA-rac-ter. The others are stressed on the second syllable.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-369",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: stress",
+     "q": "Which word is stressed on the LAST syllable?",
+     "options": {
+      "A": "industry",
+      "B": "volunteer",
+      "C": "favourite",
+      "D": "colony"
+     },
+     "answer": "B",
+     "explanation": "vol-un-TEER. Words ending in -eer carry the stress on that ending.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-370",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: stress",
+     "q": "Which word has a different stress pattern from the others?",
+     "options": {
+      "A": "telephone",
+      "B": "photographer",
+      "C": "photograph",
+      "D": "newspaper"
+     },
+     "answer": "B",
+     "explanation": "pho-TOG-ra-pher is stressed on the second syllable; the others on the first.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-371",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: emphatic stress",
+     "q": "\"Bola gave the book to the TEACHER.\" Which question does this answer?",
+     "options": {
+      "A": "Did Bola give the pen to the teacher?",
+      "B": "Did Bola sell the book to the teacher?",
+      "C": "Did Bola give the book to the principal?",
+      "D": "Did Tola give the book to the teacher?"
+     },
+     "answer": "C",
+     "explanation": "The stress is on 'teacher', so it corrects the person who received the book.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-372",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: emphatic stress",
+     "q": "\"The farmer PLANTED the maize last week.\" Which question does this answer?",
+     "options": {
+      "A": "Did the trader plant the maize last week?",
+      "B": "Did the farmer harvest the maize last week?",
+      "C": "Did the farmer plant the beans last week?",
+      "D": "Did the farmer plant the maize yesterday?"
+     },
+     "answer": "B",
+     "explanation": "The stress is on the action 'planted'.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "eng-373",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Oral English: emphatic stress",
+     "q": "\"Her YOUNGER brother won the race.\" Which question does this answer?",
+     "options": {
+      "A": "Did her younger brother lose the race?",
+      "B": "Did her younger sister win the race?",
+      "C": "Did her elder brother win the race?",
+      "D": "Did his younger brother win the race?"
+     },
+     "answer": "C",
+     "explanation": "The stress is on 'younger', which corrects 'elder'.",
+     "difficulty": "hard",
+     "rated": 1
     }
    ],
    "passages": [
@@ -46213,6 +46733,2086 @@
      },
      "answer": "A",
      "explanation": "Interference offends the principle of sovereign equality of states.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-196",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Influence differs from power because influence",
+     "options": {
+      "A": "can be used only by a president",
+      "B": "is written in the constitution",
+      "C": "works by persuasion and not by force",
+      "D": "is always backed by the police"
+     },
+     "answer": "C",
+     "explanation": "Influence changes behaviour by persuasion, respect or example. Power can compel.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-197",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Which type of authority rests on the personal qualities of a leader?",
+     "options": {
+      "A": "Charismatic",
+      "B": "Legal-rational",
+      "C": "Delegated",
+      "D": "Traditional"
+     },
+     "answer": "A",
+     "explanation": "Max Weber named three types: traditional (custom), legal-rational (rules and office) and charismatic (personal gifts).",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-198",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "A village head obeyed because his family has always ruled, and a permanent secretary obeyed because of the office held, show respectively",
+     "options": {
+      "A": "legal-rational and charismatic authority",
+      "B": "charismatic and traditional authority",
+      "C": "political and economic power",
+      "D": "traditional and legal-rational authority"
+     },
+     "answer": "D",
+     "explanation": "Custom gives traditional authority; rules and office give legal-rational authority.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-199",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Government as an academic subject is the study of",
+     "options": {
+      "A": "how goods are produced and shared",
+      "B": "the growth of population only",
+      "C": "how the state is organised and run",
+      "D": "the origin of languages"
+     },
+     "answer": "C",
+     "explanation": "Government studies political institutions, ideas and processes.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-200",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Basic concepts",
+     "q": "Which statement about a government and a state is correct?",
+     "options": {
+      "A": "A government includes everybody in the state",
+      "B": "A state changes at every election",
+      "C": "A government may change while the state remains",
+      "D": "A government is permanent and a state is temporary"
+     },
+     "answer": "C",
+     "explanation": "The state is permanent. Governments come and go through elections, coups or resignation.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-201",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The state",
+     "q": "A nation differs from a state in that a nation",
+     "options": {
+      "A": "must have fixed boundaries",
+      "B": "is held together by common culture, language or history",
+      "C": "must be a member of the United Nations",
+      "D": "must have an army"
+     },
+     "answer": "B",
+     "explanation": "A nation is a cultural and historical community. A state is a political unit with sovereignty.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-202",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "The state",
+     "q": "Which theory holds that the state began when the strong conquered the weak?",
+     "options": {
+      "A": "Social contract theory",
+      "B": "Divine right theory",
+      "C": "Patriarchal theory",
+      "D": "Force theory"
+     },
+     "answer": "D",
+     "explanation": "Force theory traces the state to conquest; the divine right theory to God; the social contract to an agreement.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-203",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political culture",
+     "q": "Political culture refers to the",
+     "options": {
+      "A": "festivals organised by the government",
+      "B": "attitudes, beliefs and values of a people about politics",
+      "C": "laws made by parliament",
+      "D": "dress worn by politicians"
+     },
+     "answer": "B",
+     "explanation": "Political culture is the pattern of beliefs and attitudes that a people have towards their political system.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-204",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political culture",
+     "q": "In a community where people obey government but do not try to influence it, the political culture is",
+     "options": {
+      "A": "parochial",
+      "B": "revolutionary",
+      "C": "subject",
+      "D": "participant"
+     },
+     "answer": "C",
+     "explanation": "Almond and Verba: parochial (little awareness), subject (aware and obedient), participant (aware and active).",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-205",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political socialisation",
+     "q": "The first agent of political socialisation for most people is the",
+     "options": {
+      "A": "political party",
+      "B": "family",
+      "C": "trade union",
+      "D": "mass media"
+     },
+     "answer": "B",
+     "explanation": "A child first learns about authority and obedience at home.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-206",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political socialisation",
+     "q": "A student learns about elections by voting for the class captain, supervised by the teacher. The agent of political socialisation at work is the",
+     "options": {
+      "A": "school",
+      "B": "peer group",
+      "C": "mass media",
+      "D": "political party"
+     },
+     "answer": "A",
+     "explanation": "The school organises the activity, so it is the agent.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-207",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Direct democracy was first practised in",
+     "options": {
+      "A": "revolutionary France",
+      "B": "colonial America",
+      "C": "medieval England",
+      "D": "ancient Athens"
+     },
+     "answer": "D",
+     "explanation": "Citizens of the Greek city-state of Athens met to take decisions themselves.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-208",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Why is direct democracy hard to practise in Nigeria?",
+     "options": {
+      "A": "The population is too large to meet and decide together",
+      "B": "The constitution forbids voting",
+      "C": "There are no educated citizens",
+      "D": "The states are independent countries"
+     },
+     "answer": "A",
+     "explanation": "Direct democracy suits small communities. Large states elect representatives.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-209",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Democracy",
+     "q": "Which of these is a condition for the success of democracy?",
+     "options": {
+      "A": "A strong secret police",
+      "B": "A single ruling party",
+      "C": "A free press and an enlightened electorate",
+      "D": "Censorship of opposing views"
+     },
+     "answer": "C",
+     "explanation": "Citizens need information and freedom to choose their leaders well.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-210",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forms of government",
+     "q": "Rule by a small group chosen because of birth, education or wealth and thought to be the best is",
+     "options": {
+      "A": "monarchy",
+      "B": "aristocracy",
+      "C": "anarchy",
+      "D": "democracy"
+     },
+     "answer": "B",
+     "explanation": "Aristocracy means rule by the best, in practice the nobility.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-211",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forms of government",
+     "q": "A government in which wealth decides who rules is called",
+     "options": {
+      "A": "gerontocracy",
+      "B": "plutocracy",
+      "C": "autocracy",
+      "D": "theocracy"
+     },
+     "answer": "B",
+     "explanation": "Plutocracy is rule by the rich; gerontocracy is rule by the old.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-212",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forms of government",
+     "q": "A state in which there is no government and no law is in a condition of",
+     "options": {
+      "A": "anarchy",
+      "B": "diarchy",
+      "C": "autocracy",
+      "D": "oligarchy"
+     },
+     "answer": "A",
+     "explanation": "Anarchy means absence of rule. A diarchy is rule by two authorities.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-213",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Forms of government",
+     "q": "A government in which soldiers and elected civilians share power is an example of",
+     "options": {
+      "A": "feudalism",
+      "B": "diarchy",
+      "C": "monarchy",
+      "D": "theocracy"
+     },
+     "answer": "B",
+     "explanation": "Diarchy is rule by two groups together. In Nigeria, Nnamdi Azikiwe proposed it in 1972.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-214",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political ideologies",
+     "q": "Under capitalism the means of production are owned mainly by",
+     "options": {
+      "A": "the state",
+      "B": "private individuals",
+      "C": "village communities",
+      "D": "trade unions"
+     },
+     "answer": "B",
+     "explanation": "Capitalism rests on private ownership, profit and competition.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-215",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political ideologies",
+     "q": "The Communist Manifesto of 1848 was written by",
+     "options": {
+      "A": "Karl Marx and Friedrich Engels",
+      "B": "Lenin and Stalin",
+      "C": "Hitler and Mussolini",
+      "D": "Locke and Rousseau"
+     },
+     "answer": "A",
+     "explanation": "Marx and Engels wrote it on behalf of the Communist League.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-216",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political ideologies",
+     "q": "In Marxist thought, history is mainly the story of",
+     "options": {
+      "A": "the acts of great kings",
+      "B": "the spread of religion",
+      "C": "peaceful trade",
+      "D": "struggle between classes"
+     },
+     "answer": "D",
+     "explanation": "Marx saw conflict between owners and workers as the force that changes society.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-217",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political ideologies",
+     "q": "Which belief separates Nazism from Italian fascism as first practised?",
+     "options": {
+      "A": "One-party rule",
+      "B": "The superiority of the Aryan race",
+      "C": "Dislike of parliamentary democracy",
+      "D": "A powerful leader"
+     },
+     "answer": "B",
+     "explanation": "Both had one party and one leader; racial doctrine was central to Nazism from the start.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-218",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political ideologies",
+     "q": "Under feudalism, a vassal owed his lord",
+     "options": {
+      "A": "nothing after ten years",
+      "B": "votes in parliament",
+      "C": "loyalty and service in return for land",
+      "D": "a yearly salary"
+     },
+     "answer": "C",
+     "explanation": "Land (the fief) was held in return for military service and loyalty.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-219",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "Which of these is a function of a constitution?",
+     "options": {
+      "A": "Choosing candidates for parties",
+      "B": "Fixing the prices of goods",
+      "C": "Training the police",
+      "D": "Limiting the powers of those who govern"
+     },
+     "answer": "D",
+     "explanation": "A constitution shares out and limits power, and protects rights.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-220",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "The preamble to a constitution mainly states",
+     "options": {
+      "A": "the names of political parties",
+      "B": "the aims and guiding ideals of the state",
+      "C": "the rules of parliament's debates",
+      "D": "the salaries of ministers"
+     },
+     "answer": "B",
+     "explanation": "The preamble introduces the constitution with its source and objectives.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-221",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitution",
+     "q": "A constitution that gives nearly all powers to a central government, which may create or abolish local units, is",
+     "options": {
+      "A": "confederal",
+      "B": "federal",
+      "C": "unitary",
+      "D": "rigid"
+     },
+     "answer": "C",
+     "explanation": "In a unitary state the units exist and act by the will of the centre.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-222",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutionalism",
+     "q": "A country has a fine written constitution which its ruler ignores. The country lacks",
+     "options": {
+      "A": "a constitution",
+      "B": "sovereignty",
+      "C": "constitutionalism",
+      "D": "a legislature"
+     },
+     "answer": "C",
+     "explanation": "Constitutionalism means that government is in fact limited by the constitution.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-223",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "Residual powers in Nigeria belong to the",
+     "options": {
+      "A": "local governments",
+      "B": "states",
+      "C": "federal government",
+      "D": "judiciary"
+     },
+     "answer": "B",
+     "explanation": "Matters on neither the exclusive nor the concurrent list are left to the states.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-224",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "Matters on which both the federal and state governments may make laws are on the",
+     "options": {
+      "A": "reserved list",
+      "B": "residual list",
+      "C": "exclusive list",
+      "D": "concurrent list"
+     },
+     "answer": "D",
+     "explanation": "Education and health are examples of concurrent matters.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-225",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "The principle meant to spread federal appointments fairly among the states of Nigeria is called",
+     "options": {
+      "A": "zoning of ministries",
+      "B": "derivation",
+      "C": "federal character",
+      "D": "separation of powers"
+     },
+     "answer": "C",
+     "explanation": "The Federal Character Commission watches over its application.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-226",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Federalism",
+     "q": "In revenue allocation, the principle of derivation means that",
+     "options": {
+      "A": "the federal government keeps everything",
+      "B": "every state gets the same amount",
+      "C": "a larger share goes to the area that produces the revenue",
+      "D": "the most populous state gets all"
+     },
+     "answer": "C",
+     "explanation": "The 1999 Constitution gives at least 13% of revenue from natural resources to producing states.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-227",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Separation of powers",
+     "q": "Separation of powers is chiefly meant to",
+     "options": {
+      "A": "reduce the number of ministries",
+      "B": "speed up elections",
+      "C": "increase taxes",
+      "D": "prevent tyranny"
+     },
+     "answer": "D",
+     "explanation": "Power divided among three organs is harder to abuse.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-228",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Checks and balances",
+     "q": "The Senate refuses to confirm a person whom the President has named as minister. This is an example of",
+     "options": {
+      "A": "collective responsibility",
+      "B": "judicial review",
+      "C": "checks and balances",
+      "D": "delegated legislation"
+     },
+     "answer": "C",
+     "explanation": "One organ limits the action of another.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-229",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "A minister and a driver commit the same offence and are tried in the same court under the same law. Which of Dicey's principles is shown?",
+     "options": {
+      "A": "Immunity from trial",
+      "B": "Equality before the law",
+      "C": "Supremacy of parliament",
+      "D": "Delegated legislation"
+     },
+     "answer": "B",
+     "explanation": "Everyone is subject to the ordinary law and the ordinary courts.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-230",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rule of law",
+     "q": "Diplomatic immunity limits the rule of law because diplomats",
+     "options": {
+      "A": "choose the judges",
+      "B": "make the laws of the host country",
+      "C": "do not pay for their travel",
+      "D": "cannot be tried in the courts of the host country"
+     },
+     "answer": "D",
+     "explanation": "Immunity puts them outside the ordinary courts of the host state. The state may ask them to leave.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-231",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "Which writ protects a person from unlawful detention?",
+     "options": {
+      "A": "Prohibition",
+      "B": "Mandamus",
+      "C": "Habeas corpus",
+      "D": "Certiorari"
+     },
+     "answer": "C",
+     "explanation": "Habeas corpus orders that the detained person be brought before the court.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-232",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Rights",
+     "q": "A court orders a lower tribunal to stop hearing a case that is beyond its powers. The order is a writ of",
+     "options": {
+      "A": "prohibition",
+      "B": "subpoena",
+      "C": "habeas corpus",
+      "D": "mandamus"
+     },
+     "answer": "A",
+     "explanation": "Prohibition stops a lower court or tribunal; certiorari quashes a decision already made.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-233",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "The sharing of a law-making body into two houses is called",
+     "options": {
+      "A": "bicameralism",
+      "B": "federalism",
+      "C": "bipartisanship",
+      "D": "dualism"
+     },
+     "answer": "A",
+     "explanation": "A unicameral legislature has one house.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-234",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "The formal ending of the life of a parliament before an election is its",
+     "options": {
+      "A": "dissolution",
+      "B": "prorogation",
+      "C": "adjournment",
+      "D": "recess"
+     },
+     "answer": "A",
+     "explanation": "Prorogation ends a session; adjournment ends a sitting; dissolution ends the parliament.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-235",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "A member crosses from the opposition benches to join the government party. The member has",
+     "options": {
+      "A": "gerrymandered",
+      "B": "crossed the carpet",
+      "C": "filibustered",
+      "D": "been impeached"
+     },
+     "answer": "B",
+     "explanation": "Carpet-crossing is changing party while in the legislature.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-236",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "Members speak for hours only to delay a vote on a bill. This is",
+     "options": {
+      "A": "guillotine",
+      "B": "lobbying",
+      "C": "closure",
+      "D": "filibustering"
+     },
+     "answer": "D",
+     "explanation": "A filibuster uses long speeches to delay. The guillotine and closure are ways to end debate.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-237",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "A bill sponsored by a member who is not acting for the government is a",
+     "options": {
+      "A": "white paper",
+      "B": "money bill",
+      "C": "decree",
+      "D": "private member's bill"
+     },
+     "answer": "D",
+     "explanation": "It is introduced by an individual member of the legislature.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-238",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "Which is a disadvantage of delegated legislation?",
+     "options": {
+      "A": "Laws may be made without full debate by elected members",
+      "B": "It saves the time of parliament",
+      "C": "It allows quick action in an emergency",
+      "D": "Experts can deal with technical details"
+     },
+     "answer": "A",
+     "explanation": "The other three are its advantages.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-239",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Legislature",
+     "q": "The officer who presides over Nigeria's House of Representatives is the",
+     "options": {
+      "A": "Speaker",
+      "B": "Senate President",
+      "C": "Chief Whip",
+      "D": "Clerk"
+     },
+     "answer": "A",
+     "explanation": "The Senate President presides over the Senate.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-240",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Executive",
+     "q": "In a parliamentary system the ceremonial head of state",
+     "options": {
+      "A": "makes all the laws",
+      "B": "performs formal duties but does not run the government",
+      "C": "is chosen by the army",
+      "D": "is the leader of the opposition"
+     },
+     "answer": "B",
+     "explanation": "The prime minister leads the government.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-241",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Executive",
+     "q": "\"First among equals\" describes the position of a",
+     "options": {
+      "A": "president over ministers",
+      "B": "judge over lawyers",
+      "C": "governor over commissioners",
+      "D": "prime minister in the cabinet"
+     },
+     "answer": "D",
+     "explanation": "A prime minister's colleagues are also elected members and share responsibility. A president's ministers are assistants.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-242",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Executive",
+     "q": "Removing a president through charges brought by the legislature is known as",
+     "options": {
+      "A": "impeachment",
+      "B": "a vote of no confidence",
+      "C": "proscription",
+      "D": "a referendum"
+     },
+     "answer": "A",
+     "explanation": "Impeachment belongs to the presidential system; the vote of no confidence to the parliamentary system.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-243",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Judiciary",
+     "q": "Security of tenure for judges means that they",
+     "options": {
+      "A": "may join political parties",
+      "B": "cannot be removed at the wish of the executive",
+      "C": "are elected by voters",
+      "D": "hold office for one year"
+     },
+     "answer": "B",
+     "explanation": "They stay until retirement age unless removed for proven misconduct or ill health.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-244",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Judiciary",
+     "q": "Which court hears petitions about the election of the President of Nigeria first?",
+     "options": {
+      "A": "National Industrial Court",
+      "B": "Federal High Court",
+      "C": "Magistrate court",
+      "D": "Court of Appeal"
+     },
+     "answer": "D",
+     "explanation": "The Court of Appeal sits as the Presidential Election Petition Court. Appeals go to the Supreme Court.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-245",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Judiciary",
+     "q": "Judges are usually paid from the Consolidated Revenue Fund so that",
+     "options": {
+      "A": "the executive cannot use their pay to control them",
+      "B": "they earn more than ministers",
+      "C": "they do not pay tax",
+      "D": "parliament can debate their judgments"
+     },
+     "answer": "A",
+     "explanation": "A protected salary supports the independence of the judiciary.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-246",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A person born in Nigeria before independence to parents of a community indigenous to Nigeria is a citizen by",
+     "options": {
+      "A": "registration",
+      "B": "birth",
+      "C": "naturalisation",
+      "D": "honour"
+     },
+     "answer": "B",
+     "explanation": "The 1999 Constitution treats such persons as citizens by birth.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-247",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "A foreign woman who marries a Nigerian may become a citizen of Nigeria by",
+     "options": {
+      "A": "descent",
+      "B": "conquest",
+      "C": "registration",
+      "D": "birth"
+     },
+     "answer": "C",
+     "explanation": "Section 26 of the 1999 Constitution provides for registration.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-248",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Citizenship",
+     "q": "For how many years must a foreigner normally have lived in Nigeria before applying for naturalisation?",
+     "options": {
+      "A": "15",
+      "B": "25",
+      "C": "10",
+      "D": "5"
+     },
+     "answer": "A",
+     "explanation": "The 1999 Constitution requires fifteen years' continuous residence, or twelve months after a total of fifteen years within twenty.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-249",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "An election held to choose a party's candidate is a",
+     "options": {
+      "A": "by-election",
+      "B": "general election",
+      "C": "primary election",
+      "D": "run-off"
+     },
+     "answer": "C",
+     "explanation": "Party members or delegates choose the candidate at a primary.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-250",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "In a first-past-the-post election, A has 4 200 votes, B 3 900 and C 3 700. The winner is",
+     "options": {
+      "A": "A, with an absolute majority",
+      "B": "B, after a second ballot",
+      "C": "A, although most voters chose others",
+      "D": "nobody, because no one has half of the votes"
+     },
+     "answer": "C",
+     "explanation": "A has the most votes (a simple majority) but only 4 200 of 11 800, which is less than half.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-251",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Voting restricted to people with property or education is",
+     "options": {
+      "A": "limited franchise",
+      "B": "universal suffrage",
+      "C": "plural voting",
+      "D": "proportional representation"
+     },
+     "answer": "A",
+     "explanation": "Universal adult suffrage gives the vote to all adults.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-252",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Which electoral commission conducted the elections of 1979 in Nigeria?",
+     "options": {
+      "A": "INEC",
+      "B": "NEC",
+      "C": "FEDECO",
+      "D": "NECON"
+     },
+     "answer": "C",
+     "explanation": "The Federal Electoral Commission (FEDECO) worked under Michael Ani.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-253",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Elections",
+     "q": "Which is a merit of proportional representation?",
+     "options": {
+      "A": "Small parties win seats according to their votes",
+      "B": "It is the simplest system to understand",
+      "C": "It ties each member to one small area",
+      "D": "It always gives a strong one-party government"
+     },
+     "answer": "A",
+     "explanation": "Seats match votes. Its weakness is that it often leads to coalition governments.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-254",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "Two or more parties that join to form a government have formed a",
+     "options": {
+      "A": "pressure group",
+      "B": "coalition",
+      "C": "faction",
+      "D": "caucus"
+     },
+     "answer": "B",
+     "explanation": "Coalitions are common when no party wins a majority.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-255",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "Which party was in opposition at the federal level in Nigeria's First Republic?",
+     "options": {
+      "A": "Action Group",
+      "B": "Northern People's Congress",
+      "C": "National Party of Nigeria",
+      "D": "Unity Party of Nigeria"
+     },
+     "answer": "A",
+     "explanation": "The NPC formed the government with the NCNC. Awolowo's Action Group led the opposition. UPN and NPN belong to the Second Republic.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-256",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Political parties",
+     "q": "Which set of parties contested the 1979 elections in Nigeria?",
+     "options": {
+      "A": "SDP and NRC",
+      "B": "NPN, UPN, NPP, GNPP and PRP",
+      "C": "NPC, NCNC and AG",
+      "D": "PDP, APP and AD"
+     },
+     "answer": "B",
+     "explanation": "SDP and NRC were the parties of the Third Republic; PDP, APP and AD came in 1998.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-257",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure groups",
+     "q": "The Academic Staff Union of Universities is an example of",
+     "options": {
+      "A": "an arm of government",
+      "B": "a political party",
+      "C": "an occupational pressure group",
+      "D": "a promotional group"
+     },
+     "answer": "C",
+     "explanation": "It protects the interests of people in one occupation.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-258",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pressure groups",
+     "q": "Which tactic is a pressure group least likely to use?",
+     "options": {
+      "A": "Strikes",
+      "B": "Presenting candidates for election",
+      "C": "Petitions",
+      "D": "Press campaigns"
+     },
+     "answer": "B",
+     "explanation": "Seeking office is the work of political parties.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-259",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public opinion",
+     "q": "Public opinion is best described as the",
+     "options": {
+      "A": "facts proved by science",
+      "B": "decision of the Supreme Court",
+      "C": "views held by a good number of people on a public issue",
+      "D": "view of the head of state"
+     },
+     "answer": "C",
+     "explanation": "It is what many people think about a matter of public interest at a given time.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-260",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public opinion",
+     "q": "Government ends a new levy after protests, phone-in programmes and newspaper articles. This shows that public opinion",
+     "options": {
+      "A": "has the force of law",
+      "B": "is always correct",
+      "C": "can change government policy",
+      "D": "matters only at elections"
+     },
+     "answer": "C",
+     "explanation": "Public opinion guides government but does not bind it by law.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-261",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil service",
+     "q": "Civil servants keep their posts when governments change. This feature is called",
+     "options": {
+      "A": "impartiality",
+      "B": "permanence",
+      "C": "anonymity",
+      "D": "neutrality"
+     },
+     "answer": "B",
+     "explanation": "Permanence gives continuity to government.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-262",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil service",
+     "q": "A minister, and not the officers in the ministry, answers in public for a failed programme. This shows the civil service principle of",
+     "options": {
+      "A": "red-tapism",
+      "B": "promotion by merit",
+      "C": "anonymity",
+      "D": "permanence"
+     },
+     "answer": "C",
+     "explanation": "Civil servants are not named or blamed in public; the minister takes responsibility.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-263",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Civil service",
+     "q": "Too much attention to rules and paperwork, which slows down work in offices, is known as",
+     "options": {
+      "A": "commercialisation",
+      "B": "red-tapism",
+      "C": "federalism",
+      "D": "decentralisation"
+     },
+     "answer": "B",
+     "explanation": "Red tape is a common criticism of bureaucracy.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-264",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public administration",
+     "q": "A public corporation is usually managed by a",
+     "options": {
+      "A": "village council",
+      "B": "board of directors appointed by the government",
+      "C": "group of shareholders alone",
+      "D": "committee of the legislature"
+     },
+     "answer": "B",
+     "explanation": "The board runs it under a minister's general supervision.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-265",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Public administration",
+     "q": "Commercialisation of a public enterprise means that",
+     "options": {
+      "A": "it is sold to private owners",
+      "B": "it is closed down",
+      "C": "it is given to the workers",
+      "D": "it stays in government hands but must run at a profit"
+     },
+     "answer": "D",
+     "explanation": "Privatisation transfers ownership; commercialisation changes how it is run.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-266",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Local government",
+     "q": "Local governments are set up mainly to",
+     "options": {
+      "A": "bring government closer to the people",
+      "B": "command the army",
+      "C": "make foreign policy",
+      "D": "print money"
+     },
+     "answer": "A",
+     "explanation": "They provide local services and allow participation at the grassroots.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-267",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Local government",
+     "q": "Which of these is NOT a function of a Nigerian local government?",
+     "options": {
+      "A": "Maintaining markets and motor parks",
+      "B": "Issuing passports",
+      "C": "Naming streets",
+      "D": "Registering births and deaths"
+     },
+     "answer": "B",
+     "explanation": "Passports are a federal matter, issued by the Nigeria Immigration Service.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-268",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Local government",
+     "q": "The largest source of money for most Nigerian local governments is",
+     "options": {
+      "A": "allocation from the Federation Account",
+      "B": "gifts from citizens",
+      "C": "bicycle licences",
+      "D": "market tolls"
+     },
+     "answer": "A",
+     "explanation": "Most of them depend heavily on the statutory allocation.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-269",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pre-colonial systems",
+     "q": "In the Hausa–Fulani system, the official in charge of the treasury was the",
+     "options": {
+      "A": "Madawaki",
+      "B": "Maaji",
+      "C": "Galadima",
+      "D": "Sarkin Dogari"
+     },
+     "answer": "B",
+     "explanation": "The Madawaki commanded the army and the Galadima cared for the capital.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-270",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pre-colonial systems",
+     "q": "The head of the Oyomesi in the old Oyo Empire was the",
+     "options": {
+      "A": "Bashorun",
+      "B": "Alaafin",
+      "C": "Are-Ona-Kakanfo",
+      "D": "Aremo"
+     },
+     "answer": "A",
+     "explanation": "The Bashorun led the seven kingmakers and could present the empty calabash.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-271",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pre-colonial systems",
+     "q": "The council that checked the Oyomesi themselves in the Yoruba system was the",
+     "options": {
+      "A": "Ogboni",
+      "B": "Alkali court",
+      "C": "Emirate council",
+      "D": "Age grade"
+     },
+     "answer": "A",
+     "explanation": "The Ogboni had to approve important decisions, including the rejection of an Alaafin.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-272",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Pre-colonial systems",
+     "q": "Why is the traditional Igbo system described as democratic?",
+     "options": {
+      "A": "Women alone made the laws",
+      "B": "Kings were elected every four years",
+      "C": "Decisions were taken in assemblies where adult men could speak",
+      "D": "Political parties contested for seats"
+     },
+     "answer": "C",
+     "explanation": "In the Oha, the village assembly, matters were discussed until there was agreement.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-273",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Colonial administration",
+     "q": "Which officer introduced indirect rule in Northern Nigeria?",
+     "options": {
+      "A": "Sir James Robertson",
+      "B": "Lord Lugard",
+      "C": "Sir Hugh Clifford",
+      "D": "Sir Arthur Richards"
+     },
+     "answer": "B",
+     "explanation": "Lugard used the emirs to govern after the conquest of the North.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-274",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Colonial administration",
+     "q": "The French policy that later replaced assimilation in most of West Africa was",
+     "options": {
+      "A": "indirect rule",
+      "B": "association",
+      "C": "apartheid",
+      "D": "paramountcy"
+     },
+     "answer": "B",
+     "explanation": "Association respected local institutions more, but kept control in French hands.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-275",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Colonial administration",
+     "q": "Under the French system, Africans who were not citizens were called",
+     "options": {
+      "A": "assimilés",
+      "B": "sujets (subjects)",
+      "C": "warrant chiefs",
+      "D": "residents"
+     },
+     "answer": "B",
+     "explanation": "Subjects came under the indigénat and could be made to do forced labour.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-276",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Colonial administration",
+     "q": "Chiefs appointed by the British where no recognised chiefs existed were called",
+     "options": {
+      "A": "warrant chiefs",
+      "B": "regents",
+      "C": "district heads",
+      "D": "paramount chiefs"
+     },
+     "answer": "A",
+     "explanation": "They were given certificates (warrants) and were unpopular in Eastern Nigeria.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-277",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Colonial administration",
+     "q": "The Aba Women's Riot of 1929 was caused mainly by",
+     "options": {
+      "A": "a boundary dispute",
+      "B": "refusal to allow women to vote",
+      "C": "fear that women would be taxed",
+      "D": "shortage of schools"
+     },
+     "answer": "C",
+     "explanation": "A new count of people and property led women to believe that they too would pay tax.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-278",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutional development",
+     "q": "The Nigerian Council, a body with little power, was set up in 1914 by",
+     "options": {
+      "A": "Sir Bernard Bourdillon",
+      "B": "Lord Lugard",
+      "C": "Oliver Lyttelton",
+      "D": "Sir John Macpherson"
+     },
+     "answer": "B",
+     "explanation": "It was advisory and was replaced after the Clifford Constitution of 1922.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-279",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutional development",
+     "q": "A major defect of the Macpherson Constitution, which led to its breakdown, was that",
+     "options": {
+      "A": "ministers had no real control over departments and the regions could not agree with the centre",
+      "B": "it abolished the regions",
+      "C": "it banned political parties",
+      "D": "it gave the vote to women only"
+     },
+     "answer": "A",
+     "explanation": "Crises over the self-government motion and in the Eastern Region in 1953 ended it.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-280",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutional development",
+     "q": "Self-government was granted to the Eastern and Western Regions of Nigeria in",
+     "options": {
+      "A": "1957",
+      "B": "1959",
+      "C": "1963",
+      "D": "1951"
+     },
+     "answer": "A",
+     "explanation": "The Northern Region followed in 1959.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-281",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutional development",
+     "q": "The Willink Commission of 1957–58 looked into the",
+     "options": {
+      "A": "sharing of oil revenue",
+      "B": "fears of minority groups",
+      "C": "boundary with Cameroon",
+      "D": "cause of the civil war"
+     },
+     "answer": "B",
+     "explanation": "It recommended safeguards such as fundamental human rights in the constitution, not new states.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-282",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Constitutional development",
+     "q": "Under the 1963 Constitution the final court of appeal for Nigeria became the",
+     "options": {
+      "A": "Privy Council in London",
+      "B": "High Court of Lagos",
+      "C": "Supreme Court",
+      "D": "West African Court of Appeal"
+     },
+     "answer": "C",
+     "explanation": "Appeals to the Judicial Committee of the Privy Council ended when Nigeria became a republic.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-283",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nationalism",
+     "q": "Which newspaper did Nnamdi Azikiwe found in 1937?",
+     "options": {
+      "A": "West African Pilot",
+      "B": "Nigerian Tribune",
+      "C": "Lagos Weekly Record",
+      "D": "Daily Times"
+     },
+     "answer": "A",
+     "explanation": "The Nigerian Tribune was founded by Obafemi Awolowo in 1949.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-284",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nationalism",
+     "q": "Which of these was an internal factor in the growth of Nigerian nationalism?",
+     "options": {
+      "A": "India's independence",
+      "B": "Discrimination in the civil service",
+      "C": "The Atlantic Charter",
+      "D": "The Second World War"
+     },
+     "answer": "B",
+     "explanation": "The other three came from outside Nigeria.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-285",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nationalism",
+     "q": "The Nigerian Youth Movement declined after 1941 mainly because of",
+     "options": {
+      "A": "lack of any educated members",
+      "B": "a ban by the military",
+      "C": "the outbreak of civil war",
+      "D": "a quarrel over a candidate for the Legislative Council"
+     },
+     "answer": "D",
+     "explanation": "The Akinsanya–Ikoli dispute split the movement along ethnic lines.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-286",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Military rule",
+     "q": "Who was Nigeria's first military head of state?",
+     "options": {
+      "A": "Murtala Mohammed",
+      "B": "Muhammadu Buhari",
+      "C": "Yakubu Gowon",
+      "D": "J. T. U. Aguiyi-Ironsi"
+     },
+     "answer": "D",
+     "explanation": "He took over after the coup of January 1966.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-287",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Military rule",
+     "q": "Nigeria was divided into 12 states in 1967 by",
+     "options": {
+      "A": "Ibrahim Babangida",
+      "B": "Sani Abacha",
+      "C": "Aguiyi-Ironsi",
+      "D": "Yakubu Gowon"
+     },
+     "answer": "D",
+     "explanation": "He announced the 12 states on 27 May 1967.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-288",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Military rule",
+     "q": "Arrange these heads of state in order of rule: I. Obasanjo (military) II. Gowon III. Buhari (military) IV. Murtala Mohammed",
+     "options": {
+      "A": "IV, II, I, III",
+      "B": "II, IV, I, III",
+      "C": "II, I, IV, III",
+      "D": "III, II, IV, I"
+     },
+     "answer": "B",
+     "explanation": "Gowon 1966–75, Murtala 1975–76, Obasanjo 1976–79, Buhari 1983–85.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-289",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Military rule",
+     "q": "Thirty-six states were reached in Nigeria when, in 1996, six states were created by",
+     "options": {
+      "A": "Olusegun Obasanjo",
+      "B": "Ibrahim Babangida",
+      "C": "Yakubu Gowon",
+      "D": "Sani Abacha"
+     },
+     "answer": "D",
+     "explanation": "Babangida made 21 states in 1987 and 30 in 1991; Abacha added six in 1996.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-290",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian government",
+     "q": "The interim national government of 1993 was headed by",
+     "options": {
+      "A": "Sani Abacha",
+      "B": "Alex Ekwueme",
+      "C": "Ernest Shonekan",
+      "D": "Moshood Abiola"
+     },
+     "answer": "C",
+     "explanation": "He served from August to November 1993.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-291",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Nigerian government",
+     "q": "The Second Republic of Nigeria ended when",
+     "options": {
+      "A": "the civil war began",
+      "B": "a referendum was held in 1979",
+      "C": "the 1999 elections were cancelled",
+      "D": "soldiers took over on 31 December 1983"
+     },
+     "answer": "D",
+     "explanation": "The coup brought in Major General Muhammadu Buhari.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-292",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Foreign policy",
+     "q": "Which body did Nigeria help to found in Lagos in 1975?",
+     "options": {
+      "A": "ECOWAS",
+      "B": "OPEC",
+      "C": "The Commonwealth",
+      "D": "The United Nations"
+     },
+     "answer": "A",
+     "explanation": "The treaty was signed on 28 May 1975, under Gowon.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-293",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Foreign policy",
+     "q": "Nigeria was counted among the frontline states, though far from Southern Africa, because it",
+     "options": {
+      "A": "sold arms to South Africa",
+      "B": "shared a border with South Africa",
+      "C": "strongly supported the struggle against apartheid",
+      "D": "was ruled from Pretoria"
+     },
+     "answer": "C",
+     "explanation": "Nigeria gave money, scholarships and diplomatic support to the liberation movements.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-294",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "Foreign policy",
+     "q": "The Technical Aid Corps scheme of Nigeria sends",
+     "options": {
+      "A": "soldiers to Europe",
+      "B": "Nigerian professionals to serve in other developing countries",
+      "C": "foreign teachers to Nigerian schools",
+      "D": "crude oil to poor countries free of charge"
+     },
+     "answer": "B",
+     "explanation": "It began in 1987 and serves African, Caribbean and Pacific countries.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-295",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International organisations",
+     "q": "Which organ of the United Nations includes every member state with one vote each?",
+     "options": {
+      "A": "International Court of Justice",
+      "B": "Security Council",
+      "C": "General Assembly",
+      "D": "Secretariat"
+     },
+     "answer": "C",
+     "explanation": "The Security Council has fifteen members, five of them permanent.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-296",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International organisations",
+     "q": "OPEC was founded in 1960 mainly to",
+     "options": {
+      "A": "coordinate the oil policies of its members",
+      "B": "lend money to farmers",
+      "C": "promote football",
+      "D": "defend Africa"
+     },
+     "answer": "A",
+     "explanation": "It brings petroleum-exporting countries together on output and prices.",
+     "difficulty": "medium",
+     "rated": 1
+    },
+    {
+     "id": "gov-297",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International organisations",
+     "q": "Which of these countries is a permanent member of the UN Security Council?",
+     "options": {
+      "A": "Germany",
+      "B": "China",
+      "C": "Japan",
+      "D": "India"
+     },
+     "answer": "B",
+     "explanation": "The five are China, France, Russia, the United Kingdom and the United States.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-298",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International organisations",
+     "q": "In 2002 the International Court of Justice gave the Bakassi Peninsula to",
+     "options": {
+      "A": "Equatorial Guinea",
+      "B": "Nigeria",
+      "C": "Chad",
+      "D": "Cameroon"
+     },
+     "answer": "D",
+     "explanation": "Nigeria withdrew its troops in 2006 under the Greentree Agreement.",
+     "difficulty": "hard",
+     "rated": 1
+    },
+    {
+     "id": "gov-299",
+     "exams": [
+      "JAMB",
+      "WAEC",
+      "NECO"
+     ],
+     "topic": "International relations",
+     "q": "A person sent to represent a country in another Commonwealth country is a",
+     "options": {
+      "A": "consul-general",
+      "B": "high commissioner",
+      "C": "governor-general",
+      "D": "ambassador"
+     },
+     "answer": "B",
+     "explanation": "Commonwealth countries exchange high commissioners; others exchange ambassadors.",
      "difficulty": "medium",
      "rated": 1
     }

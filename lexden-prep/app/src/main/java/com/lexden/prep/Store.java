@@ -135,14 +135,36 @@ final class Store {
         prefs.edit().putString(KEY_ATTEMPTS, next.toString()).apply();
     }
 
+    /** The full WAEC/NECO exam in progress, or the last one marked (see ExamActivity). Empty if none. */
+    String examDraft() { return prefs.getString("exam_draft", ""); }
+    void setExamDraft(String v) { prefs.edit().putString("exam_draft", v).apply(); }
+
+    /** Changes the score of a saved attempt after the student corrects the marking. */
+    void updateAttempt(long at, int score, int percent) {
+        JSONArray a = attempts();
+        try {
+            for (int i = 0; i < a.length(); i++) {
+                JSONObject o = a.optJSONObject(i);
+                if (o == null || o.optLong("at") != at) continue;
+                o.put("score", score).put("percent", percent);
+                JSONArray secs = o.optJSONArray("sections");
+                if (secs != null && secs.length() == 1) secs.getJSONObject(0).put("score", score).put("percent", percent);
+                prefs.edit().putString(KEY_ATTEMPTS, a.toString()).apply();
+                return;
+            }
+        } catch (JSONException e) {
+            // the old score stays
+        }
+    }
+
     /** Clears attempt history only. Settings are kept. */
     void resetProgress() {
-        prefs.edit().remove(KEY_ATTEMPTS).remove("lessons").remove("theory").apply();
+        prefs.edit().remove(KEY_ATTEMPTS).remove("lessons").remove("theory").remove("exam_draft").apply();
     }
 
     /**
-     * subject name -> {sum of percentages, number of timed tests}. Counts Practice tests and each
-     * subject of a CBT or UTME mock; Study sessions are left out.
+     * subject name -> {sum of percentages, number of timed tests}. Counts Practice tests, full
+     * WAEC/NECO exams and each subject of a CBT or UTME mock; Study sessions are left out.
      */
     Map<String, double[]> practiceAverages() {
         Map<String, double[]> out = new LinkedHashMap<>();
@@ -153,7 +175,7 @@ final class Store {
             String mode = o.optString("mode");
             if ("practice".equals(mode)) {
                 add(out, o.optString("subject"), o.optInt("percent"));
-            } else if ("cbt".equals(mode) || "utme".equals(mode)) {
+            } else if ("cbt".equals(mode) || "utme".equals(mode) || "exam".equals(mode)) {
                 JSONArray secs = o.optJSONArray("sections");
                 for (int j = 0; secs != null && j < secs.length(); j++) {
                     JSONObject s = secs.optJSONObject(j);

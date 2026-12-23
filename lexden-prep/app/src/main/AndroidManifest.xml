@@ -57,8 +57,16 @@
             android:screenOrientation="portrait"
             tools:ignore="LockedOrientationActivity,DiscouragedApi" />
         <activity
+            android:name=".ExamActivity"
+            android:configChanges="uiMode|keyboard|keyboardHidden|navigation|screenSize|smallestScreenSize|screenLayout"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden"
+            android:screenOrientation="portrait"
+            tools:ignore="LockedOrientationActivity,DiscouragedApi" />
+        <activity
             android:name=".TheoryActivity"
             android:configChanges="uiMode|keyboardHidden|screenSize|smallestScreenSize|screenLayout"
+            android:windowSoftInputMode="adjustResize|stateHidden"
             android:exported="false"
             android:screenOrientation="portrait"
             tools:ignore="LockedOrientationActivity,DiscouragedApi" />

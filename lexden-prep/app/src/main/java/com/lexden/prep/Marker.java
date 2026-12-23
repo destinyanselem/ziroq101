@@ -246,8 +246,7 @@ final class Marker {
     }
 
     /** Words that turn a list of names into a statement. */
-    private static final Pattern SAYS = Pattern.compile("\\b(is|are|was|were|be|has|have|had|can|could|will|would|may|does|do|did|because|since|so|when|which|that|who|it|they|by|to|not|if|"
-            + "\\w{3,}(?:es|ed))\\b");
+    private static final Pattern SAYS = Pattern.compile("\\b(is|are|was|were|be|has|have|had|can|could|will|would|may|does|do|did|because|since|so|when|which|that|who|it|they|by|to|not|if)\\b");
 
     /** How one stretch of the answer compares with one point. */
     private static final class Hit {
