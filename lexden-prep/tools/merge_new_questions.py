@@ -2,11 +2,12 @@
 """Adds tools/new_questions/<subject>.txt to app/src/main/assets/questions.json.
 
 Line format: topic | level | ALL or WN | question || correct || wrong | wrong | wrong || explanation
+Harder questions are in <subject>_hard.txt.
 ALL = JAMB, WAEC and NECO; WN = WAEC/NECO style. Options are shuffled with a fixed seed so
 re-running gives the same file. Questions already in the bank (same text) are skipped, and
 near-duplicates (most words shared) are reported and skipped.
 """
-import json, os, random, re, sys
+import json, math, os, random, re, sys
 
 PATH = "app/src/main/assets/questions.json"
 PREFIX = {"chemistry": "chem", "physics": "phy", "biology": "bio", "mathematics": "math", "english": "eng",
@@ -29,7 +30,7 @@ def main():
     bank = json.load(open(PATH, encoding="utf-8"))
     added = 0
     for fname in sorted(os.listdir("tools/new_questions")):
-        sid = fname[:-4]
+        sid = fname[:-4].split("_")[0]
         subj = next((s for s in bank["subjects"] if s["id"] == sid), None)
         if subj is None:
             subj = {"id": sid, "name": NAMES[sid], "questions": []}
@@ -40,7 +41,10 @@ def main():
         # A near-duplicate has almost the same words AND the same correct answer.
         known = [(words(q["q"], exact), q["options"][q["answer"]].strip().lower()) for q in existing]
         for line in open(os.path.join("tools/new_questions", fname), encoding="utf-8"):
-            line = line.strip()
+            line, _, check = line.strip().partition(" ## ")
+            # "## expression" after a line is worked out here, so a wrong numeric answer stops the build.
+            if check and not eval(check, dict(vars(math), near=lambda a, b: abs(a - b) <= abs(b) * 0.006 + 1e-9)):
+                sys.exit(f"wrong answer in {fname}: {line[:90]} ({check})")
             if not line or line.startswith("#"):
                 continue
             head, correct, wrong, expl = [x.strip() for x in line.split("||")]
@@ -64,6 +68,7 @@ def main():
             if ex == "WN":
                 item["style"] = "waec"
             item["difficulty"] = level
+            item["rated"] = 1
             existing.append(item)
             known.append((w, correct.lower()))
             added += 1

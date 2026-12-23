@@ -19,8 +19,8 @@
 
 @ eco-t02 | WAEC/NECO | Demand
 (a) | 2 | State the law of demand.
-- The higher the price, the lower the quantity demanded (and vice versa)
-- Other things being equal (ceteris paribus)
+- The higher the price, the lower the quantity demanded (and vice versa) {~(higher|rise|increase)[^.]{0,30}price.{0,60}(lower|less|fewer|fall|decrease|reduce|smaller)[^.]{0,30}(demand|bought|quantity)|(lower|fall|decrease)[^.]{0,30}price.{0,60}(higher|more|increase|rise|greater)[^.]{0,30}(demand|bought)|invers|indirectly}
+- Other things being equal (ceteris paribus) {~(all|other) (things|factors)|ceteris}
 (b) | 4 | Distinguish between a change in quantity demanded and a change in demand.
 - Change in quantity demanded is caused by a change in the price of the good itself
 - It is shown by a movement along the same demand curve (extension/contraction)

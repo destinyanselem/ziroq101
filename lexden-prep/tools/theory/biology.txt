@@ -18,8 +18,8 @@
 - Plant cell: water enters by osmosis and the vacuole swells
 - The plant cell becomes turgid but does not burst because the cell wall resists
 (d) | 2 | State two functions of the cell membrane.
-- Controls the movement of substances into and out of the cell (selectively permeable)
-- Holds the cell contents together / encloses the cytoplasm
+- Controls the movement of substances into and out of the cell (selectively permeable) {control|regulate|allow|selective|semi permeable|partially permeable & enter|leave|pass|movement|in out|into|permeable}
+- Holds the cell contents together / encloses the cytoplasm {hold|enclose|surround|keep|contain|cover & content|cytoplasm|organelle|cell}
 - Receives signals / allows cell recognition
 
 @ bio-t02 | WAEC/NECO | Photosynthesis
@@ -74,10 +74,10 @@
 - The left ventricle pumps blood to all parts of the body (systemic circulation)
 - It needs to produce a much higher pressure than the right ventricle, which pumps only to the lungs
 (c) | 3 | State three functions of blood.
-- Transports oxygen (as oxyhaemoglobin) from lungs to tissues
+- Transports oxygen (as oxyhaemoglobin) from lungs to tissues {oxygen|oxyhaemoglobin}
 - Transports digested food, hormones and waste (CO₂, urea)
 - Defends the body against disease (white cells, antibodies)
-- Clots to prevent loss of blood and entry of germs
+- Clots to prevent loss of blood and entry of germs {clot}
 - Distributes heat / regulates temperature
 (d) | 3 | Explain why a person of blood group O is called a universal donor.
 - Group O red cells carry no A or B antigens

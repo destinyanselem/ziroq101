@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Builds app/src/main/assets/theory.json from tools/theory/*.txt (see the format in chemistry.txt)."""
+"""Builds app/src/main/assets/theory.json from tools/theory/*.txt.
+
+  @ id | exam | topic | section     section is optional: paper and section such as 2A, 2B, 3 or 3C (compulsory);
+                                    add "essay formal" (informal, article, speech, debate, report, story) for an essay
+  > stem
+  (a) | marks | question            "20/2" = 20 marks at 2 per point
+  - marking point {key}             the key is optional; Marker.java explains it ("a|b & c", "#2.5 cm", "~regex")
+  ! examiner's tip
+"""
 import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -20,10 +28,17 @@ def parse(path):
         where = f"{os.path.basename(path)}:{n}"
         if line.startswith("@ "):
             f = [x.strip() for x in line[2:].split("|")]
-            if len(f) != 3:
-                errors.append(f"{where}: header needs id | exam | topic")
+            if len(f) not in (3, 4):
+                errors.append(f"{where}: header needs id | exam | topic | section")
                 continue
             q = {"id": f[0], "exam": f[1], "topic": f[2], "stem": "", "parts": []}
+            m = re.fullmatch(r"([23][A-D]?)(?:\s+essay (\w+))?", f[3]) if len(f) == 4 else None
+            if len(f) == 4 and not m:
+                errors.append(f"{where}: bad section {f[3]}")
+            if m:
+                q["sec"] = m.group(1)
+                if m.group(2):
+                    q["essay"] = m.group(2)
             qs.append(q)
             part = None
         elif line.startswith("> "):
@@ -40,7 +55,9 @@ def parse(path):
                 part["each"] = int(m.group(2))
             q["parts"].append(part)
         elif line.startswith("- "):
-            part["points"].append(line[2:].strip())
+            m = re.fullmatch(r"(.*?)\s*(?:\{(.*)\})?", line[2:].strip())
+            part["points"].append(m.group(1))
+            part.setdefault("keys", []).append(m.group(2) or "")
         elif line.startswith("! "):
             part["note"] = line[2:].strip()
         else:
@@ -53,6 +70,11 @@ def parse(path):
         if not q["parts"]:
             errors.append(f"{q['id']}: no parts")
         for p in q["parts"]:
+            if not any(p.get("keys", [])):
+                p.pop("keys", None)
+            for k in p.get("keys", []):
+                if k.startswith("~"):
+                    re.compile(k[1:])
             if len(p["points"]) * p.get("each", 1) < p["marks"]:
                 errors.append(f"{q['id']} {p['label']}: {p['marks']} marks but only {len(p['points'])} points")
     return qs, errors

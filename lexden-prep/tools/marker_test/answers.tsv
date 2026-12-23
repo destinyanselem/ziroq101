@@ -1,0 +1,59 @@
+# part id, marks a teacher gives, answer (\n = new line). Used while writing the marker.
+bio-t01(a)	4	Plant cells have cell wall but animal cells do not have.\nPlant cells contain chloroplast while animal cells do not\nPlant cell has one large vacuole, animal cell has small ones\nFood is stored as starch in plants but as glycogen in animals
+bio-t01(a)	1	Plant cell is green\nplant cell has cell wall and animal cell has no cell wall\nanimal can move
+bio-t01(b)	2	Osmosis is the movement of water molecules from a dilute solution to a concentrated solution through a semi permeable membrane
+bio-t01(b)	0	Osmosis is the movement of gas from high concentration to low concentration
+bio-t01(d)	2	1. It controls what enters and leaves the cell\n2. It encloses the contents of the cell
+bio-t04(a)	3	Arteries carry blood away from the heart while veins carry blood to the heart. Arteries have no valves but veins have valves. The walls of arteries are thick while that of veins are thin.
+bio-t04(a)	0	Veins carry blood away from the heart. Arteries have thin walls. 
+bio-t04(b)	2	The left ventricle pumps blood to every part of the body so it needs more pressure than the right ventricle that pumps to the lungs only
+bio-t04(b)	0	Because it is stronger
+bio-t04(c)	3	It carries oxygen round the body\nIt fights diseases using white blood cells\nIt clots to stop bleeding when we are injured
+bio-t06(a)	3	(i) nephridia (ii) malpighian tubules (iii) flame cells
+bio-t06(a)	2	(i) nephridia (ii) malpigian tubule (iii) flame cell
+bio-t06(d)	2	ADH makes the kidney tubules reabsorb more water. It is produced by the pituitary gland.
+bio-t06(d)	0	It controls blood sugar and it is produced by the pancreas
+bio-t06(c)	2	When it is hot the body sweats more. As the sweat evaporates it takes away heat and cools the body.
+chem-t01(a)(i)	2	2,8,7. Group 7, period 3
+chem-t01(a)(i)	2	1s2 2s2 2p6 3s2 3p5, it belongs to group VII and period 3
+chem-t01(a)(ii)	2	protons = 17, neutrons = 18
+chem-t01(a)(ii)	1	17 protons and 17 neutrons
+chem-t01(b)	2	RAM = (35 x 75)/100 + (37 x 25)/100 = 26.25 + 9.25 = 35.5
+chem-t01(b)	1	(35x75 + 37x25)/100 = 36.5
+chem-t02(b)	4	CaCO3 -> CaO + CO2\nMolar mass of CaCO3 = 40+12+48 = 100g/mol\nmoles = 10/100 = 0.1 mol\nvolume = 0.1 x 22.4 = 2.24 dm3
+chem-t02(b)	3	CaCO3 -> CaO + CO2\nMolar mass of CaCO3 = 100g/mol\nmoles = 10/100 = 0.1 mol\nvolume = 0.1 x 22.4 = 2.24
+chem-t02(c)	3	n = CV = 0.2 x 0.25 = 0.05 mol. Molar mass of NaOH = 23+16+1 = 40g/mol. mass = 0.05 x 40 = 2g
+chem-t04(a)	2	Electrolysis is the decomposition of an electrolyte when electric current is passed through it. Faraday's first law states that the mass of a substance discharged is directly proportional to the quantity of electricity passed
+chem-t04(b)	4	At the cathode copper is deposited: Cu2+ + 2e- -> Cu\nAt the anode copper dissolves: Cu -> Cu2+ + 2e-
+chem-t04(d)	3	t = 3600+1200+25 = 4825 s\nQ = It = 2 x 4825 = 9650C\n193000C deposits 64g\n9650C deposits 64 x 9650/193000 = 3.2g
+chem-t04(e)	2	electroplating of metals and purification of copper
+phy-t01(a)	2	Newton's second law states that the rate of change of momentum is directly proportional to the applied force and acts in the direction of the force. One newton is the force that gives a 1kg mass an acceleration of 1m/s2.
+phy-t01(b)	4	a = (v-u)/t = 20/8 = 2.5m/s2\nF = ma = 1200 x 2.5 = 3000N\ns = ut + 1/2 at2 = 1/2 x 2.5 x 64 = 80m
+phy-t01(b)	2	a = 20/8 = 2.5\nF = 1200 x 2.5 = 3000N\ns = 1/2 x 20 x 8 = 60m
+phy-t01(c)	2	Because of inertia. The body wants to continue moving when the bus has been stopped by the brake
+phy-t03(b)	4	Q = mcT = 0.2 x 4200 x (100-30) = 58800J\nQ = ml = 0.05 x 2.3x10^6 = 115000J\nTotal = 58800 + 115000 = 173800J
+phy-t03(d)	3	P1V1/T1 = P2V2/T2\nT1 = 300K, T2 = 400K\nV2 = 750x300x400/(300x600) = 500cm3
+phy-t06(a)	2	Ohm's law states that the current flowing through a metallic conductor is directly proportional to the potential difference across it provided temperature is constant
+phy-t06(b)	4	1/R = 1/3 + 1/6, R = 2 ohms\nI = E/(R+r) = 6/(2+1) = 2A\nV = IR = 2 x 2 = 4V\nlost volts = 6 - 4 = 2V
+eco-t02(a)	2	It states that all things being equal, the higher the price the lower the quantity demanded and the lower the price the higher the quantity demanded
+eco-t02(a)	0	the higher the price the higher the quantity supplied
+eco-t04(d)	3	Availability of substitutes\nWhether the commodity is a luxury or a necessity\nproportion of income spent on it
+eco-t06(a)	0	medium of exchange, store of value, unit of account, deferred payment
+eco-t06(a)	2	Money serves as a medium of exchange, meaning people accept it for goods and services. It is also a store of value because it can be saved and used later.
+eco-t06(b)	3	The central bank can sell government securities to the public. It can increase the bank rate. It can increase the cash reserve ratio that banks must keep.
+civ-t03(b)	3	They are universal\nThey are inalienable\nThey are enforceable in the court of law
+civ-t03(c)	4	the court, National Human Rights Commission, the press and Amnesty International
+civ-t05(a)	2	Drug abuse is the taking of drugs without a doctor's prescription or for reasons that are not medical
+civ-t05(b)	3	peer group pressure\nfrustration\nlack of parental care
+civ-t05(d)	2	NDLEA and NAFDAC
+agr-t03(d)	2	30 x 100/46 = 65.2kg
+agr-t03(b)	3	1. leaching 2. erosion 3. bush burning
+geo-t03(c)	3	limestone - marble, shale - slate, sandstone - quartzite
+geo-t03(c)	1	limestone - marble, shale - quartzite, sandstone - slate
+cmp-t02(b)	2	RAM is volatile while ROM is not volatile. RAM can be read and written to but ROM can only be read.
+cmp-t02(c)	3	Control unit - it directs all the operations of the computer. ALU (arithmetic and logic unit) - it does calculations. Registers - store data temporarily.
+math-t03(a)	3	3x2 - 6x + x - 2 = 0\n3x(x-2) + 1(x-2) = 0\n(3x+1)(x-2) = 0\nx = 2 or x = -1/3
+math-t03(c)	4	x + x^2 = 42\nx2 + x - 42 = 0\n(x+7)(x-6) = 0\nx = 6 or -7\nthe positive number is 6
+math-t02(b)	4	115% = 57500\nCP = 57500 x 100/115 = N50,000\n120/100 x 50000 = N60,000
+math-t02(c)	3	1st year = 4000000 x 0.9 = 3600000\n2nd year = 3600000 x 0.9 = N3,240,000
+ah-t05(b)	2	Roughages contain a lot of fibre e.g. hay while concentrates have little fibre and are rich in energy or protein e.g. maize

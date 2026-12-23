@@ -74,7 +74,7 @@
 @ civ-t05 | WAEC/NECO | Drug abuse
 (a) | 2 | What is drug abuse?
 - The use of drugs without a doctor's prescription / in excess
-- or for non-medical purposes
+- or for non-medical purposes {non medical|not medical|without medical|abuse of purpose|wrong purpose|pleasure|not prescribed|reason other|than medical}
 (b) | 4 | State four causes of drug abuse among youths.
 - Peer pressure
 - Curiosity

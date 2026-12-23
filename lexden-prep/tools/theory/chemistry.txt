@@ -78,7 +78,7 @@
 - So the concentration of Cu²⁺ stays constant
 (d) | 3 | Calculate the mass of copper deposited when a current of 2.0 A flows for 1 hour 20 minutes 25 seconds. [Cu = 64, F = 96 500 C mol⁻¹]
 - Q = It = 2.0 × 4825 = 9650 C
-- 2 × 96 500 C deposits 64 g of Cu
+- 2 × 96 500 C deposits 64 g of Cu {#193000|2F & 64}
 - Mass = 64 × 9650 ÷ 193 000 = 3.2 g
 (e) | 2 | State two industrial applications of electrolysis.
 - Electroplating
@@ -89,8 +89,6 @@
 
 @ chem-t05 | WAEC/NECO | Rates of reaction and equilibrium
 (a) | 3 | State three factors that affect the rate of a chemical reaction and explain how one of them works using the collision theory.
-- Any two of: concentration/pressure, temperature, surface area, catalyst, light
-- Third factor named correctly
 - Explanation e.g. higher temperature gives particles more kinetic energy, so more collisions have energy ≥ activation energy
 (b) | 3 | N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = −92 kJ mol⁻¹. State the effect on the yield of ammonia of (i) raising the temperature (ii) raising the pressure (iii) adding a catalyst.
 - Raising temperature: yield decreases (forward reaction is exothermic)

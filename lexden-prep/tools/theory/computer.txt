@@ -30,8 +30,8 @@
 - RAM holds programs and data in current use; ROM holds permanent start-up instructions (BIOS)
 (c) | 3 | Name the three components of the CPU and state one function of each.
 - Control unit: directs/coordinates all operations of the computer
-- Arithmetic and logic unit: performs calculations and logical comparisons
-- Registers: temporarily hold data/instructions being processed
+- Arithmetic and logic unit: performs calculations and logical comparisons {arithmetic|ALU & calculation|calculate|computation|compute|addition|mathematical|logical comparison|logical operation|compare}
+- Registers: temporarily hold data/instructions being processed {register & temporary|temporarily|fast|small memory|hold|store}
 
 @ cmp-t03 | WAEC/NECO | Number systems
 (a) | 2 | Convert 45₁₀ to binary.
