@@ -151,9 +151,10 @@ earn the method marks, and summaries must not be copied. Essays get Content 10, 
 Expression 20 and Mechanical Accuracy 10, capped at 44 because rules cannot judge style.
 
 It is a guide. `python3 tools/marker_test/run.py 0 answers3.tsv` compares it with hand-marked answers.
-On 110 answers it had not been tuned on, it gave exactly the expected mark for 82 and was within one
-mark for 99. The expected marks were set by the developer from the schemes, not by a WAEC examiner.
-On the essay samples in `tools/marker_test/essays` there are only five scripts, so treat essay marks
+On its first run over the 65 answers in that file, before any fixes, it gave exactly the expected mark
+for 55 and was within one mark for 61. (It has since been fixed using that file, so a run today
+scores higher and is no longer a fair test.) The expected marks were set by the developer from the
+schemes, not by a WAEC examiner. On the essay samples in `tools/marker_test/essays` there are only five scripts, so treat essay marks
 as rough estimates.
 
 ## Importing questions on the phone

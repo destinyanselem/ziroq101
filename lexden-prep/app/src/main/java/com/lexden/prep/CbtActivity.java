@@ -378,7 +378,7 @@ public class CbtActivity extends Activity {
         LinearLayout info = ui.row();
         info.addView(ui.bold(shortName(s.name) + " · Question " + (idx + 1) + " of " + s.qs.size(), 14, ui.fg),
                 new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
-        info.addView(ui.levelTag(Questions.level(q)));
+        if (!paper()) info.addView(ui.levelTag(Questions.level(q)));
         body.addView(info);
         String label = Questions.sourceLabel(q);
         if (label.length() > 0) body.addView(ui.text(label, 12, ui.muted), ui.full(0));

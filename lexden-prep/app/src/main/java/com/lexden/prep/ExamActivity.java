@@ -138,8 +138,8 @@ public class ExamActivity extends Activity {
 
     private void go(int target) {
         screen = target;
+        scroll = null; // a new screen starts at the top
         render();
-        if (scroll != null) scroll.scrollTo(0, 0);
     }
 
     // ---------- Saving ----------
@@ -500,6 +500,10 @@ public class ExamActivity extends Activity {
         hs.addView(chips);
         page.addView(hs);
         renderChips();
+        hs.post(() -> {
+            View on = chips.findViewWithTag("on");
+            if (on != null) hs.scrollTo(Math.max(0, on.getLeft() - hs.getWidth() / 2), 0);
+        });
 
         LinearLayout body = ui.column();
         body.setPadding(ui.dp(16), ui.dp(12), ui.dp(16), ui.dp(20));
@@ -525,6 +529,15 @@ public class ExamActivity extends Activity {
         nav.addView(next, ui.weight(3));
         nav.addView(ui.button("Submit", ui.badSoft, ui.bad, v -> confirm()), ui.weight(3));
         page.addView(nav);
+        // With the keyboard up a small phone has little room, so only the clock, the answer and the symbols stay.
+        final int screenHeight = getResources().getDisplayMetrics().heightPixels;
+        page.addOnLayoutChangeListener((v, l, t, right, b, ol, ot, or, ob) -> {
+            int want = b - t < screenHeight * 0.75 ? View.GONE : View.VISIBLE;
+            if (nav.getVisibility() != want) page.post(() -> {
+                nav.setVisibility(want);
+                hs.setVisibility(want);
+            });
+        });
         setContentView(page);
     }
 
@@ -556,6 +569,7 @@ public class ExamActivity extends Activity {
             t.setBackground(ui.ripple(on ? ui.round(Ui.WHITE, 18) : done ? ui.round(Ui.GOOD, 18) : ui.outlined(Ui.BRAND_DARK, 0x66FFFFFF, 18)));
             t.setClickable(true);
             t.setContentDescription("Question " + (i + 1) + (done ? ", answered" : ", not answered") + (on ? ", open" : ""));
+            if (on) t.setTag("on");
             final int target = i;
             t.setOnClickListener(v -> question(target));
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(ui.dp(46), ui.dp(38));
