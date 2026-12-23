@@ -4,18 +4,19 @@ Offline-first JAMB, WAEC and NECO practice and study app by Lexden Digital.
 Built for the Infinix Smart 7 HD (Android 12, about 2 GB RAM). minSdk 26, targetSdk 35 (Android 15),
 so Google Play Protect does not flag it as built for an old version of Android.
 
-- Package: `com.lexden.prep`, version 1.3.0 (versionCode 4)
-- APK size: about 550 KB. It uses only the Android framework: no libraries, no background services.
+- Package: `com.lexden.prep`, version 1.4.0 (versionCode 5)
+- APK size: about 900 KB. It uses only the Android framework: no libraries, no background services.
 - No permissions are declared; everything works offline. No ads, analytics or login.
-- 3,369 original objective questions: English Language 294, Mathematics 300, Biology 303,
-  Chemistry 296, Physics 290, Economics 299, Government 110, Civic Education 295,
-  Computer Studies 293, Agricultural Science 292, Geography 292, Animal Husbandry 305.
+- 4,136 original objective questions: English Language 373, Mathematics 356, Biology 354,
+  Chemistry 346, Physics 341, Economics 349, Government 299, Civic Education 338,
+  Computer Studies 340, Agricultural Science 341, Geography 344, Animal Husbandry 355.
   None are official past questions. Civic Education and Animal Husbandry are WAEC/NECO only.
   - Most are JAMB-style and tagged for JAMB, WAEC and NECO; the rest are WAEC/NECO-style
     objective questions (tagged WAEC and NECO only).
-  - Every question is rated Easy, Medium or Hard.
-- 110 WAEC/NECO-style theory (Paper 2) questions with marking schemes: 9 English (essays,
-  comprehension, summary, grammar), 11 Mathematics and 10 in each other subject except Government.
+  - Every question is rated Easy, Medium or Hard. In 1.4.0 the ratings were redone: "Hard" now means
+    several steps, or telling apart ideas that examiners report students confuse.
+- 194 WAEC/NECO-style theory and practical questions with marking schemes, in all twelve subjects,
+  sorted into the sections of the real papers.
 - 151 study lessons covering the SS1 to SS3 syllabus: Mathematics 16, Chemistry 16, Physics 16,
   Biology 15, Geography 14, Agricultural Science 13, Animal Husbandry 13, English 12,
   Economics 12, Civic Education 12, Computer Studies 12.
@@ -55,9 +56,15 @@ so Google Play Protect does not flag it as built for an old version of Android.
   quick checks with instant feedback. Finishing a lesson schedules a review (tomorrow if a check was
   missed, otherwise in a week, then every two weeks); due reviews appear at the top of Study. Each
   lesson links to practice questions on its topics and to the matching lab.
-- Theory questions (Study › subject › Theory questions): multi-part WAEC/NECO Paper 2-style
-  questions with marks. Write the answer, open the marking scheme, tick the points you made, and
-  the app adds up the marks the way an examiner does.
+- WAEC / NECO full exam (Home): one subject, all its papers.
+  - Paper 1 objective, Paper 2 theory with its sections and rules ("answer any three"), then Paper 3
+    (practical in written form, or orals for English), with the times and marks of the WAEC syllabus.
+    NECO uses the same pattern in the app; its exact times are not confirmed.
+  - The student types the answers. The app marks each point, says why a mark was lost, and shows
+    a total, an estimated grade and the marked scripts. Tapping a point corrects the marking.
+  - Answers are saved while typing. The clock of a theory paper stops while it is closed.
+- Theory questions (Study › subject, or a subject on Home): one question at a time, marked by the app
+  or, for answers on paper, by ticking the marking scheme.
 - Virtual lab (Home › Virtual lab):
   - Chemistry bench (free play): about 40 reagents (acids, alkalis, test reagents, salt solutions,
     indicators and solids). Add a few drops or an excess, heat, shake, test the gas (splints,
@@ -129,6 +136,25 @@ Edit `app/src/main/assets/questions.json`. No code change is needed.
 - Theory questions are written in `tools/theory/<subject>.txt` and built into
   `app/src/main/assets/theory.json` with `python3 tools/build_theory.py`.
   The app also skips a malformed question instead of crashing.
+
+- A `{key}` after a point tells the marker what to look for; see the top of `tools/build_theory.py`.
+- After changing lessons or theory, run `python3 tools/build_words.py` (needs the `wbritish` and
+  `wamerican` packages), which rebuilds the spelling list `words.txt`. Its licence is in `NOTICE.txt`.
+
+## How typed answers are marked
+
+`Marker.java` works on the phone with rules, not AI. For each point of the scheme it looks for the
+idea: key words, synonyms, word forms, numbers (1% tolerance), equations. It also applies habits that
+examiners report: a named term must be spelt correctly, physics and chemistry values need units,
+"explain" needs more than a name, contrasts must be the right way round, right results with working
+earn the method marks, and summaries must not be copied. Essays get Content 10, Organisation 10,
+Expression 20 and Mechanical Accuracy 10, capped at 44 because rules cannot judge style.
+
+It is a guide. `python3 tools/marker_test/run.py 0 answers3.tsv` compares it with hand-marked answers.
+On 110 answers it had not been tuned on, it gave exactly the expected mark for 82 and was within one
+mark for 99. The expected marks were set by the developer from the schemes, not by a WAEC examiner.
+On the essay samples in `tools/marker_test/essays` there are only five scripts, so treat essay marks
+as rough estimates.
 
 ## Importing questions on the phone
 
